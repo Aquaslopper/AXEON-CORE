@@ -1262,6 +1262,26 @@ code.wrap { word-break: break-all; }
   .rumour-n { height: 28px; font-size: 15px; }
   .twin-table th:first-child, .twin-table td.aspect { width: auto; }
 }
+/* World Hex Atlas */
+.atlas-frame {
+  margin: 16px 0 18px;
+  padding: 8px;
+  background: #0d1730;
+  border: 3px double var(--gold);
+  box-shadow: 0 0 0 2px var(--gold-dark), 0 8px 24px rgba(0, 0, 0, .45);
+}
+.atlas-frame img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+.atlas-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-bottom: 18px;
+}
+
 @media (max-width: 580px) {
   body { padding: 14px 8px 28px; }
   .record-block > h2 { font-size: 21px; }
