@@ -1,5 +1,5 @@
 {
-  "harvestedAt": "2026-12-30T21:31:54Z",
+  "harvestedAt": "2026-12-30T23:02:25Z",
   "coreSeal": {
     "blobSha": "e3c9b1b781cfea09fa32aa7c65f19cc44a11674e",
     "sha256": "fd8acc14cb46a708014303ac920de6901063f7655d2efa933078f33e2c9fe783",
@@ -97,13 +97,7 @@
         "tools/far_shore_watch.py",
         "tools/tavern_rumor.py"
       ],
-      "newScrolls": [
-        "stories/tale-007-the-assize-of-the-unlit-lamp.md",
-        "stories/tale-008-the-hour-behind.md",
-        "stories/tale-fs-001-the-ink-hand.md",
-        "stories/tale-fs-002-the-keeper-in-the-door.md",
-        "stories/tale-fs-003-the-open-letter.md"
-      ],
+      "newScrolls": [],
       "treeTruncated": false,
       "latestCommits": [
         {
@@ -700,14 +694,7 @@
         "tools/tally_ledger.py",
         "tools/winterfire_rumour.py"
       ],
-      "newScrolls": [
-        "OPEN-LETTER.md",
-        "Rival/the-third-dossier.md",
-        "chronicles/quest-the-westward-lamps.md",
-        "chronicles/the-first-question.md",
-        "chronicles/the-ward-of-the-true-word.md",
-        "chronicles/the-western-watch.md"
-      ],
+      "newScrolls": [],
       "treeTruncated": false,
       "latestCommits": [
         {
