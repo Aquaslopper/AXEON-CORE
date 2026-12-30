@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>The Axeon Core · Chronicle of the Two Kingdoms</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="frame">
+    <span class="corner tl" aria-hidden="true"></span>
+    <span class="corner tr" aria-hidden="true"></span>
+    <span class="corner bl" aria-hidden="true"></span>
+    <span class="corner br" aria-hidden="true"></span>
+
+    <header class="masthead">
+      <div class="crest" aria-hidden="true">
+        <svg viewBox="0 0 80 96" role="img">
+          <path d="M40 4 L54 16 L50 30 L30 30 L26 16 Z" fill="#c9a24a" stroke="#4e3310" stroke-width="2"/>
+          <path d="M12 32 Q40 20 68 32 Q64 54 40 58 Q16 54 12 32 Z" fill="#e3c06e" stroke="#4e3310" stroke-width="2.5"/>
+          <path d="M16 34 Q40 26 64 34 Q60 48 40 52 Q20 48 16 34 Z" fill="#9d7428"/>
+          <rect x="36" y="54" width="8" height="36" rx="2" fill="#7b4c1e" stroke="#4e3310" stroke-width="1.5"/>
+          <path d="M30 88 L50 88 L46 94 L34 94 Z" fill="#c9a24a" stroke="#4e3310" stroke-width="1.5"/>
+          <circle cx="40" cy="30" r="4" fill="#f6e3a8" stroke="#4e3310" stroke-width="1.5"/>
+        </svg>
+      </div>
+      <div class="titles">
+        <p class="over">&#10038; THE SEALED ARCHIVE &#10038;</p>
+        <h1>THE AXEON CORE</h1>
+        <p class="sub">Chronicle of the Two Kingdoms</p>
+      </div>
+      <div class="seal-plaque" id="seal-plaque">Loading the seal&hellip;</div>
+    </header>
+
+    <nav class="tabs" aria-label="Hall of Records navigation">
+      <button class="tab active" data-view="hall">Hall of Records</button>
+      <button class="tab" data-view="erathor">Erathor</button>
+      <button class="tab" data-view="alderich">Alderich</button>
+      <button class="tab" data-view="law">The Law</button>
+    </nav>
+
+    <main id="content" class="parchment" aria-live="polite">
+      <p class="loading">Unrolling the chronicles&hellip;</p>
+    </main>
+
+    <footer class="footer">
+      <span class="divider">&#10038;</span>
+      <em id="motto">The axe rests here. The worlds go on.</em>
+      <span class="divider">&#10038;</span>
+    </footer>
+  </div>
+  <script src="app.js"></script>
+</body>
+</html>

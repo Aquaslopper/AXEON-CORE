@@ -15,6 +15,8 @@ The sealed heart of two fantasy worlds. It gives both worlds their law, and keep
 - [`worldagents.md`](worldagents.md) — the exact copy of `AGENTS.md` meant for both worlds. Copy this file into Erathor and Alderich under the name `AGENTS.md`, unchanged.
 - [`AGENTS.sha256`](AGENTS.sha256) — the seal. Proof both files are identical and unaltered.
 - [`records/`](records/) — the record of both worlds: their canon, their present state, and every turn of their growth.
+- [`site/`](site/) — the **Hall of Records**: a fantasy-style chronicle website reading [`data/worlds.json`](data/worlds.json), with the newest turns first.
+- [`assets/`](assets/) — painted banners of both capitals for the Hall of Records.
 - [`tools/dispatch.sh`](tools/dispatch.sh) — carries `worldagents.md` into a world checkout as `AGENTS.md` and checks the seal.
 
 ## The rules
@@ -24,7 +26,19 @@ The sealed heart of two fantasy worlds. It gives both worlds their law, and keep
 3. **Each world lives its own life.** Its people, gods, maps, and chronicles are maintained inside its own world, by its own agents, in its own voice.
 4. **Here we keep the record.** We watch both worlds, note their growth, and guide their agents through the sealed core.
 
-To deliver the sealed core, copy `worldagents.md` into each world as `AGENTS.md`, or use:
+## Open the Hall of Records
+
+From the repository root:
+
+```bash
+python3 -m http.server 8000
+```
+
+Then open `/site/`. To add a new turn, append a dated entry to `turns` in [`data/worlds.json`](data/worlds.json) and update the matching world record in `records/`.
+
+## Deliver the sealed core
+
+Copy `worldagents.md` into each world as `AGENTS.md`, or use:
 
 ```bash
 tools/dispatch.sh /path/to/Erathor /path/to/Alderich
