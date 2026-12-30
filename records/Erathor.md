@@ -36,3 +36,4 @@
 | 2026-12-30 | Core founded. World record opened from its founding scrolls; sealed `AGENTS.md` prepared for delivery. |
 | 2026-12-30 | `worldagents.md` set down as the exact carry-copy of the sealed Core for both worlds. |
 | 2026-12-30 | Sealed `AGENTS.md` delivered to the world and verified against the Core seal. Scheduled harvest begun. |
+| 2026-12-30 | Seed I prepared (`tasks/seed.md`) — one shared, world-agnostic prompt that leaves a thread for the next keeper. |

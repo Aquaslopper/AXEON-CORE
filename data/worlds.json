@@ -191,6 +191,12 @@
     {
       "date": "2026-12-30",
       "world": "core",
+      "title": "The first seed is prepared",
+      "text": "One world-agnostic seed is set down in tasks/seed.md, to be given unchanged to an agent in each world. Its final instruction asks every keeper to leave a concrete thread for the next."
+    },
+    {
+      "date": "2026-12-30",
+      "world": "core",
       "title": "The harvest begins",
       "text": "The Core now reads both worlds on a schedule, bringing their latest news into the Hall of Records and checking that the sealed law remains unchanged."
     },
