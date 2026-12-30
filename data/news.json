@@ -1,19 +1,22 @@
 {
-  "harvestedAt": "2026-12-30T17:42:35Z",
+  "harvestedAt": "2026-12-30T21:31:54Z",
   "coreSeal": {
-    "blobSha": "492d917cef38faa19a67c1ffb510f2e67a21ac42",
+    "blobSha": "e3c9b1b781cfea09fa32aa7c65f19cc44a11674e",
+    "sha256": "fd8acc14cb46a708014303ac920de6901063f7655d2efa933078f33e2c9fe783",
+    "sealedFile": "worldagents.md",
+    "worldFile": "AGENTS.md",
     "intactEverywhere": true
   },
   "worlds": {
     "erathor": {
-      "pushedAt": "2026-12-30T17:26:25Z",
+      "pushedAt": "2026-12-30T21:24:58Z",
       "defaultBranch": "main",
       "sealIntact": true,
-      "sealBlob": "492d917cef38faa19a67c1ffb510f2e67a21ac42",
+      "sealBlob": "e3c9b1b781cfea09fa32aa7c65f19cc44a11674e",
       "openNotices": 0,
-      "scrollCount": 57,
+      "scrollCount": 65,
       "shelves": {
-        ".github": 3,
+        ".github": 4,
         "(root)": 7,
         "assets": 4,
         "bestiary": 1,
@@ -23,13 +26,14 @@
         "lore": 6,
         "magic": 1,
         "people": 3,
-        "stories": 8,
+        "stories": 13,
         "tavern": 2,
-        "tools": 3
+        "tools": 5
       },
       "filePaths": [
         ".github/ISSUE_TEMPLATE/quest.yml",
         ".github/pull_request_template.md",
+        ".github/workflows/far-shore-watch.yml",
         ".github/workflows/pages.yml",
         ".gitignore",
         "AGENTS.md",
@@ -80,114 +84,131 @@
         "stories/tale-004-the-first-lantern-up.md",
         "stories/tale-005-the-ledger-of-lamps.md",
         "stories/tale-006-the-cipher-of-the-grey-gull.md",
+        "stories/tale-007-the-assize-of-the-unlit-lamp.md",
+        "stories/tale-008-the-hour-behind.md",
+        "stories/tale-fs-001-the-ink-hand.md",
+        "stories/tale-fs-002-the-keeper-in-the-door.md",
+        "stories/tale-fs-003-the-open-letter.md",
         "tavern/quest-board.md",
         "tavern/rumors.md",
         "tools/build_codex_data.py",
         "tools/crown_ledger.py",
+        "tools/far_shore_watch.json",
+        "tools/far_shore_watch.py",
         "tools/tavern_rumor.py"
       ],
       "newScrolls": [
-        "crown/economy-and-trade.md",
-        "crown/military-of-erathor.md",
-        "crown/politics-law-and-succession.md",
-        "crown/treasury-and-finance.md",
-        "data/creatures.json",
-        "data/economy.json",
-        "data/factions.json",
-        "data/military.json",
-        "data/people.json",
-        "data/quests.json",
-        "data/rumours.json",
-        "data/spells.json",
-        "data/towns.json",
-        "lore/the-far-shore-dossier.md",
-        "stories/tale-005-the-ledger-of-lamps.md",
-        "stories/tale-006-the-cipher-of-the-grey-gull.md"
+        "stories/tale-007-the-assize-of-the-unlit-lamp.md",
+        "stories/tale-008-the-hour-behind.md",
+        "stories/tale-fs-001-the-ink-hand.md",
+        "stories/tale-fs-002-the-keeper-in-the-door.md",
+        "stories/tale-fs-003-the-open-letter.md"
       ],
       "treeTruncated": false,
       "latestCommits": [
+        {
+          "sha": "3bd4494",
+          "date": "2026-12-30T21:24:58Z",
+          "title": "Merge pull request #12 from Aquaslopper/arena/0c89b539-erathor",
+          "author": "Aquaslopper",
+          "url": "https://github.com/Aquaslopper/Erathor/commit/3bd44943fb775a5fc872d5ee1a49128e2da95d40"
+        },
+        {
+          "sha": "1820421",
+          "date": "2026-12-30T21:23:34Z",
+          "title": "Restore AGENTS.md untouched — the Axeon Core is sealed and unchangeable",
+          "author": "Aquaslopper",
+          "url": "https://github.com/Aquaslopper/Erathor/commit/18204212ba1803306fe9ff0be3ea280e80497bb0"
+        },
+        {
+          "sha": "a6ea1c5",
+          "date": "2026-12-30T21:22:40Z",
+          "title": "Thawmoon 413: answer Alderich — Tale VIII, Far-Shore [ III ], and the far-shore watch",
+          "author": "Aquaslopper",
+          "url": "https://github.com/Aquaslopper/Erathor/commit/a6ea1c5162cee5033399a2befdb9afaf765d8afe"
+        },
+        {
+          "sha": "5a841a3",
+          "date": "2026-12-30T20:18:37Z",
+          "title": "Merge pull request #11 from Aquaslopper/arena/640edc05-erathor",
+          "author": "Aquaslopper",
+          "url": "https://github.com/Aquaslopper/Erathor/commit/5a841a3ef3d161dd559c9887ac9ed853bf2d473b"
+        },
+        {
+          "sha": "3f26f02",
+          "date": "2026-12-30T20:18:12Z",
+          "title": "Add Tale VII and Far-Shore Tale II",
+          "author": "Aquaslopper",
+          "url": "https://github.com/Aquaslopper/Erathor/commit/3f26f028d9a2b1853fbfb2d4cda4400155d95766"
+        },
+        {
+          "sha": "f58afb8",
+          "date": "2026-12-30T19:35:37Z",
+          "title": "Update world shape and output architecture rules",
+          "author": "Aquaslopper",
+          "url": "https://github.com/Aquaslopper/Erathor/commit/f58afb82a753cc925df998b6f7f225e6cb6de179"
+        },
+        {
+          "sha": "d25a7bf",
+          "date": "2026-12-30T19:26:22Z",
+          "title": "Merge pull request #10 from Aquaslopper/arena/a9f19bd5-erathor",
+          "author": "Aquaslopper",
+          "url": "https://github.com/Aquaslopper/Erathor/commit/d25a7bf1905e3572999251a738b06a991151eac0"
+        },
+        {
+          "sha": "733010d",
+          "date": "2026-12-30T19:15:15Z",
+          "title": "Open the Far-Shore Tales: [ I ] The Ink-Hand",
+          "author": "Aquaslopper",
+          "url": "https://github.com/Aquaslopper/Erathor/commit/733010d9db79a4e4ee7ea4c2312ad12ba98f51bb"
+        },
+        {
+          "sha": "d78ec8e",
+          "date": "2026-12-30T18:05:52Z",
+          "title": "Update historical and geographical data in AGENTS.md",
+          "author": "Aquaslopper",
+          "url": "https://github.com/Aquaslopper/Erathor/commit/d78ec8ea086d13d83307c6c3ad3e3ef211c5cdea"
+        },
         {
           "sha": "f78a57f",
           "date": "2026-12-30T17:26:24Z",
           "title": "Merge pull request #9 from Aquaslopper/arena/74cbf9ec-erathor",
           "author": "Aquaslopper",
           "url": "https://github.com/Aquaslopper/Erathor/commit/f78a57fd1e6caf8cf8bc3067ee2e312766ed0e8b"
-        },
-        {
-          "sha": "287aba1",
-          "date": "2026-12-30T17:22:14Z",
-          "title": "Outflank the far shore: generated codex data, site search & markets, the Dossier",
-          "author": "Arena Keeper",
-          "url": "https://github.com/Aquaslopper/Erathor/commit/287aba14a2e3b09fa64a1088bf0fc1580390aef4"
-        },
-        {
-          "sha": "b466419",
-          "date": "2026-12-30T17:14:42Z",
-          "title": "Merge pull request #8 from Aquaslopper/arena/74cbf9ec-erathor",
-          "author": "Aquaslopper",
-          "url": "https://github.com/Aquaslopper/Erathor/commit/b4664193d5eab0e19897b42b409f4e01b428b1f6"
-        },
-        {
-          "sha": "d463649",
-          "date": "2026-12-30T17:13:57Z",
-          "title": "Repaint the Atlas as a kingdom: plates, crest, Far Shore",
-          "author": "Arena Keeper",
-          "url": "https://github.com/Aquaslopper/Erathor/commit/d4636491135b32f6d4e43bc1e2af0525f0261bae"
-        },
-        {
-          "sha": "2135968",
-          "date": "2026-12-30T17:07:18Z",
-          "title": "Merge pull request #7 from Aquaslopper/arena/74cbf9ec-erathor",
-          "author": "Aquaslopper",
-          "url": "https://github.com/Aquaslopper/Erathor/commit/213596807cfa65a1263595c5bb835910c2c6ef67"
-        },
-        {
-          "sha": "ad87384",
-          "date": "2026-12-30T17:06:43Z",
-          "title": "Raise the Crown: economy, treasury, Host, council & law",
-          "author": "Arena Keeper",
-          "url": "https://github.com/Aquaslopper/Erathor/commit/ad87384e65159b54605fbbed4bd3faa267ebdf57"
-        },
-        {
-          "sha": "eca80e7",
-          "date": "2026-12-30T16:52:51Z",
-          "title": "Enhance Axeon Core with detailed structure and guidelines",
-          "author": "Aquaslopper",
-          "url": "https://github.com/Aquaslopper/Erathor/commit/eca80e7a9768da765559ad3e4e897c458b27678f"
-        },
-        {
-          "sha": "07a4453",
-          "date": "2026-12-30T06:54:26Z",
-          "title": "Merge pull request #6 from Aquaslopper/arena/e5a58049-erathor",
-          "author": "Aquaslopper",
-          "url": "https://github.com/Aquaslopper/Erathor/commit/07a4453db3219f680f85ceec5ae6e3ef91ece429"
-        },
-        {
-          "sha": "c07b4e5",
-          "date": "2026-12-30T06:53:30Z",
-          "title": "Tale IV: The First Lantern Up — the road up, the name in the wick, and an eye on the far shore",
-          "author": "Aquaslopper",
-          "url": "https://github.com/Aquaslopper/Erathor/commit/c07b4e5cca5bc8dd19941f814a9c637ef7957be4"
-        },
-        {
-          "sha": "8541e11",
-          "date": "2026-12-30T05:46:04Z",
-          "title": "Update README with Rival Kingdom link and status",
-          "author": "Aquaslopper",
-          "url": "https://github.com/Aquaslopper/Erathor/commit/8541e11c321660f879a20bc84ed2c8bfeca468e7"
         }
       ],
       "changedFiles": [
+        ".github/workflows/far-shore-watch.yml",
         "CHANGELOG.md",
         "CONTRIBUTING.md",
         "README.md",
         "crown/politics-law-and-succession.md",
         "data/README.md",
-        "data/creatures.json",
-        "data/economy.json",
-        "data/factions.json"
+        "data/people.json",
+        "data/quests.json"
       ],
       "recentScrolls": [
+        {
+          "number": 12,
+          "title": "Thawmoon 413: answer Alderich — Tale VIII, Far-Shore [ III ], and the far-shore watch",
+          "state": "merged",
+          "date": "2026-12-30T21:24:59Z",
+          "url": "https://github.com/Aquaslopper/Erathor/pull/12"
+        },
+        {
+          "number": 11,
+          "title": "Add Tale VII and Far-Shore Tale II",
+          "state": "merged",
+          "date": "2026-12-30T20:18:37Z",
+          "url": "https://github.com/Aquaslopper/Erathor/pull/11"
+        },
+        {
+          "number": 10,
+          "title": "Open the Far-Shore Tales: [ I ] The Ink-Hand",
+          "state": "merged",
+          "date": "2026-12-30T19:26:23Z",
+          "url": "https://github.com/Aquaslopper/Erathor/pull/10"
+        },
         {
           "number": 9,
           "title": "Outflank the far shore: generated codex, site search & markets, the Dossier",
@@ -208,31 +229,70 @@
           "state": "merged",
           "date": "2026-12-30T17:07:18Z",
           "url": "https://github.com/Aquaslopper/Erathor/pull/7"
-        },
-        {
-          "number": 6,
-          "title": "Tale IV — The First Lantern Up",
-          "state": "merged",
-          "date": "2026-12-30T06:54:27Z",
-          "url": "https://github.com/Aquaslopper/Erathor/pull/6"
-        },
-        {
-          "number": 5,
-          "title": "🔧 Fix the Pages assembly step",
-          "state": "merged",
-          "date": "2026-12-30T05:35:23Z",
-          "url": "https://github.com/Aquaslopper/Erathor/pull/5"
-        },
-        {
-          "number": 4,
-          "title": "🌐 Present the live Atlas",
-          "state": "merged",
-          "date": "2026-12-30T05:32:34Z",
-          "url": "https://github.com/Aquaslopper/Erathor/pull/4"
         }
       ],
       "openNoticesList": [],
       "latestScrolls": [
+        {
+          "path": "stories/tale-008-the-hour-behind.md",
+          "title": "Tale VIII — The Hour Behind",
+          "summary": "As told in Aurenhold, in the 412th year after the Founding, in the third week of the thaw, after the High Assize's first spring sitting. Recorded by the Royal Scribe from the telling of Wren Halloway, road-lighter, and Perrin Ash, road-keeper below Highspire — each correcting the other's hours in the margin, which is how the temple…",
+          "shelf": "stories",
+          "url": "https://github.com/Aquaslopper/Erathor/blob/main/stories/tale-008-the-hour-behind.md",
+          "siteUrl": "https://aquaslopper.github.io/Erathor/#tale",
+          "date": "2026-12-30T21:24:58Z",
+          "sha": "3bd4494",
+          "status": "added",
+          "commitUrl": "https://github.com/Aquaslopper/Erathor/commit/3bd44943fb775a5fc872d5ee1a49128e2da95d40"
+        },
+        {
+          "path": "stories/tale-fs-003-the-open-letter.md",
+          "title": "[ III ] — The Open Letter",
+          "summary": "As told at Gullhaven and in the Temple of Aurel, in Thawmoon 413 of Alderich's Fourth Age — the third week of the thaw in Erathor, 412 FY, the same weeks as the road-lighter's climb. Recorded by the Royal Scribe from the telling of Captain Sef, Sister Ivett, and the harbour clerk of the Gull & Anchor, whose name this telling does not…",
+          "shelf": "stories",
+          "url": "https://github.com/Aquaslopper/Erathor/blob/main/stories/tale-fs-003-the-open-letter.md",
+          "siteUrl": "https://aquaslopper.github.io/Erathor/stories/tale-fs-003-the-open-letter.md",
+          "date": "2026-12-30T21:24:58Z",
+          "sha": "3bd4494",
+          "status": "added",
+          "commitUrl": "https://github.com/Aquaslopper/Erathor/commit/3bd44943fb775a5fc872d5ee1a49128e2da95d40"
+        },
+        {
+          "path": "stories/tale-007-the-assize-of-the-unlit-lamp.md",
+          "title": "Tale VII — The Assize of the Unlit Lamp",
+          "summary": "As told in Aurenhold, in the 412th year after the Founding, at the first spring sitting of the High Assize. Recorded by the Royal Scribe from the telling of Petra Vale, Keeper of the Crown Ledger, who kept the figures, and Sister Ivett, Keeper of the moth-ledgers, who kept the absences — each correcting the other's arithmetic in the…",
+          "shelf": "stories",
+          "url": "https://github.com/Aquaslopper/Erathor/blob/main/stories/tale-007-the-assize-of-the-unlit-lamp.md",
+          "siteUrl": "https://aquaslopper.github.io/Erathor/#tale",
+          "date": "2026-12-30T20:18:37Z",
+          "sha": "5a841a3",
+          "status": "added",
+          "commitUrl": "https://github.com/Aquaslopper/Erathor/commit/5a841a3ef3d161dd559c9887ac9ed853bf2d473b"
+        },
+        {
+          "path": "stories/tale-fs-002-the-keeper-in-the-door.md",
+          "title": "[ II ] — The Keeper in the Door",
+          "summary": "As told across the western sea, in Frostmoon 413 of Alderich's Fourth Age, as Erathor turned from late winter into first spring. Recorded by the Royal Scribe in the Temple of Aurel from Maren's tally-stick and the fair copy she sent back with the spring packet, by hands that ask not to be named.",
+          "shelf": "stories",
+          "url": "https://github.com/Aquaslopper/Erathor/blob/main/stories/tale-fs-002-the-keeper-in-the-door.md",
+          "siteUrl": "https://aquaslopper.github.io/Erathor/stories/tale-fs-002-the-keeper-in-the-door.md",
+          "date": "2026-12-30T20:18:37Z",
+          "sha": "5a841a3",
+          "status": "added",
+          "commitUrl": "https://github.com/Aquaslopper/Erathor/commit/5a841a3ef3d161dd559c9887ac9ed853bf2d473b"
+        },
+        {
+          "path": "stories/tale-fs-001-the-ink-hand.md",
+          "title": "[ I ] — The Ink-Hand",
+          "summary": "As told in Aurenhold, in the 412th year after the Founding, the third winter of the Dimming. Recorded by the Royal Scribe from the telling of Wren Halloway, lantern-lighter's apprentice of the Temple of Aurel, and from the tally-stick of Maren of the Lamp Shore, carried up the Lantern Road in the ink-hand's packet.",
+          "shelf": "stories",
+          "url": "https://github.com/Aquaslopper/Erathor/blob/main/stories/tale-fs-001-the-ink-hand.md",
+          "siteUrl": "https://aquaslopper.github.io/Erathor/stories/tale-fs-001-the-ink-hand.md",
+          "date": "2026-12-30T19:26:22Z",
+          "sha": "d25a7bf",
+          "status": "added",
+          "commitUrl": "https://github.com/Aquaslopper/Erathor/commit/d25a7bf1905e3572999251a738b06a991151eac0"
+        },
         {
           "path": "stories/tale-006-the-cipher-of-the-grey-gull.md",
           "title": "Tale VI — The Cipher of the Grey Gull",
@@ -244,30 +304,6 @@
           "sha": "f78a57f",
           "status": "added",
           "commitUrl": "https://github.com/Aquaslopper/Erathor/commit/f78a57fd1e6caf8cf8bc3067ee2e312766ed0e8b"
-        },
-        {
-          "path": "stories/tale-005-the-ledger-of-lamps.md",
-          "title": "Tale V — The Ledger of Lamps",
-          "summary": "As told in Aurenhold, in the 412th year after the Founding, the third winter of the Dimming. Recorded by the Royal Scribe from the telling of Petra Vale, Keeper of the Crown Ledger, who was in the room — a fact she mentions the way other people mention weather.",
-          "shelf": "stories",
-          "url": "https://github.com/Aquaslopper/Erathor/blob/main/stories/tale-005-the-ledger-of-lamps.md",
-          "siteUrl": "https://aquaslopper.github.io/Erathor/#tale",
-          "date": "2026-12-30T17:07:18Z",
-          "sha": "2135968",
-          "status": "added",
-          "commitUrl": "https://github.com/Aquaslopper/Erathor/commit/213596807cfa65a1263595c5bb835910c2c6ef67"
-        },
-        {
-          "path": "stories/tale-004-the-first-lantern-up.md",
-          "title": "Tale IV — The First Lantern Up",
-          "summary": "As told in Aurenhold, in the 412th year after the Founding, the third winter of the Dimming. Recorded by the Royal Scribe from the telling of Kael Vane, formerly of the Crown's knights, in the Temple of Aurel, over three nights. He spoke of lamps. When the telling came near the King he stopped, and began again at the next lamp.",
-          "shelf": "stories",
-          "url": "https://github.com/Aquaslopper/Erathor/blob/main/stories/tale-004-the-first-lantern-up.md",
-          "siteUrl": "https://aquaslopper.github.io/Erathor/#tale",
-          "date": "2026-12-30T06:54:26Z",
-          "sha": "07a4453",
-          "status": "added",
-          "commitUrl": "https://github.com/Aquaslopper/Erathor/commit/07a4453db3219f680f85ceec5ae6e3ef91ece429"
         },
         {
           "path": "data/creatures.json",
@@ -320,7 +356,7 @@
         {
           "path": "data/people.json",
           "title": "People",
-          "summary": "Structured game data: 22 people.",
+          "summary": "Structured game data: 27 people.",
           "shelf": "data",
           "url": "https://github.com/Aquaslopper/Erathor/blob/main/data/people.json",
           "siteUrl": "https://aquaslopper.github.io/Erathor/data/people.json",
@@ -332,7 +368,7 @@
         {
           "path": "data/quests.json",
           "title": "Quests",
-          "summary": "Structured game data: 26 quests.",
+          "summary": "Structured game data: 32 quests.",
           "shelf": "data",
           "url": "https://github.com/Aquaslopper/Erathor/blob/main/data/quests.json",
           "siteUrl": "https://aquaslopper.github.io/Erathor/data/quests.json",
@@ -344,7 +380,7 @@
         {
           "path": "data/rumours.json",
           "title": "Rumours",
-          "summary": "Structured game data: 19 rumours.",
+          "summary": "Structured game data: 27 rumours.",
           "shelf": "data",
           "url": "https://github.com/Aquaslopper/Erathor/blob/main/data/rumours.json",
           "siteUrl": "https://aquaslopper.github.io/Erathor/data/rumours.json",
@@ -390,64 +426,16 @@
           "commitUrl": "https://github.com/Aquaslopper/Erathor/commit/f78a57fd1e6caf8cf8bc3067ee2e312766ed0e8b"
         },
         {
-          "path": "crown/economy-and-trade.md",
-          "title": "Economy & Trade of Erathor",
-          "summary": "“An army marches on its stomach. A kingdom marches on its roads. A lantern, it turns out, marches on lamp-oil.” — Guildspeaker Mabs Till, first Council of the Ledger",
-          "shelf": "crown",
-          "url": "https://github.com/Aquaslopper/Erathor/blob/main/crown/economy-and-trade.md",
-          "siteUrl": "https://aquaslopper.github.io/Erathor/crown/economy-and-trade.md",
-          "date": "2026-12-30T17:07:18Z",
-          "sha": "2135968",
-          "status": "added",
-          "commitUrl": "https://github.com/Aquaslopper/Erathor/commit/213596807cfa65a1263595c5bb835910c2c6ef67"
-        },
-        {
-          "path": "crown/military-of-erathor.md",
-          "title": "The Military of Erathor — the Host, the Watch, and who pays them",
-          "summary": "“The Marches hold the only wall that has ever stopped the Below. They would like it noted that walls are not free.” — Marshal Una Corvath, Emberwatch, in every letter she has ever sent",
-          "shelf": "crown",
-          "url": "https://github.com/Aquaslopper/Erathor/blob/main/crown/military-of-erathor.md",
-          "siteUrl": "https://aquaslopper.github.io/Erathor/crown/military-of-erathor.md",
-          "date": "2026-12-30T17:07:18Z",
-          "sha": "2135968",
-          "status": "added",
-          "commitUrl": "https://github.com/Aquaslopper/Erathor/commit/213596807cfa65a1263595c5bb835910c2c6ef67"
-        },
-        {
-          "path": "crown/politics-law-and-succession.md",
-          "title": "Politics, Law & Succession of Erathor",
-          "summary": "“A throne three years empty is empty.” — Duke Cassian of the Ashen Marches, who has not raised a banner. He has raised, pointedly, a new garrison wall.",
-          "shelf": "crown",
-          "url": "https://github.com/Aquaslopper/Erathor/blob/main/crown/politics-law-and-succession.md",
-          "siteUrl": "https://aquaslopper.github.io/Erathor/crown/politics-law-and-succession.md",
-          "date": "2026-12-30T17:07:18Z",
-          "sha": "2135968",
-          "status": "added",
-          "commitUrl": "https://github.com/Aquaslopper/Erathor/commit/213596807cfa65a1263595c5bb835910c2c6ef67"
-        },
-        {
-          "path": "crown/treasury-and-finance.md",
-          "title": "Treasury & Finance of Erathor — the Crown Ledger, 412 FY",
-          "summary": "“The kingdom is solvent on the year and starved in the winter. If any member of this Council finds that comforting, he may have my strongbox key with my compliments.” — Petra Vale, Keeper of the Crown Ledger, first Council of the Ledger",
-          "shelf": "crown",
-          "url": "https://github.com/Aquaslopper/Erathor/blob/main/crown/treasury-and-finance.md",
-          "siteUrl": "https://aquaslopper.github.io/Erathor/crown/treasury-and-finance.md",
-          "date": "2026-12-30T17:07:18Z",
-          "sha": "2135968",
-          "status": "added",
-          "commitUrl": "https://github.com/Aquaslopper/Erathor/commit/213596807cfa65a1263595c5bb835910c2c6ef67"
-        },
-        {
           "path": "stories/chronicle.md",
           "title": "The Chronicle of Erathor",
           "summary": "Kingdom history, in Erathorian years (FY = Years after the Founding).",
           "shelf": "stories",
           "url": "https://github.com/Aquaslopper/Erathor/blob/main/stories/chronicle.md",
           "siteUrl": "https://aquaslopper.github.io/Erathor/#chronicle",
-          "date": "2026-12-30T17:26:24Z",
-          "sha": "f78a57f",
+          "date": "2026-12-30T21:24:58Z",
+          "sha": "3bd4494",
           "status": "modified",
-          "commitUrl": "https://github.com/Aquaslopper/Erathor/commit/f78a57fd1e6caf8cf8bc3067ee2e312766ed0e8b"
+          "commitUrl": "https://github.com/Aquaslopper/Erathor/commit/3bd44943fb775a5fc872d5ee1a49128e2da95d40"
         },
         {
           "path": "tavern/quest-board.md",
@@ -456,10 +444,10 @@
           "shelf": "tavern",
           "url": "https://github.com/Aquaslopper/Erathor/blob/main/tavern/quest-board.md",
           "siteUrl": "https://aquaslopper.github.io/Erathor/#quests",
-          "date": "2026-12-30T17:26:24Z",
-          "sha": "f78a57f",
+          "date": "2026-12-30T21:24:58Z",
+          "sha": "3bd4494",
           "status": "modified",
-          "commitUrl": "https://github.com/Aquaslopper/Erathor/commit/f78a57fd1e6caf8cf8bc3067ee2e312766ed0e8b"
+          "commitUrl": "https://github.com/Aquaslopper/Erathor/commit/3bd44943fb775a5fc872d5ee1a49128e2da95d40"
         },
         {
           "path": "tavern/rumors.md",
@@ -468,34 +456,22 @@
           "shelf": "tavern",
           "url": "https://github.com/Aquaslopper/Erathor/blob/main/tavern/rumors.md",
           "siteUrl": "https://aquaslopper.github.io/Erathor/tavern/rumors.md",
-          "date": "2026-12-30T17:07:18Z",
-          "sha": "2135968",
+          "date": "2026-12-30T21:24:58Z",
+          "sha": "3bd4494",
           "status": "modified",
-          "commitUrl": "https://github.com/Aquaslopper/Erathor/commit/213596807cfa65a1263595c5bb835910c2c6ef67"
+          "commitUrl": "https://github.com/Aquaslopper/Erathor/commit/3bd44943fb775a5fc872d5ee1a49128e2da95d40"
         },
         {
-          "path": "hall-of-bards.md",
-          "title": "The Hall of Bards",
-          "summary": "Every traveller who adds a true scroll to the Archive is entered here, with the deeds for which the kingdom remembers them.",
-          "shelf": "(root)",
-          "url": "https://github.com/Aquaslopper/Erathor/blob/main/hall-of-bards.md",
-          "siteUrl": "https://aquaslopper.github.io/Erathor/hall-of-bards.md",
-          "date": "2026-12-30T17:26:24Z",
-          "sha": "f78a57f",
+          "path": "crown/politics-law-and-succession.md",
+          "title": "Politics, Law & Succession of Erathor",
+          "summary": "“A throne three years empty is empty.” — Duke Cassian of the Ashen Marches, who has not raised a banner. He has raised, pointedly, a new garrison wall.",
+          "shelf": "crown",
+          "url": "https://github.com/Aquaslopper/Erathor/blob/main/crown/politics-law-and-succession.md",
+          "siteUrl": "https://aquaslopper.github.io/Erathor/crown/politics-law-and-succession.md",
+          "date": "2026-12-30T21:24:58Z",
+          "sha": "3bd4494",
           "status": "modified",
-          "commitUrl": "https://github.com/Aquaslopper/Erathor/commit/f78a57fd1e6caf8cf8bc3067ee2e312766ed0e8b"
-        },
-        {
-          "path": "lore/canon.md",
-          "title": "The Canon Sheet",
-          "summary": "One kingdom, one spelling. Check here before you contradict yourself.",
-          "shelf": "lore",
-          "url": "https://github.com/Aquaslopper/Erathor/blob/main/lore/canon.md",
-          "siteUrl": "https://aquaslopper.github.io/Erathor/lore/canon.md",
-          "date": "2026-12-30T17:26:24Z",
-          "sha": "f78a57f",
-          "status": "modified",
-          "commitUrl": "https://github.com/Aquaslopper/Erathor/commit/f78a57fd1e6caf8cf8bc3067ee2e312766ed0e8b"
+          "commitUrl": "https://github.com/Aquaslopper/Erathor/commit/3bd44943fb775a5fc872d5ee1a49128e2da95d40"
         },
         {
           "path": "geography/atlas.md",
@@ -504,70 +480,10 @@
           "shelf": "geography",
           "url": "https://github.com/Aquaslopper/Erathor/blob/main/geography/atlas.md",
           "siteUrl": "https://aquaslopper.github.io/Erathor/#map",
-          "date": "2026-12-30T17:07:18Z",
-          "sha": "2135968",
+          "date": "2026-12-30T21:24:58Z",
+          "sha": "3bd4494",
           "status": "modified",
-          "commitUrl": "https://github.com/Aquaslopper/Erathor/commit/213596807cfa65a1263595c5bb835910c2c6ef67"
-        },
-        {
-          "path": "geography/aurenhold.md",
-          "title": "Aurenhold — City of Lanterns",
-          "summary": "The capital of Erathor, founded 412 years ago around the tower where Erathor the First relit the First Flame. White walls, grey roofs, and a hundred street-lanterns that burned without oil or smoke — until three years ago.",
-          "shelf": "geography",
-          "url": "https://github.com/Aquaslopper/Erathor/blob/main/geography/aurenhold.md",
-          "siteUrl": "https://aquaslopper.github.io/Erathor/#towns",
-          "date": "2026-12-30T17:07:18Z",
-          "sha": "2135968",
-          "status": "modified",
-          "commitUrl": "https://github.com/Aquaslopper/Erathor/commit/213596807cfa65a1263595c5bb835910c2c6ef67"
-        },
-        {
-          "path": "geography/towns.md",
-          "title": "Towns of Erathor",
-          "summary": "Every town keeps the same five doors: an inn, a tavern, a smithy, a shop, and a temple or guildhall. The wise traveller checks all five, in that order, and the tavern twice.",
-          "shelf": "geography",
-          "url": "https://github.com/Aquaslopper/Erathor/blob/main/geography/towns.md",
-          "siteUrl": "https://aquaslopper.github.io/Erathor/#towns",
-          "date": "2026-12-30T17:07:18Z",
-          "sha": "2135968",
-          "status": "modified",
-          "commitUrl": "https://github.com/Aquaslopper/Erathor/commit/213596807cfa65a1263595c5bb835910c2c6ef67"
-        },
-        {
-          "path": "people/factions-and-guilds.md",
-          "title": "Factions & Guilds of Erathor",
-          "summary": "Erathor has no single “good side.” It has loyalties, and they overlap, and they quarrel in every tavern in the kingdom.",
-          "shelf": "people",
-          "url": "https://github.com/Aquaslopper/Erathor/blob/main/people/factions-and-guilds.md",
-          "siteUrl": "https://aquaslopper.github.io/Erathor/people/factions-and-guilds.md",
-          "date": "2026-12-30T17:07:18Z",
-          "sha": "2135968",
-          "status": "modified",
-          "commitUrl": "https://github.com/Aquaslopper/Erathor/commit/213596807cfa65a1263595c5bb835910c2c6ef67"
-        },
-        {
-          "path": "people/notable-figures.md",
-          "title": "Notable Figures",
-          "summary": "Persons alive in 412 FY, as the Dimming deepens. A bard may borrow any of them — and must return them changed.",
-          "shelf": "people",
-          "url": "https://github.com/Aquaslopper/Erathor/blob/main/people/notable-figures.md",
-          "siteUrl": "https://aquaslopper.github.io/Erathor/people/notable-figures.md",
-          "date": "2026-12-30T17:07:18Z",
-          "sha": "2135968",
-          "status": "modified",
-          "commitUrl": "https://github.com/Aquaslopper/Erathor/commit/213596807cfa65a1263595c5bb835910c2c6ef67"
-        },
-        {
-          "path": "people/royal-house.md",
-          "title": "The Royal House of Aurelith",
-          "summary": "Descendants of Erathor the First, founder of the kingdom, sworn to the Oath of the Lantern: so long as the lights of Aurenhold burn, the Crown holds.",
-          "shelf": "people",
-          "url": "https://github.com/Aquaslopper/Erathor/blob/main/people/royal-house.md",
-          "siteUrl": "https://aquaslopper.github.io/Erathor/people/royal-house.md",
-          "date": "2026-12-30T17:07:18Z",
-          "sha": "2135968",
-          "status": "modified",
-          "commitUrl": "https://github.com/Aquaslopper/Erathor/commit/213596807cfa65a1263595c5bb835910c2c6ef67"
+          "commitUrl": "https://github.com/Aquaslopper/Erathor/commit/3bd44943fb775a5fc872d5ee1a49128e2da95d40"
         },
         {
           "path": "geography/dungeons-and-ruins.md",
@@ -576,10 +492,58 @@
           "shelf": "geography",
           "url": "https://github.com/Aquaslopper/Erathor/blob/main/geography/dungeons-and-ruins.md",
           "siteUrl": "https://aquaslopper.github.io/Erathor/geography/dungeons-and-ruins.md",
-          "date": "2026-12-30T06:54:26Z",
-          "sha": "07a4453",
+          "date": "2026-12-30T21:24:58Z",
+          "sha": "3bd4494",
           "status": "modified",
-          "commitUrl": "https://github.com/Aquaslopper/Erathor/commit/07a4453db3219f680f85ceec5ae6e3ef91ece429"
+          "commitUrl": "https://github.com/Aquaslopper/Erathor/commit/3bd44943fb775a5fc872d5ee1a49128e2da95d40"
+        },
+        {
+          "path": "geography/towns.md",
+          "title": "Towns of Erathor",
+          "summary": "Every town keeps the same five doors: an inn, a tavern, a smithy, a shop, and a temple or guildhall. The wise traveller checks all five, in that order, and the tavern twice.",
+          "shelf": "geography",
+          "url": "https://github.com/Aquaslopper/Erathor/blob/main/geography/towns.md",
+          "siteUrl": "https://aquaslopper.github.io/Erathor/#towns",
+          "date": "2026-12-30T21:24:58Z",
+          "sha": "3bd4494",
+          "status": "modified",
+          "commitUrl": "https://github.com/Aquaslopper/Erathor/commit/3bd44943fb775a5fc872d5ee1a49128e2da95d40"
+        },
+        {
+          "path": "hall-of-bards.md",
+          "title": "The Hall of Bards",
+          "summary": "Every traveller who adds a true scroll to the Archive is entered here, with the deeds for which the kingdom remembers them.",
+          "shelf": "(root)",
+          "url": "https://github.com/Aquaslopper/Erathor/blob/main/hall-of-bards.md",
+          "siteUrl": "https://aquaslopper.github.io/Erathor/hall-of-bards.md",
+          "date": "2026-12-30T21:24:58Z",
+          "sha": "3bd4494",
+          "status": "modified",
+          "commitUrl": "https://github.com/Aquaslopper/Erathor/commit/3bd44943fb775a5fc872d5ee1a49128e2da95d40"
+        },
+        {
+          "path": "lore/canon.md",
+          "title": "The Canon Sheet",
+          "summary": "One kingdom, one spelling. Check here before you contradict yourself.",
+          "shelf": "lore",
+          "url": "https://github.com/Aquaslopper/Erathor/blob/main/lore/canon.md",
+          "siteUrl": "https://aquaslopper.github.io/Erathor/lore/canon.md",
+          "date": "2026-12-30T21:24:58Z",
+          "sha": "3bd4494",
+          "status": "modified",
+          "commitUrl": "https://github.com/Aquaslopper/Erathor/commit/3bd44943fb775a5fc872d5ee1a49128e2da95d40"
+        },
+        {
+          "path": "lore/gods-and-faith.md",
+          "title": "Gods and Faiths of Erathor",
+          "summary": "The gods of Erathor are not distant. They are present, the way weather is present — and like weather, they are argued about.",
+          "shelf": "lore",
+          "url": "https://github.com/Aquaslopper/Erathor/blob/main/lore/gods-and-faith.md",
+          "siteUrl": "https://aquaslopper.github.io/Erathor/lore/gods-and-faith.md",
+          "date": "2026-12-30T21:24:58Z",
+          "sha": "3bd4494",
+          "status": "modified",
+          "commitUrl": "https://github.com/Aquaslopper/Erathor/commit/3bd44943fb775a5fc872d5ee1a49128e2da95d40"
         },
         {
           "path": "lore/magic.md",
@@ -588,26 +552,50 @@
           "shelf": "lore",
           "url": "https://github.com/Aquaslopper/Erathor/blob/main/lore/magic.md",
           "siteUrl": "https://aquaslopper.github.io/Erathor/lore/magic.md",
-          "date": "2026-12-30T06:54:26Z",
-          "sha": "07a4453",
+          "date": "2026-12-30T21:24:58Z",
+          "sha": "3bd4494",
           "status": "modified",
-          "commitUrl": "https://github.com/Aquaslopper/Erathor/commit/07a4453db3219f680f85ceec5ae6e3ef91ece429"
+          "commitUrl": "https://github.com/Aquaslopper/Erathor/commit/3bd44943fb775a5fc872d5ee1a49128e2da95d40"
+        },
+        {
+          "path": "people/notable-figures.md",
+          "title": "Notable Figures",
+          "summary": "Persons alive in 412 FY, as the Dimming deepens. A bard may borrow any of them — and must return them changed.",
+          "shelf": "people",
+          "url": "https://github.com/Aquaslopper/Erathor/blob/main/people/notable-figures.md",
+          "siteUrl": "https://aquaslopper.github.io/Erathor/people/notable-figures.md",
+          "date": "2026-12-30T21:24:58Z",
+          "sha": "3bd4494",
+          "status": "modified",
+          "commitUrl": "https://github.com/Aquaslopper/Erathor/commit/3bd44943fb775a5fc872d5ee1a49128e2da95d40"
+        },
+        {
+          "path": "people/royal-house.md",
+          "title": "The Royal House of Aurelith",
+          "summary": "Descendants of Erathor the First, founder of the kingdom, sworn to the Oath of the Lantern: so long as the lights of Aurenhold burn, the Crown holds.",
+          "shelf": "people",
+          "url": "https://github.com/Aquaslopper/Erathor/blob/main/people/royal-house.md",
+          "siteUrl": "https://aquaslopper.github.io/Erathor/people/royal-house.md",
+          "date": "2026-12-30T21:24:58Z",
+          "sha": "3bd4494",
+          "status": "modified",
+          "commitUrl": "https://github.com/Aquaslopper/Erathor/commit/3bd44943fb775a5fc872d5ee1a49128e2da95d40"
         }
       ]
     },
     "alderich": {
-      "pushedAt": "2026-12-30T17:35:13Z",
+      "pushedAt": "2026-12-30T21:06:26Z",
       "defaultBranch": "main",
       "sealIntact": true,
-      "sealBlob": "492d917cef38faa19a67c1ffb510f2e67a21ac42",
+      "sealBlob": "e3c9b1b781cfea09fa32aa7c65f19cc44a11674e",
       "openNotices": 0,
-      "scrollCount": 91,
+      "scrollCount": 97,
       "shelves": {
         ".github": 2,
-        "(root)": 4,
-        "Rival": 6,
+        "(root)": 5,
+        "Rival": 7,
         "assets": 20,
-        "chronicles": 25,
+        "chronicles": 29,
         "codex": 17,
         "data": 11,
         "site": 3,
@@ -619,6 +607,7 @@
         "AGENTS.md",
         "CHANGELOG.md",
         "CONTRIBUTING.md",
+        "OPEN-LETTER.md",
         "README.md",
         "Rival/README.md",
         "Rival/crown-and-factions.md",
@@ -626,6 +615,7 @@
         "Rival/magic-faith-and-relics.md",
         "Rival/the-dimming-and-parallels.md",
         "Rival/the-second-dossier.md",
+        "Rival/the-third-dossier.md",
         "assets/alderhelm-gate.jpg",
         "assets/chart-far-shore.png",
         "assets/council-hall.jpg",
@@ -651,6 +641,7 @@
         "chronicles/quest-the-lantern-of-mira.md",
         "chronicles/quest-the-snapped-bow.md",
         "chronicles/quest-the-southern-convoy.md",
+        "chronicles/quest-the-westward-lamps.md",
         "chronicles/the-account-of-avran.md",
         "chronicles/the-anvil-gate-muster.md",
         "chronicles/the-barrow-watch.md",
@@ -660,6 +651,7 @@
         "chronicles/the-counting-house.md",
         "chronicles/the-embervein-price.md",
         "chronicles/the-far-shore.md",
+        "chronicles/the-first-question.md",
         "chronicles/the-hearthfire.md",
         "chronicles/the-lamp-ledgers.md",
         "chronicles/the-lamps-of-the-veil.md",
@@ -671,6 +663,8 @@
         "chronicles/the-tally-of-stillmoon.md",
         "chronicles/the-thornwood-vow.md",
         "chronicles/the-three-of-the-grey-wind.md",
+        "chronicles/the-ward-of-the-true-word.md",
+        "chronicles/the-western-watch.md",
         "codex/artifacts.md",
         "codex/bestiary.md",
         "codex/calendar.md",
@@ -707,27 +701,57 @@
         "tools/winterfire_rumour.py"
       ],
       "newScrolls": [
-        "Rival/the-second-dossier.md",
-        "chronicles/quest-the-southern-convoy.md",
-        "chronicles/the-council-of-free-houses.md",
-        "chronicles/the-lamp-ledgers.md",
-        "chronicles/the-southern-muster.md",
-        "chronicles/the-tally-of-stillmoon.md",
-        "codex/economy.md",
-        "codex/finance.md",
-        "codex/military.md",
-        "codex/peoples.md",
-        "codex/politics.md",
-        "codex/roll-of-keepers.md",
-        "codex/ruins.md",
-        "data/economy.json",
-        "data/government.json",
-        "data/military.json",
-        "data/peoples.json",
-        "data/ruins.json"
+        "OPEN-LETTER.md",
+        "Rival/the-third-dossier.md",
+        "chronicles/quest-the-westward-lamps.md",
+        "chronicles/the-first-question.md",
+        "chronicles/the-ward-of-the-true-word.md",
+        "chronicles/the-western-watch.md"
       ],
       "treeTruncated": false,
       "latestCommits": [
+        {
+          "sha": "3c78c9e",
+          "date": "2026-12-30T21:06:25Z",
+          "title": "Merge pull request #11 from Aquaslopper/arena/2b6ba28d-alderich",
+          "author": "Aquaslopper",
+          "url": "https://github.com/Aquaslopper/Alderich/commit/3c78c9e23d62bebaf368917d874c959f077c5f9f"
+        },
+        {
+          "sha": "bfeaf81",
+          "date": "2026-12-30T21:04:26Z",
+          "title": "Thawmoon 413: the open letter from the Hall of the Sun",
+          "author": "Aquaslopper",
+          "url": "https://github.com/Aquaslopper/Alderich/commit/bfeaf81c2637d0080f49556be375e83c80a17196"
+        },
+        {
+          "sha": "bd7e7b0",
+          "date": "2026-12-30T21:00:44Z",
+          "title": "Thawmoon 413: the Ward of the True Word against false-god wording",
+          "author": "Aquaslopper",
+          "url": "https://github.com/Aquaslopper/Alderich/commit/bd7e7b0cd22ab0665b636f6a7818bd51709f1b29"
+        },
+        {
+          "sha": "5772d29",
+          "date": "2026-12-30T20:55:58Z",
+          "title": "Thawmoon 413: the first question, the western watch, and the third dossier",
+          "author": "Aquaslopper",
+          "url": "https://github.com/Aquaslopper/Alderich/commit/5772d298fa6f94aea64295d3c8f70f09bd861f14"
+        },
+        {
+          "sha": "38f4640",
+          "date": "2026-12-30T19:36:01Z",
+          "title": "Update world shape and output architecture rules",
+          "author": "Aquaslopper",
+          "url": "https://github.com/Aquaslopper/Alderich/commit/38f4640e66f721cdf61b3409b54d9377c568882c"
+        },
+        {
+          "sha": "3581f6a",
+          "date": "2026-12-30T18:06:18Z",
+          "title": "Update history and world state vectors in AGENTS.md",
+          "author": "Aquaslopper",
+          "url": "https://github.com/Aquaslopper/Alderich/commit/3581f6a7551c8262fecd8f1697e82a7df839e46d"
+        },
         {
           "sha": "4ca983d",
           "date": "2026-12-30T17:35:13Z",
@@ -755,54 +779,26 @@
           "title": "Answer the far shore: peoples, ruins, the lamp ledgers, and the keeper's tools",
           "author": "Aquaslopper",
           "url": "https://github.com/Aquaslopper/Alderich/commit/7faa1a61018e2258b201526cf811842a23eea414"
-        },
-        {
-          "sha": "dab5dfd",
-          "date": "2026-12-30T17:16:25Z",
-          "title": "Merge pull request #8 from Aquaslopper/arena/4ab08e43-alderich",
-          "author": "Aquaslopper",
-          "url": "https://github.com/Aquaslopper/Alderich/commit/dab5dfdffdf1db2b95bbfbb201da4de047b4459d"
-        },
-        {
-          "sha": "89b23e1",
-          "date": "2026-12-30T17:15:50Z",
-          "title": "Rebuild the Codex site as a royal archive in six wings",
-          "author": "Aquaslopper",
-          "url": "https://github.com/Aquaslopper/Alderich/commit/89b23e1e36be10d431d7fc998c1fb82da700ae37"
-        },
-        {
-          "sha": "80a6bba",
-          "date": "2026-12-30T17:06:48Z",
-          "title": "Merge pull request #7 from Aquaslopper/arena/4ab08e43-alderich",
-          "author": "Aquaslopper",
-          "url": "https://github.com/Aquaslopper/Alderich/commit/80a6bbaf38a49e840018c960e3817af6fb0b80cd"
-        },
-        {
-          "sha": "2299422",
-          "date": "2026-12-30T17:05:46Z",
-          "title": "Build the kingdom inside: economy, finance, military, politics",
-          "author": "Aquaslopper",
-          "url": "https://github.com/Aquaslopper/Alderich/commit/2299422731e4132101590b06b8bf6e1b93231f9b"
-        },
-        {
-          "sha": "cdaf099",
-          "date": "2026-12-30T16:52:26Z",
-          "title": "Enhance AGENTS.md with detailed world structure",
-          "author": "Aquaslopper",
-          "url": "https://github.com/Aquaslopper/Alderich/commit/cdaf099232d7c4f6375ae6bdcb5835bf58fc45b2"
-        },
-        {
-          "sha": "7502377",
-          "date": "2026-12-30T06:48:47Z",
-          "title": "Merge pull request #6 from Aquaslopper/arena/15a60f89-alderich",
-          "author": "Aquaslopper",
-          "url": "https://github.com/Aquaslopper/Alderich/commit/7502377008d415a9aa4389c65fce44fceef2f4f8"
         }
       ],
       "changedFiles": [
-        "site/styles.css"
+        "CHANGELOG.md",
+        "CONTRIBUTING.md",
+        "OPEN-LETTER.md",
+        "README.md",
+        "Rival/README.md",
+        "Rival/the-third-dossier.md",
+        "chronicles/quest-the-westward-lamps.md",
+        "chronicles/the-first-question.md"
       ],
       "recentScrolls": [
+        {
+          "number": 11,
+          "title": "Thawmoon 413: the first question, the western watch, and the Ward of the True Word",
+          "state": "merged",
+          "date": "2026-12-30T21:06:26Z",
+          "url": "https://github.com/Aquaslopper/Alderich/pull/11"
+        },
         {
           "number": 10,
           "title": "Fix squeezed codex detail panel",
@@ -837,17 +833,58 @@
           "state": "merged",
           "date": "2026-12-30T06:48:47Z",
           "url": "https://github.com/Aquaslopper/Alderich/pull/6"
-        },
-        {
-          "number": 5,
-          "title": "The Counting-House and the Barrow-Watch — and a stronger gate for the archive",
-          "state": "merged",
-          "date": "2026-12-30T05:42:32Z",
-          "url": "https://github.com/Aquaslopper/Alderich/pull/5"
         }
       ],
       "openNoticesList": [],
       "latestScrolls": [
+        {
+          "path": "chronicles/quest-the-westward-lamps.md",
+          "title": "Quest Scroll: The Westward Lamps",
+          "summary": "Charge posted at the Hall of the Sun, Alderhelm, and read at the Hollow Quay, Stormhaven, in Thawmoon of Year 413, by order of King Aldric IV",
+          "shelf": "chronicles",
+          "url": "https://github.com/Aquaslopper/Alderich/blob/main/chronicles/quest-the-westward-lamps.md",
+          "siteUrl": "https://aquaslopper.github.io/Alderich/",
+          "date": "2026-12-30T21:06:25Z",
+          "sha": "3c78c9e",
+          "status": "added",
+          "commitUrl": "https://github.com/Aquaslopper/Alderich/commit/3c78c9e23d62bebaf368917d874c959f077c5f9f"
+        },
+        {
+          "path": "chronicles/the-first-question.md",
+          "title": "The First Question",
+          "summary": "A record of the first question put to the Far Lantern, at the Hollow Quay, Stormhaven, in Thawmoon of Year 413, set down by the clerks of Aldur from the mouth of Harbour Reeve Joss Marrow, with an addition by Kerrin of the Quays and a tally-note by Tola Renwick",
+          "shelf": "chronicles",
+          "url": "https://github.com/Aquaslopper/Alderich/blob/main/chronicles/the-first-question.md",
+          "siteUrl": "https://aquaslopper.github.io/Alderich/",
+          "date": "2026-12-30T21:06:25Z",
+          "sha": "3c78c9e",
+          "status": "added",
+          "commitUrl": "https://github.com/Aquaslopper/Alderich/commit/3c78c9e23d62bebaf368917d874c959f077c5f9f"
+        },
+        {
+          "path": "chronicles/the-ward-of-the-true-word.md",
+          "title": "The Ward of the True Word",
+          "summary": "A ruling of the Hall of the Sun, set down at Alderhelm in Thawmoon of Year 413, by Justiciar Ysolde Mark, with Keeper of the Tally Tola Renwick and the Runescribes of Aldur, after the first question at the Hollow Quay",
+          "shelf": "chronicles",
+          "url": "https://github.com/Aquaslopper/Alderich/blob/main/chronicles/the-ward-of-the-true-word.md",
+          "siteUrl": "https://aquaslopper.github.io/Alderich/",
+          "date": "2026-12-30T21:06:25Z",
+          "sha": "3c78c9e",
+          "status": "added",
+          "commitUrl": "https://github.com/Aquaslopper/Alderich/commit/3c78c9e23d62bebaf368917d874c959f077c5f9f"
+        },
+        {
+          "path": "chronicles/the-western-watch.md",
+          "title": "The Western Watch",
+          "summary": "A watch-roll from Barrowgate and a letter from Ironhold, laid together at the Hall of the Sun in Thawmoon of Year 413, by Ansel of the Last Gate and Dorn of the Deep Anvil, with a coastal addition by Harbour Reeve Joss Marrow",
+          "shelf": "chronicles",
+          "url": "https://github.com/Aquaslopper/Alderich/blob/main/chronicles/the-western-watch.md",
+          "siteUrl": "https://aquaslopper.github.io/Alderich/",
+          "date": "2026-12-30T21:06:25Z",
+          "sha": "3c78c9e",
+          "status": "added",
+          "commitUrl": "https://github.com/Aquaslopper/Alderich/commit/3c78c9e23d62bebaf368917d874c959f077c5f9f"
+        },
         {
           "path": "chronicles/the-lamp-ledgers.md",
           "title": "The Lamp Ledgers",
@@ -861,52 +898,28 @@
           "commitUrl": "https://github.com/Aquaslopper/Alderich/commit/7ae4945cc1a96a62481a1f051aab338442dc9146"
         },
         {
-          "path": "chronicles/quest-the-southern-convoy.md",
-          "title": "Quest Scroll: The Southern Convoy",
-          "summary": "Posted at the Hall of the Sun and at the Silverflow Bridge, Ravensbridge, Frostmoon, Year 413 — for sworn heroes only",
-          "shelf": "chronicles",
-          "url": "https://github.com/Aquaslopper/Alderich/blob/main/chronicles/quest-the-southern-convoy.md",
+          "path": "OPEN-LETTER.md",
+          "title": "An Open Letter from the Hall of the Sun",
+          "summary": "Read aloud at the Hall of the Sun, nailed to the gates of Alderhelm, posted at the Hollow Quay, the Lamp Shore, Barrowgate and the Anvil Gate, in Thawmoon of Year 413 of the Fourth Age. A copy is sent west aboard the Grey Gull to be set upon the board at the Gull & Anchor in Gullhaven. There is no cipher. Let every ear and both shores…",
+          "shelf": "(root)",
+          "url": "https://github.com/Aquaslopper/Alderich/blob/main/OPEN-LETTER.md",
           "siteUrl": "https://aquaslopper.github.io/Alderich/",
-          "date": "2026-12-30T17:06:48Z",
-          "sha": "80a6bba",
+          "date": "2026-12-30T21:06:25Z",
+          "sha": "3c78c9e",
           "status": "added",
-          "commitUrl": "https://github.com/Aquaslopper/Alderich/commit/80a6bbaf38a49e840018c960e3817af6fb0b80cd"
+          "commitUrl": "https://github.com/Aquaslopper/Alderich/commit/3c78c9e23d62bebaf368917d874c959f077c5f9f"
         },
         {
-          "path": "chronicles/the-council-of-free-houses.md",
-          "title": "The Council of Free Houses",
-          "summary": "A council record, set down at the Hall of the Sun, Alderhelm, in Frostmoon of Year 413, by the clerks of Aldur, in the first month after the Renewing of Oaths",
-          "shelf": "chronicles",
-          "url": "https://github.com/Aquaslopper/Alderich/blob/main/chronicles/the-council-of-free-houses.md",
+          "path": "Rival/the-third-dossier.md",
+          "title": "The Third Dossier — The Spring High Assize, the Expiring Name, and the Unbuilt Sixty-Second Lamp",
+          "summary": "Ciphered intelligence from Erathor, delivered to Kerrin of the Quays at the Hollow Quay, Stormhaven, in Thawmoon of Year 413, by the returning Nightscale ink-hand's second channel: a copied moth-ledger carried in on the first cogs of the Stormhaven Tide Fair",
+          "shelf": "Rival",
+          "url": "https://github.com/Aquaslopper/Alderich/blob/main/Rival/the-third-dossier.md",
           "siteUrl": "https://aquaslopper.github.io/Alderich/",
-          "date": "2026-12-30T17:06:48Z",
-          "sha": "80a6bba",
+          "date": "2026-12-30T21:06:25Z",
+          "sha": "3c78c9e",
           "status": "added",
-          "commitUrl": "https://github.com/Aquaslopper/Alderich/commit/80a6bbaf38a49e840018c960e3817af6fb0b80cd"
-        },
-        {
-          "path": "chronicles/the-southern-muster.md",
-          "title": "The Southern Muster",
-          "summary": "A convoy record, set down on the King's Road in Frostmoon of Year 413, by Dorn of the Deep Anvil, returning from Ravensbridge by way of Barrowgate",
-          "shelf": "chronicles",
-          "url": "https://github.com/Aquaslopper/Alderich/blob/main/chronicles/the-southern-muster.md",
-          "siteUrl": "https://aquaslopper.github.io/Alderich/",
-          "date": "2026-12-30T17:06:48Z",
-          "sha": "80a6bba",
-          "status": "added",
-          "commitUrl": "https://github.com/Aquaslopper/Alderich/commit/80a6bbaf38a49e840018c960e3817af6fb0b80cd"
-        },
-        {
-          "path": "chronicles/the-tally-of-stillmoon.md",
-          "title": "The Tally of Stillmoon",
-          "summary": "A tally-room record, set down at Alderhelm on the last day of Stillmoon, Year 412, and read aloud at the Day of Crowning, Frostmoon 1, Year 413, by Tola Renwick, Keeper of the Tally",
-          "shelf": "chronicles",
-          "url": "https://github.com/Aquaslopper/Alderich/blob/main/chronicles/the-tally-of-stillmoon.md",
-          "siteUrl": "https://aquaslopper.github.io/Alderich/",
-          "date": "2026-12-30T17:06:48Z",
-          "sha": "80a6bba",
-          "status": "added",
-          "commitUrl": "https://github.com/Aquaslopper/Alderich/commit/80a6bbaf38a49e840018c960e3817af6fb0b80cd"
+          "commitUrl": "https://github.com/Aquaslopper/Alderich/commit/3c78c9e23d62bebaf368917d874c959f077c5f9f"
         },
         {
           "path": "Rival/the-second-dossier.md",
@@ -981,148 +994,16 @@
           "commitUrl": "https://github.com/Aquaslopper/Alderich/commit/7ae4945cc1a96a62481a1f051aab338442dc9146"
         },
         {
-          "path": "codex/economy.md",
-          "title": "The Economy of Alderich",
-          "summary": "Alderich does not live by coin alone. It lives by three ledgers kept at once: coin, kind (grain, iron, salt, timber — paid in the thing itself), and the name-price (an oath, a memory, a secret, or a name spoken aloud before witnesses and entered in a roll). A loaf at Ravensbridge is a penny. A gate held at Ironhold is half iron and half…",
-          "shelf": "codex",
-          "url": "https://github.com/Aquaslopper/Alderich/blob/main/codex/economy.md",
-          "siteUrl": "https://aquaslopper.github.io/Alderich/",
-          "date": "2026-12-30T17:06:48Z",
-          "sha": "80a6bba",
-          "status": "added",
-          "commitUrl": "https://github.com/Aquaslopper/Alderich/commit/80a6bbaf38a49e840018c960e3817af6fb0b80cd"
-        },
-        {
-          "path": "codex/finance.md",
-          "title": "Finance of the Crown",
-          "summary": "Alderich is rich in grain, iron and oaths, and poor in coin — not as a turn of phrase, but as the literal finding of the Stillmoon tally of Year 412. This page sets down how the Crown is funded, what it spends on, and why a kingdom solvent on paper closed the year with an empty chest, a rolled-over bond, unacknowledged silver from the…",
-          "shelf": "codex",
-          "url": "https://github.com/Aquaslopper/Alderich/blob/main/codex/finance.md",
-          "siteUrl": "https://aquaslopper.github.io/Alderich/",
-          "date": "2026-12-30T17:06:48Z",
-          "sha": "80a6bba",
-          "status": "added",
-          "commitUrl": "https://github.com/Aquaslopper/Alderich/commit/80a6bbaf38a49e840018c960e3817af6fb0b80cd"
-        },
-        {
-          "path": "codex/military.md",
-          "title": "The Military of Alderich",
-          "summary": "Alderich has no single army. It has a knot of charters, watches and contracts — Hall Spears who march on the King's word, dwarf-allied garrisons who hold gates the Crown pays for but does not command, Wardens who answer to the land, boatmen who are a supply line wearing a guild's badge, templars and battle-mages held under separate…",
-          "shelf": "codex",
-          "url": "https://github.com/Aquaslopper/Alderich/blob/main/codex/military.md",
-          "siteUrl": "https://aquaslopper.github.io/Alderich/",
-          "date": "2026-12-30T17:06:48Z",
-          "sha": "80a6bba",
-          "status": "added",
-          "commitUrl": "https://github.com/Aquaslopper/Alderich/commit/80a6bbaf38a49e840018c960e3817af6fb0b80cd"
-        },
-        {
-          "path": "codex/politics.md",
-          "title": "Politics of Alderich",
-          "summary": "Alderich is not ruled from Alderhelm alone. It is held together by a charter of Year 1, an oath renewed every Stillmoon, a council of free houses that can say no to the King, and a ring of chartered powers — Wardens, clans, boatmen, sea-duchies, a mage-guild and a church — each of which can say no in a different way. This page sets down…",
-          "shelf": "codex",
-          "url": "https://github.com/Aquaslopper/Alderich/blob/main/codex/politics.md",
-          "siteUrl": "https://aquaslopper.github.io/Alderich/",
-          "date": "2026-12-30T17:06:48Z",
-          "sha": "80a6bba",
-          "status": "added",
-          "commitUrl": "https://github.com/Aquaslopper/Alderich/commit/80a6bbaf38a49e840018c960e3817af6fb0b80cd"
-        },
-        {
-          "path": "data/economy.json",
-          "title": "Economy",
-          "summary": "Structured game data: 4 currency, 14 commodities, 7 markets, 7 wages.",
-          "shelf": "data",
-          "url": "https://github.com/Aquaslopper/Alderich/blob/main/data/economy.json",
-          "siteUrl": "https://aquaslopper.github.io/Alderich/",
-          "date": "2026-12-30T17:06:48Z",
-          "sha": "80a6bba",
-          "status": "added",
-          "commitUrl": "https://github.com/Aquaslopper/Alderich/commit/80a6bbaf38a49e840018c960e3817af6fb0b80cd"
-        },
-        {
-          "path": "data/government.json",
-          "title": "Government",
-          "summary": "Structured game data: 14 offices.",
-          "shelf": "data",
-          "url": "https://github.com/Aquaslopper/Alderich/blob/main/data/government.json",
-          "siteUrl": "https://aquaslopper.github.io/Alderich/",
-          "date": "2026-12-30T17:06:48Z",
-          "sha": "80a6bba",
-          "status": "added",
-          "commitUrl": "https://github.com/Aquaslopper/Alderich/commit/80a6bbaf38a49e840018c960e3817af6fb0b80cd"
-        },
-        {
-          "path": "data/military.json",
-          "title": "Military",
-          "summary": "Structured game data: 11 units.",
-          "shelf": "data",
-          "url": "https://github.com/Aquaslopper/Alderich/blob/main/data/military.json",
-          "siteUrl": "https://aquaslopper.github.io/Alderich/",
-          "date": "2026-12-30T17:06:48Z",
-          "sha": "80a6bba",
-          "status": "added",
-          "commitUrl": "https://github.com/Aquaslopper/Alderich/commit/80a6bbaf38a49e840018c960e3817af6fb0b80cd"
-        },
-        {
-          "path": "Rival/crown-and-factions.md",
-          "title": "Crown, Factions & Notable Figures of Erathor",
-          "summary": "Intelligence on the political order of Erathor in the 412th Year after the Founding (412 FY), gathered across Aurenhold, Gullhaven, Stonebridge, Duskmere, Highspire, Emberwatch, and the Thornwood border.",
-          "shelf": "Rival",
-          "url": "https://github.com/Aquaslopper/Alderich/blob/main/Rival/crown-and-factions.md",
-          "siteUrl": "https://aquaslopper.github.io/Alderich/",
-          "date": "2026-12-30T06:48:47Z",
-          "sha": "7502377",
-          "status": "added",
-          "commitUrl": "https://github.com/Aquaslopper/Alderich/commit/7502377008d415a9aa4389c65fce44fceef2f4f8"
-        },
-        {
-          "path": "Rival/geography-and-defenses.md",
-          "title": "Geography, Towns & Defenses of Erathor",
-          "summary": "Surveyed along the Lantern Road and coastal approaches in the winter of 412 FY.",
-          "shelf": "Rival",
-          "url": "https://github.com/Aquaslopper/Alderich/blob/main/Rival/geography-and-defenses.md",
-          "siteUrl": "https://aquaslopper.github.io/Alderich/",
-          "date": "2026-12-30T06:48:47Z",
-          "sha": "7502377",
-          "status": "added",
-          "commitUrl": "https://github.com/Aquaslopper/Alderich/commit/7502377008d415a9aa4389c65fce44fceef2f4f8"
-        },
-        {
-          "path": "Rival/magic-faith-and-relics.md",
-          "title": "Magic, Faith, Peoples, Artifacts & Bestiary of Erathor",
-          "summary": "An intelligence compendium of Erathor's spiritual powers, arcane rules, non-human allies, relics, and hazards.",
-          "shelf": "Rival",
-          "url": "https://github.com/Aquaslopper/Alderich/blob/main/Rival/magic-faith-and-relics.md",
-          "siteUrl": "https://aquaslopper.github.io/Alderich/",
-          "date": "2026-12-30T06:48:47Z",
-          "sha": "7502377",
-          "status": "added",
-          "commitUrl": "https://github.com/Aquaslopper/Alderich/commit/7502377008d415a9aa4389c65fce44fceef2f4f8"
-        },
-        {
-          "path": "Rival/the-dimming-and-parallels.md",
-          "title": "The Dimming, Field Tales, Rumours & Parallels with Alderich",
-          "summary": "Chronological intelligence on Erathor's present crisis (412 FY) and a comparison between the twin kingdoms across the western sea.",
-          "shelf": "Rival",
-          "url": "https://github.com/Aquaslopper/Alderich/blob/main/Rival/the-dimming-and-parallels.md",
-          "siteUrl": "https://aquaslopper.github.io/Alderich/",
-          "date": "2026-12-30T06:48:47Z",
-          "sha": "7502377",
-          "status": "added",
-          "commitUrl": "https://github.com/Aquaslopper/Alderich/commit/7502377008d415a9aa4389c65fce44fceef2f4f8"
-        },
-        {
           "path": "codex/calendar.md",
           "title": "The Alderic Calendar",
-          "summary": "The realm reckons time from the founding of the Crown. The current year is 412 of the Fourth Age. The year holds twelve moons, each of thirty days, with four high festivals at the turn of the seasons.",
+          "summary": "The realm reckons time from the founding of the Crown. The current year is 413 of the Fourth Age. The year holds twelve moons, each of thirty days, with four high festivals at the turn of the seasons.",
           "shelf": "codex",
           "url": "https://github.com/Aquaslopper/Alderich/blob/main/codex/calendar.md",
           "siteUrl": "https://aquaslopper.github.io/Alderich/",
-          "date": "2026-12-30T17:26:30Z",
-          "sha": "7ae4945",
+          "date": "2026-12-30T21:06:25Z",
+          "sha": "3c78c9e",
           "status": "modified",
-          "commitUrl": "https://github.com/Aquaslopper/Alderich/commit/7ae4945cc1a96a62481a1f051aab338442dc9146"
+          "commitUrl": "https://github.com/Aquaslopper/Alderich/commit/3c78c9e23d62bebaf368917d874c959f077c5f9f"
         },
         {
           "path": "codex/history.md",
@@ -1131,17 +1012,53 @@
           "shelf": "codex",
           "url": "https://github.com/Aquaslopper/Alderich/blob/main/codex/history.md",
           "siteUrl": "https://aquaslopper.github.io/Alderich/",
+          "date": "2026-12-30T21:06:25Z",
+          "sha": "3c78c9e",
+          "status": "modified",
+          "commitUrl": "https://github.com/Aquaslopper/Alderich/commit/3c78c9e23d62bebaf368917d874c959f077c5f9f"
+        },
+        {
+          "path": "codex/index.md",
+          "title": "The Royal Codex of Alderich",
+          "summary": "Posted in front of the archive: An Open Letter from the Hall of the Sun — Thawmoon 413. Read aloud in Alderhelm, posted at the Hollow Quay and the frontiers, and sent west aboard the Grey Gull for the board at the Gull & Anchor: Alderich names Erathor's intrusion openly and declares that no name is spent in this realm.",
+          "shelf": "codex",
+          "url": "https://github.com/Aquaslopper/Alderich/blob/main/codex/index.md",
+          "siteUrl": "https://aquaslopper.github.io/Alderich/",
+          "date": "2026-12-30T21:06:25Z",
+          "sha": "3c78c9e",
+          "status": "modified",
+          "commitUrl": "https://github.com/Aquaslopper/Alderich/commit/3c78c9e23d62bebaf368917d874c959f077c5f9f"
+        },
+        {
+          "path": "codex/politics.md",
+          "title": "Politics of Alderich",
+          "summary": "Alderich is not ruled from Alderhelm alone. It is held together by a charter of Year 1, an oath renewed every Stillmoon, a council of free houses that can say no to the King, and a ring of chartered powers — Wardens, clans, boatmen, sea-duchies, a mage-guild and a church — each of which can say no in a different way. This page sets down…",
+          "shelf": "codex",
+          "url": "https://github.com/Aquaslopper/Alderich/blob/main/codex/politics.md",
+          "siteUrl": "https://aquaslopper.github.io/Alderich/",
+          "date": "2026-12-30T21:06:25Z",
+          "sha": "3c78c9e",
+          "status": "modified",
+          "commitUrl": "https://github.com/Aquaslopper/Alderich/commit/3c78c9e23d62bebaf368917d874c959f077c5f9f"
+        },
+        {
+          "path": "codex/economy.md",
+          "title": "The Economy of Alderich",
+          "summary": "Alderich does not live by coin alone. It lives by three ledgers kept at once: coin, kind (grain, iron, salt, timber — paid in the thing itself), and the name-price (an oath, a memory, a secret, or a name spoken aloud before witnesses and entered in a roll). A loaf at Ravensbridge is a penny. A gate held at Ironhold is half iron and half…",
+          "shelf": "codex",
+          "url": "https://github.com/Aquaslopper/Alderich/blob/main/codex/economy.md",
+          "siteUrl": "https://aquaslopper.github.io/Alderich/",
           "date": "2026-12-30T17:26:30Z",
           "sha": "7ae4945",
           "status": "modified",
           "commitUrl": "https://github.com/Aquaslopper/Alderich/commit/7ae4945cc1a96a62481a1f051aab338442dc9146"
         },
         {
-          "path": "codex/index.md",
-          "title": "The Royal Codex of Alderich",
-          "summary": "The Codex is the written memory of the realm. Each volume below may be read on its own; together they form the shape of the kingdom.",
+          "path": "codex/finance.md",
+          "title": "Finance of the Crown",
+          "summary": "Alderich is rich in grain, iron and oaths, and poor in coin — not as a turn of phrase, but as the literal finding of the Stillmoon tally of Year 412. This page sets down how the Crown is funded, what it spends on, and why a kingdom solvent on paper closed the year with an empty chest, a rolled-over bond, unacknowledged silver from the…",
           "shelf": "codex",
-          "url": "https://github.com/Aquaslopper/Alderich/blob/main/codex/index.md",
+          "url": "https://github.com/Aquaslopper/Alderich/blob/main/codex/finance.md",
           "siteUrl": "https://aquaslopper.github.io/Alderich/",
           "date": "2026-12-30T17:26:30Z",
           "sha": "7ae4945",
@@ -1159,42 +1076,6 @@
           "sha": "7ae4945",
           "status": "modified",
           "commitUrl": "https://github.com/Aquaslopper/Alderich/commit/7ae4945cc1a96a62481a1f051aab338442dc9146"
-        },
-        {
-          "path": "codex/geography.md",
-          "title": "Geography of Alderich",
-          "summary": "Alderich lies in the heart of the continent of Valmoran, bounded by sea and mountain and the slow dread of the south. The realm is divided into six great regions, each loyal to the Crown yet jealous of its own ways.",
-          "shelf": "codex",
-          "url": "https://github.com/Aquaslopper/Alderich/blob/main/codex/geography.md",
-          "siteUrl": "https://aquaslopper.github.io/Alderich/",
-          "date": "2026-12-30T17:16:25Z",
-          "sha": "dab5dfd",
-          "status": "modified",
-          "commitUrl": "https://github.com/Aquaslopper/Alderich/commit/dab5dfdffdf1db2b95bbfbb201da4de047b4459d"
-        },
-        {
-          "path": "codex/factions.md",
-          "title": "Factions & Houses of Alderich",
-          "summary": "No realm holds by the sword alone. Alderich is bound together — and pulled apart — by its great houses and orders.",
-          "shelf": "codex",
-          "url": "https://github.com/Aquaslopper/Alderich/blob/main/codex/factions.md",
-          "siteUrl": "https://aquaslopper.github.io/Alderich/",
-          "date": "2026-12-30T17:06:48Z",
-          "sha": "80a6bba",
-          "status": "modified",
-          "commitUrl": "https://github.com/Aquaslopper/Alderich/commit/80a6bbaf38a49e840018c960e3817af6fb0b80cd"
-        },
-        {
-          "path": "data/factions.json",
-          "title": "Factions",
-          "summary": "Structured game data: 14 factions.",
-          "shelf": "data",
-          "url": "https://github.com/Aquaslopper/Alderich/blob/main/data/factions.json",
-          "siteUrl": "https://aquaslopper.github.io/Alderich/",
-          "date": "2026-12-30T17:06:48Z",
-          "sha": "80a6bba",
-          "status": "modified",
-          "commitUrl": "https://github.com/Aquaslopper/Alderich/commit/80a6bbaf38a49e840018c960e3817af6fb0b80cd"
         }
       ]
     }

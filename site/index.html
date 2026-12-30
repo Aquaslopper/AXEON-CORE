@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>The Axeon Core · Chronicle of the Two Kingdoms</title>
-  <link rel="stylesheet" href="styles.css?v=world-atlas-1">
+  <link rel="stylesheet" href="styles.css?v=conflict-2">
 </head>
 <body>
   <!-- Reusable gilded acanthus corner piece, carved in the manner of Heroes of Might and Magic III -->
@@ -50,13 +50,14 @@
       <div class="seal-plaque" id="seal-plaque">Loading the seal&hellip;</div>
     </header>
 
-    <div class="panorama" role="img" aria-label="The gilded citadel of the Axeon above the two kingdoms">
+    <button type="button" class="panorama panorama-link" data-view="conflict" aria-label="Open the current conflict intelligence dossier" title="Open the current conflict intelligence dossier">
       <span class="pane-corner tl" aria-hidden="true"></span>
       <span class="pane-corner tr" aria-hidden="true"></span>
       <span class="pane-corner bl" aria-hidden="true"></span>
       <span class="pane-corner br" aria-hidden="true"></span>
-      <div class="panorama-nameplate"><span>&#10038;</span> THE CITADEL ABOVE TWO KINGDOMS <span>&#10038;</span></div>
-    </div>
+      <span class="panorama-conflict-label">CURRENT CONFLICT · OPEN INTELLIGENCE &#8599;</span>
+      <span class="panorama-nameplate"><span>&#10038;</span> THE CITADEL ABOVE TWO KINGDOMS <span>&#10038;</span></span>
+    </button>
 
     <nav class="tabs" aria-label="Hall of Records navigation">
       <button class="tab active" data-view="hall">Hall of Records</button>
@@ -64,6 +65,7 @@
       <button class="tab" data-view="alderich">Alderich</button>
       <button class="tab" data-view="chronicle">The Chronicle</button>
       <button class="tab" data-view="twins">The Twin Crowns</button>
+      <button class="tab tab-conflict" data-view="conflict">The Conflict</button>
       <button class="tab" data-view="atlas">World Atlas</button>
       <button class="tab" data-view="law">The Law</button>
     </nav>
@@ -93,6 +95,6 @@
       <span class="divider">&#10038;</span>
     </footer>
   </div>
-  <script src="app.js?v=world-atlas-1"></script>
+  <script src="app.js?v=conflict-2"></script>
 </body>
 </html>

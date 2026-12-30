@@ -5,19 +5,19 @@
   "repository": "Aquaslopper/Alderich",
   "source": "https://github.com/Aquaslopper/Alderich",
   "branch": "main",
-  "generatedAt": "2026-12-30T17:42:31Z",
+  "generatedAt": "2026-12-30T21:31:49Z",
   "commit": {
-    "sha": "4ca983d",
-    "title": "Merge pull request #10 from Aquaslopper/arena/adfd260c-alderich",
-    "date": "2026-12-30T17:35:13Z"
+    "sha": "3c78c9e",
+    "title": "Merge pull request #11 from Aquaslopper/arena/2b6ba28d-alderich",
+    "date": "2026-12-30T21:06:25Z"
   },
   "intro": "\"Know the realm before you claim it.\" — inscription above the gates of Alderhelm Rival Kingdom: https://github.com/Aquaslopper/Erathor",
   "stats": {
-    "documents": 61,
+    "documents": 67,
     "shelves": 5,
-    "tables": 43,
-    "threads": 90,
-    "words": 46220
+    "tables": 44,
+    "threads": 109,
+    "words": 55888
   },
   "shelves": [
     {
@@ -42,6 +42,16 @@
               "type": "prose",
               "caption": "",
               "text": "---"
+            },
+            {
+              "type": "list",
+              "caption": "Thawmoon 413 — The Ward of the True Word; the first question; the far shore sits on a vacancy",
+              "items": [
+                "The Ward of the True Word — The Ward of the True Word: Erathor knows our espionage and follows false gods, so its wording is treated as a vector. Justiciar Ysolde Mark and Tola Renwick struck the intrusive \"a name is spent, not borrowed\" doctrine (and the tally's echo \"a name called in, not given\")…",
+                "The first question — The First Question: King Aldric IV puts the deferred question to the Far Lantern at the Hollow Quay. With the Nightscale's boy present as the Hand's price, the flame leans south, then west, then goes white; the Hand speaks \"A name\" into its cipher and Tola Renwick refuses the…",
+                "The western watch — The Western Watch and Quest Scroll: The Westward Lamps: the Sea-Lords' Towers light west-facing; the ash-fires at Velmora turn west as a column of the dead passes without approaching the Last Gate; grey-crown hobgoblins return below the Anvil Gate carrying twice-weighed…",
+                "Erathor watched — The Third Dossier: intelligence bought through the old ink-hand's left-behind memory in Aurenhold, not a return visit. Erathor's Spring High Assize of 412 FY hears Duke Cassian's vacancy petition and adjourns it against Queen-Regent Elira's sixty-one-lamp expedition book…"
+              ]
             },
             {
               "type": "list",
@@ -82,7 +92,124 @@
             }
           ],
           "threads": [],
-          "words": 567
+          "words": 1099
+        },
+        {
+          "path": "OPEN-LETTER.md",
+          "url": "https://github.com/Aquaslopper/Alderich/blob/main/OPEN-LETTER.md",
+          "siteUrl": "https://aquaslopper.github.io/Alderich/",
+          "shelf": "(root)",
+          "title": "An Open Letter from the Hall of the Sun",
+          "summary": "Read aloud at the Hall of the Sun, nailed to the gates of Alderhelm, posted at the Hollow Quay, the Lamp Shore, Barrowgate and the Anvil Gate, in Thawmoon of Year 413 of the Fourth Age. A copy is sent west aboard the Grey Gull to be set upon the board at the Gull & Anchor in Gullhaven. There is no cipher. Let every ear and both shores…",
+          "blocks": [
+            {
+              "type": "quote",
+              "caption": "To the free houses, Wardens, boatmen, smiths, lamp-keepers and watchers of Alderich — and to Erathor, across the western sea",
+              "text": "Read aloud at the Hall of the Sun, nailed to the gates of Alderhelm, posted at the Hollow Quay, the Lamp Shore, Barrowgate and the Anvil Gate, in Thawmoon of Year 413 of the Fourth Age. A copy is sent west aboard the Grey Gull to be set upon the board at the Gull & Anchor in Gullhaven. There is no cipher. Let every ear and both shores hear the same words."
+            },
+            {
+              "type": "prose",
+              "caption": "To the free houses, Wardens, boatmen, smiths, lamp-keepers and watchers of Alderich — and to Erathor, across the western sea",
+              "text": "---"
+            },
+            {
+              "type": "prose",
+              "caption": "To all who keep the lamps of Alderich",
+              "text": "A thing has happened this moon that must not be left in the sealed drawers. We tell it plainly, so that no keeper of this realm can be caught unaware and no enemy can claim we did not see it."
+            },
+            {
+              "type": "prose",
+              "caption": "To all who keep the lamps of Alderich",
+              "text": "It was not an army that came across the western sea. It was a sentence."
+            },
+            {
+              "type": "prose",
+              "caption": "To all who keep the lamps of Alderich",
+              "text": "Our ink-hand walked the Lantern Road of Erathor in the winter of 412 FY, buying moth-ledgers and counting dark streets. Erathor knew. Its tellings named the stranger with an accent flat as a table. And when our broker bought their columns at the Gull & Anchor in Gullhaven, their wording came home with the figures. In the counting-house at the Hollow Quay, the boy with the black scale spoke the westward doctrine beside the Far Lantern: \"a name is spent, not borrowed.\" It passed into the first draft of our Crown's tally, and an honest clerk answered in a gentler echo, \"a name called in, not given.\" One of our posted charges even quoted Erathor's Price Law as though it were a rule of our own road."
+            },
+            {
+              "type": "prose",
+              "caption": "To all who keep the lamps of Alderich",
+              "text": "That is the intrusion. Not a blade at the Last Gate — a grammar at the Hall of the Sun."
+            },
+            {
+              "type": "prose",
+              "caption": "Why this is an attack, and why we say so without politeness",
+              "text": "Alderich follows the true gods; Erathor does not. We serve Solvar of the Light and Nox of the Shadow, with Aldur of the written law, Mira, Thalor, Hesta, Varr and Lethra, and the Old Ones of Air, Earth, Fire, Water, Spirit, Mind and Body before the gods. Our nine spheres pay the Tithe of the Spheres in flesh and memory; our oaths are bound in the Rune of Aldur until kept."
+            },
+            {
+              "type": "prose",
+              "caption": "Why this is an attack, and why we say so without politeness",
+              "text": "Erathor swears its Oath of the Lantern before Aurel, Mora, Kharr, Syl and the Unnamed Below, with four Elemental Courts standing older than the gods; its sorcery pays the Price Law in exhaustion, memory, years, appetite and luck; and its temple book spends a spoken royal name as fuel to keep a mountain road lit. Those are their gods' terms. They are not ours, and they do not become ours by being translated into Alderic."
+            },
+            {
+              "type": "prose",
+              "caption": "Why this is an attack, and why we say so without politeness",
+              "text": "Under Aldur's law, a name is not fuel. A name is entered, bound, and kept until the debt is paid. The 1,800 Crowns bound in the Rune for Elowen, Bram and Serrick are not spent; they stand, unpaid, until the Crown answers the Wardens of Thornwood. Once a name is spoken over a Veil lamp, it is not consumed — the dead know the door you live behind. To teach our clerks that a name is a sum to be drawn down is to teach them to erase what is owed; and a kingdom that forgets its debts loses the ground beneath its feet. We will not have it."
+            },
+            {
+              "type": "prose",
+              "caption": "What we have done to counter it",
+              "text": "By the King's assent, Justiciar Ysolde Mark, Keeper of the Tally Tola Renwick and the Runescribes of Aldur have set down The Ward of the True Word, which stands from this day:"
+            },
+            {
+              "type": "list",
+              "caption": "What we have done to counter it",
+              "items": [
+                "No rival wording enters binding record. No phrase, ruling, price, oath or spell-name from Erathor may be entered in the Rune of Aldur, the royal roll, a decree, a charter, a quest charge, or the Codex of the true gods as authority. Western speech is filed only as attributed false-god intelligence.",
+                "Every west-shore scroll is read aloud before the Justiciar and the Keeper of the Tally against the Decree of Founding, the Stillmoon oath and the sealed Year 412 tally, and struck if it would spend a name, replace the Tithe with a Price Law, or set a flame above Solvar.",
+                "The second channel is shut. The Nightscale buys no more moth-ledger columns at the Gull & Anchor. The question our ink-hand left behind in Aurenhold — how long does a lamp take to die? — was a door you were using, and it is closed. The charge of The Westward Lamps now carries one rule: figures…",
+                "The three blank lines in the royal roll answer to Aldur alone. They will be filled, if they are filled, by paying a bound debt in coin, in kind, or in names spoken at a hearth-fire of Hesta — never by burning a name to buy a light."
+              ]
+            },
+            {
+              "type": "prose",
+              "caption": "What we have done to counter it",
+              "text": "The King's ruling at the Hollow Quay stands, and is grounded now in our own law: the Crown gives no royal name and enters none under a foreign accounting, holds the Far Lantern in joint custody, and asks no second question, because the Hand bought the first. The western watch counts weekly along the Stormreach coast beside Maren's clay tally at Mirrormere. An answer has gone out from Alderhelm: a count, not an army."
+            },
+            {
+              "type": "prose",
+              "caption": "To Erathor, plainly, so none may plead ignorance",
+              "text": "We have espied your intrusion, and we name it in the open. Read this at the Gull & Anchor; pin it beside your board headed \"East shore — grey flames.\" Let Queen-Regent Elira, Duke Cassian, Mother Sella, High Sorcerer Veska, and the unnamed counter of your moth-ledgers know that Alderhelm read their sentences before they were sealed."
+            },
+            {
+              "type": "prose",
+              "caption": "To Erathor, plainly, so none may plead ignorance",
+              "text": "Count our lamps if you wish. Our weekly tally is open; it is a count, not a spell, and it harms no one. But keep your Price Law, your spent names, your Oath of the Lantern and your four Elemental Courts on your side of the Grey Weed Meridian. Do not put your gods' grammar into the mouths of our clerks. Our Crown does not hold so long as a flame burns; it holds by the Stillmoon oath — a king serves the realm before himself — under Solvar of the Light."
+            },
+            {
+              "type": "prose",
+              "caption": "To Erathor, plainly, so none may plead ignorance",
+              "text": "If the \"second hand that is not Brenna's\" was composing those columns for our counting-house to buy, then it has now composed an answer it did not expect. If the Far Lantern's \"A name\" was a demand that Alderich spend one, the answer is the Rune of Aldur: no name is spent. And if the stair down and west beneath Dragonspire is real, we will meet you at the foot of it with our names intact."
+            },
+            {
+              "type": "prose",
+              "caption": "Let it be known",
+              "text": "From Alderhelm to the Last Gate, from the Lamp Shore to the Hollow Quay, from the Anvil Gate to the Sea-Lords' Towers, and across the western sea to Gullhaven and Aurenhold:"
+            },
+            {
+              "type": "prose",
+              "caption": "Let it be known",
+              "text": "Alderich remembers what is written. Nothing entered into the memory of the world vanishes into erasure."
+            },
+            {
+              "type": "prose",
+              "caption": "Let it be known",
+              "text": "---"
+            },
+            {
+              "type": "prose",
+              "caption": "Let it be known",
+              "text": "Signed in the Hall of the Sun, Thawmoon 413, under the tree-and-crown and the Rune of Aldur:"
+            },
+            {
+              "type": "prose",
+              "caption": "Let it be known",
+              "text": "Aldric IV, King of Alderich, wearing the plain circlet · Ysolde Mark, Justiciar of the Rune · Tola Renwick, Keeper of the Tally · Osric Brant, Marshal of the Hall · Vell, Archmage of the Circle of the Spheres · Elira, High Matron of the Sanctum of Light · Maren, Lampwright of Mirrormere · Joss Marrow, Harbour Reeve of Stormhaven · Ansel, Keeper of the Last Gate · Dorn, Keeper of the Deep Anvil · the Runescribes and clerks of Aldur"
+            }
+          ],
+          "threads": [],
+          "words": 1331
         },
         {
           "path": "README.md",
@@ -100,21 +227,41 @@
             {
               "type": "prose",
               "caption": "",
+              "text": "---"
+            },
+            {
+              "type": "quote",
+              "caption": "AN OPEN LETTER FROM THE HALL OF THE SUN — Thawmoon 413",
+              "text": "To the free houses, Wardens, boatmen, smiths, lamp-keepers and watchers of Alderich — and to Erathor, across the western sea. No cipher. Sent west aboard the Grey Gull to be pinned beside your board at the Gull & Anchor."
+            },
+            {
+              "type": "prose",
+              "caption": "AN OPEN LETTER FROM THE HALL OF THE SUN — Thawmoon 413",
+              "text": "\"It was not an army that came across the western sea. It was a sentence.\" Erathor knew our ink-hand watched its Lantern Road, and answered with intrusive wording — \"a name is spent, not borrowed,\" the Price Law, the Oath of the Lantern — planted in our counting-house and our posted charges. Alderich follows the true gods; Erathor does not. Under Aldur's Rune no name is spent; every name entered stands bound until the debt is paid. Justiciar Ysolde Mark and Tola Renwick struck the phrase from the Crown's tally, sealed The Ward of the True Word, shut the Gullhaven moth-ledger channel as a conduit, and amended the Westward Lamps charge to bring back figures only. Read the full open letter → OPEN-LETTER.md."
+            },
+            {
+              "type": "prose",
+              "caption": "AN OPEN LETTER FROM THE HALL OF THE SUN — Thawmoon 413",
+              "text": "---"
+            },
+            {
+              "type": "prose",
+              "caption": "AN OPEN LETTER FROM THE HALL OF THE SUN — Thawmoon 413",
               "text": "Alderich is not a setting described in this repository. This repository is Alderich."
             },
             {
               "type": "prose",
-              "caption": "",
+              "caption": "AN OPEN LETTER FROM THE HALL OF THE SUN — Thawmoon 413",
               "text": "Its files are the Royal Codex. Its history is the Year 412 Record. Its issues are charges posted at the Hall of the Sun. Its pull requests are scrolls carried to the Circle of the Spheres by travelling keepers. Every commit, codex page, map, and chronicle adds a stone to the realm."
             },
             {
               "type": "prose",
-              "caption": "",
+              "caption": "AN OPEN LETTER FROM THE HALL OF THE SUN — Thawmoon 413",
               "text": "Welcome, traveler. Mind the grey wind, and never trust a lantern that has gone out."
             },
             {
               "type": "prose",
-              "caption": "",
+              "caption": "AN OPEN LETTER FROM THE HALL OF THE SUN — Thawmoon 413",
               "text": "---"
             },
             {
@@ -238,6 +385,11 @@
             {
               "type": "prose",
               "caption": "The present dread",
+              "text": "In Thawmoon 413 the King went to the Hollow Quay and put the deferred first question to the Far Lantern. The flame leant south, then west, then went white; the Hand's boy answered \"A name\" into his cipher, and Tola Renwick entered a name called in, not given for the Crown. That night the Sea-Lords' Towers lit west-facing, the ash-fires at Velmora turned west, and an answer went out from Alderhelm — a count, not an army (The First Question, The Western Watch). Across the sea, The Third Dossier keeps watch on Erathor's Spring High Assize: Duke Cassian's vacancy petition stands adjourned, Therion's spoken name is expiring, the sixty-first lamp has fallen an hour behind its lighter, and the sixty-second lamp on the stair going down and west remains unbuilt while Gullhaven opens its own tally of our grey flames. Erathor knows our ink-hand watched it, and follows false gods: The Ward of the…"
+            },
+            {
+              "type": "prose",
+              "caption": "The present dread",
               "text": "---"
             },
             {
@@ -337,7 +489,7 @@
             }
           ],
           "threads": [],
-          "words": 1282
+          "words": 1644
         }
       ]
     },
@@ -493,12 +645,12 @@
           "siteUrl": "https://aquaslopper.github.io/Alderich/",
           "shelf": "codex",
           "title": "The Alderic Calendar",
-          "summary": "The realm reckons time from the founding of the Crown. The current year is 412 of the Fourth Age. The year holds twelve moons, each of thirty days, with four high festivals at the turn of the seasons.",
+          "summary": "The realm reckons time from the founding of the Crown. The current year is 413 of the Fourth Age. The year holds twelve moons, each of thirty days, with four high festivals at the turn of the seasons.",
           "blocks": [
             {
               "type": "prose",
               "caption": "",
-              "text": "The realm reckons time from the founding of the Crown. The current year is 412 of the Fourth Age. The year holds twelve moons, each of thirty days, with four high festivals at the turn of the seasons."
+              "text": "The realm reckons time from the founding of the Crown. The current year is 413 of the Fourth Age. The year holds twelve moons, each of thirty days, with four high festivals at the turn of the seasons."
             },
             {
               "type": "list",
@@ -548,12 +700,13 @@
                 "Duskmoon — a crewless ship came into the Hollow Quay at Stormhaven with a black scale and a warning concerning Mirrormere; Archmage Vell spoke to the apprentices of the Spire on the tithe of the nine spheres. See The Black Scale Pact.",
                 "Bone-moon (Night of Nox) — Captain Dreya's Iron Brothers kept the Anvil Gate while hobgoblins mustered below it under a grey crown of bone. See The Anvil Gate Muster.",
                 "Stillmoon — oaths were renewed at Alderhelm with three blank lines left in the royal roll for Thornwood; on the last night of the year a ship out of the western sea brought word of Erathor and a lantern that will not die to the Hollow Quay. See The Renewing of Oaths and The Far Shore. The Hand…",
-                "Frostmoon 413 (Day of Crowning) — new tally-sticks cut; the Council of Free Houses sat on the Thornwood debt, the sealed seam and the far lantern and voted only the southern convoy, paid from the barns. See The Council of Free Houses and The Southern Muster. Before the moon ends, word returns from…"
+                "Frostmoon 413 (Day of Crowning) — new tally-sticks cut; the Council of Free Houses sat on the Thornwood debt, the sealed seam and the far lantern and voted only the southern convoy, paid from the barns. See The Council of Free Houses and The Southern Muster. Before the moon ends, word returns from…",
+                "Thawmoon 413 (Tide Fair at Stormhaven) — the King asks the Far Lantern its first question at the Hollow Quay; the answer is spoken twice, the Crown enters a name called in, and the western watch and the charge of the Westward Lamps are posted. The Sea-Lords' Towers light west-facing; the ash-fires…"
               ]
             }
           ],
           "threads": [],
-          "words": 842
+          "words": 994
         },
         {
           "path": "codex/economy.md",
@@ -1359,13 +1512,20 @@
               ]
             },
             {
+              "type": "list",
+              "caption": "The Turn of Thawmoon 413",
+              "items": [
+                "Thawmoon — The snows break, and the first cogs of the Tide Fair come into Stormhaven. At the Hollow Quay, King Aldric IV puts the first question to the Far Lantern: \"What do you want?\" The flame leans south, then west, then goes white though no name of the dead is spoken aloud. The boy with the…"
+              ]
+            },
+            {
               "type": "quote",
-              "caption": "The Turn of the Year — Frostmoon 413",
+              "caption": "The Turn of Thawmoon 413",
               "text": "Year 413 of the Fourth Age. The chronicles are being written even now."
             }
           ],
           "threads": [],
-          "words": 1284
+          "words": 1800
         },
         {
           "path": "codex/index.md",
@@ -1373,8 +1533,13 @@
           "siteUrl": "https://aquaslopper.github.io/Alderich/",
           "shelf": "codex",
           "title": "The Royal Codex of Alderich",
-          "summary": "The Codex is the written memory of the realm. Each volume below may be read on its own; together they form the shape of the kingdom.",
+          "summary": "Posted in front of the archive: An Open Letter from the Hall of the Sun — Thawmoon 413. Read aloud in Alderhelm, posted at the Hollow Quay and the frontiers, and sent west aboard the Grey Gull for the board at the Gull & Anchor: Alderich names Erathor's intrusion openly and declares that no name is spent in this realm.",
           "blocks": [
+            {
+              "type": "quote",
+              "caption": "",
+              "text": "Posted in front of the archive: An Open Letter from the Hall of the Sun — Thawmoon 413. Read aloud in Alderhelm, posted at the Hollow Quay and the frontiers, and sent west aboard the Grey Gull for the board at the Gull & Anchor: Alderich names Erathor's intrusion openly and declares that no name is spent in this realm."
+            },
             {
               "type": "prose",
               "caption": "",
@@ -1434,19 +1599,23 @@
                 "The Council of Free Houses — the houses answer four questions in Frostmoon 413: the Thornwood debt, the sealed seam, the far lantern, and the south.",
                 "The Southern Muster — Dorn's convoy record: grain, salt and iron to Barrowgate and the Anvil Gate, paid for out of the barns.",
                 "Quest Scroll: The Southern Convoy — escort the Frostmoon 413 convoy to the southern watches and witness a winterfire name.",
-                "The Lamp Ledgers — Kerrin and Maren's record from the far shore: Erathor's kept road and bought frontier, a lamp entered as owed, and the lamp tally begun at Mirrormere."
+                "The Lamp Ledgers — Kerrin and Maren's record from the far shore: Erathor's kept road and bought frontier, a lamp entered as owed, and the lamp tally begun at Mirrormere.",
+                "The First Question — Thawmoon 413: the King asks the Far Lantern what it wants; the answer is spoken twice, and a shadow falls down and west.",
+                "The Western Watch — Ansel's roll, Dorn's letter and Marrow's coast: ash-fires turn west, twice-weighed iron under a grey crown, and the beacons of the Second Age.",
+                "Quest Scroll: The Westward Lamps — carry the Crown's count across the Grey Weed Meridian and read what the far shore has written of our grey flames. Figures only, and nothing phrased as law.",
+                "The Ward of the True Word — Ysolde Mark's ruling against false-god wording: no name is spent in Alderich; every name entered stands bound until paid."
               ]
             },
             {
               "type": "prose",
               "caption": "Intelligence Dossiers",
-              "text": "Records gathered beyond the borders of Alderich and kept under guild seal:"
+              "text": "Records gathered beyond the borders of Alderich and kept under guild seal. Erathor follows false gods, not the true gods of this realm: everything in Rival/ is attributed foreign speech, sealed under The Ward of the True Word and never binding in Alderich's law, oaths, or Codex."
             },
             {
               "type": "list",
               "caption": "Intelligence Dossiers",
               "items": [
-                "The Erathor Dossier — Nightscale field-intelligence from the far kingdom of Erathor across the western sea: Crown & Factions, Geography & Defenses, Magic, Faith & Relics, The Dimming & Parallels, and The Second Dossier (Frostmoon 413: Tales IV–V, the council's lantern-tax refusal and toll loan, a…"
+                "The Erathor Dossier — Nightscale field-intelligence from the far kingdom of Erathor across the western sea: Crown & Factions, Geography & Defenses, Magic, Faith & Relics, The Dimming & Parallels, The Second Dossier (Frostmoon 413: Tales IV–V, the council's lantern-tax refusal and toll loan, a lamp…"
               ]
             },
             {
@@ -1456,7 +1625,7 @@
             }
           ],
           "threads": [],
-          "words": 885
+          "words": 1127
         },
         {
           "path": "codex/magic.md",
@@ -2105,19 +2274,19 @@
             },
             {
               "type": "prose",
-              "caption": "The Present Crisis (Frostmoon 413)",
+              "caption": "The Present Crisis (Thawmoon 413)",
               "text": "Six open questions are now the kingdom's politics, and a keeper will notice that each is also a debt:"
             },
             {
               "type": "list",
-              "caption": "The Present Crisis (Frostmoon 413)",
+              "caption": "The Present Crisis (Thawmoon 413)",
               "items": [
                 "The debt of three lives. Cassa's petition for Elowen, Bram and Serrick stands unanswered; the tally values it at 1,800 Crowns, the Rune binds it, and the royal roll's three lines stand blank. Grief, prudence, or fear of what walks the King's Road in a dead knight's ring — the Hall has given two…",
-                "Custody of the Far Lantern. Spire, Sanctum and Hand have each asked for it; Avran waits at the Hollow Quay for the King's answer; the Hand's price is presence at the first question. A relic that leans south at dusk is now a question of sovereignty. See The Counting-House.",
-                "The sealed seam. The Embervein Clans will not open the lower workings until spring. The Crown needs iron for the Anvil Gate and interest paid on the clans' own bond, and cannot have both negotiations at once.",
-                "Who pays the hobgoblins? Warbands under a grey crown of bone mustered below the Anvil Gate in Bone-moon. Iron and bone were spent by someone. See The Anvil Gate Muster.",
+                "The first question, asked and answered. Spire, Sanctum and Hand asked for the Far Lantern; the King went to the Hollow Quay and put the first question himself, with the boy with the black scale standing inside the circle as the Hand's price. The Hand spoke \"A name\" into its cipher in the west's…",
+                "The sealed seam. The Embervein Clans said the lower workings would stay sealed until spring; spring has come, and twice-weighed Embervein spearheads were found among the grey-crown hobgoblins below the Anvil Gate. The Crown needs iron, the clans hold both the seam and the second weighing, and no…",
+                "Who pays the hobgoblins? Warbands under a grey crown of bone mustered below the Anvil Gate in Bone-moon and returned in Thawmoon with twice-marked iron. Iron and bone were spent by someone. See The Anvil Gate Muster and The Western Watch.",
                 "The broken drawer. Vell's and Elira's names beneath a broken Dark seal. The two greatest offices of the realm are named, together, in a disappearance. Unresolved.",
-                "The grey lamp. Maren refuses Elira; the Sanctum refuses Maren's refusal; the lamp drifts south against the current toward a mustering enemy. A parish dispute is becoming a frontier incident."
+                "The grey lamp. Maren refuses Elira; the Sanctum refuses Maren's refusal; the lamp's flame turned west in Thawmoon and the weekly tally goes on beside the new coastal count. A parish dispute is now part of a two-way census kept on both shores. See The Lamp Ledgers and The Western Watch."
               ]
             },
             {
@@ -2131,8 +2300,8 @@
               "rows": [
                 [
                   "King Aldric IV",
-                  "A realm that survives winter with the oath intact",
-                  "The plain circlet; the power to ask the first question — once"
+                  "A realm that survives the thaw with the oath intact",
+                  "The plain circlet; having asked the first question — once, and answered it west"
                 ],
                 [
                   "Tola Renwick, Keeper of the Tally",
@@ -2186,8 +2355,8 @@
                 ],
                 [
                   "Kerrin of the Quays / the Hand",
-                  "Presence at the first question; the first debt paid",
-                  "5,300 Crowns of the Crown's own silver, and nine years of secrets"
+                  "The answer spoken twice; the first debt paid in kind",
+                  "The cipher of the first answer, 5,300 Crowns of the Crown's own silver, and nine years of secrets"
                 ],
                 [
                   "Dreya, Captain of Iron Brothers",
@@ -2204,14 +2373,24 @@
             {
               "type": "quote",
               "caption": "Wants and Leverages of the Great",
-              "text": "No answer has gone out from Alderhelm. — the sentence under which this kingdom is currently governed"
+              "text": "An answer has gone out from Alderhelm: a count, not an army. — the sentence under which this kingdom is now governed. See The Western Watch."
+            },
+            {
+              "type": "prose",
+              "caption": "The Ward of the True Word (Thawmoon 413)",
+              "text": "Because Erathor knows our ink-hand watched it, its words are now a frontier. By The Ward of the True Word, Justiciar Ysolde Mark and Keeper of the Tally Tola Renwick struck the westward formula \"a name is spent, not borrowed\" from the Crown's tally: under Aldur's Rune no name is spent or called in, but every name entered stands bound until the debt is paid. No western phrase, price, oath or spell-name may enter the Rune, the royal roll, a decree, a quest charge, or the Codex of the true gods as authority; every west-shore scroll is read aloud against the Decree of Founding and the Stillmoon oath before sealing. The three blank Thornwood lines answer to Aldur alone. The Nightscale's moth-ledger channel at Gullhaven is shut as a conduit, and the Wardens of the Rune (a new standing charge of the Justiciar) hold the border of the kingdom's language as Ansel holds the Last Gate."
+            },
+            {
+              "type": "prose",
+              "caption": "The Ward of the True Word (Thawmoon 413)",
+              "text": "Alderich follows Solvar of the Light, Nox of the Shadow, Aldur, Mira, Thalor, Hesta, Varr and Lethra, and the Old Ones before the gods. Erathor does not. That difference is a law, not a courtesy."
             }
           ],
           "threads": [
             "The Ashen Marches are held by Ironhold and the Embervein Clans under hold-charter. The clans weigh iron exactly and once, hold the deep seals, and in 412 sealed the seam the whole kingdom's war-making needs. Whether that is prudence or a bargain is Unresolved.",
             "The broken drawer. Vell's and Elira's names beneath a broken Dark seal. The two greatest offices of the realm are named, together, in a disappearance. Unresolved."
           ],
-          "words": 2005
+          "words": 2354
         },
         {
           "path": "codex/roll-of-keepers.md",
@@ -2284,6 +2463,11 @@
                   "The Ink-Hand's Keeper",
                   "Chronicler, Scribe",
                   "Walked the far shore's new tales and brought back the Second Dossier; set down the eight Peoples and the seven Ruins; gave every town its five doors; forged the Keeper's Tally and the Winterfire tools"
+                ],
+                [
+                  "The Keeper of the First Question",
+                  "Chronicler, Steward",
+                  "Set down the first question at the Hollow Quay; joined Ansel's roll, Dorn's letter and Marrow's coast into the western watch; posted the charge of the Westward Lamps; brought back the Third Dossier and set the Thawmoon 413 turn in the chronicles; sealed the Ward of the True Word against false-god wording"
                 ]
               ]
             },
@@ -2294,7 +2478,7 @@
             }
           ],
           "threads": [],
-          "words": 311
+          "words": 375
         },
         {
           "path": "codex/ruins.md",
@@ -2691,6 +2875,74 @@
             "Unresolved: whether the grey-cloth hobgoblins who mustered below the Anvil Gate in Bone-moon will come back while the convoy is on the road, who pays them in iron and in bone, and why the Sunken Bell rang a second time in winter, from upstream, though no bell hangs there."
           ],
           "words": 401
+        },
+        {
+          "path": "chronicles/quest-the-westward-lamps.md",
+          "url": "https://github.com/Aquaslopper/Alderich/blob/main/chronicles/quest-the-westward-lamps.md",
+          "siteUrl": "https://aquaslopper.github.io/Alderich/",
+          "shelf": "chronicles",
+          "title": "Quest Scroll: The Westward Lamps",
+          "summary": "Charge posted at the Hall of the Sun, Alderhelm, and read at the Hollow Quay, Stormhaven, in Thawmoon of Year 413, by order of King Aldric IV",
+          "blocks": [
+            {
+              "type": "prose",
+              "caption": "",
+              "text": "Charge posted at the Hall of the Sun, Alderhelm, and read at the Hollow Quay, Stormhaven, in Thawmoon of Year 413, by order of King Aldric IV"
+            },
+            {
+              "type": "quote",
+              "caption": "",
+              "text": "\"A count is a count. Enter it.\" — Maren of the Lamp Shore (The Western Watch)"
+            },
+            {
+              "type": "prose",
+              "caption": "The Charge",
+              "text": "Carry the sealed tally of the first question and the first four weeks of Maren's grey-flame count west across the Grey Weed Meridian aboard the Grey Gull or the first westbound cog of the Tide Fair. Land at Gullhaven in Erathor. Find the harbour clerk at the Gull & Anchor who buys the Lantern Order's moth-ledgers, and read their board headed \"East shore — grey flames.\" Count what they have written of our lamps, and bring back their count beside ours."
+            },
+            {
+              "type": "prose",
+              "caption": "The Charge",
+              "text": "Then answer three questions with figures, not prophecy:"
+            },
+            {
+              "type": "list",
+              "caption": "The Charge",
+              "items": [
+                "How many dark streets did Aurenhold gain since the Nightscale ink-hand counted them in the winter of 412 FY, and in what order did the moths vanish?",
+                "Has the sixty-first lamp on the Dragonspire road fallen further behind the lighter, and has a sixty-second lamp been built below the Barrow's mouth on the stair going down and west?",
+                "Whose name of the blood royal is spoken in Aurenhold to keep the lamps burning now that Therion's name is expiring — or has no name been spoken at all?"
+              ]
+            },
+            {
+              "type": "prose",
+              "caption": "The Charge",
+              "text": "Do not enter the temple of Aurel, do not approach the Barrow stair, and do not speak the name of any king of Erathor aloud on that shore. Their doctrine calls a name a thing to be spent; Aldur's Rune binds a name until the debt is paid. Do not argue the point with them, and do not carry their answer home as law."
+            },
+            {
+              "type": "prose",
+              "caption": "The Charge",
+              "text": "Figures only. By The Ward of the True Word, bring back counts of dark streets, lamps and flames — nothing phrased as a price, oath, spell or ruling. The Nightscale buys no more moth-ledger columns at the Gull & Anchor: our ink-hand's old question has become a conduit for their wording, and the second channel is shut. Read their board of our grey flames, write down the numbers, and leave their sentences on that shore."
+            },
+            {
+              "type": "prose",
+              "caption": "The Price",
+              "text": "The coin chest stands at zero. You will be paid in kind out of the Ravensbridge barns — barley, salt pork and oil for a winter road — and 400 Crowns of Nightscale silver held in escrow at the Hollow Quay against the disputed far-shore customs. That silver is the Hand's, whether or not the Crown rules on the cargo, so take it with open eyes: if you take it, the Hand's boy will ask for your answer to be spoken twice, once for the Hall of the Sun and once for the counting-house. Refuse the silver and the Crown will owe you the kind alone, entered in the tally and paid when the harvest comes in."
+            },
+            {
+              "type": "prose",
+              "caption": "The Price",
+              "text": "Your oath is owed to Solvar, Nox and Aldur, not to the four Elemental Courts or the Price Law of the west. And on your return, do not gaze into Mirrormere to check whether your report is true: the Still Lake shows fates, not faces, and the black scale was sent to warn us against it."
+            },
+            {
+              "type": "prose",
+              "caption": "The Price",
+              "text": "Unresolved: whether the clerk who buys moth-ledgers is the same \"second hand that is not Brenna's\" named in The Third Dossier, and whether his columns were composed to be read into Alderich's law by our own broker. — Posted at the Hall of the Sun, Thawmoon 413"
+            }
+          ],
+          "threads": [
+            "Unresolved: whether the clerk who buys moth-ledgers is the same \"second hand that is not Brenna's\" named in The Third Dossier, and whether his columns were composed to be read into Alderich's law by our own broker."
+          ],
+          "words": 595
         },
         {
           "path": "chronicles/the-account-of-avran.md",
@@ -3193,6 +3445,93 @@
             "Whether the far lantern is a plea, a gift, or a bait, and whether its flame feeds on the dark it is carried through. Unresolved."
           ],
           "words": 571
+        },
+        {
+          "path": "chronicles/the-first-question.md",
+          "url": "https://github.com/Aquaslopper/Alderich/blob/main/chronicles/the-first-question.md",
+          "siteUrl": "https://aquaslopper.github.io/Alderich/",
+          "shelf": "chronicles",
+          "title": "The First Question",
+          "summary": "A record of the first question put to the Far Lantern, at the Hollow Quay, Stormhaven, in Thawmoon of Year 413, set down by the clerks of Aldur from the mouth of Harbour Reeve Joss Marrow, with an addition by Kerrin of the Quays and a tally-note by Tola Renwick",
+          "blocks": [
+            {
+              "type": "prose",
+              "caption": "",
+              "text": "A record of the first question put to the Far Lantern, at the Hollow Quay, Stormhaven, in Thawmoon of Year 413, set down by the clerks of Aldur from the mouth of Harbour Reeve Joss Marrow, with an addition by Kerrin of the Quays and a tally-note by Tola Renwick"
+            },
+            {
+              "type": "quote",
+              "caption": "",
+              "text": "\"The lantern rests for now in the counting-house at the Hollow Quay, and no one will say what it wants.\" — The Counting-House"
+            },
+            {
+              "type": "prose",
+              "caption": "",
+              "text": "The King came to the quay instead of summoning the quay to Alderhelm. It was noted, by those who count such things, that he wore the plain circlet and no council robes, and that he brought with him the Keeper of the Tally rather than the Justiciar of the Rune — as if he expected an account and not an oath. Present in Kerrin's back room: Harbour Reeve Joss Marrow, Kerrin of the Quays, Avran of the Grey Gull, Maren of the Lamp Shore with the grey lamp of Tobin wrapped in a wet cloth, Tola Renwick with a blank tally-stick, High Matron Elira, Archmage Vell, and Marshal Osric Brant. And the boy with the black scale sewn to his sleeve, whom the Council had seen stand in the hall in Frostmoon and had not asked to leave. The Hand's price was presence, and presence it took: the boy stood inside the circle, at Kerrin's right shoulder, where the light of the lantern could reach him."
+            },
+            {
+              "type": "prose",
+              "caption": "",
+              "text": "The far lantern had lain on the counting-table since Stillmoon, burning without oil, without smoke, without a shadow. It leant south at dusk, went white for the names of the dead, and had not been asked anything."
+            },
+            {
+              "type": "prose",
+              "caption": "",
+              "text": "King Aldric IV put the question that the Hall of the Sun had deferred in Frostmoon: \"What do you want?\" He spoke it in Alderic. Avran, at the King's nod, repeated it in the sea-flat tongue of Erathor, so that the answer might not be mistaken for an Alderic idiom — \"for in Aurenhold,\" he said, \"a question put to a lamp is a question put to the account it keeps.\""
+            },
+            {
+              "type": "prose",
+              "caption": "",
+              "text": "The flame answered without words. It leant south, toward the Mournlands, against a wind standing out of the west. Then it turned and leant west, out past the quay sheds and the Sea-Lords' towers toward the Grey Weed Meridian. Then it went white once, for a heartbeat, though no living person in the room had spoken the name of the dead."
+            },
+            {
+              "type": "prose",
+              "caption": "",
+              "text": "The boy with the black scale spoke first. \"A name,\" he said. He did not say whose. By speaking first he took the Hand's fee in the only currency the Hand had asked for: the answer was entered twice, once in the Crown's hearing and once into a cipher Kerrin is not permitted to read. Kerrin copied out only what the boy permitted him to copy: the lantern is kept on a name of the blood royal; a name is spent, not borrowed; entered to the guild's account. That is the west's own accounting, filed under seal as false-god intelligence and not as Alduric law — see The Ward of the True Word."
+            },
+            {
+              "type": "prose",
+              "caption": "",
+              "text": "Tola Renwick waited until the whiteness had gone before she spoke for the Crown. She read the leanings, not the cipher, and she refused the westward formula outright. \"South first, then west,\" she said. \"The boy's tongue says a name is spent. Aldur's Rune says no such thing. A name entered in this realm is bound until the debt is paid — Elowen, Bram and Serrick stand in the Rune unpaid, and no lamp of ours buys its light by burning them. Velmora's dead turned west on the night the Grey Gull came in, and their road at Dragonspire goes down and west; at our own Lamp Shore a name is spoken over every wick, and once spoken the dead know the door you live behind. That is a bond, not a sum to be drawn down.\" What she notched on the blank stick was the King's ruling, grounded in the Stillmoon oath and the Rune of Aldur: the Crown will give no royal name and spend none; the Far Lantern remains…"
+            },
+            {
+              "type": "prose",
+              "caption": "",
+              "text": "Then Maren unwrapped the grey lamp of Tobin and set it beside the far lantern on the counting-table, which Avran had asked for since Stillmoon and which no one had yet permitted. The two flames did not join. Tobin's burned heatless and without a shadow, its small grey tongue bent south against the room's air; the far lantern held west. But behind them, on the whitewashed wall where Kerrin had never seen a shadow cast by either light, there appeared one narrow wedge of dark, angled downward and to the west, belonging to neither flame. Kerrin called it a trick of the two lights. Maren, who has kept the lamp tally at Mirrormere since Frostmoon, said only: \"A count is a count. Enter it.\" The boy with the black scale wrote something in his cipher and would not show it."
+            },
+            {
+              "type": "prose",
+              "caption": "",
+              "text": "Avran, who had kept silent about the price of his errand through four months at the quay, asked for paper and sent three lines west by the first cog of the Tide Fair: the east has asked; the flame has answered with a name; the account is open. He would add nothing else, save that the Grey Gull is listed overdue in Gullhaven and her master is not."
+            },
+            {
+              "type": "prose",
+              "caption": "",
+              "text": "By the King's order, Harbour Reeve Marrow will count the lamps of the Stormreach coast weekly and send the figures to Maren at Mirrormere, so that the lamp tally kept on the lake and the hand's old moth-counts across the sea may be entered in the same ledger. A rider was sent to Alderhelm with the charge posted at the Hall of the Sun (Quest Scroll: The Westward Lamps). No second question has been asked. The 5,300 Crowns of Nightscale silver taken against far-shore customs have not been called in; the boy said only that a question paid in presence is collected in kind."
+            },
+            {
+              "type": "list",
+              "caption": "Unresolved",
+              "items": [
+                "Whether the boy's \"A name\" was a demand that Alderich spend a name in Erathor's sense, or a warning that a name is already bound on an account kept under Aldur's Rune — and whose dead name whitened the flame when no one in the room spoke one aloud. Unresolved.",
+                "Whether the shadow angled down and west points to the stair beneath Erathor's Dragonspire Barrow, to the Mournstone Vault at Velmora, or to neither. Unresolved.",
+                "What the boy with the black scale entered in the Hand's cipher, and whether the guild's account and the Crown's account name the same debtor. Unresolved.",
+                "Whether Avran's three lines will reach Gullhaven before Erathor's Spring High Assize rises. Unresolved."
+              ]
+            },
+            {
+              "type": "prose",
+              "caption": "Unresolved",
+              "text": "— Entered by the clerks of Aldur; addition by Kerrin of the Quays; tally-note by Tola Renwick, Keeper of the Tally"
+            }
+          ],
+          "threads": [
+            "Whether the boy's \"A name\" was a demand that Alderich spend a name in Erathor's sense, or a warning that a name is already bound on an account kept under Aldur's Rune — and whose dead name whitened the flame when no one in the room spoke one aloud. Unresolved.",
+            "Whether the shadow angled down and west points to the stair beneath Erathor's Dragonspire Barrow, to the Mournstone Vault at Velmora, or to neither. Unresolved.",
+            "What the boy with the black scale entered in the Hand's cipher, and whether the guild's account and the Crown's account name the same debtor. Unresolved.",
+            "Whether Avran's three lines will reach Gullhaven before Erathor's Spring High Assize rises. Unresolved."
+          ],
+          "words": 1170
         },
         {
           "path": "chronicles/the-hearthfire.md",
@@ -3754,13 +4093,214 @@
             "A wight has since been seen walking the King's Road north of Mirrormere — the very road named in Quest Scroll: The Iron Crown — shod in Velmoran grey and wearing a ring bearing the sigil of House Alderich, a tree entwined with a crown. Those who saw it say it called out Serrick's name in Serrick's own voice. Whether this is the dead lord…"
           ],
           "words": 377
+        },
+        {
+          "path": "chronicles/the-ward-of-the-true-word.md",
+          "url": "https://github.com/Aquaslopper/Alderich/blob/main/chronicles/the-ward-of-the-true-word.md",
+          "siteUrl": "https://aquaslopper.github.io/Alderich/",
+          "shelf": "chronicles",
+          "title": "The Ward of the True Word",
+          "summary": "A ruling of the Hall of the Sun, set down at Alderhelm in Thawmoon of Year 413, by Justiciar Ysolde Mark, with Keeper of the Tally Tola Renwick and the Runescribes of Aldur, after the first question at the Hollow Quay",
+          "blocks": [
+            {
+              "type": "prose",
+              "caption": "",
+              "text": "A ruling of the Hall of the Sun, set down at Alderhelm in Thawmoon of Year 413, by Justiciar Ysolde Mark, with Keeper of the Tally Tola Renwick and the Runescribes of Aldur, after the first question at the Hollow Quay"
+            },
+            {
+              "type": "quote",
+              "caption": "",
+              "text": "\"What is written holds.\" — the oath of the Runescribes, under Aldur, scribe of the gods \"A king serves the realm before himself.\" — the Stillmoon oath, under Solvar of the Light"
+            },
+            {
+              "type": "prose",
+              "caption": "",
+              "text": "The west now knows we have been counting its dark streets. The Third Dossier says so plainly: their tellings named our ink-hand, his question stayed behind in Aurenhold under their own law, and Gullhaven has opened a board headed \"East shore — grey flames.\" A spy discovered is a spy answered, and the answer need not be a sword. It can be a sentence."
+            },
+            {
+              "type": "prose",
+              "caption": "",
+              "text": "The kingdoms do not serve the same gods. That is not a courtesy to be set aside in the interest of trade. Erathor swears its Oath of the Lantern before Aurel, Mora, Kharr, Syl and the Unnamed Below, with four Elemental Courts — Flame, Tide, Stone, Gale — standing older than the gods; its sorcery pays the Price Law in exhaustion, memory, years, appetite and luck. Alderich swears by Solvar of the Light and Nox of the Shadow, with Aldur of the written law, Mira, Thalor, Hesta, Varr and Lethra beneath them, and the Old Ones of Air, Earth, Fire, Water, Spirit, Mind and Body before the gods. Its nine spheres pay the Tithe of the Spheres in flesh and memory; its oaths are bound in the Rune of Aldur until kept. Two different authorities stand behind two different vocabularies. To take a western sentence into an Alduric ruling is to let a foreign god sit in the Hall of the Sun."
+            },
+            {
+              "type": "prose",
+              "caption": "",
+              "text": "The intrusion was found in the first draft of the Thawmoon tally, and it had already passed through honest hands. In the counting-house at the Hollow Quay the boy with the black scale spoke the westward formula: a lamp is kept on a name of the blood royal; a name is spent, not borrowed. In The First Question, our own Keeper of the Tally had answered with a name called in, not given — a gentler phrasing, but still built on the same false premise: that a name is a sum to be drawn down and consumed. Under Aldur that is not what a name is. A name is entered, bound, and kept until the debt is paid. The 1,800 Crowns bound in the Rune for Elowen, Bram and Serrick are not spent; they stand. The three lines in the royal roll are not blanks where a name might be burned to buy a light; they are an unpaid debt that the realm still owes. Once spoken over a Veil lamp, a name is not consumed — the…"
+            },
+            {
+              "type": "prose",
+              "caption": "",
+              "text": "Justiciar Mark struck the phrase from the Crown's entry and set down what Aldur's law actually says:"
+            },
+            {
+              "type": "quote",
+              "caption": "",
+              "text": "No name is spent, and no name is called in. Every name entered in this realm stands bound until the debt is paid."
+            },
+            {
+              "type": "prose",
+              "caption": "",
+              "text": "The King's ruling of Thawmoon stands unchanged — the Crown will not give a royal name, will not ask a second question, and holds the Far Lantern in joint custody at the Hollow Quay — but it is grounded now in Solvar's oath and Aldur's Rune, not in the accounting of a kingdom that follows other gods."
+            },
+            {
+              "type": "prose",
+              "caption": "The Three Counterfeitings",
+              "text": "Runescribes are to know these by sight, so that a phrase may be refused before it is copied:"
+            },
+            {
+              "type": "table",
+              "caption": "The Three Counterfeitings",
+              "head": [
+                "Western wording (false gods)",
+                "What it counterfeits in Alderich (true gods)",
+                "The difference that holds"
+              ],
+              "rows": [
+                [
+                  "\"A name is spent, not borrowed\"; lamps fed on spoken royal names",
+                  "The Rune of Aldur and the Veil lamps of Mira",
+                  "A name entered is bound until paid, not consumed; the dead know a door, not a fuel"
+                ],
+                [
+                  "The Price Law — exhaustion, memory, years, appetite, luck",
+                  "The Tithe of the Spheres and the rites of Thalor, Hesta, Varr and Lethra",
+                  "A price is paid to a named true god or sphere and kept in the realm's memory, not taken by an account that forgets"
+                ],
+                [
+                  "The Oath of the Lantern (\"so long as the lights of Aurenhold burn, the Crown holds\"); Elemental Courts above the gods",
+                  "The Stillmoon oath (\"a king serves the realm before himself\"); Solvar and Nox above all, with the Old Ones before them",
+                  "The Crown's mandate is an oath of service under Solvar, not a bargain with flames that can be extinguished"
+                ]
+              ]
+            },
+            {
+              "type": "prose",
+              "caption": "The Three Counterfeitings",
+              "text": "The parallels themselves are not the trap — Thornwood and Ashen Marches across the sea, an Elira on both shores, the same year 412, the identical price of the Sea-Lord's Sextant and the Chalice of Tides are already filed as Unresolved anomalies, not joined. The trap is the doctrine wrapped around them: the sentence that tells a keeper what a name, a price, or an oath is."
+            },
+            {
+              "type": "prose",
+              "caption": "The Ward",
+              "text": "By the King's assent and the seal of Aldur, these four articles stand from this day:"
+            },
+            {
+              "type": "list",
+              "caption": "The Ward",
+              "items": [
+                "No rival wording enters binding record. No phrase, ruling, price, oath or spell-name from Erathor may be entered in the Rune of Aldur, the royal roll, a decree, a charter, a quest charge, or the Codex of the true gods. Western speech appears only under explicit attribution as false-god…",
+                "Every west-shore scroll is read aloud. Before a scroll carrying western figures is entered, the Justiciar and the Keeper of the Tally read it against the Decree of Founding, the Stillmoon oath and the sealed Year 412 tally. Anything that would spend a name, replace the Tithe with a Price Law, or…",
+                "The second channel is shut. The Nightscale will buy no more moth-ledger columns at the Gull & Anchor. The question our ink-hand left behind in Aurenhold — how long does a lamp take to die? — is declared a conduit, not a source; whoever answers it is writing into our records through him. The…",
+                "The three blank lines answer to Aldur alone. They will be filled, if they are filled, by the Crown paying its bound debt of three lives in coin, in kind, or in names spoken at a hearth-fire of Hesta — never by a western formula of spending a name to buy light."
+              ]
+            },
+            {
+              "type": "prose",
+              "caption": "The Ward",
+              "text": "Filed, not joined: the old rule of the Hand remains that a bought secret is owned forever. That is a guild's rule, not the realm's, and the realm has now written down which law it serves. By the King's order, all of this is published unciphered in An Open Letter from the Hall of the Sun, read aloud in Alderhelm and sent west aboard the Grey Gull so that Erathor hears the answer from its own boards."
+            },
+            {
+              "type": "list",
+              "caption": "Unresolved",
+              "items": [
+                "Whether the \"second hand that is not Brenna's\" in Aurenhold is composing its moth-ledger columns for our broker to buy — or whether the columns are bought by Duke Cassian's agents first and merely echoed west. Unresolved.",
+                "Whether the Far Lantern's answer, \"A name,\" was a demand that Alderich spend a name in Erathor's sense, or a warning that a name is already owed on an account the two kingdoms share. Unresolved.",
+                "Whether the leaf of the Tome of the First Circle beneath the broken Dark drawer, bearing Vell's and Elira's names, was written in a hand that learned its alphabet on the far shore. Unresolved.",
+                "Whether the Far Lantern, burning without oil and casting no shadow of its own, can carry a false-god wording at all — and if it can, whose god speaks when it goes white for the dead. Unresolved."
+              ]
+            },
+            {
+              "type": "prose",
+              "caption": "Unresolved",
+              "text": "— Ysolde Mark, Justiciar of the Rune; Tola Renwick, Keeper of the Tally; the Runescribes of Aldur; assented by King Aldric IV in the Hall of the Sun"
+            }
+          ],
+          "threads": [
+            "The parallels themselves are not the trap — Thornwood and Ashen Marches across the sea, an Elira on both shores, the same year 412, the identical price of the Sea-Lord's Sextant and the Chalice of Tides are already filed as Unresolved anomalies, not joined.",
+            "Whether the \"second hand that is not Brenna's\" in Aurenhold is composing its moth-ledger columns for our broker to buy — or whether the columns are bought by Duke Cassian's agents first and merely echoed west. Unresolved.",
+            "Whether the Far Lantern's answer, \"A name,\" was a demand that Alderich spend a name in Erathor's sense, or a warning that a name is already owed on an account the two kingdoms share. Unresolved.",
+            "Whether the leaf of the Tome of the First Circle beneath the broken Dark drawer, bearing Vell's and Elira's names, was written in a hand that learned its alphabet on the far shore. Unresolved.",
+            "Whether the Far Lantern, burning without oil and casting no shadow of its own, can carry a false-god wording at all — and if it can, whose god speaks when it goes white for the dead. Unresolved."
+          ],
+          "words": 1409
+        },
+        {
+          "path": "chronicles/the-western-watch.md",
+          "url": "https://github.com/Aquaslopper/Alderich/blob/main/chronicles/the-western-watch.md",
+          "siteUrl": "https://aquaslopper.github.io/Alderich/",
+          "shelf": "chronicles",
+          "title": "The Western Watch",
+          "summary": "A watch-roll from Barrowgate and a letter from Ironhold, laid together at the Hall of the Sun in Thawmoon of Year 413, by Ansel of the Last Gate and Dorn of the Deep Anvil, with a coastal addition by Harbour Reeve Joss Marrow",
+          "blocks": [
+            {
+              "type": "prose",
+              "caption": "",
+              "text": "A watch-roll from Barrowgate and a letter from Ironhold, laid together at the Hall of the Sun in Thawmoon of Year 413, by Ansel of the Last Gate and Dorn of the Deep Anvil, with a coastal addition by Harbour Reeve Joss Marrow"
+            },
+            {
+              "type": "quote",
+              "caption": "",
+              "text": "\"A count is a count.\" — Maren, Lampwright of Mirrormere (The Lamp Ledgers)"
+            },
+            {
+              "type": "prose",
+              "caption": "",
+              "text": "Three watch-rolls came into Alderhelm in the same week, and the clerks of Aldur laid them side by side because the same word kept appearing in all three: west."
+            },
+            {
+              "type": "prose",
+              "caption": "",
+              "text": "From the Last Gate, Ansel's nineteenth year of keeping the roll: the ash-fires beyond Barrowgate still stand in ranks, but they have turned. For nineteen years the ranks faced north, toward the gate and the King's Road. Since the new moon of Thawmoon they face west, along the ridge, away from us. The grey crown of fire on Velmora's tower burns lower than in Stillmoon and steadier. On the third night of the thaw a column of the dead crossed the ash-field below the ridge — no banners, no drums, no citizens of any kingdom Ansel could name — and went west without once turning toward the Last Gate. Eighty-five watchers and forty village levy held the bar as ordered. Nothing came near it. \"They are not marching on us,\" Ansel wrote. \"They are going to meet something. Put that in the roll exactly as it stands.\""
+            },
+            {
+              "type": "prose",
+              "caption": "",
+              "text": "From Ironhold, Dorn's convoy letter and Captain Dreya's word at the forge: the grey-crown hobgoblins came back over the ridge above the Anvil Gate in the first week of Thawmoon. Forty swords of Dreya's Iron Brothers held them off the lower road without a death, and the renewal contract still lies unsigned on the forge table. What Dorn sent to the Hall was not the skirmish but the spearheads: three taken from the dead goblins, each of Embervein iron, each weighed twice and bearing the Highcrag second mark. Iron does not grow in the hills below the Anvil Gate. Someone paid for those spears in iron that passed both weighings, or took it from a store that did. The forge-fire has burned three shades greyer since Fademoon and a fourth since the convoy. With the letter came a sealed slip from a house of the Council whose name Dorn did not copy: the two Iron Brothers lost below the gate in…"
+            },
+            {
+              "type": "prose",
+              "caption": "",
+              "text": "From the Hollow Quay and the Stormreach coast, Harbour Reeve Joss Marrow: on the night the King put the first question to the Far Lantern, the Sea-Lords' Towers — the outer beacons of the Second Age off Stormhaven, unlit in the memory of any living harbour master — lit one after another from south to north, west-facing, and burned until dawn with no hands near them. Grey weed came in on the morning tide in a line along the strand pointing toward the Grey Weed Meridian. Maren's weekly clay tally at Mirrormere shows no new grey flame on the lake, but the grey lamp of Tobin, kept under wet clay in Kerrin's back room since the question, turned its heatless flame west for the first time since Fademoon — away from the southern shore. \"Enter it,\" she wrote to Marrow. \"Do not call it a sign until next week's count agrees.\""
+            },
+            {
+              "type": "prose",
+              "caption": "",
+              "text": "The King took the three rolls into the Hall of the Sun and ordered no muster and no fleet; the chest stands at zero and the spring levy does not muster until Bloommoon. What he ordered was a western watch: weekly lamp counts along the Stormreach coast entered beside Maren's at Mirrormere, an extra rider between the Hollow Quay and Alderhelm, and a written answer carried west aboard the Grey Gull — that Alderhelm will give no royal name and enter none under a foreign accounting, will keep the Far Lantern in joint custody, and will count what is owed and what is bound on both shores until the account is read. That answer was grounded in Aldur's Rune and sealed with The Ward of the True Word. A charge was posted at the Hall of the Sun for a keeper to carry that count across the water (Quest Scroll: The Westward Lamps)."
+            },
+            {
+              "type": "prose",
+              "caption": "",
+              "text": "For the first time since the Grey Gull came into the Hollow Quay, an answer has gone out from Alderhelm. It is not an army and it is not a judgment. It is a count."
+            },
+            {
+              "type": "list",
+              "caption": "Unresolved",
+              "items": [
+                "Who paid the grey-crown hobgoblins in twice-weighed Embervein iron — the clans, a house of the Council, a stolen store, or the same hand that pays the Anvil Gate's unsigned renewal. Unresolved.",
+                "Whether the west-going dead at Velmora, the unbuilt stair below Erathor's Dragonspire Barrow, and the west-facing beacons off Stormhaven are three ends of one road. Unresolved.",
+                "Whether next week's lamp tally will show grey flames gathering toward the west instead of drifting south, and what that would mean for the debt of three lives entered in the Rune. Unresolved.",
+                "Which house of the Council promised Dreya the two Brothers' names at its hearth-fire, and what it expects to be paid for speaking them. Unresolved."
+              ]
+            },
+            {
+              "type": "prose",
+              "caption": "Unresolved",
+              "text": "— Ansel of the Last Gate; Dorn of the Deep Anvil; Joss Marrow, Harbour Reeve; entered by the clerks of Aldur"
+            }
+          ],
+          "threads": [
+            "Who paid the grey-crown hobgoblins in twice-weighed Embervein iron — the clans, a house of the Council, a stolen store, or the same hand that pays the Anvil Gate's unsigned renewal. Unresolved.",
+            "Whether the west-going dead at Velmora, the unbuilt stair below Erathor's Dragonspire Barrow, and the west-facing beacons off Stormhaven are three ends of one road. Unresolved.",
+            "Whether next week's lamp tally will show grey flames gathering toward the west instead of drifting south, and what that would mean for the debt of three lives entered in the Rune. Unresolved.",
+            "Which house of the Council promised Dreya the two Brothers' names at its hearth-fire, and what it expects to be paid for speaking them. Unresolved."
+          ],
+          "words": 929
         }
       ]
     },
     {
       "key": "Rival",
       "title": "The Far Shore (Dossiers)",
-      "holds": "Scrolls kept in Rival.",
+      "holds": "no name is spent in Alderich; every name entered stands bound until the debt is paid.",
       "documents": [
         {
           "path": "Rival/README.md",
@@ -3768,8 +4308,13 @@
           "siteUrl": "https://aquaslopper.github.io/Alderich/",
           "shelf": "Rival",
           "title": "The Erathor Dossier — Spy's Report from the Far Shore",
-          "summary": "Compiled from ciphered field-ledgers delivered to Kerrin of the Quays at the Hollow Quay, Stormhaven, at the close of Stillmoon, Year 412 of the Fourth Age, by an agent of the Nightscale dispatched across the western sea after the Duskmoon ship.",
+          "summary": "SEALED — FALSE-GOD INTELLIGENCE. Everything in this folder is the speech of a rival kingdom that does not follow the true gods of Alderich. It is kept as attributed intelligence under The Ward of the True Word: no wording from these pages may be entered in the Rune of Aldur, the royal roll, a decree, a quest charge, or the Codex of the…",
           "blocks": [
+            {
+              "type": "quote",
+              "caption": "",
+              "text": "SEALED — FALSE-GOD INTELLIGENCE. Everything in this folder is the speech of a rival kingdom that does not follow the true gods of Alderich. It is kept as attributed intelligence under The Ward of the True Word: no wording from these pages may be entered in the Rune of Aldur, the royal roll, a decree, a quest charge, or the Codex of the true gods as authority. Their Oath of the Lantern is not the Stillmoon oath; their Price Law is not the Tithe of the Spheres; their \"a name is spent, not borrowed\" is not Aldur's law, under which a name is entered, bound, and kept until the debt is paid. Erathor knows our ink-hand was watching. Read their words as a foreign power's, never as our own. The Hall's answer is published unciphered in An Open Letter from the Hall of the Sun and sent west to Gullhaven."
+            },
             {
               "type": "prose",
               "caption": "",
@@ -3848,6 +4393,10 @@
                 [
                   "the-second-dossier.md",
                   "Frostmoon 413 additions: Tales IV–V (the sixty-one lamps, Brenna Marlow keeping the road, the stair down-and-west), their Ledger Council (lantern tax refused, Ironkin Toll Loan, Emberwatch pay advanced by Duke Cassian), a lamp entered as owed — and Alderich's answers: the lamp tally at Mirrormere and the Royal Ledger — see also The Lamp Ledgers"
+                ],
+                [
+                  "the-third-dossier.md",
+                  "Thawmoon 413: the Spring High Assize on Duke Cassian's vacancy petition (adjourned), the expiring royal name, the unbuilt sixty-second lamp below the stair down-and-west, the Gullhaven tally of Alderich's grey flames, and Alderich's first question answered with a name — see also The First Question"
                 ]
               ]
             },
@@ -3861,17 +4410,17 @@
               "caption": "Unresolved",
               "items": [
                 "Whether the crewless ship that reached Stormhaven in Duskmoon was a precursor of Avran's voyage or an independent crossing from Gullhaven's harbour—where a salvaged Vael door-handle grows heavier the further inland it is kept. Unresolved.",
-                "Whether the Nightscale spy returned untouched, or left a memory behind in Aurenhold under Erathor's Price Law. Unresolved.",
-                "Whether the lamp Erathor's temple book entered as owed — and the lamps Maren now tallies weekly at Mirrormere — are entries in one account, kept in two kingdoms by two hands. Unresolved. See The Second Dossier."
+                "Whether the Nightscale spy returned untouched, or left a memory behind in Aurenhold under Erathor's Price Law. Partly answered: he did not return to Erathor, and his question how long does a lamp take to die? is now answered by an unnamed moth-counter whose columns are bought at Gullhaven. See The…",
+                "Whether the lamp Erathor's temple book entered as owed — and the lamps Maren now tallies weekly at Mirrormere — are entries in one account, kept in two kingdoms by two hands. Unresolved. See The Second Dossier and The First Question."
               ]
             }
           ],
           "threads": [
             "Whether the crewless ship that reached Stormhaven in Duskmoon was a precursor of Avran's voyage or an independent crossing from Gullhaven's harbour—where a salvaged Vael door-handle grows heavier the further inland it is kept. Unresolved.",
-            "Whether the Nightscale spy returned untouched, or left a memory behind in Aurenhold under Erathor's Price Law. Unresolved.",
-            "Whether the lamp Erathor's temple book entered as owed — and the lamps Maren now tallies weekly at Mirrormere — are entries in one account, kept in two kingdoms by two hands. Unresolved. See The Second Dossier."
+            "Whether the Nightscale spy returned untouched, or left a memory behind in Aurenhold under Erathor's Price Law. Partly answered: he did not return to Erathor, and his question how long does a lamp take to die? is now answered by an unnamed moth-counter whose columns are bought at Gullhaven. See The…",
+            "Whether the lamp Erathor's temple book entered as owed — and the lamps Maren now tallies weekly at Mirrormere — are entries in one account, kept in two kingdoms by two hands. Unresolved. See The Second Dossier and The First Question."
           ],
-          "words": 763
+          "words": 1002
         },
         {
           "path": "Rival/crown-and-factions.md",
@@ -5081,6 +5630,147 @@
             "Whether Maren's grey-flame counts will show our lamps being spent in order, as theirs went out in order — toward the south, or toward the west stair. Unresolved."
           ],
           "words": 950
+        },
+        {
+          "path": "Rival/the-third-dossier.md",
+          "url": "https://github.com/Aquaslopper/Alderich/blob/main/Rival/the-third-dossier.md",
+          "siteUrl": "https://aquaslopper.github.io/Alderich/",
+          "shelf": "Rival",
+          "title": "The Third Dossier — The Spring High Assize, the Expiring Name, and the Unbuilt Sixty-Second Lamp",
+          "summary": "Ciphered intelligence from Erathor, delivered to Kerrin of the Quays at the Hollow Quay, Stormhaven, in Thawmoon of Year 413, by the returning Nightscale ink-hand's second channel: a copied moth-ledger carried in on the first cogs of the Stormhaven Tide Fair",
+          "blocks": [
+            {
+              "type": "prose",
+              "caption": "",
+              "text": "Ciphered intelligence from Erathor, delivered to Kerrin of the Quays at the Hollow Quay, Stormhaven, in Thawmoon of Year 413, by the returning Nightscale ink-hand's second channel: a copied moth-ledger carried in on the first cogs of the Stormhaven Tide Fair"
+            },
+            {
+              "type": "quote",
+              "caption": "",
+              "text": "\"How long does a lamp take to die?\" — the question the Nightscale agent asked on every dark street of Aurenhold (see The Second Dossier)"
+            },
+            {
+              "type": "prose",
+              "caption": "",
+              "text": "---"
+            },
+            {
+              "type": "prose",
+              "caption": "Provenance & Price",
+              "text": "The ink-hand who walked the Lantern Road in the winter of 412 FY did not go back. Erathor's tellings had named him — the stranger with an accent flat as a table, counting dark streets — and the Hand does not pay for a secret twice when it can buy the answer from the man who answered it. He waited at Gullhaven under his freight-consultant's papers while the third winter broke."
+            },
+            {
+              "type": "prose",
+              "caption": "Provenance & Price",
+              "text": "What he brought home was not his own observation. It was the memory he left behind in Aurenhold. Under Erathor's Price Law, nothing passes without a cost, not even a question: the stranger's question stayed in the city after he left it, and a junior counter in the Lantern Order's moth-ledgers — unnamed in the cipher, called only the second hand that is not Brenna's — has begun answering it in columns sold to a harbour clerk at the Gull & Anchor. The cipher came west inside the boards of a copied ledger, paid for in salt, Alderic pennies, and a day's carriage work. Nothing in these pages was stolen from the temple book. Everything in them was bought."
+            },
+            {
+              "type": "prose",
+              "caption": "Provenance & Price",
+              "text": "The Price: unchanged from the first and second dossiers — silence owed forever, the Hand retaining its original cipher, and its fee still to be named when the Hall of the Sun next asks a question of the Far Lantern. That price has now been partly taken in presence (The First Question); the Hand has not said what remains."
+            },
+            {
+              "type": "prose",
+              "caption": "The Spring High Assize of 412 FY — the Vacancy Petition",
+              "text": "The spring Assize their bards kept promising in Frostmoon has sat, and the promise was kept in the manner of Assizes: the question was heard, argued, and left standing."
+            },
+            {
+              "type": "list",
+              "caption": "The Spring High Assize of 412 FY — the Vacancy Petition",
+              "items": [
+                "Duke Cassian's petition asks the Assize to declare the throne vacant. Three winters have passed since Therion II rode into the Dragonspire Barrow (409 FY) and did not return; the Crown continues to borrow on the Ironkin Toll Loan, to double the Emberwatch convoy, and to refuse a lantern tax, all in…",
+                "Queen-Regent Elira's answer was a book, not a speech: the expedition book recovered from the cairn at the Barrow's mouth, and the list of sixty-one lamps kept by Brenna Marlow at the snow-line. A king with a kept road is not a vacancy, her justiciars argued; the road is being walked, and the Assize…",
+                "The finding: adjourned, not dismissed. The Assize will sit again after the thaw-roads open. Until then the Crown holds, the petition holds, and both sides hold their breath."
+              ]
+            },
+            {
+              "type": "prose",
+              "caption": "The Name That Is Expiring — and the Unbuilt Sixty-Second Lamp",
+              "text": "Here is the arithmetic that the Assize did not read aloud, which is why the moth-counter's clerk sold it cheap and the harbour clerk sold it dear."
+            },
+            {
+              "type": "prose",
+              "caption": "The Name That Is Expiring — and the Unbuilt Sixty-Second Lamp",
+              "text": "Erathor's doctrine, hardened in their Tale IV, is that a lamp may burn on a spoken name of the blood royal, and a name is spent, not borrowed. Brenna Marlow spent Therion's name on the sixty-one lamps of the mountain road, each entered in the temple book's second hand an hour ahead of the lighter. That name is now expiring. By the third week of Thawmoon the sixty-first entry was not an hour ahead of the lighter but an hour behind it, and the second hand has refused to enter a sixty-second lamp at all."
+            },
+            {
+              "type": "prose",
+              "caption": "The Name That Is Expiring — and the Unbuilt Sixty-Second Lamp",
+              "text": "The sixty-second lamp is not built. It is not on the mountain road. It stands below the Barrow's mouth, on the stair going down and west, where the expedition book's last line stops and no lighter has yet walked. \"No name left to spend,\" the temple book's second hand is reported to have written in the margin, \"and no road below to carry it.\""
+            },
+            {
+              "type": "prose",
+              "caption": "The Name That Is Expiring — and the Unbuilt Sixty-Second Lamp",
+              "text": "That is why both factions watch nine-year-old Prince Rowan, whose name has not yet been spent. Mother Sella's Order and Duke Cassian's agents each ask for custody of the boy for his safety, which is what both call it. The boy can light a street-lamp by touch, and on Sun Street lamps have ignited before his fingers reached them. A child's name is a treasury with one withdrawal, and the Assize has not yet ruled who may make it."
+            },
+            {
+              "type": "prose",
+              "caption": "The Name That Is Expiring — and the Unbuilt Sixty-Second Lamp",
+              "text": "Agent's note, filed not joined: our dead at Velmora turned west on the night the Grey Gull came in. Their stair goes down and west. Our answer to the Far Lantern's first question cast a shadow angled down and west. Three west-pointing facts, kept on two counting-tables. The Hand would say a table is not a road. I would say a road is a table someone eventually walks."
+            },
+            {
+              "type": "prose",
+              "caption": "The Two-Way Census",
+              "text": "The prediction of the Second Dossier has come true: Gullhaven is counting our grey lamps in return. A board at the Gull & Anchor headed \"East shore — grey flames\" carries the names Mirrormere and the Sea-Lords' Towers, with empty columns for the weeks after Thawmoon. Whatever lit our outer sea-beacons on the night of the first question was seen, or heard of, across the water before the month was out."
+            },
+            {
+              "type": "prose",
+              "caption": "The Two-Way Census",
+              "text": "Their own counts have continued. Aurenhold's dark streets are up again since the agent's winter tally; moths vanish west to east along the Lantern Road, toward the city rather than away from it, and the Lantern Order's collectors say a moth-count is a war-count. They can light a road they cannot pay for, and the tax they refused is the tax that would have kept the streets they are losing."
+            },
+            {
+              "type": "prose",
+              "caption": "The Two-Way Census",
+              "text": "Three old rumours moved this moon, all in the direction of the sea:"
+            },
+            {
+              "type": "list",
+              "caption": "The Two-Way Census",
+              "items": [
+                "Mira Quill's Vael door-handle grew heavier again on the first west wind after the thaw, though the shut Vael door still lies in Gullhaven harbour. There is talk at the quay of fetching the Key of Vael to try it; High Sorcerer Veska's name was heard in the conversation, though she was not in port.",
+                "The Ruin Golem at Kharum is now said to have shifted a second step off its exact minute-timed route, and to have faced west while doing it. Whether it shifted, or whether the watch simply counted from a different stone, is Unresolved.",
+                "Fenling offerings on Erathor's western shore now include a little clay tree-and-crown pressed in salt, left above the tideline where the grey weed comes in."
+              ]
+            },
+            {
+              "type": "list",
+              "caption": "Assessment: Where Erathor Now Stands",
+              "items": [
+                "The vacancy petition is about a signature, not a throne. Cassian does not yet claim to be king; he claims the right to spend the Crown's credit in a king's absence. Elira does not yet claim Therion lives; she claims the road proves the account is still open. Both are arguing over who may speak the…",
+                "The sixty-second lamp below the stair is the hinge of both kingdoms. Sixty-one lamps are a road; the unbuilt sixty-second is a destination. Erathor's succession, the expiring name, the down-and-west stair beneath Dragonspire, and the west-going dead of Velmora are now entered in the same ledger —…",
+                "The mirror is now two-way and priced on both sides. Their moth-ledgers and Maren's grey-flame tally are one instrument with two dials; Gullhaven's tally-board and our weekly coastal count are the same census taken from opposite shores. An intelligence that once went west in one direction may now be…",
+                "The agent's left-behind memory is now an asset owned by a stranger. Under the Price Law, the question how long does a lamp take to die? belongs to whoever answers it next. If Duke Cassian's agents buy that moth-counter's column before our ink-hand does, the west will know our counts before we know…"
+              ]
+            },
+            {
+              "type": "quote",
+              "caption": "Assessment: Where Erathor Now Stands",
+              "text": "Counter-note of the Justiciar of the Rune (Thawmoon 413): the second channel is shut. The Nightscale will buy no more moth-ledger columns at the Gull & Anchor. A question the agent left behind in a false-god city is not a source but a conduit: whoever answers it may compose the very wording by which Alderich's law is quietly rewritten. Erathor's Price Law, its spent-name doctrine and its Oath of the Lantern are foreign gods' terms and stand under no Alduric seal. See The Ward of the True Word. Filed as false-god intelligence; not joined."
+            },
+            {
+              "type": "list",
+              "caption": "Unresolved",
+              "items": [
+                "Who will speak a fresh name of the blood royal — and whether it will be spent on the sixty-one lamps of the mountain road, or on the unbuilt sixty-second below the stair. Unresolved.",
+                "What stands at the foot of the stair going down and west, and whether the dead of Velmora are mustering toward it or away from it. Unresolved.",
+                "Whether the second hand that is not Brenna's, writing the moth-ledger in Aurenhold, is also the second hand that writes the temple book — or whether two hands in one city have learned to write the same account. Unresolved.",
+                "Whether Duke Cassian's petition, the calling-in of the Hand's 5,300 Crowns at Stormhaven, and the expiring royal name are timed to the same tide. Unresolved."
+              ]
+            },
+            {
+              "type": "prose",
+              "caption": "Unresolved",
+              "text": "— Compiled for Kerrin of the Quays, Nightscale broker, Hollow Quay; sealed by the Hand, which reserves its price"
+            }
+          ],
+          "threads": [
+            "The Ruin Golem at Kharum is now said to have shifted a second step off its exact minute-timed route, and to have faced west while doing it. Whether it shifted, or whether the watch simply counted from a different stone, is Unresolved.",
+            "Who will speak a fresh name of the blood royal — and whether it will be spent on the sixty-one lamps of the mountain road, or on the unbuilt sixty-second below the stair. Unresolved.",
+            "What stands at the foot of the stair going down and west, and whether the dead of Velmora are mustering toward it or away from it. Unresolved.",
+            "Whether the second hand that is not Brenna's, writing the moth-ledger in Aurenhold, is also the second hand that writes the temple book — or whether two hands in one city have learned to write the same account. Unresolved.",
+            "Whether Duke Cassian's petition, the calling-in of the Hand's 5,300 Crowns at Stormhaven, and the expiring royal name are timed to the same tide. Unresolved."
+          ],
+          "words": 1778
         }
       ]
     },
@@ -6613,6 +7303,13 @@
       "siteUrl": "https://aquaslopper.github.io/Alderich/"
     },
     {
+      "text": "Unresolved: whether the clerk who buys moth-ledgers is the same \"second hand that is not Brenna's\" named in The Third Dossier, and whether his columns were composed to be read into Alderich's law by our own broker.",
+      "document": "Quest Scroll: The Westward Lamps",
+      "path": "chronicles/quest-the-westward-lamps.md",
+      "url": "https://github.com/Aquaslopper/Alderich/blob/main/chronicles/quest-the-westward-lamps.md",
+      "siteUrl": "https://aquaslopper.github.io/Alderich/"
+    },
+    {
       "text": "Whether our two kingdoms are kin, echo, or one dream seen from two shores. Your Thornwood, your Wardens, your Ashen Marches, your Elira, and the reckoning of 412 are not things a traveller should find twice. Unresolved.",
       "document": "The Account of Avran",
       "path": "chronicles/the-account-of-avran.md",
@@ -6788,6 +7485,34 @@
       "siteUrl": "https://aquaslopper.github.io/Alderich/"
     },
     {
+      "text": "Whether the boy's \"A name\" was a demand that Alderich spend a name in Erathor's sense, or a warning that a name is already bound on an account kept under Aldur's Rune — and whose dead name whitened the flame when no one in the room spoke one aloud. Unresolved.",
+      "document": "The First Question",
+      "path": "chronicles/the-first-question.md",
+      "url": "https://github.com/Aquaslopper/Alderich/blob/main/chronicles/the-first-question.md",
+      "siteUrl": "https://aquaslopper.github.io/Alderich/"
+    },
+    {
+      "text": "Whether the shadow angled down and west points to the stair beneath Erathor's Dragonspire Barrow, to the Mournstone Vault at Velmora, or to neither. Unresolved.",
+      "document": "The First Question",
+      "path": "chronicles/the-first-question.md",
+      "url": "https://github.com/Aquaslopper/Alderich/blob/main/chronicles/the-first-question.md",
+      "siteUrl": "https://aquaslopper.github.io/Alderich/"
+    },
+    {
+      "text": "What the boy with the black scale entered in the Hand's cipher, and whether the guild's account and the Crown's account name the same debtor. Unresolved.",
+      "document": "The First Question",
+      "path": "chronicles/the-first-question.md",
+      "url": "https://github.com/Aquaslopper/Alderich/blob/main/chronicles/the-first-question.md",
+      "siteUrl": "https://aquaslopper.github.io/Alderich/"
+    },
+    {
+      "text": "Whether Avran's three lines will reach Gullhaven before Erathor's Spring High Assize rises. Unresolved.",
+      "document": "The First Question",
+      "path": "chronicles/the-first-question.md",
+      "url": "https://github.com/Aquaslopper/Alderich/blob/main/chronicles/the-first-question.md",
+      "siteUrl": "https://aquaslopper.github.io/Alderich/"
+    },
+    {
       "text": "Whether the Hearth of Hesta stands on the first hearth of the First Age, and whether the Hearthstone is a stone or a god's sleep. Unresolved.",
       "document": "The Hearthfire",
       "path": "chronicles/the-hearthfire.md",
@@ -6876,41 +7601,6 @@
       "document": "The Southern Muster",
       "path": "chronicles/the-southern-muster.md",
       "url": "https://github.com/Aquaslopper/Alderich/blob/main/chronicles/the-southern-muster.md",
-      "siteUrl": "https://aquaslopper.github.io/Alderich/"
-    },
-    {
-      "text": "Whether the bell is the Sunken Bell the Circle catalogs as a relic of the Second Age, and whether it was cast to call the dead or to warn the living. Unresolved.",
-      "document": "The Sunken Bell",
-      "path": "chronicles/the-sunken-bell.md",
-      "url": "https://github.com/Aquaslopper/Alderich/blob/main/chronicles/the-sunken-bell.md",
-      "siteUrl": "https://aquaslopper.github.io/Alderich/"
-    },
-    {
-      "text": "Why it rang a second time in the winter of Year 412, and why the second ring came from upstream, though no bell hangs there. Unresolved.",
-      "document": "The Sunken Bell",
-      "path": "chronicles/the-sunken-bell.md",
-      "url": "https://github.com/Aquaslopper/Alderich/blob/main/chronicles/the-sunken-bell.md",
-      "siteUrl": "https://aquaslopper.github.io/Alderich/"
-    },
-    {
-      "text": "Whether the Nightscale's Grey Market at Saltmere trades in the coins the drowned leave on the banks, and whether the bell's ring the night the far ship came into the Hollow Quay was one calling answered by another. Unresolved.",
-      "document": "The Sunken Bell",
-      "path": "chronicles/the-sunken-bell.md",
-      "url": "https://github.com/Aquaslopper/Alderich/blob/main/chronicles/the-sunken-bell.md",
-      "siteUrl": "https://aquaslopper.github.io/Alderich/"
-    },
-    {
-      "text": "Whether the grain surplus can be sold at the Frostmoon fair without halving every farmer's price between here and Silverford — and whether a hungry fair is cheaper than an unpaid Warden. Unresolved.",
-      "document": "The Tally of Stillmoon",
-      "path": "chronicles/the-tally-of-stillmoon.md",
-      "url": "https://github.com/Aquaslopper/Alderich/blob/main/chronicles/the-tally-of-stillmoon.md",
-      "siteUrl": "https://aquaslopper.github.io/Alderich/"
-    },
-    {
-      "text": "What the Hand will name as its renewed price for the 5,300 Crowns, now that Kerrin's boy has stopped coming to the tally-room door. Unresolved.",
-      "document": "The Tally of Stillmoon",
-      "path": "chronicles/the-tally-of-stillmoon.md",
-      "url": "https://github.com/Aquaslopper/Alderich/blob/main/chronicles/the-tally-of-stillmoon.md",
       "siteUrl": "https://aquaslopper.github.io/Alderich/"
     }
   ]
