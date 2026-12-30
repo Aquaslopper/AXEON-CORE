@@ -5,19 +5,19 @@
   "repository": "Aquaslopper/Alderich",
   "source": "https://github.com/Aquaslopper/Alderich",
   "branch": "main",
-  "generatedAt": "2026-12-30T04:37:30Z",
+  "generatedAt": "2026-12-30T05:56:41Z",
   "commit": {
-    "sha": "dd4bf8e",
-    "title": "Merge pull request #2 from Aquaslopper/arena/c118ad5c-alderich",
-    "date": "2026-12-30T04:14:14Z"
+    "sha": "2280b33",
+    "title": "Fix formatting and update Rival Kingdom link",
+    "date": "2026-12-30T05:45:16Z"
   },
-  "intro": "“Know the realm before you claim it.” — inscription above the gates of Alderhelm",
+  "intro": "\"Know the realm before you claim it.\" — inscription above the gates of Alderhelm Rival Kingdom: https://github.com/Aquaslopper/Erathor",
   "stats": {
-    "documents": 28,
+    "documents": 37,
     "shelves": 4,
-    "tables": 8,
-    "threads": 10,
-    "words": 9387
+    "tables": 10,
+    "threads": 40,
+    "words": 17618
   },
   "shelves": [
     {
@@ -30,65 +30,240 @@
           "url": "https://github.com/Aquaslopper/Alderich/blob/main/README.md",
           "shelf": "(root)",
           "title": "The Archive of Alderich",
-          "summary": "“Know the realm before you claim it.” — inscription above the gates of Alderhelm",
+          "summary": "\"Know the realm before you claim it.\" — inscription above the gates of Alderhelm Rival Kingdom: https://github.com/Aquaslopper/Erathor",
           "blocks": [
             {
               "type": "quote",
               "caption": "",
-              "text": "“Know the realm before you claim it.” — inscription above the gates of Alderhelm"
+              "text": "\"Know the realm before you claim it.\" — inscription above the gates of Alderhelm Rival Kingdom: https://github.com/Aquaslopper/Erathor"
             },
             {
               "type": "prose",
               "caption": "",
-              "text": "Welcome, traveler, to the living archive of the kingdom of Alderich, a realm of steel, sorcery, and older shadows on the continent of Valmoran. This repository is not a manual — it is the royal codex, the gathered memory of a world: its gods, its monsters, its heroes, and the long dread of its fallen south."
+              "text": "Alderich is not a setting described in this repository. This repository is Alderich."
             },
             {
               "type": "prose",
               "caption": "",
-              "text": "This is a work of worldbuilding in the spirit of classic fantasy role-playing — candle-lit taverns, nine spheres of magic, dragons in the high peaks, and the slow creep of an undead south. Everything here is fiction, and everything here is yours to expand."
-            },
-            {
-              "type": "list",
-              "caption": "How the realm is organized",
-              "items": [
-                "codex/ — the written chronicles and lore of the realm: history, geography, factions, magic, the pantheon, the bestiary, its heroes, and its relics.",
-                "data/ — the realm expressed as structured game data (spells, monsters, artifacts, heroes, factions, towns) in JSON, ready to power a game, a wiki, or the codex viewer.",
-                "assets/ — maps and portraiture of the realm.",
-                "chronicles/ — in-world fiction: decrees, legends, and quest scrolls discovered within the archive.",
-                "site/ — a small, build-free viewer that reads data/ and lets you browse the codex in your browser."
-              ]
+              "text": "Its files are the Royal Codex. Its history is the Year 412 Record. Its issues are charges posted at the Hall of the Sun. Its pull requests are scrolls carried to the Circle of the Spheres by travelling keepers. Every commit, codex page, map, and chronicle adds a stone to the realm."
             },
             {
               "type": "prose",
-              "caption": "Open the realm",
-              "text": "From the repository root, serve the viewer (serving the root lets /data and /assets resolve):"
+              "caption": "",
+              "text": "Welcome, traveler. Mind the grey wind, and never trust a lantern that has gone out."
+            },
+            {
+              "type": "prose",
+              "caption": "",
+              "text": "---"
+            },
+            {
+              "type": "prose",
+              "caption": "The archive is live",
+              "text": "Open the Codex of Alderich in your browser at aquaslopper.github.io/Alderich — served from this repo by GitHub Pages. Browse the nine spheres, the bestiary, the relics, the heroes, the factions, and the towns, drawn live from the realm's structured records."
+            },
+            {
+              "type": "prose",
+              "caption": "The archive is live",
+              "text": "To walk it from within the repository, serve the root and enter at /site/:"
             },
             {
               "type": "pre",
-              "caption": "Open the realm",
+              "caption": "The archive is live",
               "lang": "bash",
               "text": "python3 -m http.server 8000"
             },
             {
               "type": "prose",
-              "caption": "Open the realm",
-              "text": "Then open the preview at /site/ and wander the spells, monsters, and artifacts of Alderich."
+              "caption": "The archive is live",
+              "text": "---"
+            },
+            {
+              "type": "table",
+              "caption": "The shelves of the archive",
+              "head": [
+                "Door",
+                "What you will find"
+              ],
+              "rows": [
+                [
+                  "codex/",
+                  "The Royal Codex — history, geography, factions, the nine spheres, the pantheon, the bestiary, the heroes, the artifacts, and the calendar"
+                ],
+                [
+                  "chronicles/",
+                  "The scrolls — decrees, legends, records, and open quest charges, from the Decree of Founding to the word from the far shore"
+                ],
+                [
+                  "data/",
+                  "The realm as game-data — spells, monsters, artifacts, heroes, factions, and towns, kept as structured JSON"
+                ],
+                [
+                  "assets/",
+                  "The maps and portraiture — the kingdom map, the far-shore chart, and the faces of the realm"
+                ],
+                [
+                  "site/ · Live Codex",
+                  "The small gate that opens the archive in your browser"
+                ],
+                [
+                  "AGENTS.md",
+                  "The Axeon Core — the sealed law of the world, and the keeper's charge"
+                ]
+              ]
             },
             {
               "type": "prose",
-              "caption": "Open the realm",
-              "text": "Long may the Crown hold. — Scribed by the Circle of the Spheres, Year 412 of the Fourth Age."
+              "caption": "The shelves of the archive",
+              "text": "New here? Take this path:"
+            },
+            {
+              "type": "list",
+              "caption": "The shelves of the archive",
+              "items": [
+                "Read chronicles/decree-of-founding.md — the charter of the Crown, Year 1.",
+                "Read chronicles/the-mourning.md — the fall of Velmora, sung at the Veil.",
+                "Read chronicles/the-three-of-the-grey-wind.md — the three Wardens the grey wind took, and the debt Alderhelm has not answered.",
+                "Read chronicles/the-far-shore.md — the ship out of the west, and the kingdom whose lanterns are dying.",
+                "Open the Codex and browse the Bestiary.",
+                "Glance at the quest scrolls and pick a charge of your own."
+              ]
+            },
+            {
+              "type": "prose",
+              "caption": "The shelves of the archive",
+              "text": "---"
+            },
+            {
+              "type": "prose",
+              "caption": "The present dread",
+              "text": "The Year 412 of the Fourth Age is set down in full, and the realm is not at peace."
+            },
+            {
+              "type": "prose",
+              "caption": "The present dread",
+              "text": "On the Veil, a grey wind out of the Mournlands crossed Thornwood's eastern treeline and took three Wardens. One of forty-three lamps at Mirrormere burned grey and drifted south against the current. The third Dark licence drawer in the Spire of the Circle was found broken, and a leaf of the Tome of the First Circle bears nine names — seven struck through, the last two those of Archmage Vell and High Matron Elira."
+            },
+            {
+              "type": "prose",
+              "caption": "The present dread",
+              "text": "In the south, the dead are mustering at Velmora beneath a grey crown of bone. And on the last night of the year, a cog out of the western sea came into the Hollow Quay bearing word of Erathor, a kingdom across the water whose lanterns are dying one by one — and a far lantern that burns without oil."
+            },
+            {
+              "type": "prose",
+              "caption": "The present dread",
+              "text": "No one agrees on what it means. That disagreement is the story."
+            },
+            {
+              "type": "prose",
+              "caption": "The present dread",
+              "text": "---"
+            },
+            {
+              "type": "table",
+              "caption": "How this repo lives as a world",
+              "head": [
+                "GitHub thing",
+                "In Alderich"
+              ],
+              "rows": [
+                [
+                  "Commits",
+                  "Entries in the Year 412 Record — dated, signed, permanent"
+                ],
+                [
+                  "Issues",
+                  "Charges posted at the Hall of the Sun"
+                ],
+                [
+                  "Pull requests",
+                  "Scrolls delivered to the Circle (see CONTRIBUTING.md and .github/pull_request_template.md)"
+                ],
+                [
+                  "Releases / tags",
+                  "A new Age begins: v1.0 The Founding of the Archive, and so on"
+                ],
+                [
+                  "Contributors",
+                  "Scribes of the Circle — every hand that adds a scroll, and the record keeps its name"
+                ],
+                [
+                  "Branches",
+                  "Roads not yet taken — what if the Crown marched south?"
+                ],
+                [
+                  "The file tree",
+                  "The kingdom itself: every province, guild, relic, and tale in its place"
+                ]
+              ]
+            },
+            {
+              "type": "prose",
+              "caption": "How this repo lives as a world",
+              "text": "A file is not finished when it is written. A town gains a new keeper when a chronicle needs one. A relic is only cataloged once someone has paid its price. The world grows the way a real chronicle grows: unevenly, by many hands, with rumours that contradict each other."
+            },
+            {
+              "type": "prose",
+              "caption": "How this repo lives as a world",
+              "text": "---"
+            },
+            {
+              "type": "prose",
+              "caption": "Add to the archive",
+              "text": "You do not need the Crown's permission. Read AGENTS.md — the Axeon Core, the sealed law of the world — and CONTRIBUTING.md for the short version: put the right scroll in the right drawer, bind it to canon, leave a door ajar, and sign the record."
+            },
+            {
+              "type": "prose",
+              "caption": "Add to the archive",
+              "text": "Beginners: the quest scrolls are gentle first charges — invent a tavern rumour, name a sandbar on the Silverflow — that take five minutes and last forever."
+            },
+            {
+              "type": "prose",
+              "caption": "Add to the archive",
+              "text": "---"
+            },
+            {
+              "type": "prose",
+              "caption": "The future of Alderich (roads not yet built)",
+              "text": "Ideas waiting for a scribe, a cartographer, or a builder:"
+            },
+            {
+              "type": "list",
+              "caption": "The future of Alderich (roads not yet built)",
+              "items": [
+                "A full Atlas — the Codex grows into a browsable realm with every chronicle, quest, and road",
+                "Interactive fiction — a playable text adventure set in Alderhelm in the Year 412, built from these files",
+                "A classic-style RPG ruleset — classes, spheres, and dungeon-crawling in the spirit of the old west-coast computer epics",
+                "Generators — a tavern-rumour generator, a lantern-name generator, a dead-crown generator for game-masters",
+                "An anthology — many voices, one realm: every contributor a traveller with a tale to tell by lamplight",
+                "The far shore — the road between Alderich and Erathor, and the answer the Grey Gull is still waiting for"
+              ]
+            },
+            {
+              "type": "prose",
+              "caption": "The future of Alderich (roads not yet built)",
+              "text": "The Crown is not yet Iron. The map is unfinished. The lanterns are going out."
+            },
+            {
+              "type": "prose",
+              "caption": "The future of Alderich (roads not yet built)",
+              "text": "Come and help us keep them lit."
+            },
+            {
+              "type": "prose",
+              "caption": "The future of Alderich (roads not yet built)",
+              "text": "— The Circle of the Spheres, Alderhelm, 412th Year of the Fourth Age"
             }
           ],
           "threads": [],
-          "words": 281
+          "words": 1014
         }
       ]
     },
     {
       "key": "codex",
       "title": "The Codex",
-      "holds": "the written chronicles and lore of the realm: history, geography, factions, magic, the pantheon, the bestiary, its heroes, and its relics.",
+      "holds": "The Royal Codex — history, geography, factions, the nine spheres, the pantheon, the bestiary, the heroes, the artifacts, and the calendar",
       "documents": [
         {
           "path": "codex/artifacts.md",
@@ -114,7 +289,14 @@
                 "The Warden's Horn (Lesser) — blown once, it summons the beasts of Thornwood to the caller's aid.",
                 "Boots of the Traveler (Lesser) — they always know the nearest road home.",
                 "Bram's Lantern (Lesser, Cursed) — a lantern blessed at the shrine of Mira; its oil is spent and its flame shows the dead as they were in life, and does not go out until it is set down at Mira's shrine at Mirrormere. Whoever bears it is accompanied by one of the dead. See…",
-                "The Grey Lamp (Lesser, Unresolved) — one of the forty-three lamps of the Veil, marked with the name Tobin; it burned grey without heat and drifted against the current toward the southern shore. Maren the Lampwright has refused High Matron Elira's order to surrender it. See…"
+                "The Grey Lamp (Lesser, Unresolved) — one of the forty-three lamps of the Veil, marked with the name Tobin; it burned grey without heat and drifted against the current toward the southern shore. Maren the Lampwright has refused High Matron Elira's order to surrender it. See…",
+                "The Far Lantern (Lesser, Unresolved) — a lantern of the Lantern Quarter of Aurenhold, brought across the western sea by the envoy Avran; its oil is long spent, yet its wick burns with a low and steady light. It now rests in the counting-house at the Hollow Quay. Its flame casts no shadow of the…",
+                "The Sunken Bell (Greater, Cursed) — a bell of the Second Age, lost beneath the Silverflow at Ravensbridge; its ring calls the dead to the banks, and it rings once a year for the drowned, and one listener must answer. See chronicles/the-sunken-bell.md.",
+                "The Cartographer's Compass (Lesser) — points toward the road the bearer most needs; it forgets the way home until dawn. See chronicles/the-cartographers-oath.md.",
+                "The Hearthstone of Hesta (Lesser, Cursed) — a grey stone that keeps a hearth burning without fuel; it takes one memory of home each year it burns. See chronicles/the-hearthfire.md.",
+                "The Snapped Bow of Elowen (Lesser, Unresolved) — the bow of Elowen of the Holt, found snapped against a root at the eastern treeline; it hums when the grey wind blows. See chronicles/quest-the-snapped-bow.md.",
+                "The Sea-Lord's Sextant (Lesser) — a brass sextant of the old Sea-Lords of Stormreach; it reads the stars and the fate of the sea, and takes one memory of the sea, never returned.",
+                "The Rune of Aldur (Greater) — a law-rune of the first clerks of Aldur; it binds an oath written upon it until the oath is kept, and the oath-taker's name is written in the rune until the debt is paid."
               ]
             },
             {
@@ -124,9 +306,11 @@
             }
           ],
           "threads": [
-            "The Grey Lamp (Lesser, Unresolved) — one of the forty-three lamps of the Veil, marked with the name Tobin; it burned grey without heat and drifted against the current toward the southern shore. Maren the Lampwright has refused High Matron Elira's order to surrender it. See…"
+            "The Grey Lamp (Lesser, Unresolved) — one of the forty-three lamps of the Veil, marked with the name Tobin; it burned grey without heat and drifted against the current toward the southern shore. Maren the Lampwright has refused High Matron Elira's order to surrender it. See…",
+            "The Far Lantern (Lesser, Unresolved) — a lantern of the Lantern Quarter of Aurenhold, brought across the western sea by the envoy Avran; its oil is long spent, yet its wick burns with a low and steady light. It now rests in the counting-house at the Hollow Quay. Its flame casts no shadow of the…",
+            "The Snapped Bow of Elowen (Lesser, Unresolved) — the bow of Elowen of the Holt, found snapped against a root at the eastern treeline; it hums when the grey wind blows. See chronicles/quest-the-snapped-bow.md."
           ],
-          "words": 292
+          "words": 584
         },
         {
           "path": "codex/bestiary.md",
@@ -151,7 +335,9 @@
               "items": [
                 "Wolf — pack hunters of the northern marches.",
                 "Black Bear — solitary and fierce when wounded.",
-                "Thornwood Stag — a fey beast; to hunt one is to earn the Wardens' wrath."
+                "Thornwood Stag — a fey beast; to hunt one is to earn the Wardens' wrath.",
+                "Dire Wolf — a wolf the size of a pony, hunting the northern marches in winter.",
+                "Cockatrice — a spurred, serpent-tailed thing whose gaze turns flesh to stone."
               ]
             },
             {
@@ -172,14 +358,19 @@
                 "Wight — a dead lord who keeps its malice.",
                 "Grey Wight — a Velmoran dead who still wears the grey band of the Mourning; its voice is said to be that of the last living soul it took. See The Three of the Grey Wind.",
                 "Vampire — the blooded noble of the old south.",
-                "Lich — a sorcerer who refused death; see assets/lich.png."
+                "Lich — a sorcerer who refused death; see assets/lich.png.",
+                "The Crowned Lich — the dead lord of Velmora, who gathers the banners of the fallen beneath a grey crown of bone; should he set the Iron Crown upon his brow, the free houses' loyalty bends to the grave. See Quest Scroll: The Iron Crown and The Barrow-Watch.",
+                "Ghoul — a corpse-eater of the old battlefields, quick where the dead should be slow.",
+                "Wraith — a dead thing that has forgotten its body and kept its hunger.",
+                "Mournland Revenant — a Velmoran dead who marches still under the banners of the Mourning."
               ]
             },
             {
               "type": "list",
               "caption": "The Elemental",
               "items": [
-                "Air / Earth / Fire / Water Elemental — conjured by mages, or loosed wild near ley-lines."
+                "Air / Earth / Fire / Water Elemental — conjured by mages, or loosed wild near ley-lines.",
+                "Gargoyle — a carved stone that wakes when the Sanctum's back is turned."
               ]
             },
             {
@@ -188,14 +379,20 @@
               "items": [
                 "Griffin — proud beast of the peaks, tamed only by the brave.",
                 "Wyvern — a venom-winged terror of the cliffs.",
-                "Elder Dragon — the firstborn of the world; see assets/elder-dragon.png."
+                "Elder Dragon — the firstborn of the world; see assets/elder-dragon.png.",
+                "Young Dragon — a dragon not yet old enough to be wise, and old enough to be cruel.",
+                "Sea Serpent — a coiled shadow of the western sea, seen once in a generation."
               ]
             },
             {
               "type": "list",
               "caption": "The Aberrant",
               "items": [
-                "Gazer — a floating orb of eyes and malice, heir to the Old Ones' madness."
+                "Gazer — a floating orb of eyes and malice, heir to the Old Ones' madness.",
+                "Harpy — a winged horror whose song is the voice of someone you loved.",
+                "Merrow — a drowners' kin of the western sea, patient beneath the keel.",
+                "Bog Hag — a whisperer in the reed-marshes who trades in names and memories.",
+                "Fey Quickling — a small, bright trickster of the Thornwood glades; it steals what you have just set down."
               ]
             },
             {
@@ -205,7 +402,7 @@
             }
           ],
           "threads": [],
-          "words": 305
+          "words": 544
         },
         {
           "path": "codex/calendar.md",
@@ -247,17 +444,27 @@
             },
             {
               "type": "list",
+              "caption": "Lesser Rites and Days",
+              "items": [
+                "The Blessing of the Keel (Thalor, Thawmoon) — sailors pour wine into the sea at the launching of a boat; the price is a memory of the sea.",
+                "The Hearthfire (Hesta, Frostmoon) — each house takes a coal from the Hearth of Hesta and speaks the names of its dead at the threshold; the price is a memory of home.",
+                "The Lighting of the Forge (Varr, Haymoon) — smiths of the Embervein Clans and the lowland forges relight their fires; the price is the warmth of the hands for a day.",
+                "The First Hunt (Lethra, Greenmoon) — hunters leave the first kill of the season in the wood; the price is the memory of the hunt."
+              ]
+            },
+            {
+              "type": "list",
               "caption": "The Year 412 in the Rites",
               "items": [
                 "Fademoon (The Veil) — a grey wind out of the Mournlands crossed Thornwood's eastern treeline and took three Wardens; at Mirrormere, one of forty-three lamps burned grey and drifted against the current toward the southern shore; the third Dark licence drawer in the Spire was found broken. See The…",
                 "Duskmoon — a crewless ship came into the Hollow Quay at Stormhaven with a black scale and a warning concerning Mirrormere; Archmage Vell spoke to the apprentices of the Spire on the tithe of the nine spheres. See The Black Scale Pact.",
                 "Bone-moon (Night of Nox) — Captain Dreya's Iron Brothers kept the Anvil Gate while hobgoblins mustered below it under a grey crown of bone. See The Anvil Gate Muster.",
-                "Stillmoon — oaths were renewed at Alderhelm with three blank lines left in the royal roll for Thornwood. See The Renewing of Oaths."
+                "Stillmoon — oaths were renewed at Alderhelm with three blank lines left in the royal roll for Thornwood; on the last night of the year a ship out of the western sea brought word of Erathor and a lantern that will not die to the Hollow Quay. See The Renewing of Oaths and The Far Shore. The Hand…"
               ]
             }
           ],
           "threads": [],
-          "words": 366
+          "words": 554
         },
         {
           "path": "codex/factions.md",
@@ -294,7 +501,7 @@
             {
               "type": "prose",
               "caption": "The Nightscale",
-              "text": "The thieves' and spies' guild of the cities, named for the black scale they brand upon their chosen. They trade in secrets and are tolerated only so long as they do not threaten the Crown. A crewless ship delivered a black scale and a warning about Mirrormere to the Hollow Quay in Duskmoon. See The Black Scale Pact."
+              "text": "The thieves' and spies' guild of the cities, named for the black scale they brand upon their chosen. They trade in secrets and are tolerated only so long as they do not threaten the Crown. A crewless ship delivered a black scale and a warning about Mirrormere to the Hollow Quay in Duskmoon. On the last night of Stillmoon the Hand was asked for by a ship out of the western sea, and a far lantern now rests in the Hollow Quay's counting-house. The Hand has named its price for the first question asked of the lantern: to be present when the Crown asks it. See The Black Scale Pact, The Far Shore, and The Counting-House."
             },
             {
               "type": "prose",
@@ -304,18 +511,44 @@
             {
               "type": "prose",
               "caption": "The Mournland Cults",
-              "text": "In the blighted south, broken sects still whisper the names of Velmora's dead gods and serve the crowned lich said to be gathering the banners of the fallen."
+              "text": "In the blighted south, broken sects still whisper the names of Velmora's dead gods and serve the crowned lich said to be gathering the banners of the fallen. The watch at Barrowgate has seen the muster and the grey crown burning on Velmora's tower. See The Barrow-Watch."
+            },
+            {
+              "type": "prose",
+              "caption": "The Embervein Clans",
+              "text": "The dwarf-clans of the Ashen Peaks, allied to Ironhold and Highcrag. They weigh iron exactly and once, keep the deep seals of the Embervein, and hold their grudges in written order. Their thane is Borin Stonehand; the seal of the deep seam remains Unresolved. See The Embervein Price."
+            },
+            {
+              "type": "prose",
+              "caption": "The Silverflow Boatmen",
+              "text": "The boatmen and toll-keepers of the Silverflow, from Ravensbridge to Silverford. They know every sandbar by name and keep the river's tolls; their reeve is Marda Toll. They are sworn to carry no dead thing after dusk, and to let the Sunken Bell's night pass unmarked. See The Sunken Bell."
+            },
+            {
+              "type": "prose",
+              "caption": "The Cartographers' Guild",
+              "text": "Chartered to map the realm and keep the roads true. Their masters keep the survey-books in Alderhelm, and their compasses are prized by travellers. Their master surveyor is Idris Vale; the guild's charter for the far shores is awaited. See The Cartographer's Oath."
+            },
+            {
+              "type": "prose",
+              "caption": "The Lampwrights of Mirrormere",
+              "text": "Makers and keepers of the lamps of the Veil, who work the clay and the wicks at the Lamp Shore. Their lampwright is Maren, who refuses to surrender the grey lamp of Tobin. See The Lamps of the Veil."
+            },
+            {
+              "type": "prose",
+              "caption": "The Hearthkeepers",
+              "text": "A lay order that keeps the hearth-rite of Hesta in every village, tending the old hearths and the Hearthstone. Their elder is Hearthkeeper Bess; the Hearth of Hesta at Ravensbridge is their eldest shrine. See The Hearthfire."
             },
             {
               "type": "quote",
-              "caption": "The Mournland Cults",
+              "caption": "The Hearthkeepers",
               "text": "See the structured record in data/factions.json."
             }
           ],
           "threads": [
-            "Led by Archmage Vell, who taught the apprentices the tithe of the spheres in Duskmoon; the broken seal of the third Dark drawer remains Unresolved."
+            "Led by Archmage Vell, who taught the apprentices the tithe of the spheres in Duskmoon; the broken seal of the third Dark drawer remains Unresolved.",
+            "Their thane is Borin Stonehand; the seal of the deep seam remains Unresolved."
           ],
-          "words": 444
+          "words": 758
         },
         {
           "path": "codex/geography.md",
@@ -333,12 +566,12 @@
               "type": "list",
               "caption": "The Regions",
               "items": [
-                "The Crownlands — the green heart of the kingdom and seat of Alderhelm, the walled capital beneath the Hill of Crowns.",
-                "Stormreach — the western coastal duchies, where ports trade with distant shores and the Sea-Lords' towers still stand.",
-                "The Ashen Marches — the northern borderlands beneath the Ashen Peaks, held by mountain strongholds and their dwarf-allies.",
-                "Thornwood — the eastern forest realm of the Wardens, a misty land of old trees, fey glades, and the longbow.",
-                "Lake Mirrormere — the central lake whose still waters are said to show not the face but the fate of those who gaze too long.",
-                "The Mournlands — the southern blight, once the Empire of Velmora, now a grey waste of bone and ash where the dead do not rest."
+                "The Crownlands — the green heart of the kingdom and seat of Alderhelm, the walled capital beneath the Hill of Crowns. Grain and wool country, crossed by the King's Road and the Silverflow; its market towns — Ravensbridge chief among them — feed the realm.",
+                "Stormreach — the western coastal duchies, where ports trade with distant shores and the Sea-Lords' towers still stand. Stormhaven is the chief port; Saltmere salts the catch and hides the Nightscale's grey market.",
+                "The Ashen Marches — the northern borderlands beneath the Ashen Peaks, held by mountain strongholds and their dwarf-allies. Ironhold guards the Anvil Gate; Highcrag weighs the ore of the Embervein.",
+                "Thornwood — the eastern forest realm of the Wardens, a misty land of old trees, fey glades, and the longbow. Thornwatch is the Wardens' seat; Thornhollow huddles at the edge-path.",
+                "Lake Mirrormere — the central lake whose still waters are said to show not the face but the fate of those who gaze too long. Mirrormere village and the Lamp Shore keep the old mercy; Silverford tolls the river below.",
+                "The Mournlands — the southern blight, once the Empire of Velmora, now a grey waste of bone and ash where the dead do not rest. Barrowgate watches the last gate; none travel the southern roads."
               ]
             },
             {
@@ -352,13 +585,24 @@
               "text": "The King's Road runs from Stormreach through Alderhelm to the edge of the Mournlands. The Silverflow river joins Lake Mirrormere to the sea, and is the realm's great artery of trade."
             },
             {
+              "type": "prose",
+              "caption": "The Far Shores",
+              "text": "Beyond the western sea, past the last of the Sea-Lords' towers, lie shores no Alderic keel has charted. On the last night of Stillmoon, Year 412, a ship out of the west brought word of one of them: the kingdom of Erathor, whose capital Aurenhold keeps a hundred lanterns lit from a First Flame — and whose lights are dying. Whether Erathor is a true far shore or a face the Still Lake has shown us, the realm does not yet know. See The Far Shore."
+            },
+            {
               "type": "list",
               "caption": "Places of Note",
               "items": [
                 "The Eastern Ford — a gap in Thornwood's eastern treeline where the border road crosses a shallow stream. Serrick the Ford-Keeper held it alone against the grey wind in Year 412; his knife still stands in a grey stone there. See The Three of the Grey Wind.",
                 "The Lamp Shore — the northern bank of Lake Mirrormere, where the village sets the lamps of the Veil adrift. Maren the Lampwright works beside the reeds. See The Lamps of the Veil.",
                 "The Embervein — the deep iron-and-coal seam beneath Ironhold that feeds the Anvil Gate's forge, sealed by the dwarf-clans in Year 412. See The Anvil Gate Muster.",
-                "The Hollow Quay — the southern berth of Stormhaven, where a crewless ship came in at the turn of Duskmoon. See The Black Scale Pact."
+                "The Hollow Quay — the southern berth of Stormhaven, where a crewless ship came in at the turn of Duskmoon, and where the far lantern of Erathor now rests in the Nightscale counting-house; its flame leans south at dusk. See The Black Scale Pact and The Counting-House.",
+                "The Silverflow Bridge — the great bridge at Ravensbridge on the King's Road, under which the Sunken Bell lies in the green water. See The Sunken Bell.",
+                "The Grey Market — a night market at Saltmere where the Nightscale trades in things no customs ledger names. It meets only when the tide is out.",
+                "The Dwarf Gate — the gate of the Embervein Clans at Highcrag, where the deep road enters the Ashen Peaks. The clans weigh every ingot twice.",
+                "The Hearth of Hesta — the oldest hearth in the Crownlands, at Ravensbridge, kept by the Hearthkeepers; its stone has never gone cold. See The Hearthfire.",
+                "The Snapped Bow — a memorial at Thornhollow: the bow of Elowen of the Holt, found snapped at the eastern treeline. It hums when the grey wind blows. See Quest Scroll: The Snapped Bow.",
+                "The Last Gate — the barred gate at Barrowgate, where the King's Road enters the Mournlands. It is barred at dusk and opened only for the Crown's own riders."
               ]
             },
             {
@@ -368,19 +612,19 @@
             }
           ],
           "threads": [],
-          "words": 418
+          "words": 796
         },
         {
           "path": "codex/heroes.md",
           "url": "https://github.com/Aquaslopper/Alderich/blob/main/codex/heroes.md",
           "shelf": "codex",
           "title": "Heroes of the Realm",
-          "summary": "Those who walk the roads of Alderich take up one of the old vocations. The Circle records nine, each with its sphere and its oath.",
+          "summary": "Those who walk the roads of Alderich take up one of the old vocations. The Circle records nine, each with its sphere and its oath; the roads have added more besides.",
           "blocks": [
             {
               "type": "prose",
               "caption": "",
-              "text": "Those who walk the roads of Alderich take up one of the old vocations. The Circle records nine, each with its sphere and its oath."
+              "text": "Those who walk the roads of Alderich take up one of the old vocations. The Circle records nine, each with its sphere and its oath; the roads have added more besides."
             },
             {
               "type": "table",
@@ -435,8 +679,33 @@
                   "Traveler",
                   "Mind",
                   "See all roads, keep all secrets."
+                ],
+                [
+                  "Alchemist",
+                  "Mind",
+                  "Weigh the world, and pay its price."
+                ],
+                [
+                  "Witch-hunter",
+                  "Light",
+                  "No dead thing walks by my leave."
+                ],
+                [
+                  "Mariner",
+                  "Water",
+                  "The sea gives; the sea takes."
+                ],
+                [
+                  "Runescribe",
+                  "Earth",
+                  "What is written holds."
                 ]
               ]
+            },
+            {
+              "type": "prose",
+              "caption": "",
+              "text": "Beyond the nine old vocations, these later callings walk the roads of the realm: the alchemists of the cities, the witch-hunters the Sanctum sends after the unquiet, the mariners of the western deeps, and the runescribes who keep the old law-rites."
             },
             {
               "type": "prose",
@@ -450,7 +719,7 @@
             }
           ],
           "threads": [],
-          "words": 219
+          "words": 314
         },
         {
           "path": "codex/history.md",
@@ -472,12 +741,12 @@
             {
               "type": "prose",
               "caption": "The Second Age — The Age of Empires",
-              "text": "Mortal kingdoms rose: the Sun-Kings of Alderich, the Sea-Lords of Stormreach, and, to the south, the proud and dreadful Empire of Velmora. Velmora reached too far into the sphere of Dark and bound the dead to its will. For a thousand years the empires warred and traded, and the great roads and towers of the realm were laid."
+              "text": "Mortal kingdoms rose: the Sun-Kings of Alderich, the Sea-Lords of Stormreach, and, to the south, the proud and dreadful Empire of Velmora. The Sun-Kings ruled the green heart from a capital of white stone; the Sea-Lords raised their towers on the western cliffs and charted the deeps; Velmora reached too far into the sphere of Dark and bound the dead to its will. For a thousand years the empires warred and traded, and the great roads and towers of the realm were laid. From this age survive the Silverflow Bridge, the Sunken Bell, and the Sea-Lord's Sextant."
             },
             {
               "type": "prose",
               "caption": "The Third Age — The Age of Sorrows",
-              "text": "Velmora's necromancers cracked the veil between worlds. The Mourning followed: a blight spread from the south, the dead walked, and Velmora was swallowed by its own sorcery. The Lich Wars that ended the age left the south a grey wasteland — the Mournlands — and broke the old empires. From the ruin, the warlord Aldric the Unifier gathered the free houses beneath his banner."
+              "text": "Velmora's necromancers cracked the veil between worlds. The Mourning followed: a blight spread from the south, the dead walked, and Velmora was swallowed by its own sorcery. The Lich Wars that ended the age left the south a grey wasteland — the Mournlands — and broke the old empires. The Sun-Kings fell; the Sea-Lords' towers stood empty; the great roads went to ruin and the toll-bridges were forgotten. From the ruin, the warlord Aldric the Unifier gathered the free houses beneath his banner, and the Iron Crown was lost in the Mournlands in the last of the wars."
             },
             {
               "type": "prose",
@@ -496,7 +765,7 @@
                 "Fademoon — The grey wind crosses Thornwood's eastern treeline; Elowen, Bram, and Serrick are lost, and Cassa cuts their names into the Holt's bark and petitions Alderhelm for a debt of three lives (The Three of the Grey Wind). At Mirrormere, forty-three lamps are set adrift for the Veil; one burns…",
                 "Duskmoon — A crewless ship reaches the Hollow Quay at Stormhaven with a black scale and a warning concerning Mirrormere (The Black Scale Pact). Archmage Vell teaches the apprentices the tithe of the nine spheres.",
                 "Bone-moon — Captain Dreya's Iron Brothers hold the Anvil Gate while hobgoblins muster beneath it under the grey crown of the Mournland Cults (The Anvil Gate Muster). A lantern blessed by Mira is found still burning with spent oil north of Thornwood (Quest Scroll: The Lantern of Mira).",
-                "Stillmoon — King Aldric IV renews the oath of House Alderich at the Hall of the Sun; three lines for Thornwood stand blank in the royal roll (The Renewing of Oaths)."
+                "Stillmoon — King Aldric IV renews the oath of House Alderich at the Hall of the Sun; three lines for Thornwood stand blank in the royal roll (The Renewing of Oaths). On the last night of the year the cog Grey Gull came into the Hollow Quay at Stormhaven out of the western sea, bearing word of the…"
               ]
             },
             {
@@ -506,7 +775,7 @@
             }
           ],
           "threads": [],
-          "words": 614
+          "words": 774
         },
         {
           "path": "codex/index.md",
@@ -551,10 +820,19 @@
                 "The Lamps of the Veil — Maren's record of the forty-three lamps at Mirrormere, and the one that burned grey.",
                 "The Seal of Nine — Archmage Vell on the tithe of the spheres, and a broken drawer in the Spire.",
                 "The Anvil Gate Muster — Dorn's ledger of Ironhold's Bone-moon watch and the grey crown below the gate.",
+                "The Barrow-Watch — Ansel's watch-roll of the Last Gate, and the muster of the dead at Velmora.",
                 "The Black Scale Pact — a crewless ship at Stormhaven and a warning concerning Mirrormere.",
                 "The Renewing of Oaths — the Hall of the Sun's roll, with three blank lines for Thornwood.",
+                "The Far Shore — a ship out of the western sea brings word of the kingdom of Erathor, and a lantern that will not die.",
+                "The Counting-House — Kerrin's second record of the far lantern, and the price the Nightscale has named for it.",
+                "The Sunken Bell — Marda Toll's record of the bell beneath the Silverflow, and the river's own roll.",
+                "The Embervein Price — Thane Borin Stonehand's account of the deep seam and its singing.",
+                "The Hearthfire — Bess's record of the winter hearth-rite of Hesta, and the memory the stone took.",
+                "The Cartographer's Oath — the Guild's founding oath, and the far shore it wishes to chart.",
+                "The Account of Avran — the Erathorian envoy's own account of his kingdom, its gods, and its Dimming.",
                 "Quest Scroll: The Iron Crown — the charge posted at the Hall of the Sun, Year 412.",
-                "Quest Scroll: The Lantern of Mira — the charge posted at the Warden's Holt, Year 412."
+                "Quest Scroll: The Lantern of Mira — the charge posted at the Warden's Holt, Year 412.",
+                "Quest Scroll: The Snapped Bow — the charge posted at the Warden's Holt, Year 412."
               ]
             },
             {
@@ -564,7 +842,7 @@
             }
           ],
           "threads": [],
-          "words": 388
+          "words": 557
         },
         {
           "path": "codex/magic.md",
@@ -675,7 +953,13 @@
               "items": [
                 "Mira's Last Light (Light, tier 2) — shows the dead as they were in life, once; the caster loses one memory of that dead soul.",
                 "Salt of the Still Lake (Water, tier 3) — steadies the mind against fate-scrying for an hour; the caster forgets all visions seen in that hour.",
-                "Word of the Bound Seal (Dark, tier 5, sealed) — holds one undead in the spot where it stands for three rounds; the caster's hair turns grey and the dead learn their voice."
+                "Word of the Bound Seal (Dark, tier 5, sealed) — holds one undead in the spot where it stands for three rounds; the caster's hair turns grey and the dead learn their voice.",
+                "Chant of the Tide (Water, tier 1) — stills water in a boat's length for ten minutes; the caster loses their reflection for a day.",
+                "Ember of the Hearth (Fire, tier 1) — lights a fire or lantern without tinder; the caster's hands lose their warmth until dawn.",
+                "Gale's Whisper (Air, tier 2) — carries one spoken sentence to a named listener within a mile; the caster loses their voice for an hour.",
+                "Rootwalk (Earth, tier 3) — steps the caster from root to root within a living wood; the caster loses the memory of one tree.",
+                "Ward of the Veil (Light, tier 3) — wards one door or gate against the dead until dawn; a name must be spoken at the threshold, and the speaker forgets it.",
+                "The Unnamed Name (Dark, tier 5, sealed) — strips one name from one thing for a day; the caster's own name is unspoken for a day, and the dead learn the sound of their silence."
               ]
             },
             {
@@ -687,7 +971,7 @@
           "threads": [
             "A leaf of the Tome of the First Circle lay beneath them bearing nine names, seven struck through, the last two those of Archmage Vell and High Matron Elira. The meaning of the page is Unresolved."
           ],
-          "words": 597
+          "words": 766
         },
         {
           "path": "codex/pantheon.md",
@@ -726,6 +1010,21 @@
             },
             {
               "type": "prose",
+              "caption": "The Lesser Gods",
+              "text": "The villages keep the lesser gods in small shrines and old customs."
+            },
+            {
+              "type": "list",
+              "caption": "The Lesser Gods",
+              "items": [
+                "Thalor — the sea, storms, and sailors; his symbol is a silver anchor. The mariners of Stormreach and Saltmere pour wine into the water at the launching of a boat.",
+                "Hesta — the hearth, the home, and the threshold; her symbol is a flame over a door. Nearly every house keeps a hearthstone, and the Hearthkeepers tend the great hearth at Ravensbridge.",
+                "Varr — the forge, stone, and the anvil; his symbol is a hammer on an anvil. The Embervein Clans and the lowland smiths light their forges in his name.",
+                "Lethra — the hunt, the wild, and the horn; her symbol is a stag's horn. Hunters leave the first kill of the green season in the wood for her."
+              ]
+            },
+            {
+              "type": "prose",
               "caption": "Worship in the Realm",
               "text": "The Sanctum of Light holds the official rites to Solvar, but nearly every village keeps a small shrine to Mira, and travelers leave offerings to the Old Ones at crossroads and fords."
             },
@@ -736,19 +1035,23 @@
                 "The Veil Lamps (Mira) — on Fademoon, families set clay lamps adrift on the Still Lake with a name spoken over each wick. The mercy is a light for the lost; the price is the name, for once spoken the dead know the door you live behind. See The Lamps of the Veil.",
                 "The Renewing of Oaths (Solvar) — at Stillmoon in Alderhelm, the free houses lay hands upon the tree-and-crown and the King swears to serve the realm before himself. The price is the kingdom's patience with a Crown that does not yet hold its true Iron Crown. See The Renewing of Oaths.",
                 "Crossroads Offerings (the Old Ones) — a loaf, a cup of water, and a stone left where roads part. The price is a delay: the traveler must stop, and the road is never quite the same afterward.",
-                "The Night of Nox (Nox) — the Sanctum bars its doors in Bone-moon and no bell is rung. To keep the long dark out, the faithful must keep no lamp burning after dusk."
+                "The Night of Nox (Nox) — the Sanctum bars its doors in Bone-moon and no bell is rung. To keep the long dark out, the faithful must keep no lamp burning after dusk.",
+                "The Blessing of the Keel (Thalor) — sailors pour wine into the sea at the launching of a boat. The price is a memory of the sea, which the sea does not return.",
+                "The Hearthfire (Hesta) — each house takes a coal from the Hearth of Hesta and speaks the names of its dead at the threshold. The price is a memory of home, which the Hearthstone keeps.",
+                "The Lighting of the Forge (Varr) — smiths relight their forges at Haymoon. The price is the warmth of the hands for a day.",
+                "The First Hunt (Lethra) — hunters leave the first kill of the green season in the wood. The price is the memory of the hunt, which the wood keeps."
               ]
             }
           ],
           "threads": [],
-          "words": 394
+          "words": 659
         }
       ]
     },
     {
       "key": "chronicles",
       "title": "Chronicles",
-      "holds": "world fiction: decrees, legends, and quest scrolls discovered within the archive.",
+      "holds": "The scrolls — decrees, legends, records, and open quest charges, from the Decree of Founding to the word from the far shore",
       "documents": [
         {
           "path": "chronicles/decree-of-founding.md",
@@ -894,6 +1197,129 @@
           "words": 271
         },
         {
+          "path": "chronicles/quest-the-snapped-bow.md",
+          "url": "https://github.com/Aquaslopper/Alderich/blob/main/chronicles/quest-the-snapped-bow.md",
+          "shelf": "chronicles",
+          "title": "Quest Scroll: The Snapped Bow",
+          "summary": "Posted at the Warden's Holt, Thornwatch, and at the charcoal-burners' hearth at Thornhollow, Year 412 — for sworn heroes only",
+          "blocks": [
+            {
+              "type": "prose",
+              "caption": "",
+              "text": "Posted at the Warden's Holt, Thornwatch, and at the charcoal-burners' hearth at Thornhollow, Year 412 — for sworn heroes only"
+            },
+            {
+              "type": "prose",
+              "caption": "",
+              "text": "The Charge. The bow of Elowen of the Holt, one of the Three of the Grey Wind, was found snapped against a root at the eastern treeline, with a strip of grey cloth bound about the horn. It hums when the grey wind blows, and the charcoal-burners of Thornhollow will not keep it in the village. Warden Cassa asks that it be carried to the Holt and set among the names cut into the bark, that the wood may judge whether it belongs to the living or the dead."
+            },
+            {
+              "type": "prose",
+              "caption": "",
+              "text": "The Trail."
+            },
+            {
+              "type": "list",
+              "caption": "",
+              "items": [
+                "Take the King's Road east to Thornhollow, and ask at the charcoal-burners' hearth for the bow. Do not draw it; it is not a bow any living hand strung.",
+                "Carry it to Thornwatch, to the Warden's Holt. If it hums on the road, do not answer it.",
+                "If the grey wind rises, seek the Eastern Ford, where Serrick the Ford-Keeper's knife still stands in the grey stone, and await the Wardens there."
+              ]
+            },
+            {
+              "type": "prose",
+              "caption": "",
+              "text": "The Price. The bow cannot be strung, and it will not be silent. Whoever bears it is followed by a wind that smells of the Mournlands, and the dead will know the bearer's name."
+            },
+            {
+              "type": "prose",
+              "caption": "",
+              "text": "Reward. A place among the names of the Holt, and the Wardens' thanks, and such account of Elowen's end as the wood may give."
+            },
+            {
+              "type": "prose",
+              "caption": "",
+              "text": "Unresolved: whether the bow calls the grey wind or warns of it, and whether the strip of grey cloth was bound by Elowen's hand or by the thing that took her."
+            },
+            {
+              "type": "prose",
+              "caption": "",
+              "text": "— By order of Cassa, Warden of Thornwood"
+            }
+          ],
+          "threads": [
+            "Unresolved: whether the bow calls the grey wind or warns of it, and whether the strip of grey cloth was bound by Elowen's hand or by the thing that took her."
+          ],
+          "words": 289
+        },
+        {
+          "path": "chronicles/the-account-of-avran.md",
+          "url": "https://github.com/Aquaslopper/Alderich/blob/main/chronicles/the-account-of-avran.md",
+          "shelf": "chronicles",
+          "title": "The Account of Avran",
+          "summary": "The account of Avran, master of the Grey Gull, given under seal at the Hollow Quay in the last days of Stillmoon, Year 412, and set down in Alderic by the translators of the Circle of the Spheres",
+          "blocks": [
+            {
+              "type": "prose",
+              "caption": "",
+              "text": "The account of Avran, master of the Grey Gull, given under seal at the Hollow Quay in the last days of Stillmoon, Year 412, and set down in Alderic by the translators of the Circle of the Spheres"
+            },
+            {
+              "type": "quote",
+              "caption": "",
+              "text": "\"They are of Erathor, a kingdom beyond the western sea, where the sun goes down.\" — The Far Shore"
+            },
+            {
+              "type": "prose",
+              "caption": "",
+              "text": "We of Erathor count our years from the Founding, and the Founding was 412 years ago — the same reckoning, near enough, as your own Crown, and that was the first thing that troubled me when I learned it. Erathor the First was a river-warden of our Crownlands, a man of no great house, who relit the tower-flame at Aurenhold and swore the Oath of the Lantern before the four Elemental Courts at once: so long as the lights of Aurenhold burn, the Crown holds. The kingdom took his name; the capital took the flame's. We have kept the promise for four centuries."
+            },
+            {
+              "type": "prose",
+              "caption": "",
+              "text": "Our gods are not distant. Aurel the Lantern-Bearer is eldest — light, oaths, roads, the hearth-flame — and his Lantern Order keeps the city's lamps. Mora the Tide-Mother remembers every drowned sailor by name. Kharr the Ironfather is the god of our dwarf-kin, the Ironkin, who hold their debts and their grudges in written order. Syl, Lady of Thorns, speaks rarely, and her druids speak for her. Below all of them lies the Unnamed Below, whom we do not carve and do not name, the master of the Emberhost, who do not invade but contract. Older than the gods are the Elemental Courts — Flame, Tide, Stone, and Gale — who answer to none."
+            },
+            {
+              "type": "prose",
+              "caption": "",
+              "text": "Before the gods, the world was shaped by the Vael, who built the Spires along the ley-lines and taught the first sorcerers to draw power from the earth itself. Three thousand years ago their Imperium stood; two thousand eight hundred years ago, in a single generation, they vanished, and the Spires broke. The histories disagree about everything but the silence."
+            },
+            {
+              "type": "prose",
+              "caption": "",
+              "text": "Three winters ago our king, Therion II, rode into the Dragonspire Barrow — the tomb of the last dragon, in our Storm Peaks — and did not return. His queen, Elira, rules as regent for our son Rowan, a boy of nine. And for three years the lanterns of Aurenhold have been dying, one by one, though no wind can reach them. Our Lantern Order says the Flame is leaving. Our Conclave of Spires says the ley-lines are sick. Our duke Cassian of the Ashen Marches — and yes, we have an Ashen Marches too, and a Thornwood, and Wardens of our own — says the throne stands empty. We are not a united kingdom in this. That disagreement is our story."
+            },
+            {
+              "type": "prose",
+              "caption": "",
+              "text": "I was sent across the water because of a rumour: that in the east, in a kingdom of a tree-and-crown, a lamp burned grey without heat and would not go out, and that a lake there shows not faces but fates. If the Dimming is the Below cutting the Flame's reach — and our Lantern Order's moth-keepers say the reach is cut, not blown out — then a flame that will not die is not a comfort but a weapon, or a door. I do not know which. I brought a lantern of our Lantern Quarter, whose oil is long spent and whose wick still burns, and I asked that it be set beside your grey lamp. The price of my errand I will not name; the Lantern Order keeps its own ledger."
+            },
+            {
+              "type": "list",
+              "caption": "Unresolved",
+              "items": [
+                "Whether our two kingdoms are kin, echo, or one dream seen from two shores. Your Thornwood, your Wardens, your Ashen Marches, your Elira, and the reckoning of 412 are not things a traveller should find twice. Unresolved.",
+                "Whether the First Flame of Aurenhold and the grey lamp of Mirrormere are one fire, and whether the Unnamed Below and your Mournlands are one dark. Unresolved.",
+                "Whether the crewless ship that came to your Hollow Quay at Duskmoon sailed from our Gullhaven, and what the black scale means to my people. Unresolved.",
+                "Whether the boy prince Rowan, who lights lanterns by touch, is a hope or a key, and whether the Below has noticed him. Unresolved."
+              ]
+            },
+            {
+              "type": "prose",
+              "caption": "Unresolved",
+              "text": "— Avran of Aurenhold, master of the Grey Gull, as set down by the translators of the Circle"
+            }
+          ],
+          "threads": [
+            "Whether our two kingdoms are kin, echo, or one dream seen from two shores. Your Thornwood, your Wardens, your Ashen Marches, your Elira, and the reckoning of 412 are not things a traveller should find twice. Unresolved.",
+            "Whether the First Flame of Aurenhold and the grey lamp of Mirrormere are one fire, and whether the Unnamed Below and your Mournlands are one dark. Unresolved.",
+            "Whether the crewless ship that came to your Hollow Quay at Duskmoon sailed from our Gullhaven, and what the black scale means to my people. Unresolved.",
+            "Whether the boy prince Rowan, who lights lanterns by touch, is a hope or a key, and whether the Below has noticed him. Unresolved."
+          ],
+          "words": 733
+        },
+        {
           "path": "chronicles/the-anvil-gate-muster.md",
           "url": "https://github.com/Aquaslopper/Alderich/blob/main/chronicles/the-anvil-gate-muster.md",
           "shelf": "chronicles",
@@ -935,6 +1361,65 @@
             "Who pays the hobgoblins in iron and in bone, and whether the grey crown was stolen from a dead cultist or given freely, no outrider could tell us. The Embervein's seal still holds as I write, yet the forge-fire has burned three shades greyer since Fademoon, and the dwarf-clans will not say what sleeps in the deep seam. Unresolved."
           ],
           "words": 282
+        },
+        {
+          "path": "chronicles/the-barrow-watch.md",
+          "url": "https://github.com/Aquaslopper/Alderich/blob/main/chronicles/the-barrow-watch.md",
+          "shelf": "chronicles",
+          "title": "The Barrow-Watch",
+          "summary": "The watch-roll of the Last Gate at Barrowgate, set down in the last days of Stillmoon, Year 412 of the Fourth Age, by Ansel, Barrow-Watcher",
+          "blocks": [
+            {
+              "type": "prose",
+              "caption": "",
+              "text": "The watch-roll of the Last Gate at Barrowgate, set down in the last days of Stillmoon, Year 412 of the Fourth Age, by Ansel, Barrow-Watcher"
+            },
+            {
+              "type": "quote",
+              "caption": "",
+              "text": "\"None travel the southern roads on the Veil. None who value their name.\" — The Mourning"
+            },
+            {
+              "type": "prose",
+              "caption": "",
+              "text": "I have kept the Last Gate at Barrowgate for nineteen years, and I will tell you what the south has done this season, for the Crown's riders do not come this far and the watch-roll is the only messenger."
+            },
+            {
+              "type": "prose",
+              "caption": "",
+              "text": "The gate is barred at dusk and opened only for the Crown's own riders, and fewer riders come every year. Since Fademoon the ash-fires of the Mournlands have not gone out. They do not spread; they stand, in ranks, like camp-fires where no camp is. On the ninth night of Bone-moon we saw a light on the tower of Velmora — a grey crown of fire, such as the hobgoblins bore below the Anvil Gate. It burned for an hour and went out, and in the morning the dead were closer to the road than they had been."
+            },
+            {
+              "type": "prose",
+              "caption": "",
+              "text": "They do not come over the gate. They stand in the ash and look at it. That is worse."
+            },
+            {
+              "type": "prose",
+              "caption": "",
+              "text": "On the last night of Stillmoon, when the ship out of the west came into the Hollow Quay, the dead were silent. Not still — silent. They turned, all together, toward the west, as a field turns toward a storm, and they did not face the gate again until dawn. Whatever came out of the western sea, the south heard it before we did."
+            },
+            {
+              "type": "list",
+              "caption": "Unresolved",
+              "items": [
+                "Whether the muster at Velmora is the Crowned Lich gathering the banners of the fallen, as the oath-scroll says, and whether the Iron Crown is the price of his patience. Unresolved.",
+                "Why the dead turned west on the night the far ship came in, and whether they heard the far lantern or feared it. Unresolved.",
+                "Whether the ring-bearing wight seen on the King's Road — wearing a dead knight's ring of House Alderich — is a scout of the muster or a herald sent to Alderhelm, and what message it carries in Serrick's voice. Unresolved."
+              ]
+            },
+            {
+              "type": "prose",
+              "caption": "Unresolved",
+              "text": "— Ansel, Barrow-Watcher of the Last Gate"
+            }
+          ],
+          "threads": [
+            "Whether the muster at Velmora is the Crowned Lich gathering the banners of the fallen, as the oath-scroll says, and whether the Iron Crown is the price of his patience. Unresolved.",
+            "Why the dead turned west on the night the far ship came in, and whether they heard the far lantern or feared it. Unresolved.",
+            "Whether the ring-bearing wight seen on the King's Road — wearing a dead knight's ring of House Alderich — is a scout of the muster or a herald sent to Alderhelm, and what message it carries in Serrick's voice. Unresolved."
+          ],
+          "words": 372
         },
         {
           "path": "chronicles/the-black-scale-pact.md",
@@ -983,6 +1468,268 @@
             "How a crewless ship crossed the western sea, who wrote the warning, and how its author knew the count of lamps set adrift at the Veil rite at Mirrormere when no tally was kept outside the village, are questions no broker at the Hollow Quay will answer. Nor is it clear whether the Hand means to turn heroes back from the Still Lake or to…"
           ],
           "words": 265
+        },
+        {
+          "path": "chronicles/the-cartographers-oath.md",
+          "url": "https://github.com/Aquaslopper/Alderich/blob/main/chronicles/the-cartographers-oath.md",
+          "shelf": "chronicles",
+          "title": "The Cartographer's Oath",
+          "summary": "A guild record, set down in Alderhelm by Idris Vale, Master Surveyor of the Cartographers' Guild",
+          "blocks": [
+            {
+              "type": "prose",
+              "caption": "",
+              "text": "A guild record, set down in Alderhelm by Idris Vale, Master Surveyor of the Cartographers' Guild"
+            },
+            {
+              "type": "quote",
+              "caption": "",
+              "text": "\"Chartered to map the realm and keep the roads true.\" — Factions & Houses"
+            },
+            {
+              "type": "prose",
+              "caption": "",
+              "text": "The Guild was chartered in the Year 96, in the reign of Aldric II, after the roads of the Third Age had gone so far to ruin that a traveller could lose the King's Road between Alderhelm and Stormhaven in a season of rain. The first master surveyors swore an oath that is still taken by every novice: I will set down what is, and not what is wished; I will leave a door where the road ends; I will not name a shore I have not walked."
+            },
+            {
+              "type": "prose",
+              "caption": "",
+              "text": "Our survey-books are kept in Alderhelm, and our compasses are prized by travellers, for a Cartographer's Compass points toward the road the bearer most needs and forgets the way home until dawn. Since the ship out of the west came into the Hollow Quay, the masters have wished to chart the water beyond the Sea-Lords' towers; the Crown has not yet granted the charter."
+            },
+            {
+              "type": "list",
+              "caption": "Unresolved",
+              "items": [
+                "Whether the Guild's oldest survey-book, the Book of the First Road, shows a far shore that no living keel has found, and whether the far kingdom of Erathor is that shore. Unresolved.",
+                "Whether the oath's charge — to leave a door where the road ends — is a courtesy to travellers or a warning. Unresolved.",
+                "Whether the Still Lake has ever been surveyed, and why no master has tried. Unresolved."
+              ]
+            },
+            {
+              "type": "prose",
+              "caption": "Unresolved",
+              "text": "— Idris Vale, Master Surveyor of the Cartographers' Guild"
+            }
+          ],
+          "threads": [
+            "Whether the Guild's oldest survey-book, the Book of the First Road, shows a far shore that no living keel has found, and whether the far kingdom of Erathor is that shore. Unresolved.",
+            "Whether the oath's charge — to leave a door where the road ends — is a courtesy to travellers or a warning. Unresolved.",
+            "Whether the Still Lake has ever been surveyed, and why no master has tried. Unresolved."
+          ],
+          "words": 271
+        },
+        {
+          "path": "chronicles/the-counting-house.md",
+          "url": "https://github.com/Aquaslopper/Alderich/blob/main/chronicles/the-counting-house.md",
+          "shelf": "chronicles",
+          "title": "The Counting-House",
+          "summary": "A broker's second record of the far lantern, set down at the Hollow Quay, Stormhaven, on the last day of Stillmoon, Year 412 of the Fourth Age, by Kerrin of the Quays",
+          "blocks": [
+            {
+              "type": "prose",
+              "caption": "",
+              "text": "A broker's second record of the far lantern, set down at the Hollow Quay, Stormhaven, on the last day of Stillmoon, Year 412 of the Fourth Age, by Kerrin of the Quays"
+            },
+            {
+              "type": "quote",
+              "caption": "",
+              "text": "\"The lantern rests for now in the counting-house at the Hollow Quay, and no one will say what it wants.\" — The Far Shore"
+            },
+            {
+              "type": "prose",
+              "caption": "",
+              "text": "The far lantern has lain in my counting-house these four nights, and I will set down what it has done, for the Hand pays me to notice and the Crown pays me to forget."
+            },
+            {
+              "type": "prose",
+              "caption": "",
+              "text": "By day it burns low and steady, as Avran said: a flame without oil, without smoke, without a shadow. Set a hand between it and the wall and the wall stays dark; the light will not take a living shape. By dusk it leans. It does not flicker — it leans, as a reed leans toward water, and it leans south, toward the Mournlands, though the wind off the sea stands out of the west. When a man speaks the name of the dead near it, the flame goes white for a heartbeat and the room grows cold. When a man speaks the name of the living, nothing. It has not yet been asked a question."
+            },
+            {
+              "type": "prose",
+              "caption": "",
+              "text": "The Faceless Hand came on the third night, not in person — the Hand does not come in person — but by a boy with a black scale sewn to his sleeve, and named a price. Not coin. The Hand asks for the first question. When the Hall of the Sun sends to ask the lantern what it wants, the Hand would be present, and the answer would be spoken twice: once for the Crown and once for the guild. The price of refusal is a silence owed forever, which is the only coin the Hand accepts. I told the boy the Crown does not bargain with thieves. He said the Crown has been bargaining with us for nine years and has yet to pay the first debt."
+            },
+            {
+              "type": "prose",
+              "caption": "",
+              "text": "Avran of the Grey Gull has not sailed. He waits at the Quay for the King's answer, and by night he sets his own lantern beside mine, and the two flames lean toward one another like roots through soil. He will not say what the First Flame takes for its light. I do not ask. A broker who asks the price of everything soon finds he has paid it."
+            },
+            {
+              "type": "list",
+              "caption": "Unresolved",
+              "items": [
+                "What the far lantern wants, and whether it wants anything at all; whether it is a plea, a gift, or a door. Unresolved.",
+                "Whether the Hand's price will be paid, refused, or stolen, and what the guild intends to do with a question asked of a flame. Unresolved.",
+                "Whether the grey lamp of Tobin — which drifted south from Mirrormere and which Maren the Lampwright will not surrender — is the far lantern's match, its opposite, or its kin, and what happens when the two are set side by side as Avran asked. Unresolved.",
+                "Whether the far lantern leans south because the Mournlands call it, or because something in the south leans toward it. Unresolved."
+              ]
+            },
+            {
+              "type": "prose",
+              "caption": "Unresolved",
+              "text": "— Kerrin of the Quays, Nightscale broker"
+            }
+          ],
+          "threads": [
+            "What the far lantern wants, and whether it wants anything at all; whether it is a plea, a gift, or a door. Unresolved.",
+            "Whether the Hand's price will be paid, refused, or stolen, and what the guild intends to do with a question asked of a flame. Unresolved.",
+            "Whether the grey lamp of Tobin — which drifted south from Mirrormere and which Maren the Lampwright will not surrender — is the far lantern's match, its opposite, or its kin, and what happens when the two are set side by side as Avran asked. Unresolved.",
+            "Whether the far lantern leans south because the Mournlands call it, or because something in the south leans toward it. Unresolved."
+          ],
+          "words": 535
+        },
+        {
+          "path": "chronicles/the-embervein-price.md",
+          "url": "https://github.com/Aquaslopper/Alderich/blob/main/chronicles/the-embervein-price.md",
+          "shelf": "chronicles",
+          "title": "The Embervein Price",
+          "summary": "A thane's account of the deep seam, set down at Highcrag in Bone-moon of the Fourth Age, Year 412, by Borin Stonehand, Thane of the Embervein Clans",
+          "blocks": [
+            {
+              "type": "prose",
+              "caption": "",
+              "text": "A thane's account of the deep seam, set down at Highcrag in Bone-moon of the Fourth Age, Year 412, by Borin Stonehand, Thane of the Embervein Clans"
+            },
+            {
+              "type": "quote",
+              "caption": "",
+              "text": "\"The dwarf-clans of the Ashen Peaks, who weigh iron and keep the deep seals.\" — Factions & Houses"
+            },
+            {
+              "type": "prose",
+              "caption": "",
+              "text": "When the grey wind crossed the southlands, the clans sealed the lower workings of the Embervein — the seam that feeds the Anvil Gate's forge — and would not open them. The lowland forges called it fear. It was not fear. The seam had begun to sing, and a singing seam is a seam that has found a voice."
+            },
+            {
+              "type": "prose",
+              "caption": "",
+              "text": "We weigh iron as we weigh words: exactly, and once. The price of the Embervein's ore has always been half in coin and half in names — for every clan-delver who does not come up, the hold speaks his name at the winter fire. That price we pay willingly. What we will not pay is the old price of the deep: the seal that was set in the Second Age, when the first delvers broke into a hollow that was not hollow. The seal holds. The singing is beneath it."
+            },
+            {
+              "type": "list",
+              "caption": "Unresolved",
+              "items": [
+                "What sleeps in the deep seam, and whether the grey crown the hobgoblins bore at the Anvil Gate was copied from the seal's mark or given by it. Unresolved.",
+                "Why the forge-fire at Ironhold has burned three shades greyer since Fademoon, and whether the clans' silence is prudence or a bargain. Unresolved.",
+                "Whether the far kingdom of Erathor, whose envoy came to the Hollow Quay, keeps a seam of its own that sings. Unresolved."
+              ]
+            },
+            {
+              "type": "prose",
+              "caption": "Unresolved",
+              "text": "— Borin Stonehand, Thane of the Embervein Clans"
+            }
+          ],
+          "threads": [
+            "What sleeps in the deep seam, and whether the grey crown the hobgoblins bore at the Anvil Gate was copied from the seal's mark or given by it. Unresolved.",
+            "Why the forge-fire at Ironhold has burned three shades greyer since Fademoon, and whether the clans' silence is prudence or a bargain. Unresolved.",
+            "Whether the far kingdom of Erathor, whose envoy came to the Hollow Quay, keeps a seam of its own that sings. Unresolved."
+          ],
+          "words": 286
+        },
+        {
+          "path": "chronicles/the-far-shore.md",
+          "url": "https://github.com/Aquaslopper/Alderich/blob/main/chronicles/the-far-shore.md",
+          "shelf": "chronicles",
+          "title": "The Far Shore",
+          "summary": "A broker's record of the ship out of the west, set down at the Hollow Quay, Stormhaven, on the last night of Stillmoon, Year 412 of the Fourth Age, by Kerrin of the Quays",
+          "blocks": [
+            {
+              "type": "prose",
+              "caption": "",
+              "text": "A broker's record of the ship out of the west, set down at the Hollow Quay, Stormhaven, on the last night of Stillmoon, Year 412 of the Fourth Age, by Kerrin of the Quays"
+            },
+            {
+              "type": "quote",
+              "caption": "",
+              "text": "\"They trade in secrets and are tolerated only so long as they do not threaten the Crown.\" — Factions & Houses"
+            },
+            {
+              "type": "prose",
+              "caption": "",
+              "text": "At the last night of Stillmoon, when the old year is nearly spent and the new oaths are still warm at Alderhelm, a cog out of the western sea, the Grey Gull, came into the Hollow Quay. She flew no colors and carried no manifest. Her hull was furred with a grey weed that grows in no water off Stormreach, and her crew were lean, pale folk who kept lanterns lit at noon and would not suffer our men to handle the flames. Their master called himself Avran, and he spoke Alderic with a sea-flat accent. He asked first for the Faceless Hand, and then for the King of the Tree-and-Crown."
+            },
+            {
+              "type": "prose",
+              "caption": "",
+              "text": "They are of Erathor, a kingdom beyond the western sea, where the sun goes down. Their capital is Aurenhold, the Hold of Aurel, and from its First Flame a hundred street-lanterns have burned without oil or smoke since the kingdom was founded. Three winters ago their king, Therion II, rode into the Dragonspire Barrow and did not return; his queen, Elira of the House Aurelith, rules as regent for their son, a boy of nine. And for three years the lanterns of Aurenhold have been dying — one by one, though no wind can reach them. Their Lantern Order says the Flame is leaving; their Conclave says the ley-lines are sick; their duke Cassian of the Ashen Marches says the throne stands empty. Avran was sent across the water to ask a question of the east: whether any flame burns here that will not go out."
+            },
+            {
+              "type": "prose",
+              "caption": "",
+              "text": "He brought with him a lantern of the Lantern Quarter, black with age, its oil long spent, yet its wick still burning with a low and steady light. He asked that it be carried to the shrine of Mira at Mirrormere, and set beside the grey lamp of Tobin. He would not say what the First Flame takes for its light; the Lantern Order keeps its own ledger, and its prices are not written in Alderic. The Spire has asked for the lantern; the Sanctum has asked for it; the Hand has named a price. Word was sent to Alderhelm by the night-rider, and the Hall of the Sun has not yet answered. The lantern rests for now in the counting-house at the Hollow Quay, and no one will say what it wants."
+            },
+            {
+              "type": "list",
+              "caption": "Unresolved",
+              "items": [
+                "The far kingdom keeps a Thornwood, Wardens, and an Ashen Marches of its own, and an Elira, and was founded, by its own reckoning, 412 years ago — the year of our own Crown. Whether Erathor is kin, echo, or a face the Still Lake has shown us, no clerk of Aldur can say. Unresolved.",
+                "The crewless ship that came to the Hollow Quay at Duskmoon bore a black scale and no crew. Avran knew the mark and would not speak of it. Unresolved.",
+                "Whether the far lantern is a plea, a gift, or a bait, and whether its flame feeds on the dark it is carried through. Unresolved."
+              ]
+            },
+            {
+              "type": "prose",
+              "caption": "Unresolved",
+              "text": "— Kerrin of the Quays, Nightscale broker"
+            }
+          ],
+          "threads": [
+            "The far kingdom keeps a Thornwood, Wardens, and an Ashen Marches of its own, and an Elira, and was founded, by its own reckoning, 412 years ago — the year of our own Crown. Whether Erathor is kin, echo, or a face the Still Lake has shown us, no clerk of Aldur can say. Unresolved.",
+            "The crewless ship that came to the Hollow Quay at Duskmoon bore a black scale and no crew. Avran knew the mark and would not speak of it. Unresolved.",
+            "Whether the far lantern is a plea, a gift, or a bait, and whether its flame feeds on the dark it is carried through. Unresolved."
+          ],
+          "words": 571
+        },
+        {
+          "path": "chronicles/the-hearthfire.md",
+          "url": "https://github.com/Aquaslopper/Alderich/blob/main/chronicles/the-hearthfire.md",
+          "shelf": "chronicles",
+          "title": "The Hearthfire",
+          "summary": "A hearthkeeper's record of the winter rite, set down at Ravensbridge in the cold season, by Bess, Hearthkeeper of the Crownlands",
+          "blocks": [
+            {
+              "type": "prose",
+              "caption": "",
+              "text": "A hearthkeeper's record of the winter rite, set down at Ravensbridge in the cold season, by Bess, Hearthkeeper of the Crownlands"
+            },
+            {
+              "type": "quote",
+              "caption": "",
+              "text": "\"Keepers of the hearth-rite of Hesta in every village.\" — Factions & Houses"
+            },
+            {
+              "type": "prose",
+              "caption": "",
+              "text": "On the longest night we do not bar the door against the dark; we feed it. The Hearthfire is the oldest rite in the Crownlands, older than the Crown itself: each house takes a coal from the Hearth of Hesta at Ravensbridge, and carries it home in a clay cup, and speaks the names of the house's dead as it lights the winter fire. The dead are not called to the table — that is the Veil's rite, and Mira's — but to the threshold, where the warmth ends, that they may know the house still keeps them."
+            },
+            {
+              "type": "prose",
+              "caption": "",
+              "text": "The price is a memory of home. The Hearthstone of Hesta, the grey stone in the great hearth, takes one each year it burns, and the Hearthkeeper writes the taken memory in the hearth-book so that it is not lost entirely. I have kept the book these thirty years. The stone is warm to the touch even in Frostmoon, and it has never once gone cold."
+            },
+            {
+              "type": "list",
+              "caption": "Unresolved",
+              "items": [
+                "Whether the Hearth of Hesta stands on the first hearth of the First Age, and whether the Hearthstone is a stone or a god's sleep. Unresolved.",
+                "Why the stone took no memory in the winter now ending, and whether it is saving its price for something greater. Unresolved.",
+                "Whether the far lantern now lodged at the Hollow Quay burns with a hearth-flame, and whether Hesta's stone would know it. Unresolved."
+              ]
+            },
+            {
+              "type": "prose",
+              "caption": "Unresolved",
+              "text": "— Bess, Hearthkeeper of the Crownlands"
+            }
+          ],
+          "threads": [
+            "Whether the Hearth of Hesta stands on the first hearth of the First Age, and whether the Hearthstone is a stone or a god's sleep. Unresolved.",
+            "Why the stone took no memory in the winter now ending, and whether it is saving its price for something greater. Unresolved.",
+            "Whether the far lantern now lodged at the Hollow Quay burns with a hearth-flame, and whether Hesta's stone would know it. Unresolved."
+          ],
+          "words": 283
         },
         {
           "path": "chronicles/the-lamps-of-the-veil.md",
@@ -1155,6 +1902,55 @@
           "words": 379
         },
         {
+          "path": "chronicles/the-sunken-bell.md",
+          "url": "https://github.com/Aquaslopper/Alderich/blob/main/chronicles/the-sunken-bell.md",
+          "shelf": "chronicles",
+          "title": "The Sunken Bell",
+          "summary": "A boatman's record of the bell beneath the Silverflow, set down at Ravensbridge by Marda Toll, Reeve of the Silverflow Boatmen",
+          "blocks": [
+            {
+              "type": "prose",
+              "caption": "",
+              "text": "A boatman's record of the bell beneath the Silverflow, set down at Ravensbridge by Marda Toll, Reeve of the Silverflow Boatmen"
+            },
+            {
+              "type": "quote",
+              "caption": "",
+              "text": "\"The boatmen and toll-keepers of the Silverflow, who know every sandbar by name.\" — Factions & Houses"
+            },
+            {
+              "type": "prose",
+              "caption": "",
+              "text": "We of the river do not speak of the bell above a whisper, and never when the water is high. Beneath the Silverflow Bridge at Ravensbridge lies a bell of the Second Age, green with weed and older than the bridge that stands over it. Once a year, on the last night of Stillmoon, it rings once — not a toll, but a calling — and the dead of the river come up the banks to listen. My grandmother heard it. My mother heard it. I have heard it once, and I will not hear it again by choice."
+            },
+            {
+              "type": "prose",
+              "caption": "",
+              "text": "The Boatmen's rule is old and short: when the bell rings, no boat is on the water, no light is shown, and no one answers. To answer is to be counted among the drowned, and the river keeps its own roll. We toll no passage on that night, and we do not ask the Sanctum to bless the water, for the bell is not of Solvar and the rite would be an insult."
+            },
+            {
+              "type": "list",
+              "caption": "Unresolved",
+              "items": [
+                "Whether the bell is the Sunken Bell the Circle catalogs as a relic of the Second Age, and whether it was cast to call the dead or to warn the living. Unresolved.",
+                "Why it rang a second time in the winter of Year 412, and why the second ring came from upstream, though no bell hangs there. Unresolved.",
+                "Whether the Nightscale's Grey Market at Saltmere trades in the coins the drowned leave on the banks, and whether the bell's ring the night the far ship came into the Hollow Quay was one calling answered by another. Unresolved."
+              ]
+            },
+            {
+              "type": "prose",
+              "caption": "Unresolved",
+              "text": "— Marda Toll, Reeve of the Silverflow Boatmen"
+            }
+          ],
+          "threads": [
+            "Whether the bell is the Sunken Bell the Circle catalogs as a relic of the Second Age, and whether it was cast to call the dead or to warn the living. Unresolved.",
+            "Why it rang a second time in the winter of Year 412, and why the second ring came from upstream, though no bell hangs there. Unresolved.",
+            "Whether the Nightscale's Grey Market at Saltmere trades in the coins the drowned leave on the banks, and whether the bell's ring the night the far ship came into the Hollow Quay was one calling answered by another. Unresolved."
+          ],
+          "words": 325
+        },
+        {
           "path": "chronicles/the-thornwood-vow.md",
           "url": "https://github.com/Aquaslopper/Alderich/blob/main/chronicles/the-thornwood-vow.md",
           "shelf": "chronicles",
@@ -1247,14 +2043,14 @@
     {
       "key": "data",
       "title": "Structured Data",
-      "holds": "the realm expressed as structured game data (spells, monsters, artifacts, heroes, factions, towns) in JSON, ready to power a game, a wiki, or the codex viewer.",
+      "holds": "The realm as game-data — spells, monsters, artifacts, heroes, factions, and towns, kept as structured JSON",
       "documents": [
         {
           "path": "data/artifacts.json",
           "url": "https://github.com/Aquaslopper/Alderich/blob/main/data/artifacts.json",
           "shelf": "data",
           "title": "Artifacts",
-          "summary": "Structured game data: 9 artifacts.",
+          "summary": "Structured game data: 16 artifacts.",
           "blocks": [
             {
               "type": "table",
@@ -1329,19 +2125,68 @@
                   "ward",
                   "A lamp of the Veil marked with the name Tobin; it burned grey without heat and drifted against the current toward the southern shore.",
                   "One of forty-three lamps set adrift at Mirrormere in Year 412; Maren the Lampwright refuses to surrender it to Alderhelm."
+                ],
+                [
+                  "The Far Lantern",
+                  "Lesser",
+                  "ward",
+                  "Burns with a low and steady light though its oil is long spent.",
+                  "A lantern of the Lantern Quarter of Aurenhold, brought across the western sea by the envoy Avran and lodged at the Hollow Quay on the last night of Stillmoon, Year 412."
+                ],
+                [
+                  "The Sunken Bell",
+                  "Greater",
+                  "relic",
+                  "Its ring calls the dead to the banks of the Silverflow.",
+                  "A bell of the Second Age, lost beneath the Silverflow at Ravensbridge."
+                ],
+                [
+                  "The Cartographer's Compass",
+                  "Lesser",
+                  "tool",
+                  "Points toward the road the bearer most needs.",
+                  "A compass of the Cartographers' Guild; it forgets the way home until dawn."
+                ],
+                [
+                  "The Hearthstone of Hesta",
+                  "Lesser",
+                  "ward",
+                  "Keeps a hearth burning without fuel.",
+                  "A grey stone kept in the hearth of the Hearthkeepers."
+                ],
+                [
+                  "The Snapped Bow of Elowen",
+                  "Lesser",
+                  "weapon",
+                  "It hums when the grey wind blows.",
+                  "The bow of Elowen of the Holt, found snapped against a root at the eastern treeline."
+                ],
+                [
+                  "The Sea-Lord's Sextant",
+                  "Lesser",
+                  "tool",
+                  "Reads the stars and the fate of the sea.",
+                  "A brass sextant of the old Sea-Lords of Stormreach."
+                ],
+                [
+                  "The Rune of Aldur",
+                  "Greater",
+                  "relic",
+                  "Binds an oath written upon it until the oath is kept.",
+                  "A law-rune of the first clerks of Aldur, kept in the Hall of the Sun."
                 ]
               ]
             }
           ],
           "threads": [],
-          "words": 363
+          "words": 714
         },
         {
           "path": "data/factions.json",
           "url": "https://github.com/Aquaslopper/Alderich/blob/main/data/factions.json",
           "shelf": "data",
           "title": "Factions",
-          "summary": "Structured game data: 7 factions.",
+          "summary": "Structured game data: 12 factions.",
           "blocks": [
             {
               "type": "table",
@@ -1402,19 +2247,54 @@
                   "The Crowned Lich",
                   "Chaotic Evil",
                   "A grey crown of bone"
+                ],
+                [
+                  "The Embervein Clans",
+                  "clan-holds",
+                  "Thane Borin Stonehand",
+                  "Lawful Neutral",
+                  "A hammer over a seam"
+                ],
+                [
+                  "The Silverflow Boatmen",
+                  "river guild",
+                  "Reeve Marda Toll",
+                  "True Neutral",
+                  "A silver oar"
+                ],
+                [
+                  "The Cartographers' Guild",
+                  "guild",
+                  "Master Surveyor Idris Vale",
+                  "Neutral",
+                  "A compass rose"
+                ],
+                [
+                  "The Lampwrights of Mirrormere",
+                  "craft guild",
+                  "Maren the Lampwright",
+                  "Neutral Good",
+                  "A clay lamp"
+                ],
+                [
+                  "The Hearthkeepers",
+                  "lay order",
+                  "Hearthkeeper Bess",
+                  "Neutral Good",
+                  "A hearth-flame over a door"
                 ]
               ]
             }
           ],
           "threads": [],
-          "words": 249
+          "words": 420
         },
         {
           "path": "data/heroes.json",
           "url": "https://github.com/Aquaslopper/Alderich/blob/main/data/heroes.json",
           "shelf": "data",
           "title": "Heroes",
-          "summary": "Structured game data: 9 classes.",
+          "summary": "Structured game data: 13 classes.",
           "blocks": [
             {
               "type": "table",
@@ -1479,19 +2359,43 @@
                   "Mind",
                   "See all roads, keep all secrets.",
                   "No door, no tale, unknown."
+                ],
+                [
+                  "Alchemist",
+                  "Mind",
+                  "Weigh the world, and pay its price.",
+                  "A scholar of the counter and the crucible."
+                ],
+                [
+                  "Witch-hunter",
+                  "Light",
+                  "No dead thing walks by my leave.",
+                  "The Sanctum's hound of the unquiet."
+                ],
+                [
+                  "Mariner",
+                  "Water",
+                  "The sea gives; the sea takes.",
+                  "A sailor of the western deeps."
+                ],
+                [
+                  "Runescribe",
+                  "Earth",
+                  "What is written holds.",
+                  "A keeper of the old law-rites."
                 ]
               ]
             }
           ],
           "threads": [],
-          "words": 234
+          "words": 333
         },
         {
           "path": "data/monsters.json",
           "url": "https://github.com/Aquaslopper/Alderich/blob/main/data/monsters.json",
           "shelf": "data",
           "title": "Monsters",
-          "summary": "Structured game data: 20 monsters.",
+          "summary": "Structured game data: 33 monsters.",
           "blocks": [
             {
               "type": "table",
@@ -1589,6 +2493,13 @@
                   "A sorcerer who refused death."
                 ],
                 [
+                  "The Crowned Lich",
+                  "undead",
+                  "18",
+                  "20",
+                  "The dead lord of Velmora who gathers the banners of the fallen beneath a grey crown of bone."
+                ],
+                [
                   "Air Elemental",
                   "elemental",
                   "6",
@@ -1643,19 +2554,103 @@
                   "8",
                   "16",
                   "A floating orb of eyes and malice."
+                ],
+                [
+                  "Dire Wolf",
+                  "beast",
+                  "4",
+                  "14",
+                  "A wolf the size of a pony, hunting the northern marches in winter."
+                ],
+                [
+                  "Ghoul",
+                  "undead",
+                  "3",
+                  "13",
+                  "A corpse-eater of the old battlefields, quick where the dead should be slow."
+                ],
+                [
+                  "Wraith",
+                  "undead",
+                  "7",
+                  "16",
+                  "A dead thing that has forgotten its body and kept its hunger."
+                ],
+                [
+                  "Mournland Revenant",
+                  "undead",
+                  "10",
+                  "17",
+                  "A Velmoran dead who marches still under the banners of the Mourning."
+                ],
+                [
+                  "Cockatrice",
+                  "beast",
+                  "3",
+                  "13",
+                  "A spurred, serpent-tailed thing whose gaze turns flesh to stone."
+                ],
+                [
+                  "Harpy",
+                  "aberrant",
+                  "4",
+                  "13",
+                  "A winged horror whose song is the voice of someone you loved."
+                ],
+                [
+                  "Merrow",
+                  "aberrant",
+                  "5",
+                  "14",
+                  "A drowners' kin of the western sea, patient beneath the keel."
+                ],
+                [
+                  "Bog Hag",
+                  "aberrant",
+                  "6",
+                  "15",
+                  "A whisperer in the reed-marshes who trades in names and memories."
+                ],
+                [
+                  "Gargoyle",
+                  "elemental",
+                  "6",
+                  "16",
+                  "A carved stone that wakes when the Sanctum's back is turned."
+                ],
+                [
+                  "Young Dragon",
+                  "great",
+                  "12",
+                  "18",
+                  "A dragon not yet old enough to be wise, and old enough to be cruel."
+                ],
+                [
+                  "Fey Quickling",
+                  "aberrant",
+                  "2",
+                  "14",
+                  "A small, bright trickster of the Thornwood glades; it steals what you have just set down."
+                ],
+                [
+                  "Sea Serpent",
+                  "great",
+                  "11",
+                  "17",
+                  "A coiled shadow of the western sea, seen once in a generation."
                 ]
               ]
             }
           ],
           "threads": [],
-          "words": 592
+          "words": 1053
         },
         {
           "path": "data/spells.json",
           "url": "https://github.com/Aquaslopper/Alderich/blob/main/data/spells.json",
           "shelf": "data",
           "title": "Spells",
-          "summary": "Structured game data: 12 spells.",
+          "summary": "Structured game data: 18 spells.",
           "blocks": [
             {
               "type": "table",
@@ -1751,19 +2746,61 @@
                   "5",
                   "Holds one undead in the spot where it stands for 3 rounds; the caster's hair turns grey and nearby dead learn the caster's voice.",
                   "A sealed working of the Circle; the caster's hair turns grey and the dead learn the sound of their voice."
+                ],
+                [
+                  "Chant of the Tide",
+                  "Water",
+                  "1",
+                  "Calms water in a boat's length for 10 minutes; the caster's reflection is lost for a day.",
+                  "A low chant stills water in a boat's length."
+                ],
+                [
+                  "Ember of the Hearth",
+                  "Fire",
+                  "1",
+                  "Lights a fire or lantern; the caster's hands lose their warmth until dawn.",
+                  "A coal kindled without tinder."
+                ],
+                [
+                  "Gale's Whisper",
+                  "Air",
+                  "2",
+                  "Carries one spoken sentence to a named listener within a mile; the caster loses their voice for an hour.",
+                  "A message carried on the wind to a named listener."
+                ],
+                [
+                  "Rootwalk",
+                  "Earth",
+                  "3",
+                  "Grants passage through undergrowth and one short step between trees; the caster loses the memory of one tree.",
+                  "The caster steps from root to root within a living wood."
+                ],
+                [
+                  "Ward of the Veil",
+                  "Light",
+                  "3",
+                  "Wards one door or gate against undead until dawn; a name must be spoken at the threshold and is forgotten by the speaker.",
+                  "A threshold blessed against the dead."
+                ],
+                [
+                  "The Unnamed Name",
+                  "Dark",
+                  "5",
+                  "Strips one name from one thing for a day; the caster's own name is unspoken for a day and the dead learn the sound of their silence.",
+                  "A sealed working that unbinds a name from a thing."
                 ]
               ]
             }
           ],
           "threads": [],
-          "words": 483
+          "words": 747
         },
         {
           "path": "data/towns.json",
           "url": "https://github.com/Aquaslopper/Alderich/blob/main/data/towns.json",
           "shelf": "data",
           "title": "Towns",
-          "summary": "Structured game data: 9 towns.",
+          "summary": "Structured game data: 15 towns.",
           "blocks": [
             {
               "type": "table",
@@ -1838,12 +2875,54 @@
                   "Stormreach",
                   "400",
                   "The southern berth of Stormhaven, where a crewless ship came in at the turn of Duskmoon bearing a black scale."
+                ],
+                [
+                  "Ravensbridge",
+                  "market town",
+                  "Crownlands",
+                  "8200",
+                  "A market town at the Silverflow bridge on the King's Road, where the realm's grain and wool change hands."
+                ],
+                [
+                  "Saltmere",
+                  "port",
+                  "Stormreach",
+                  "5400",
+                  "A salt-and-fish port of the western duchies, where the Nightscale keeps a quiet stall."
+                ],
+                [
+                  "Highcrag",
+                  "gate-town",
+                  "Ashen Marches",
+                  "3100",
+                  "A gate-town at the dwarven holds of the Ashen Peaks, where the Embervein's ore is weighed."
+                ],
+                [
+                  "Thornhollow",
+                  "forest village",
+                  "Thornwood",
+                  "900",
+                  "A charcoal-burners' village at Thornwood's edge, where the Wardens' patrol begins."
+                ],
+                [
+                  "Silverford",
+                  "river town",
+                  "Lake Mirrormere",
+                  "2600",
+                  "A river town where the Silverflow widens toward the sea, known for its toll-bridge and its boatmen."
+                ],
+                [
+                  "Barrowgate",
+                  "border watch",
+                  "Mournlands",
+                  "260",
+                  "A watch-village on the edge of the Mournlands, where the King's Road is barred at dusk."
                 ]
               ]
             }
           ],
           "threads": [],
-          "words": 304
+          "words": 522
         }
       ]
     }
@@ -1856,7 +2935,25 @@
       "url": "https://github.com/Aquaslopper/Alderich/blob/main/codex/artifacts.md"
     },
     {
+      "text": "The Far Lantern (Lesser, Unresolved) — a lantern of the Lantern Quarter of Aurenhold, brought across the western sea by the envoy Avran; its oil is long spent, yet its wick burns with a low and steady light. It now rests in the counting-house at the Hollow Quay. Its flame casts no shadow of the…",
+      "document": "Artifacts of Power",
+      "path": "codex/artifacts.md",
+      "url": "https://github.com/Aquaslopper/Alderich/blob/main/codex/artifacts.md"
+    },
+    {
+      "text": "The Snapped Bow of Elowen (Lesser, Unresolved) — the bow of Elowen of the Holt, found snapped against a root at the eastern treeline; it hums when the grey wind blows. See chronicles/quest-the-snapped-bow.md.",
+      "document": "Artifacts of Power",
+      "path": "codex/artifacts.md",
+      "url": "https://github.com/Aquaslopper/Alderich/blob/main/codex/artifacts.md"
+    },
+    {
       "text": "Led by Archmage Vell, who taught the apprentices the tithe of the spheres in Duskmoon; the broken seal of the third Dark drawer remains Unresolved.",
+      "document": "Factions & Houses of Alderich",
+      "path": "codex/factions.md",
+      "url": "https://github.com/Aquaslopper/Alderich/blob/main/codex/factions.md"
+    },
+    {
+      "text": "Their thane is Borin Stonehand; the seal of the deep seam remains Unresolved.",
       "document": "Factions & Houses of Alderich",
       "path": "codex/factions.md",
       "url": "https://github.com/Aquaslopper/Alderich/blob/main/codex/factions.md"
@@ -1874,16 +2971,160 @@
       "url": "https://github.com/Aquaslopper/Alderich/blob/main/chronicles/quest-the-lantern-of-mira.md"
     },
     {
+      "text": "Unresolved: whether the bow calls the grey wind or warns of it, and whether the strip of grey cloth was bound by Elowen's hand or by the thing that took her.",
+      "document": "Quest Scroll: The Snapped Bow",
+      "path": "chronicles/quest-the-snapped-bow.md",
+      "url": "https://github.com/Aquaslopper/Alderich/blob/main/chronicles/quest-the-snapped-bow.md"
+    },
+    {
+      "text": "Whether our two kingdoms are kin, echo, or one dream seen from two shores. Your Thornwood, your Wardens, your Ashen Marches, your Elira, and the reckoning of 412 are not things a traveller should find twice. Unresolved.",
+      "document": "The Account of Avran",
+      "path": "chronicles/the-account-of-avran.md",
+      "url": "https://github.com/Aquaslopper/Alderich/blob/main/chronicles/the-account-of-avran.md"
+    },
+    {
+      "text": "Whether the First Flame of Aurenhold and the grey lamp of Mirrormere are one fire, and whether the Unnamed Below and your Mournlands are one dark. Unresolved.",
+      "document": "The Account of Avran",
+      "path": "chronicles/the-account-of-avran.md",
+      "url": "https://github.com/Aquaslopper/Alderich/blob/main/chronicles/the-account-of-avran.md"
+    },
+    {
+      "text": "Whether the crewless ship that came to your Hollow Quay at Duskmoon sailed from our Gullhaven, and what the black scale means to my people. Unresolved.",
+      "document": "The Account of Avran",
+      "path": "chronicles/the-account-of-avran.md",
+      "url": "https://github.com/Aquaslopper/Alderich/blob/main/chronicles/the-account-of-avran.md"
+    },
+    {
+      "text": "Whether the boy prince Rowan, who lights lanterns by touch, is a hope or a key, and whether the Below has noticed him. Unresolved.",
+      "document": "The Account of Avran",
+      "path": "chronicles/the-account-of-avran.md",
+      "url": "https://github.com/Aquaslopper/Alderich/blob/main/chronicles/the-account-of-avran.md"
+    },
+    {
       "text": "Who pays the hobgoblins in iron and in bone, and whether the grey crown was stolen from a dead cultist or given freely, no outrider could tell us. The Embervein's seal still holds as I write, yet the forge-fire has burned three shades greyer since Fademoon, and the dwarf-clans will not say what sleeps in the deep seam. Unresolved.",
       "document": "The Anvil Gate Muster",
       "path": "chronicles/the-anvil-gate-muster.md",
       "url": "https://github.com/Aquaslopper/Alderich/blob/main/chronicles/the-anvil-gate-muster.md"
     },
     {
+      "text": "Whether the muster at Velmora is the Crowned Lich gathering the banners of the fallen, as the oath-scroll says, and whether the Iron Crown is the price of his patience. Unresolved.",
+      "document": "The Barrow-Watch",
+      "path": "chronicles/the-barrow-watch.md",
+      "url": "https://github.com/Aquaslopper/Alderich/blob/main/chronicles/the-barrow-watch.md"
+    },
+    {
+      "text": "Why the dead turned west on the night the far ship came in, and whether they heard the far lantern or feared it. Unresolved.",
+      "document": "The Barrow-Watch",
+      "path": "chronicles/the-barrow-watch.md",
+      "url": "https://github.com/Aquaslopper/Alderich/blob/main/chronicles/the-barrow-watch.md"
+    },
+    {
+      "text": "Whether the ring-bearing wight seen on the King's Road — wearing a dead knight's ring of House Alderich — is a scout of the muster or a herald sent to Alderhelm, and what message it carries in Serrick's voice. Unresolved.",
+      "document": "The Barrow-Watch",
+      "path": "chronicles/the-barrow-watch.md",
+      "url": "https://github.com/Aquaslopper/Alderich/blob/main/chronicles/the-barrow-watch.md"
+    },
+    {
       "text": "How a crewless ship crossed the western sea, who wrote the warning, and how its author knew the count of lamps set adrift at the Veil rite at Mirrormere when no tally was kept outside the village, are questions no broker at the Hollow Quay will answer. Nor is it clear whether the Hand means to turn heroes back from the Still Lake or to…",
       "document": "The Black Scale Pact",
       "path": "chronicles/the-black-scale-pact.md",
       "url": "https://github.com/Aquaslopper/Alderich/blob/main/chronicles/the-black-scale-pact.md"
+    },
+    {
+      "text": "Whether the Guild's oldest survey-book, the Book of the First Road, shows a far shore that no living keel has found, and whether the far kingdom of Erathor is that shore. Unresolved.",
+      "document": "The Cartographer's Oath",
+      "path": "chronicles/the-cartographers-oath.md",
+      "url": "https://github.com/Aquaslopper/Alderich/blob/main/chronicles/the-cartographers-oath.md"
+    },
+    {
+      "text": "Whether the oath's charge — to leave a door where the road ends — is a courtesy to travellers or a warning. Unresolved.",
+      "document": "The Cartographer's Oath",
+      "path": "chronicles/the-cartographers-oath.md",
+      "url": "https://github.com/Aquaslopper/Alderich/blob/main/chronicles/the-cartographers-oath.md"
+    },
+    {
+      "text": "Whether the Still Lake has ever been surveyed, and why no master has tried. Unresolved.",
+      "document": "The Cartographer's Oath",
+      "path": "chronicles/the-cartographers-oath.md",
+      "url": "https://github.com/Aquaslopper/Alderich/blob/main/chronicles/the-cartographers-oath.md"
+    },
+    {
+      "text": "What the far lantern wants, and whether it wants anything at all; whether it is a plea, a gift, or a door. Unresolved.",
+      "document": "The Counting-House",
+      "path": "chronicles/the-counting-house.md",
+      "url": "https://github.com/Aquaslopper/Alderich/blob/main/chronicles/the-counting-house.md"
+    },
+    {
+      "text": "Whether the Hand's price will be paid, refused, or stolen, and what the guild intends to do with a question asked of a flame. Unresolved.",
+      "document": "The Counting-House",
+      "path": "chronicles/the-counting-house.md",
+      "url": "https://github.com/Aquaslopper/Alderich/blob/main/chronicles/the-counting-house.md"
+    },
+    {
+      "text": "Whether the grey lamp of Tobin — which drifted south from Mirrormere and which Maren the Lampwright will not surrender — is the far lantern's match, its opposite, or its kin, and what happens when the two are set side by side as Avran asked. Unresolved.",
+      "document": "The Counting-House",
+      "path": "chronicles/the-counting-house.md",
+      "url": "https://github.com/Aquaslopper/Alderich/blob/main/chronicles/the-counting-house.md"
+    },
+    {
+      "text": "Whether the far lantern leans south because the Mournlands call it, or because something in the south leans toward it. Unresolved.",
+      "document": "The Counting-House",
+      "path": "chronicles/the-counting-house.md",
+      "url": "https://github.com/Aquaslopper/Alderich/blob/main/chronicles/the-counting-house.md"
+    },
+    {
+      "text": "What sleeps in the deep seam, and whether the grey crown the hobgoblins bore at the Anvil Gate was copied from the seal's mark or given by it. Unresolved.",
+      "document": "The Embervein Price",
+      "path": "chronicles/the-embervein-price.md",
+      "url": "https://github.com/Aquaslopper/Alderich/blob/main/chronicles/the-embervein-price.md"
+    },
+    {
+      "text": "Why the forge-fire at Ironhold has burned three shades greyer since Fademoon, and whether the clans' silence is prudence or a bargain. Unresolved.",
+      "document": "The Embervein Price",
+      "path": "chronicles/the-embervein-price.md",
+      "url": "https://github.com/Aquaslopper/Alderich/blob/main/chronicles/the-embervein-price.md"
+    },
+    {
+      "text": "Whether the far kingdom of Erathor, whose envoy came to the Hollow Quay, keeps a seam of its own that sings. Unresolved.",
+      "document": "The Embervein Price",
+      "path": "chronicles/the-embervein-price.md",
+      "url": "https://github.com/Aquaslopper/Alderich/blob/main/chronicles/the-embervein-price.md"
+    },
+    {
+      "text": "The far kingdom keeps a Thornwood, Wardens, and an Ashen Marches of its own, and an Elira, and was founded, by its own reckoning, 412 years ago — the year of our own Crown. Whether Erathor is kin, echo, or a face the Still Lake has shown us, no clerk of Aldur can say. Unresolved.",
+      "document": "The Far Shore",
+      "path": "chronicles/the-far-shore.md",
+      "url": "https://github.com/Aquaslopper/Alderich/blob/main/chronicles/the-far-shore.md"
+    },
+    {
+      "text": "The crewless ship that came to the Hollow Quay at Duskmoon bore a black scale and no crew. Avran knew the mark and would not speak of it. Unresolved.",
+      "document": "The Far Shore",
+      "path": "chronicles/the-far-shore.md",
+      "url": "https://github.com/Aquaslopper/Alderich/blob/main/chronicles/the-far-shore.md"
+    },
+    {
+      "text": "Whether the far lantern is a plea, a gift, or a bait, and whether its flame feeds on the dark it is carried through. Unresolved.",
+      "document": "The Far Shore",
+      "path": "chronicles/the-far-shore.md",
+      "url": "https://github.com/Aquaslopper/Alderich/blob/main/chronicles/the-far-shore.md"
+    },
+    {
+      "text": "Whether the Hearth of Hesta stands on the first hearth of the First Age, and whether the Hearthstone is a stone or a god's sleep. Unresolved.",
+      "document": "The Hearthfire",
+      "path": "chronicles/the-hearthfire.md",
+      "url": "https://github.com/Aquaslopper/Alderich/blob/main/chronicles/the-hearthfire.md"
+    },
+    {
+      "text": "Why the stone took no memory in the winter now ending, and whether it is saving its price for something greater. Unresolved.",
+      "document": "The Hearthfire",
+      "path": "chronicles/the-hearthfire.md",
+      "url": "https://github.com/Aquaslopper/Alderich/blob/main/chronicles/the-hearthfire.md"
+    },
+    {
+      "text": "Whether the far lantern now lodged at the Hollow Quay burns with a hearth-flame, and whether Hesta's stone would know it. Unresolved.",
+      "document": "The Hearthfire",
+      "path": "chronicles/the-hearthfire.md",
+      "url": "https://github.com/Aquaslopper/Alderich/blob/main/chronicles/the-hearthfire.md"
     },
     {
       "text": "Whether the grey lamp carries Tobin's soul or something that has learned to speak in his name, no cleric of Mirrormere can say. The packet of the Black Scale Pact that came ashore at Stormhaven bears a tally of forty-three lamps — our exact number, though no tally was kept outside the village. And the Nightscale warns us not to gaze upon…",
@@ -1902,6 +3143,24 @@
       "document": "The Seal of Nine",
       "path": "chronicles/the-seal-of-nine.md",
       "url": "https://github.com/Aquaslopper/Alderich/blob/main/chronicles/the-seal-of-nine.md"
+    },
+    {
+      "text": "Whether the bell is the Sunken Bell the Circle catalogs as a relic of the Second Age, and whether it was cast to call the dead or to warn the living. Unresolved.",
+      "document": "The Sunken Bell",
+      "path": "chronicles/the-sunken-bell.md",
+      "url": "https://github.com/Aquaslopper/Alderich/blob/main/chronicles/the-sunken-bell.md"
+    },
+    {
+      "text": "Why it rang a second time in the winter of Year 412, and why the second ring came from upstream, though no bell hangs there. Unresolved.",
+      "document": "The Sunken Bell",
+      "path": "chronicles/the-sunken-bell.md",
+      "url": "https://github.com/Aquaslopper/Alderich/blob/main/chronicles/the-sunken-bell.md"
+    },
+    {
+      "text": "Whether the Nightscale's Grey Market at Saltmere trades in the coins the drowned leave on the banks, and whether the bell's ring the night the far ship came into the Hollow Quay was one calling answered by another. Unresolved.",
+      "document": "The Sunken Bell",
+      "path": "chronicles/the-sunken-bell.md",
+      "url": "https://github.com/Aquaslopper/Alderich/blob/main/chronicles/the-sunken-bell.md"
     },
     {
       "text": "A wight has since been seen walking the King's Road north of Mirrormere — the very road named in Quest Scroll: The Iron Crown — shod in Velmoran grey and wearing a ring bearing the sigil of House Alderich, a tree entwined with a crown. Those who saw it say it called out Serrick's name in Serrick's own voice. Whether this is the dead lord…",
