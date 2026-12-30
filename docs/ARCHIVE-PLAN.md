@@ -43,6 +43,8 @@ Nothing in a folio is typed by hand. A world that invents a `happenings/` drawer
 new table column or a new "Unresolved" convention appears in the Hall on the next
 harvest, with no change to the Core. The digest in `data/worlds.json` remains the Core's
 small curated index of turnings; the folio is the world's own shape, read straight from it.
+Because the digest and its `turns` are tended by hand, a website update is not complete
+with the harvest alone — see `tasks/update-the-hall.md` for the full checklist.
 
 This is Stage II's discovery principle — categories from the world's shelves, never
 hard-coded — reached without waiting for the worlds to grow large.

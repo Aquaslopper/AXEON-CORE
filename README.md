@@ -49,6 +49,8 @@ python3 -m http.server 8000
 
 Then open `/site/`. The two world folios need no upkeep: every run of `tools/harvest.py` rebuilds them from each world's own scrolls. Only the Core's own record is written by hand — a dated entry in `turns` in [`data/worlds.json`](data/worlds.json) for a turn the Core itself takes, and the matching line in `records/`; merging to `main` publishes it.
 
+**When tasking an agent to update the website:** tell it to tend *both* layers — run the harvest *and* update the hand-written sections (`turns`, the curated digest in `data/worlds.json`, and the matching lines in `records/`) to reflect what the worlds have written since the last update. The full checklist is in [`tasks/update-the-hall.md`](tasks/update-the-hall.md).
+
 ## Deliver the sealed core
 
 Copy `worldagents.md` into each world as `AGENTS.md`, or use:
