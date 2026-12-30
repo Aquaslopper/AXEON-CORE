@@ -26,10 +26,10 @@
 
 ## Core seal
 
-- `AGENTS.md` — sealed at the Core; `worldagents.md` is its carry-copy for this world's `AGENTS.md`
-- Core `AGENTS.md` seal: `7296cccf40f2ef29dbf374cd3568fcc5ee8c7ed41439ee7f3bddbbac27713378`
-- Carry-copy `worldagents.md` seal: `5d1600b5ce853b17bb6be471418e2289b228b022d7e731ccc23098a832be02d3`
-- Dispatch status: **delivered and verified** — world `AGENTS.md` blob `492d917cef38faa19a67c1ffb510f2e67a21ac42` matches `worldagents.md`
+- `worldagents.md` — the sealed law, kept at the Core; this world holds it as its `AGENTS.md`
+- Sealed `worldagents.md` sha256 (`AGENTS.sha256`): `fd8acc14cb46a708014303ac920de6901063f7655d2efa933078f33e2c9fe783`
+- Seal check: this world's `AGENTS.md` against `worldagents.md` only — the Core repo's own `AGENTS.md` is not sealed, not dispatched, and not checked
+- Dispatch status: **delivered and verified** — world `AGENTS.md` blob `e3c9b1b781cfea09fa32aa7c65f19cc44a11674e` matches `worldagents.md`
 
 ## Growth log
 
@@ -47,3 +47,4 @@
 | 2026-12-30 | Updated `AGENTS.md` in the world to match the Core's `worldagents.md` carry-copy (`492d917cef38faa19a67c1ffb510f2e67a21ac42`). |
 | 412 FY · third winter | Tale V (*The Ledger of Lamps*) and the `crown/` drawer (`economy-and-trade.md`, `treasury-and-finance.md`, `military-of-erathor.md`, `politics-law-and-succession.md`) plus `tools/crown_ledger.py` and generated `data/*.json` codex files: Keeper Petra Vale lays out 9,875 flames in against 9,525 out; the Council refuses the lantern tax, signs the Ironkin Toll Loan with Karga Ironvein's audit, and doubles the Emberwatch convoy while Duke Cassian advances garrison pay and demands a spring High Assize on the vacancy petition. Unresolved: how the Assize will rule, and who pays the Marches levies. |
 | 412 FY · late winter | Tale VI (*The Cipher of the Grey Gull*) and *The Far-Shore Dossier* (`lore/the-far-shore-dossier.md`): Captain Sef delivers the 41-page Stormhaven cipher naming the Nightscale, Kerrin of the Quays, the Hollow Quay, the Grey Lamp of Tobin, and a broken Sanctum leaf naming High Matron Elira among eight others; the temple book enters the far counting-house lamp alongside its own, and the moth-ledgers are kept henceforth in two copies. Unresolved: who is holding the two kingdoms up as mirrors, and what happens when both lamps are set side by side. |
+| 2026-12-30 | The seal is re-pointed to `worldagents.md` (`AGENTS.sha256`): this world's `AGENTS.md` is checked against `worldagents.md` only (blob `e3c9b1b7…`, verified byte-identical), and the Core repo's own `AGENTS.md` is no longer sealed or dispatched. Sealed sha256 `fd8acc14…e783`. |

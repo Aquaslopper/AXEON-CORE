@@ -11,9 +11,9 @@ The sealed heart of two fantasy worlds. It gives both worlds their law, and keep
 
 ## What lives here
 
-- [`AGENTS.md`](AGENTS.md) — the sealed core file. It tells each world how reality works, what it is, and how it grows. Written and changed **only here**.
-- [`worldagents.md`](worldagents.md) — the exact copy of `AGENTS.md` meant for both worlds. Copy this file into Erathor and Alderich under the name `AGENTS.md`, unchanged.
-- [`AGENTS.sha256`](AGENTS.sha256) — the seal. Proof both files are identical and unaltered.
+- [`AGENTS.md`](AGENTS.md) — this repository's own agent guide. It is **not** the sealed law: it is not carried into either world, and the seal does not check it.
+- [`worldagents.md`](worldagents.md) — the sealed law. It tells each world how reality works, what it is, and how it grows. Written and changed **only here**; copy this file into Erathor and Alderich under the name `AGENTS.md`, unchanged.
+- [`AGENTS.sha256`](AGENTS.sha256) — the seal: the sha256 of `worldagents.md` only. Proof that each kingdom's `AGENTS.md` is byte-identical to `worldagents.md` and unaltered. It does not cover this repo's `AGENTS.md`.
 - [`records/`](records/) — the record of both worlds: their canon, their present state, and every turn of their growth.
 - [`site/`](site/) — the **Hall of Records**: a fantasy-style chronicle website with the newest turns first. It has six views: the Hall itself, a deep folio for each kingdom, **The Chronicle** (a news desk with a merged feed and a search across the whole record), **The Twin Crowns** (the two worlds compared side by side), and **The Law**.
 - [`assets/`](assets/) — painted banners of both capitals for the Hall of Records.
@@ -26,7 +26,7 @@ The sealed heart of two fantasy worlds. It gives both worlds their law, and keep
 
 ## The rules
 
-1. **One core, never edited in the worlds.** `AGENTS.md` is written only in AXEON CORE. Both worlds receive the exact same file. If a world's copy ever differs, restore the sealed one.
+1. **One core, never edited in the worlds.** `worldagents.md` is written only in AXEON CORE. Both worlds receive it unchanged as their `AGENTS.md`. If a world's `AGENTS.md` ever differs from `worldagents.md`, restore the sealed copy. (The seal checks each kingdom's `AGENTS.md` against `worldagents.md` only — never this repo's own `AGENTS.md`.)
 2. **The worlds know none of this.** To them the Axeon Core is only the fairytale told in `AGENTS.md`. Never bring this repo's name, links, records, or notes into a world.
 3. **Each world lives its own life.** Its people, gods, maps, and chronicles are maintained inside its own world, by its own agents, in its own voice.
 4. **Here we keep the record.** We watch both worlds, note their growth, and guide their agents through the sealed core.

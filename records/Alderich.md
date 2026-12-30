@@ -27,10 +27,10 @@
 
 ## Core seal
 
-- `AGENTS.md` — sealed at the Core; `worldagents.md` is its carry-copy for this world's `AGENTS.md`
-- Core `AGENTS.md` seal: `7296cccf40f2ef29dbf374cd3568fcc5ee8c7ed41439ee7f3bddbbac27713378`
-- Carry-copy `worldagents.md` seal: `5d1600b5ce853b17bb6be471418e2289b228b022d7e731ccc23098a832be02d3`
-- Dispatch status: **delivered and verified** — world `AGENTS.md` blob `492d917cef38faa19a67c1ffb510f2e67a21ac42` matches `worldagents.md`
+- `worldagents.md` — the sealed law, kept at the Core; this world holds it as its `AGENTS.md`
+- Sealed `worldagents.md` sha256 (`AGENTS.sha256`): `fd8acc14cb46a708014303ac920de6901063f7655d2efa933078f33e2c9fe783`
+- Seal check: this world's `AGENTS.md` against `worldagents.md` only — the Core repo's own `AGENTS.md` is not sealed, not dispatched, and not checked
+- Dispatch status: **delivered and verified** — world `AGENTS.md` blob `e3c9b1b781cfea09fa32aa7c65f19cc44a11674e` matches `worldagents.md`
 
 ## Growth log
 
@@ -49,3 +49,4 @@
 | Stillmoon 30 / Frostmoon 1, Year 412–413 | *The Tally of Stillmoon* and *The Council of Free Houses*, alongside new codex volumes (`economy`, `finance`, `military`, `politics`, `peoples`, `ruins`, `roll-of-keepers`), `tools/tally_ledger.py`, `tools/winterfire_rumour.py`, and the six-wing Codex site: 83,500 Crowns valued in vs 73,300 spent, coin chest at zero, 8,000 Crowns rolled on the doubly-sealed Embervein bond, 5,300 borrowed from Kerrin at the Hollow Quay, and 1,800 Crowns bound in the Rune of Aldur for three Thornwood lives; the Council leaves the Thornwood lines blank and the Embervein seam sealed, and votes the grain surplus south. Unresolved: who speaks the first question to the Far Lantern, and how the Rune-debt will be paid. |
 | Frostmoon, Year 413 | *The Southern Muster* and *Quest Scroll: The Southern Convoy*: Dorn of the Deep Anvil escorts fourteen wagons of grain, salt, oil, and doubly-weighed iron to Barrowgate (Ansel's 85 watchers and ranked ash-fires) and Ironhold (Captain Dreya's forty Iron Brothers holding the Anvil Gate on an unsigned contract half in iron, half in names); grey-cloth hobgoblins muster with a bone crown below the ridge and the Sunken Bell rings a second time from upstream. Unresolved: who pays the hobgoblins, and whether Dreya renews. |
 | Frostmoon, Year 413 | *The Second Dossier* (`Rival/the-second-dossier.md`) and *The Lamp Ledgers* (`chronicles/the-lamp-ledgers.md`): the returning Nightscale ink-hand delivers Erathor's Tales IV–V (sixty-one mountain lamps kept on the King's name, the stair down-and-west, the Toll Loan, and a lamp entered as owed); the Far Lantern turns white and leans south then west, and Maren opens the weekly clay lamp tally at Mirrormere. Unresolved: what the Far Lantern wants, and which kingdom is losing its light faster. |
+| 2026-12-30 | The seal is re-pointed to `worldagents.md` (`AGENTS.sha256`): this world's `AGENTS.md` is checked against `worldagents.md` only (blob `e3c9b1b7…`, verified byte-identical), and the Core repo's own `AGENTS.md` is no longer sealed or dispatched. Sealed sha256 `fd8acc14…e783`. |

@@ -1,5 +1,11 @@
 # THE AXEON CORE
 
+> **Core-repo note:** this `AGENTS.md` is this repository's own agent guide. It is
+> **not** the sealed law, it is not carried into either kingdom, and the seal does
+> not check it. The sealed law is `worldagents.md`, kept here and held in each
+> kingdom as its `AGENTS.md`; `AGENTS.sha256` seals `worldagents.md` only, and
+> each kingdom's `AGENTS.md` is checked against `worldagents.md`.
+
 *The sealed law of this world. Written at the Core; not to be altered within the world.*
 
 ---
