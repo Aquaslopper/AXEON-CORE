@@ -7,22 +7,40 @@
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
+  <!-- Reusable gilded acanthus corner piece, carved in the manner of Heroes of Might and Magic III -->
+  <svg class="svg-defs" aria-hidden="true" focusable="false">
+    <defs>
+      <symbol id="gilded-corner" viewBox="0 0 96 96">
+        <path d="M4 4 H92 L84 14 H16 V84 L4 92 Z" fill="url(#corner-gold)" stroke="#4a2e0c" stroke-width="1.6"/>
+        <path d="M16 16 H72 C54 18 44 24 36 36 C32 42 30 52 30 70 L16 72 Z" fill="#14244c" stroke="#f6dc91" stroke-width="1.2"/>
+        <path d="M18 18 C36 18 50 24 54 36 C57 46 50 54 42 52 C35 50 35 42 41 40 C45 39 47 42 46 45"
+              fill="none" stroke="url(#corner-gold)" stroke-width="4.5" stroke-linecap="round"/>
+        <path d="M18 18 C18 36 24 50 36 54 C46 57 54 50 52 42 C50 35 42 35 40 41 C39 45 42 47 45 46"
+              fill="none" stroke="url(#corner-gold)" stroke-width="4.5" stroke-linecap="round"/>
+        <path d="M18 18 C30 20 36 28 36 36 M18 18 C20 30 28 36 36 36" fill="none" stroke="#fff0bd" stroke-width="1.1" opacity=".75"/>
+        <circle cx="21" cy="21" r="4.2" fill="#f7df96" stroke="#5b3a10" stroke-width="1.2"/>
+        <circle cx="62" cy="11" r="2.2" fill="#f7df96" stroke="#5b3a10" stroke-width=".8"/>
+        <circle cx="11" cy="62" r="2.2" fill="#f7df96" stroke="#5b3a10" stroke-width=".8"/>
+        <path d="M72 14 L80 22 L72 30 L64 22 Z" fill="#e8c46c" stroke="#5b3a10" stroke-width="1"/>
+      </symbol>
+      <linearGradient id="corner-gold" x1="0" y1="0" x2="1" y2="1">
+        <stop offset="0" stop-color="#fff0b8"/>
+        <stop offset=".35" stop-color="#d8ad52"/>
+        <stop offset=".7" stop-color="#a9772b"/>
+        <stop offset="1" stop-color="#f0d287"/>
+      </linearGradient>
+    </defs>
+  </svg>
+
   <div class="frame">
-    <span class="corner tl" aria-hidden="true"></span>
-    <span class="corner tr" aria-hidden="true"></span>
-    <span class="corner bl" aria-hidden="true"></span>
-    <span class="corner br" aria-hidden="true"></span>
+    <span class="frame-ornament tl" aria-hidden="true"><svg><use href="#gilded-corner"/></svg></span>
+    <span class="frame-ornament tr" aria-hidden="true"><svg><use href="#gilded-corner"/></svg></span>
+    <span class="frame-ornament bl" aria-hidden="true"><svg><use href="#gilded-corner"/></svg></span>
+    <span class="frame-ornament br" aria-hidden="true"><svg><use href="#gilded-corner"/></svg></span>
 
     <header class="masthead">
-      <div class="crest" aria-hidden="true">
-        <svg viewBox="0 0 80 96" role="img">
-          <path d="M40 4 L54 16 L50 30 L30 30 L26 16 Z" fill="#c9a24a" stroke="#4e3310" stroke-width="2"/>
-          <path d="M12 32 Q40 20 68 32 Q64 54 40 58 Q16 54 12 32 Z" fill="#e3c06e" stroke="#4e3310" stroke-width="2.5"/>
-          <path d="M16 34 Q40 26 64 34 Q60 48 40 52 Q20 48 16 34 Z" fill="#9d7428"/>
-          <rect x="36" y="54" width="8" height="36" rx="2" fill="#7b4c1e" stroke="#4e3310" stroke-width="1.5"/>
-          <path d="M30 88 L50 88 L46 94 L34 94 Z" fill="#c9a24a" stroke="#4e3310" stroke-width="1.5"/>
-          <circle cx="40" cy="30" r="4" fill="#f6e3a8" stroke="#4e3310" stroke-width="1.5"/>
-        </svg>
+      <div class="crest-niche" title="The Arms of the Axeon">
+        <img data-asset="../assets/axeon-crest.jpg" alt="The gilded axe and twin dragons of the Axeon Core">
       </div>
       <div class="titles">
         <p class="over">&#10038; THE SEALED ARCHIVE &#10038;</p>
@@ -32,12 +50,35 @@
       <div class="seal-plaque" id="seal-plaque">Loading the seal&hellip;</div>
     </header>
 
+    <div class="panorama" role="img" aria-label="The gilded citadel of the Axeon above the two kingdoms">
+      <span class="pane-corner tl" aria-hidden="true"></span>
+      <span class="pane-corner tr" aria-hidden="true"></span>
+      <span class="pane-corner bl" aria-hidden="true"></span>
+      <span class="pane-corner br" aria-hidden="true"></span>
+      <div class="panorama-nameplate"><span>&#10038;</span> THE CITADEL ABOVE TWO KINGDOMS <span>&#10038;</span></div>
+    </div>
+
     <nav class="tabs" aria-label="Hall of Records navigation">
       <button class="tab active" data-view="hall">Hall of Records</button>
       <button class="tab" data-view="erathor">Erathor</button>
       <button class="tab" data-view="alderich">Alderich</button>
       <button class="tab" data-view="law">The Law</button>
     </nav>
+
+    <div class="command-bar" aria-label="Chronicle status">
+      <div class="resources" id="resources"></div>
+      <div class="hero-card">
+        <div class="hero-portrait">
+          <img data-asset="../assets/axeon-keeper-portrait.jpg" alt="The Keeper of the Core, bearing the illuminated chronicle">
+        </div>
+        <div class="hero-info">
+          <strong class="hero-name">THE KEEPER OF THE CORE</strong>
+          <span class="hero-class">Warden of the Sealed Scrolls</span>
+          <div class="condition" id="condition"><span class="condition-bar"></span><span class="condition-text">Seal intact</span></div>
+          <em class="hero-motto" id="hero-motto">The axe rests here. The worlds go on.</em>
+        </div>
+      </div>
+    </div>
 
     <main id="content" class="parchment" aria-live="polite">
       <p class="loading">Unrolling the chronicles&hellip;</p>

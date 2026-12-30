@@ -17,6 +17,27 @@ const esc = (s) => String(s).replace(/[&<>"']/g, (c) => ({
 const basePrefix = location.pathname.replace(/\/[^/]*$/, '').endsWith('/site') ? '../' : '';
 const asset = (path) => basePrefix + path.replace(/^\.\.\//, '');
 
+// Resolve the painted heraldry, panorama and hero portrait from the shared assets folder.
+document.querySelectorAll('[data-asset]').forEach((el) => { el.src = asset(el.dataset.asset); });
+document.documentElement.style.setProperty(
+  '--panorama-image', `url("${asset('../assets/axeon-citadel-banner.jpg')}")`
+);
+document.documentElement.style.setProperty(
+  '--background-image', `url("${asset('../assets/axeon-background.jpg')}")`
+);
+
+// Gilded HoMM3-style resource icons.
+function resourceIcon(kind) {
+  const icons = {
+    scroll: '<rect x="4" y="5" width="16" height="14" rx="2" fill="#f4e4bc" stroke="#694515" stroke-width="1.5"/><path d="M7 9h10M7 12h10M7 15h6" stroke="#8a5b27" stroke-width="1.4"/><path d="M3 6v12M21 6v12" stroke="#f7dc93" stroke-width="2.4" stroke-linecap="round"/>',
+    crown: '<path d="M3 17h18l-1.5-9-5 4L12 6l-2.5 6-5-4z" fill="#e8c46c" stroke="#694515" stroke-width="1.4"/><rect x="4" y="18" width="16" height="2.5" rx="1" fill="#f7dc93" stroke="#694515" stroke-width="1"/><circle cx="12" cy="14" r="1.4" fill="#8b222b"/>',
+    book: '<path d="M12 7C10 5 7 5 4 5v13c3 0 6 0 8 2z" fill="#2c457d" stroke="#f7dc93" stroke-width="1.4"/><path d="M12 7c2-2 5-2 8-2v13c-3 0-6 0-8 2z" fill="#3b5792" stroke="#f7dc93" stroke-width="1.4"/><path d="M12 7v13" stroke="#f7dc93" stroke-width="1.4"/>',
+    hourglass: '<path d="M6 3h12v2l-5 6 5 6v2H6v-2l5-6-5-6z" fill="#d8ae57" stroke="#694515" stroke-width="1.4"/><path d="M5 3h14M5 21h14" stroke="#f7dc93" stroke-width="2" stroke-linecap="round"/><path d="M9 19h6" fill="#f7dc93"/>',
+    seal: '<circle cx="12" cy="12" r="8" fill="#a6323b" stroke="#f7dc93" stroke-width="1.6"/><circle cx="12" cy="12" r="5.5" fill="none" stroke="#f7dc93" stroke-width=".8" opacity=".7"/><path d="M12 8v8M8.5 12h7" stroke="#f7dc93" stroke-width="1.6"/>'
+  };
+  return `<svg viewBox="0 0 24 24" aria-hidden="true">${icons[kind] || icons.seal}</svg>`;
+}
+
 const worldById = (id) => data.worlds.find((w) => w.id === id);
 
 function worldLabel(id) {
@@ -254,8 +275,31 @@ Promise.all([
     data = json;
     news = newsJson;
     const live = news && news.coreSeal && news.coreSeal.intactEverywhere;
-    plaque.innerHTML = `<strong>Seal Intact</strong>${live ? '&#10022; Both worlds' : '&#10038; Two Kingdoms'}<code>${esc(data.core.seal.slice(0, 16))}&hellip;${esc(data.core.seal.slice(-6))}</code>`;
+    plaque.innerHTML = `<strong>${live ? 'Seal Intact' : 'The Sealed Archive'}</strong>${live ? '&#10022; Both worlds' : '&#10038; Two Kingdoms'}<code>${esc(data.core.seal.slice(0, 16))}&hellip;${esc(data.core.seal.slice(-6))}</code>`;
     motto.textContent = data.core.motto;
+    document.getElementById('hero-motto').textContent = data.core.motto;
+
+    const worldNews = news && news.worlds ? Object.values(news.worlds) : [];
+    const totalScrolls = worldNews.reduce((n, w) => n + (w.scrollCount || 0), 0);
+    const totalShelves = worldNews.reduce((n, w) => n + Object.keys(w.shelves || {}).length, 0);
+    const intact = worldNews.filter((w) => w.sealIntact).length;
+    const slots = [
+      ['scroll', totalScrolls, 'Scrolls'],
+      ['crown', data.worlds.length, 'Kingdoms'],
+      ['book', totalShelves, 'Shelves'],
+      ['hourglass', data.turns.length, 'Turns'],
+      ['seal', `${intact}/${data.worlds.length}`, 'Seals']
+    ];
+    document.getElementById('resources').innerHTML = slots.map(([icon, value, label]) =>
+      `<div class="resource-slot">${resourceIcon(icon)}<span class="resource-text"><span class="resource-value">${esc(value)}</span><span class="resource-label">${esc(label)}</span></span></div>`
+    ).join('');
+
+    const condition = document.getElementById('condition');
+    const allIntact = live && intact === data.worlds.length;
+    condition.classList.toggle('warn', Boolean(news) && !allIntact);
+    condition.querySelector('.condition-text').textContent = !news
+      ? 'Seal unchecked'
+      : (allIntact ? 'Seal intact · both worlds' : 'Seal drifted');
     render();
   })
   .catch(() => {
