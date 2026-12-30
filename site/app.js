@@ -53,6 +53,10 @@ function newsCard(w) {
   return `<article class="news-card">
     <div class="news-head">${badge(w.id)} ${sealBadge(w.id)}</div>
     <p class="news-when">Last heard from: ${fmtDate(n.pushedAt)}</p>
+    ${n.scrollCount ? `<h3>The Archive</h3>
+      <p class="news-meta"><strong>${esc(n.scrollCount)} scrolls</strong> across ${Object.keys(n.shelves || {}).length} shelves${n.treeTruncated ? ' (partial listing)' : ''}.</p>
+      ${n.newScrolls && n.newScrolls.length ? `<p class="news-meta"><strong>New scrolls since last harvest:</strong> ${n.newScrolls.map((f) => `<code>${esc(f)}</code>`).join(' ')}</p>` : ''}
+      <p class="news-shelves">${Object.entries(n.shelves || {}).sort((a, b) => b[1] - a[1]).map(([s, c]) => `<span>${esc(s)} <b>${esc(c)}</b></span>`).join('')}</p>` : ''}
     ${latest ? `<h3>Latest turn</h3>
       <p class="news-commit"><a href="${esc(latest.url)}" target="_blank" rel="noopener">${esc(latest.title)}</a></p>
       <p class="news-meta">${esc(latest.sha)} · ${esc(latest.author || 'unknown scribe')} · ${fmtDate(latest.date)}</p>` : ''}

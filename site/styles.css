@@ -236,6 +236,16 @@ body {
 .seal-unknown { color: var(--ink-soft); background: rgba(107, 74, 23, .1); border-color: rgba(107, 74, 23, .4); }
 .news-commit { margin: 0 0 3px !important; font-size: 15px !important; font-weight: 700; line-height: 1.4 !important; }
 .news-meta { margin: 0 0 9px !important; font-size: 12.5px !important; line-height: 1.5 !important; color: var(--ink-soft) !important; }
+.news-shelves { display: flex; flex-wrap: wrap; gap: 4px; margin: 0 0 12px !important; }
+.news-shelves span {
+  font-size: 10.5px;
+  letter-spacing: .04em;
+  padding: 2px 6px;
+  background: rgba(107, 74, 23, .12);
+  border: 1px solid rgba(107, 74, 23, .3);
+  color: var(--ink-soft);
+}
+.news-shelves b { color: #4a2f12; }
 .news-card .gold-btn { margin-top: 6px; }
 
 h2 {

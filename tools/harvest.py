@@ -46,7 +46,7 @@ def first_line(text):
     return (text or "").strip().splitlines()[0] if (text or "").strip() else ""
 
 
-def harvest_world(world, core_sha):
+def harvest_world(world, core_sha, previous_files):
     slug = world["link"].rstrip("/").split("github.com/")[-1]
     print(f"Reading {slug} ...")
     repo = get(f"/repos/{slug}")
@@ -58,6 +58,16 @@ def harvest_world(world, core_sha):
     issues = get(f"/repos/{slug}/issues?state=open&per_page=6&sort=updated&direction=desc") or []
     law = get(f"/repos/{slug}/contents/AGENTS.md?ref={branch}")
     law_sha = law.get("sha") if isinstance(law, dict) else None
+    tree = get(f"/repos/{slug}/git/trees/{branch}?recursive=1")
+    file_paths = sorted(
+        e["path"] for e in (tree or {}).get("tree", [])
+        if e.get("type") == "blob"
+    )
+    shelves = {}
+    for path in file_paths:
+        shelf = path.split("/")[0] if "/" in path else "(root)"
+        shelves[shelf] = shelves.get(shelf, 0) + 1
+    new_scrolls = [p for p in file_paths if p not in previous_files] if previous_files else []
 
     latest_commits = []
     for c in commits:
@@ -82,6 +92,11 @@ def harvest_world(world, core_sha):
         "sealIntact": law_sha == core_sha,
         "sealBlob": law_sha,
         "openNotices": repo.get("open_issues_count", 0),
+        "scrollCount": len(file_paths),
+        "shelves": shelves,
+        "filePaths": file_paths,
+        "newScrolls": new_scrolls,
+        "treeTruncated": bool((tree or {}).get("truncated", False)),
         "latestCommits": latest_commits,
         "changedFiles": changed_files,
         "recentScrolls": [
@@ -119,11 +134,12 @@ def main():
     core_sha = git_blob_sha(CORE_LAW)
     worlds = {}
     for world in config["worlds"]:
-        result = harvest_world(world, core_sha)
+        old = previous.get(world["id"], {})
+        result = harvest_world(world, core_sha, set(old.get("filePaths", [])))
         if result:
             worlds[world["id"]] = result
             status = "seal intact" if result["sealIntact"] else "SEAL DRIFTED"
-            print(f"  {world['name']}: {status}")
+            print(f"  {world['name']}: {status}, {result['scrollCount']} scrolls, {len(result['newScrolls'])} new")
         elif world["id"] in previous:
             worlds[world["id"]] = previous[world["id"]]
             print(f"  Keeping last known news for {world['id']}")
