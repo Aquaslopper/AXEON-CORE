@@ -1,0 +1,333 @@
+{
+  "id": "erathor",
+  "name": "Erathor",
+  "epithet": "The Hold of the Lantern",
+  "source": "https://github.com/Aquaslopper/Erathor",
+  "keptAt": "The Royal Archives of Aurenhold",
+  "intro": "A kingdom in the classic style: knights, clerics, sorcerers and elementals, ruins older than the Crown, and a throne that is not yet secure. Every scroll here is drawn from Erathor's own archive; nothing is written into the world by the Core.",
+  "peoples": [
+    {
+      "name": "Humans",
+      "epithet": "the numerous",
+      "text": "Short-lived, adaptable, and everywhere. Crownland humans farm and soldier; Gullhaven folk plead a non-existent innocence to customs officers; the Marches mine, herd ash-goats, and bar their doors against the Below. Most of Erathor's kings, clerics, and troublemakers have been human, in roughly that order of frequency."
+    },
+    {
+      "name": "Sylvari",
+      "epithet": "the First Wood's children",
+      "text": "Elves of the Thornwood, long-lived and longer-memoried, who hold that the forest was here before the gods built their towers. Each carries a namesake tree planted at birth; to harm it after the elf's death is murder in Sylvari law."
+    },
+    {
+      "name": "Ironkin",
+      "epithet": "the mountain's creditors",
+      "text": "Dwarves of the Ironvein under the Council of Kharr: master smiths, engineers, and the kingdom's bankers. They hold their debts and their grudges in perfect, written order."
+    },
+    {
+      "name": "Fenlings",
+      "epithet": "the marsh folk",
+      "text": "Small, quick, amphibious people of the Duskmere; boat-builders and guides who know every channel of the marsh, including the ones that only exist on Tuesdays."
+    },
+    {
+      "name": "Ashen Clans",
+      "epithet": "the Marcher folk",
+      "text": "Humans and orcs of the volcanic south-east, descended from the miners and legionaries who held the Marches against the Emberhost three generations ago. Not evil, not noble, and not interested in Aurenhold's opinion of either. They keep the only army that has ever fought a devil and come home."
+    },
+    {
+      "name": "The Vael",
+      "epithet": "the vanished",
+      "text": "Not human, elf, or Ironkin, and no living thing remembers meeting one. Their golems still stand guard, their script still resists translation, and their Spires still hold power. Whether they died, ascended, or are merely waiting is the second-oldest argument in Erathor."
+    },
+    {
+      "name": "The Emberhost",
+      "epithet": "the Belowborn",
+      "text": "Devils of the Below: imps, debt-collectors, and greater lords who arrive as gifts. They do not invade. They contract. An Emberhost lord's signature, once given, is the most reliable thing in the kingdom — which is precisely the problem."
+    }
+  ],
+  "regions": [
+    { "name": "Crownlands", "character": "Rolling farmland and the Lantern Road", "peoples": "Crownland humans", "notable": "The kingdom's breadbasket and its pride" },
+    { "name": "Thornwood", "character": "Old forest, paths that move", "peoples": "Sylvari, druids, Wardens", "notable": "Thornrest; nothing is mapped twice the same" },
+    { "name": "Ironvein Mountains", "character": "Mines, forges, lake-cities", "peoples": "Ironkin", "notable": "The kingdom's iron, steel, and loans" },
+    { "name": "Storm Peaks", "character": "Bare, haunted heights", "peoples": "Goats, hermits, golems", "notable": "Broken Vael Spires; weather with opinions" },
+    { "name": "Tidewater Coast", "character": "Ports, cliffs, smuggler coves", "peoples": "Gullhaven folk, Mora's priests", "notable": "Salt, fish, and plausible deniability" },
+    { "name": "Duskmere", "character": "Warm marsh, black water", "peoples": "Fenlings, Mora's marsh-priests", "notable": "Channels that change; the Sunken Temple" },
+    { "name": "Ashen Marches", "character": "Volcanic, ash-grey, watchful", "peoples": "Ashen Clans, Emberwatch garrison", "notable": "The only front line against the Below" }
+  ],
+  "distances": [
+    { "to": "Stonebridge", "from": "Aurenhold", "span": "1 day" },
+    { "to": "Thornrest", "from": "Aurenhold", "span": "3 days (if the forest permits)" },
+    { "to": "Gullhaven", "from": "Aurenhold", "span": "4 days" },
+    { "to": "Duskmere", "from": "Aurenhold", "span": "5 days" },
+    { "to": "Highspire", "from": "Aurenhold", "span": "6 days (bring a coat and a second coat)" },
+    { "to": "Emberwatch", "from": "Aurenhold", "span": "8 days (bring everything, and pray quietly)" }
+  ],
+  "capitalDetail": {
+    "name": "Aurenhold, the City of Lanterns",
+    "text": "Founded 412 years ago around the tower where Erathor the First relit the First Flame. White walls, grey roofs, and a hundred street-lanterns that burned without oil or smoke — until three years ago.",
+    "districts": [
+      { "name": "Palace Hill", "text": "The Aurelith palace, the regent's court, and the tower-temple of Aurel above it all. Closed to the public since the King's vanishing; half of it is closed to the regent, too." },
+      { "name": "The Lantern Quarter", "text": "Streets laid out in the shape of a rising sun. Every lamp here must be lit from the Flame by hand, nightly, by the Order. The Dimming began here." },
+      { "name": "Old Market & Guilds' Row", "text": "The shops a travelling party actually needs: the Great Guildhalls, the Dawnbrand Smithy, and the best eavesdropping in the kingdom." },
+      { "name": "The River Steps", "text": "Ferry, fish market, and the stairs every smuggler in the kingdom claims to have invented." }
+    ],
+    "haunts": [
+      { "name": "Temple of Aurel", "text": "Healing, wards, and the blessing of weapons. Mother Sella keeps the Flame — which is burning lower, visibly, for the first time in four centuries." },
+      { "name": "Great Guildhalls", "text": "Flame, Mind, Body and Spirit to Level 5; Tide to Level 3. Stone and Gale are told to go to Stonebridge and Highspire." },
+      { "name": "Dawnbrand Smithy", "text": "Master Khaz of the Ironkin. Sells steel, buys secrets." },
+      { "name": "The Lantern's Rest", "text": "Board, beds, and the city's best eavesdropping. Retainer: Old Bram, who saw everything and admits to nothing." },
+      { "name": "Royal Stables & Carters", "text": "Horses, mules, and the carter Imogen, who has driven the Lantern Road in every weather including the supernatural kind." }
+    ]
+  },
+  "towns": [
+    {
+      "name": "Gullhaven",
+      "epithet": "the starting town",
+      "region": "Tidewater Coast",
+      "text": "A western port of salt air, gulls, and customs officers who can be reasoned with. Where most parties begin, smuggled goods end, and honest work is briefly considered.",
+      "inn": "The Gull & Anchor — “No questions. Clean sheets.”",
+      "rumour": "The tide brought in a Vael door last Tuesday. It was shut; it is shut still; nobody's opening it.",
+      "temple": "Shrine of Mora; Guildhall of Tide (Lv. 2) and Gale (Lv. 1)",
+      "notable": "Captain Sef, ferryman, who charges extra for mysteries and carries them for free"
+    },
+    {
+      "name": "Stonebridge",
+      "epithet": "where the road crosses the river",
+      "region": "Ironvein foothills",
+      "text": "A fortified bridge-town under the Ironvein's shadow, built around a bridge older than the kingdom that no flood has ever moved.",
+      "inn": "The Keystone — beds like slabs, soup like mortar, welcome like family",
+      "rumour": "The Feast flame never arrived this year. The carrier still swears he lit it. Carriers don't lie about fire.",
+      "temple": "Shrine of Kharr; Guildhall of Stone (Lv. 3)",
+      "notable": "Master Tolka Ironvein, bridge-warden, who can name every stone in the bridge and one in the Ruins of Kharum she will not discuss after dark"
+    },
+    {
+      "name": "Duskmere",
+      "epithet": "the town on stilts",
+      "region": "Duskmere marsh",
+      "text": "A marsh town of boardwalks, frog-legs, and priests of Mora who baptize the dead as carefully as the living.",
+      "inn": "The Fenlight — windows lit with captured marsh-fire. No refunds if the light follows you home.",
+      "rumour": "Something has been rearranging the channels. The Fenlings blame the Sunken Temple; the Temple, presumably, blames us.",
+      "temple": "Temple of Mora (marsh rite); Body (Lv. 2) and Tide (Lv. 2)",
+      "notable": "Widow Fen, boat-guide, who has rowed more parties to the Sunken Temple than any two guides living — “guides plural, love. The other one's a ghost now.”"
+    },
+    {
+      "name": "Highspire (Spirefall)",
+      "epithet": "under the broken tower",
+      "region": "Storm Peaks",
+      "text": "A wind-scoured town in the shadow of the Hollow Tower, built by and for students who will not survive the term in statistically encouraging numbers.",
+      "inn": "The Falling Star — “Breakage charged. Existential dread complimentary.”",
+      "rumour": "The Tower's top floor has a door this year. Last year there were four. The year before, students.",
+      "temple": "Shrine of Aurel; the Conclave Academy — all schools to Lv. 5, if you can pass the entrance humiliation",
+      "notable": "High Sorcerer Veska, head of the Conclave, who grades entrance essays and omens"
+    },
+    {
+      "name": "Emberwatch",
+      "epithet": "the town that watches the volcano",
+      "region": "Ashen Marches",
+      "text": "A palisade town at the Marches' edge: miners, legionaries, clan warriors and their families, living beside the only frontier where the enemy is underneath.",
+      "inn": "The Last Wall — strong doors, stronger ale. The singing after the second bell is a clan matter.",
+      "rumour": "The Emberdeep sent up a mine-cart last week, full, with nobody pushing. The manifest says it was empty going down.",
+      "temple": "Garrison shrine of Aurel & Kharr; Spirit (Lv. 2) and Flame (Lv. 2)",
+      "notable": "Marshal Una Corvath, garrison commander, who holds the wall and the town's patience in one hand"
+    },
+    {
+      "name": "Thornrest",
+      "epithet": "the town you are not invited to",
+      "region": "Thornwood",
+      "text": "The Sylvari grove-town at the Thornwood's heart, reached — if at all — by following a Warden, in daylight, politely.",
+      "inn": "The Guests' Longhouse. Guests. That is the courtesy word.",
+      "rumour": "A human child walked out of the wood last spring, aged twelve, holding a lantern that has not gone out since. The Sylvari will not say whose it is.",
+      "temple": "The Syl-shrines; no guildhall — druidic teaching only, and only for Wardens",
+      "notable": "Warden-Prime Alyss, who decides who leaves the wood"
+    }
+  ],
+  "ruins": [
+    { "name": "Dragonspire Barrow", "where": "Storm Peaks", "danger": 4, "text": "The tomb of the last dragon — and, the kingdom hopes and fears, King Therion II, who entered three years ago and is officially only “delayed”. Entered so far by the King and by no one who has returned to file a report." },
+    { "name": "Sunken Temple of Vael", "where": "Under the Duskmere lake", "danger": 3, "text": "A drowned Spire-temple: golems, black water, and tide-magic older than Mora's marsh rite. Reachable only by Fenling boat, at slack water, with a Mora priest willing to lie to the marsh." },
+    { "name": "The Emberdeep Mines", "where": "Ashen Marches", "danger": 5, "text": "The Below, leaking. Ash-steel, devil-imps, and shafts no map survives. No party enters without a Spirit-ward and a written bargain with the garrison." },
+    { "name": "Ruins of Kharum", "where": "Ironvein foothills", "danger": 3, "text": "A Vael fortress-palace whose guardian golem still walks its rounds. The patrol is timed to the minute and has never varied; thieves call it a challenge, scholars a warning." },
+    { "name": "The Hollow Tower", "where": "Highspire", "danger": 3, "text": "The Conclave's trial-tower. The top floor changes. Students are advised not to count the floors from inside." },
+    { "name": "Barrow of the Lantern Knights", "where": "Crownlands, off the Lantern Road", "danger": 2, "text": "The first expedition's tomb. The Order re-seals it yearly. The seals are the puzzle." }
+  ],
+  "faith": {
+    "intro": "The gods of Erathor are not distant. They are present the way weather is present — and like weather, they are argued about.",
+    "gods": [
+      { "name": "Aurel", "epithet": "the Lantern-Bearer", "domain": "Light, oaths, roads, the hearth-flame", "symbol": "A lit lantern", "note": "Eldest of the gods and patron of the Crown; raised the first towers where the ley-lines surface. Rival of the Below in all things." },
+      { "name": "Mora", "epithet": "the Tide-Mother", "domain": "Sea, dreams, mercy, change", "symbol": "A wave over a crescent moon", "note": "Kind, and remembers every drowned sailor by name." },
+      { "name": "Kharr", "epithet": "the Ironfather", "domain": "Stone, forge, endurance, law of kin", "symbol": "An anvil under a hammer", "note": "God of the Ironkin. Hates unfinished work." },
+      { "name": "Syl", "epithet": "Lady of Thorns", "domain": "Forest, wild beasts, birth and rot", "symbol": "A thorn through a leaf", "note": "Speaks rarely. Her druids speak for her." },
+      { "name": "The Unnamed Below", "epithet": "the debt and the hunger", "domain": "Debt, fire underground, hunger", "symbol": "never carved", "note": "Master of the Emberhost, and the Lantern Order's whole reason for existing." }
+    ],
+    "courts": "The Elemental Courts — Flame, Tide, Stone and Gale — are older than the gods and answer to none of them. Temples keep a small court-shrine beside the god's altar, the way you leave a chair for a dangerous guest: not welcome, but acknowledged.",
+    "orders": [
+      { "name": "The Lantern Order", "text": "Clerics of Aurel and keepers of the Flame at Aurenhold. They light the city each dusk from the temple hearth, heal the poor at the Lantern Doors, and maintain the wards on every barrow and Spire they can reach. “We keep the light. That is all. That has always been all.”" },
+      { "name": "The Conclave of Spires", "text": "Sorcerers who study the ley-lines from Highspire, and quarrel with the Order's theology in every guildhall they can afford." },
+      { "name": "Mora's marsh-priests", "text": "Keepers of the Duskmere rite, who baptize the dead as carefully as the living and know what the black water remembers." }
+    ],
+    "holyDays": [
+      { "name": "Feast of First Light", "god": "Aurel", "text": "Every street-lantern in Erathor is relit from a single flame carried hand to hand from Aurenhold. This year's procession reached Stonebridge with an unlit lantern." },
+      { "name": "Tidegiving", "god": "Mora", "text": "The forgiving of debts owed to the sea: lost cargo, broken promises to drowned kin. An excellent day for smugglers." },
+      { "name": "The Hammerfall", "god": "Kharr", "text": "Ironkin smiths compete, and the losing anvil is thrown off a mountain, tradition demanding it." },
+      { "name": "Thornnight", "god": "Syl", "text": "The one night a year the Thornwood's paths are said to lead somewhere. No human map has ever recorded where." }
+    ]
+  },
+  "magic": {
+    "intro": "Power runs through the world in ley-lines — invisible rivers that surface at hills, springs, standing stones and the ruined Vael Spires. Where a ley-line surfaces the air itself is thin: spells come easier, and so do mistakes.",
+    "priceLaw": "Every spell costs something — exhaustion, memory, years, appetite, luck. Erathor's mages pay willingly. Its fools pay anyway. Any tale, spell or artifact added to the kingdom must state its price. No exceptions, not even for the Crown.",
+    "roads": [
+      { "name": "Faith", "who": "Clerics of the Lantern Order and the gods", "how": "Answered prayer. The god — or the Flame — lends power, and can withdraw it." },
+      { "name": "Study", "who": "Sorcerers of the Conclave", "how": "Geometry and will. Power drawn from the ley-lines by training at a Spire." },
+      { "name": "The Wild", "who": "Druids and Wardens of the Thornwood", "how": "Old bargains with living places. Strong outdoors, helpless in a city." }
+    ],
+    "schools": [
+      { "name": "Flame", "domain": "Fire, heat, destruction", "temperament": "Proud, quick, hungry" },
+      { "name": "Tide", "domain": "Water, cold, healing waters", "temperament": "Patient, remembering, drowning" },
+      { "name": "Stone", "domain": "Earth, flesh of stone, protection", "temperament": "Stubborn, enduring, slow to forgive" },
+      { "name": "Gale", "domain": "Air, speed, sound, illusion of movement", "temperament": "Restless, fickle, gossiping" },
+      { "name": "Mind", "domain": "Thought, persuasion, fear, dreams", "temperament": "Quiet, invasive, never alone" },
+      { "name": "Body", "domain": "Strength, healing of flesh, vigour", "temperament": "Honest, tireless, literal" },
+      { "name": "Spirit", "domain": "Light, wards, the dead, the sacred", "temperament": "Stern, luminous, judgmental" }
+    ],
+    "spells": [
+      { "name": "Spark", "school": "Flame", "level": 1, "effect": "Lights fires, lanterns, tempers", "price": "The caster's singed eyebrows, briefly" },
+      { "name": "Ember Shield", "school": "Flame", "level": 2, "effect": "A cloak of heat against cold and claws", "price": "Dehydration; drink twice after" },
+      { "name": "Flame Arrow", "school": "Flame", "level": 3, "effect": "A burning bolt that remembers its target", "price": "A memory of warmth, given up" },
+      { "name": "Clearwater", "school": "Tide", "level": 1, "effect": "Purifies a skin of water", "price": "Salt on the caster's tongue for a day" },
+      { "name": "Mend the Net", "school": "Tide", "level": 2, "effect": "Repairs sails, rope, hulls — and small hulls of skin", "price": "The caster dreams of knots" },
+      { "name": "Still the Channel", "school": "Tide", "level": 3, "effect": "Calms water in a boat's length; used illicitly by smugglers everywhere", "price": "The water keeps the shape of where you stood" },
+      { "name": "Rootfoot", "school": "Stone", "level": 1, "effect": "Holds the caster fast against wind, water and bad decisions", "price": "Must be let go before walking" },
+      { "name": "Stonefriend", "school": "Stone", "level": 2, "effect": "Eases a stone door, reads cracked walls", "price": "The caster's ears ring like struck rock" },
+      { "name": "Skin of Granite", "school": "Stone", "level": 3, "effect": "Flesh hard as a shield-wall — briefly", "price": "Joints ache for a week; cannot swim" },
+      { "name": "Gust", "school": "Gale", "level": 1, "effect": "A directed breath of wind", "price": "Hair, dignity, loose papers" },
+      { "name": "Far-Ear", "school": "Gale", "level": 2, "effect": "Hears a named voice across a town", "price": "Every other voice in the town, too, briefly" },
+      { "name": "Veil of Dust", "school": "Gale", "level": 3, "effect": "Vanishes a party into weather", "price": "The weather is now following you" },
+      { "name": "Soothe", "school": "Mind", "level": 1, "effect": "Steadies one frightened heart", "price": "A calm one borrowed from the caster" },
+      { "name": "Charm of Manners", "school": "Mind", "level": 2, "effect": "Makes the boorish listenable — not obedient", "price": "The caster must listen, in turn, to everything" },
+      { "name": "Dream of the Door", "school": "Mind", "level": 3, "effect": "Shows a sleeper a door that exists somewhere", "price": "The sleeper dreams of it nightly after" },
+      { "name": "Mend Flesh", "school": "Body", "level": 1, "effect": "Knits small wounds", "price": "The caster feels the wound, then not" },
+      { "name": "Second Wind", "school": "Body", "level": 2, "effect": "Restores strength at the edge of collapse", "price": "Borrowed from tomorrow" },
+      { "name": "Bear's Vigor", "school": "Body", "level": 3, "effect": "Great strength and endurance, for an hour", "price": "Afterwards: sleep, food, and a day of clumsiness" },
+      { "name": "Light", "school": "Spirit", "level": 1, "effect": "A steady flame in hand or lantern", "price": "The caster's shadow deepens; noticeable" },
+      { "name": "Blessing of the Road", "school": "Spirit", "level": 2, "effect": "Guards a party's sleep", "price": "The watcher dreams instead" },
+      { "name": "Turn the Restless", "school": "Spirit", "level": 3, "effect": "Sends walking dead back to rest", "price": "A night of hearing them arrive" }
+    ],
+    "artifacts": [
+      { "name": "The First Lantern", "text": "The original lamp of 0 FY. Its light cannot be lied to — shadows fall true in it. It wants to be carried, not kept; kings who stored it grew dim themselves." },
+      { "name": "Dawnbrand", "text": "Sword of Erathor the First. Cuts wards, golem-stone, and excuses. It wants a bearer who has sworn an oath and kept it. It knows." },
+      { "name": "The Chalice of Tides", "text": "Held to any water, makes it healing — and, once a year, shows the drinker a drowned shore. Its price is one memory of the sea, freely given, never returned." },
+      { "name": "The Key of Vael", "text": "Opens any Vael door, Spire or seal. It wants nothing. That is the terrifying part: the Vael built it to be used." },
+      { "name": "Crown of Thorns", "text": "The regalia of the Ashen Marches' clan-lords. It wants a head that has bled for the Marches. It keeps count." }
+    ],
+    "below": "Below the Ashen Marches, where the ley-lines run downward instead of up, lies the Below — home of the Emberhost. They are not elementals of Flame: they are wrong, organized, and patient, and they collect debts. Where a ley-line is cracked, the Below leaks through. That is where imps come from, and perhaps what the lanterns of Aurenhold are lighting against."
+  },
+  "bestiary": [
+    { "name": "Lantern Moth", "habitat": "Around lit lanterns, kingdom-wide", "threat": 0, "note": "Harmless. Drinks light. A street with moths is a street still connected to the Flame — their absence is news." },
+    { "name": "Thornwolf", "habitat": "Thornwood and the west", "threat": 2, "note": "Pack hunter with bark-dark hide. Never hunts in lamplight, even a candle's — one of the wood's old bargains." },
+    { "name": "Stoneback", "habitat": "Crownlands farmland", "threat": 1, "note": "A boar the size of a cart, hide like schist. Farmers' archenemy; spring Roast Day's hero." },
+    { "name": "Mire Lurker", "habitat": "Duskmere channels", "threat": 3, "note": "Long-armed, patient, excellent at waiting. The Fenlings leave it offerings and call this diplomacy." },
+    { "name": "Ember Imp", "habitat": "Where the Below leaks", "threat": 2, "note": "Small devil of the Emberhost. Grants small wishes at large prices; collectible debts are its whole hobby." },
+    { "name": "Ash-Goat", "habitat": "Ashen Marches", "threat": 0, "note": "Horned, unbothered, and the Marches' economy. Milk like smoked honey. Do not insult it." },
+    { "name": "Ruin Golem", "habitat": "Vael ruins and Spires", "threat": 4, "note": "Stone servant still on patrol. Cannot be bargained with, only rerouted — its orders are older than the kingdom." },
+    { "name": "Tide Serpent", "habitat": "The western sea, rarely", "threat": 3, "note": "Seen once a generation, usually as a storm asking a question. Mora's priests say pay it respect and pass the story on." }
+  ],
+  "bestiaryNote": "The dragons of Erathor are a story the kingdom tells in the past tense — with one exception, memorialized in the Dragonspire Barrow, where the last dragon is said to sleep, or to have slept, or to be listening. Any bard who writes a living dragon into Erathor writes history.",
+  "factions": [
+    { "name": "The Crown (Regency)", "standsFor": "Order, the Lantern Road, the Oath", "against": "Duke Cassian's impatience; an empty treasury of certainty", "entry": "Aurenhold, Palace Hill" },
+    { "name": "The Lantern Order", "standsFor": "Keeping the Flame and the wards", "against": "The Below; everyone who cuts corners on a sealing", "entry": "Any Aurel temple; Mother Sella" },
+    { "name": "The Conclave of Spires", "standsFor": "Study, the ley-lines, Highspire", "against": "The Order's theology; students' life expectancy", "entry": "Highspire and Aurenhold guildhalls" },
+    { "name": "The Thornwood Wardens", "standsFor": "The forest and the border-paths", "against": "Loggers, poachers, travellers with many questions", "entry": "Thornrest, if invited" },
+    { "name": "The Ironkin Council", "standsFor": "Kharr's law: debts written, work finished", "against": "Whoever is late paying this season", "entry": "Stonebridge, the mines" },
+    { "name": "The Ashen Clans", "standsFor": "The Marches, their own halls, quiet", "against": "Being governed from four hundred miles away", "entry": "Emberwatch and the clan-halls" },
+    { "name": "The Free Companies", "standsFor": "Coin, comradeship, clean exits", "against": "Staying bought", "entry": "Every tavern. Bring money and discretion" },
+    { "name": "Duke Cassian's Party", "standsFor": "A throne filled, by promising the Marches rule it", "against": "The regency's legitimacy", "entry": "The Marches; not officially a faction, obviously" }
+  ],
+  "professions": [
+    { "name": "Knight", "text": "Crown or clan, oath-bound, carries the heavy opinions" },
+    { "name": "Cleric", "text": "Lantern Order or Mora's marsh-priests; heals and wards" },
+    { "name": "Sorcerer", "text": "Conclave-trained, spends the ley-lines' patience" },
+    { "name": "Ranger", "text": "Warden-trained, drawn from the west and the wood" },
+    { "name": "Thief", "text": "Free Company or Gullhaven-born. “Retired,” they all say" },
+    { "name": "Druid", "text": "Syl's wild road. Not welcome in guildhalls; welcome everywhere else" }
+  ],
+  "royalLine": [
+    { "sovereign": "Erathor I", "reign": "0–61 FY", "remembered": "The Founding, the First Flame, the Oath" },
+    { "sovereign": "Sable the Quiet", "reign": "62–98 FY", "remembered": "The census; taxing the Thornwood (once)" },
+    { "sovereign": "Maud the Bridge-Builder", "reign": "99–140 FY", "remembered": "Stonebridge, and paying the Ironkin on time" },
+    { "sovereign": "Therion I", "reign": "141–190 FY", "remembered": "The Storm Peaks war; died campaigning, victorious-ish" },
+    { "sovereign": "Five quiet reigns", "reign": "191–386 FY", "remembered": "Prosperity, marriages, maps. The songs skip these; the archive does not" },
+    { "sovereign": "Therion II", "reign": "387–409 FY", "remembered": "The Ashen progress; the Dragonspire expedition; missing" },
+    { "sovereign": "Elira, Queen-Regent", "reign": "409 FY–", "remembered": "Ruling for Prince Rowan. Officially" }
+  ],
+  "figures": [
+    { "name": "Queen-Regent Elira", "who": "Widow-in-waiting of Therion II; mother of the Prince", "wants": "A kingdom that survives the winter; time", "secret": "She has written the King's obituary three times" },
+    { "name": "Prince Rowan (9)", "who": "Heir to the Lantern Oath", "wants": "To light the street-lanterns himself, like the stories", "secret": "He can. Sometimes the lanterns light before he touches them" },
+    { "name": "Duke Cassian", "who": "Lord of the Ashen Marches, the King's cousin", "wants": "A settled succession — his, preferably soon", "secret": "His garrison wall faces Aurenhold, not the volcano" },
+    { "name": "Mother Sella", "who": "Lantern-Keeper of the Temple of Aurel", "wants": "To keep the Flame, and the Order's nerve", "secret": "She has stopped recording which nights she sleeps" },
+    { "name": "Wren Halloway (17)", "who": "Lantern-lighter's apprentice, Aurenhold", "wants": "To be taken seriously before the Quarter goes dark", "secret": "She found her mother's lantern-book written in a hand that is not her mother's — and it takes a memory for every page she reads ahead" },
+    { "name": "Kael Vane (26)", "who": "Former Crown knight, now Free Company", "wants": "One clean job, then a farm", "secret": "He rode in the Dragonspire expedition's escort. He does not discuss the return road — except to the book, and only in its own words" },
+    { "name": "Brenna Marlow", "who": "Standard-bearer of the Dragonspire expedition", "wants": "To be believed about the road", "secret": "She wrote the expedition book on the return road, in her own hand. Not seen in Aurenhold since the expedition returned. The temple book now writes in her hand" },
+    { "name": "Mira Quill (22)", "who": "Gullhaven thief, “retired”", "wants": "A score big enough to retire on", "secret": "She stole a Vael door-handle from Gullhaven harbour. It gets heavier" },
+    { "name": "Brother Tomas", "who": "Cleric of Mora, Duskmere", "wants": "To baptize the Sunken Temple properly, once", "secret": "He has been inside it. He says the water remembers him" },
+    { "name": "High Sorcerer Veska", "who": "Head of the Conclave, Highspire", "wants": "The ley-lines untangled, and credit for it", "secret": "Her entrance exam this year included a question about a door that does not exist yet" },
+    { "name": "Master Tolka Ironvein", "who": "Smith and bridge-warden, Stonebridge", "wants": "The bridge kept, the books balanced", "secret": "One Kharum stone in her house “keeps the soup warm.” No one asks how" },
+    { "name": "Marshal Una Corvath", "who": "Garrison commander, Emberwatch", "wants": "The wall held, the clans paid, the ink dry", "secret": "She has read the Duke's letters. All of them. She has opinions" },
+    { "name": "Warden-Prime Alyss", "who": "Keeper of Thornrest's gates", "wants": "The wood left alone, and left standing", "secret": "She was the Warden who found the child with the lantern. She has not spoken of it since" }
+  ],
+  "rumours": [
+    { "n": 1, "text": "This year's Feast of First Light procession reached Stonebridge with an unlit lantern, though the carrier swears he lit it at Aurenhold and guarded it all the way.", "status": "Unresolved", "source": "Heard at the Keystone" },
+    { "n": 2, "text": "A human child walked out of the Thornwood last spring holding a lantern that has not gone out since. Warden-Prime Alyss found her, and has said nothing since.", "status": "Unresolved", "source": "Heard at Thornrest's longhouse" },
+    { "n": 3, "text": "The Vael door in Gullhaven harbour gets heavier every year its salvaged handle is kept inland. Captain Sef charges extra when passengers ask.", "status": "Unresolved", "source": "Heard at the Gull & Anchor" },
+    { "n": 4, "text": "A full mine-cart arrived at the surface from the Emberdeep with nobody pushing; the manifest says it left empty. Marshal Corvath has sealed the shaft and declined to explain.", "status": "Unresolved", "source": "Heard at the Last Wall" },
+    { "n": 5, "text": "Lanterns relight when the King's name is spoken. Wren Halloway said it at the market cross, and the Quarter relit.", "status": "Confirmed", "source": "See Tale I" },
+    { "n": 6, "text": "The Prince lights lanterns by touch. The Lantern Order watches. Duke Cassian's agents, if anyone were asking, also watch.", "status": "Unresolved", "source": "Heard everywhere, denied in Palace Hill" },
+    { "n": 7, "text": "A moth-count is a war-count. Where lantern-moths have vanished, the Order says, the Flame's reach has been cut — not blown out. Cut things have cutters.", "status": "Unresolved", "source": "From Mother Sella's moth-collectors, who now keep ledgers of absences" },
+    { "n": 8, "text": "The Hollow Tower has a new top floor. High Sorcerer Veska's entrance exam asked about a door that did not exist yet. Students are advised not to count floors from inside.", "status": "Unresolved", "source": "Heard at the Falling Star, Highspire" },
+    { "n": 9, "text": "The Quarter's lantern-book has begun writing entries for lanterns no lighter in Aurenhold has ever lit — down a mountain, in order. The last entry is a name.", "status": "Unresolved", "source": "Heard at the Lantern's Rest, from a lighter who asked not to be named" }
+  ],
+  "quests": [
+    { "n": 1, "kind": "The Dimming", "title": "The King's return road", "text": "Kael Vane rode it. Write the expedition, or the standard-bearer's descent, or the cleric who never came back." },
+    { "n": 2, "kind": "The Dimming", "title": "A lantern that must not go out", "text": "Prince Rowan's gift is becoming public. Who offers to teach him? Who offers to use him?" },
+    { "n": 3, "kind": "The Dimming", "title": "The return road, half-written", "text": "The temple book has begun writing the Dragonspire return road, lantern by lantern, and has written one name: Brenna Marlow. Find her — or read what the second hand writes when it reaches the end of the road." },
+    { "n": 4, "kind": "Places to map", "title": "The Dragonspire Barrow", "text": "First full entry: what is below the last dragon? Danger four of five. It will not stay unmapped." },
+    { "n": 5, "kind": "Places to map", "title": "A town of your own", "text": "Follow the five doors: inn, tavern, smithy, shop, temple." },
+    { "n": 6, "kind": "Places to map", "title": "A dungeon never described", "text": "Give it a guardian with a want, a price, and a way out." },
+    { "n": 7, "kind": "People to meet", "title": "Vael door, Gullhaven harbour", "text": "Mira Quill stole its handle. Somebody has to open the door." },
+    { "n": 8, "kind": "People to meet", "title": "Widow Fen has a priest", "text": "Brother Tomas has been inside the Sunken Temple. Write the descent." },
+    { "n": 9, "kind": "People to meet", "title": "Duke Cassian, in his own words", "text": "Make him right about something." },
+    { "n": 10, "kind": "Small deeds", "title": "Invent a tavern rumour", "text": "Add it to the rumours, marked Unresolved. The kingdom will argue about it for you." },
+    { "n": 11, "kind": "Small deeds", "title": "Name a shop, a spell, a dish, a ferry", "text": "And say what it costs. One line in the right drawer." },
+    { "n": 12, "kind": "Small deeds", "title": "Roll the rumour generator", "text": "Run tools/tavern_rumor.py, take the rumour it gives you, and pin the better version to the board." }
+  ],
+  "questsDone": [
+    { "title": "What does the second hand write next?", "text": "Done: Tale II, What the Second Hand Writes Next." }
+  ],
+  "tales": [
+    {
+      "number": "I",
+      "title": "The Last Lantern of Aurenhold",
+      "when": "412 FY, winter",
+      "where": "Aurenhold",
+      "by": "Recorded by the Royal Scribe from the telling of Wren Halloway",
+      "summary": "The Lantern Quarter's lamps go out one by one as Wren walks them, and the coal from the First Flame dies at the market cross. There she meets Kael Vane, who rode with the King's escort and came back alone, and learns that the standard-bearer rode home through lamps that lit before she reached them. Wren lays her palm on her mother's lantern-book and speaks the King's name aloud — and the lantern returns, and the Quarter relights itself, street by street, from no hand she can see. At the temple, the First Flame burns higher, and Mother Sella asks where she got that handwriting.",
+      "thread": "The book is kept in two hands now, and the second hand has begun the evening's entries an hour before dusk, every night, in handwriting no one in the temple will claim.",
+      "file": "stories/tale-001-the-last-lantern.md"
+    },
+    {
+      "number": "II",
+      "title": "What the Second Hand Writes Next",
+      "when": "412 FY, winter",
+      "where": "Aurenhold",
+      "by": "Recorded by the Royal Scribe from the telling of Wren Halloway",
+      "summary": "The book is kept in two hands, no third, never alone. The second hand writes the evening's entries before dusk — and once wrote “moths absent”, and was right. Wren tests it, walking a different street first out of spite; the lanterns light in the book's order anyway. The hand writes down a mountain, lantern by lantern, the whole return road of the Dragonspire expedition — and then one name: Brenna Marlow, the standard-bearer, unseen in Aurenhold since the expedition returned.",
+      "thread": "The second hand has written the return road down to the last lantern and stopped. It writes again an hour before dusk. Who is coming up the road to meet it?",
+      "file": "stories/tale-002-the-second-hand.md"
+    }
+  ],
+  "shelves": [
+    { "path": "lore/", "holds": "How the world was made, its gods, its magic, its peoples" },
+    { "path": "geography/", "holds": "The kingdom, its capital, its towns, its dungeons" },
+    { "path": "people/", "holds": "The Royal House, guilds and factions, notable figures" },
+    { "path": "magic/", "holds": "Spell schools, spells, and cursed artifacts" },
+    { "path": "bestiary/", "holds": "Creatures of the wild, the deep, and the Below" },
+    { "path": "stories/", "holds": "The Chronicle and the tales of Erathor, in order" },
+    { "path": "tavern/", "holds": "Open quests and unresolved rumours — the way in" },
+    { "path": "tools/", "holds": "A tavern-rumour and quest generator for bards" }
+  ]
+}

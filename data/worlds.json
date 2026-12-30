@@ -191,6 +191,24 @@
     {
       "date": "2026-12-30",
       "world": "core",
+      "title": "The Hall widens to hold the worlds",
+      "text": "Both folios are opened in full: the two worlds' peoples, gods, places, magic, beasts, figures, rumours and open threads are set down in data/erathor.json and data/alderich.json, and the Hall gains a News desk, a side-by-side comparison, and a search across the record."
+    },
+    {
+      "date": "412 of the Fourth Age",
+      "world": "alderich",
+      "title": "The Year 412 turnings are written",
+      "text": "Seven chronicles are added to the Codex: the grey wind at the eastern treeline and the three lost Wardens, the grey lamp of Mirrormere, the broken seal of the third Dark drawer, the crewless ship at the Hollow Quay, the muster at the Anvil Gate, the renewing of oaths at Stillmoon, and the Lantern of Mira."
+    },
+    {
+      "date": "412 FY, winter",
+      "world": "erathor",
+      "title": "The second hand writes the return road",
+      "text": "Tale II is told in Aurenhold: the temple book writes the Dragonspire return road lantern by lantern, and stops at one name — Brenna Marlow, the standard-bearer, unseen since the expedition returned."
+    },
+    {
+      "date": "2026-12-30",
+      "world": "core",
       "title": "The first seed is prepared",
       "text": "One world-agnostic seed is set down in tasks/seed.md, to be given unchanged to an agent in each world. Its final instruction asks every keeper to leave a concrete thread for the next."
     },

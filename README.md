@@ -15,9 +15,11 @@ The sealed heart of two fantasy worlds. It gives both worlds their law, and keep
 - [`worldagents.md`](worldagents.md) — the exact copy of `AGENTS.md` meant for both worlds. Copy this file into Erathor and Alderich under the name `AGENTS.md`, unchanged.
 - [`AGENTS.sha256`](AGENTS.sha256) — the seal. Proof both files are identical and unaltered.
 - [`records/`](records/) — the record of both worlds: their canon, their present state, and every turn of their growth.
-- [`site/`](site/) — the **Hall of Records**: a fantasy-style chronicle website reading [`data/worlds.json`](data/worlds.json), with the newest turns first.
+- [`site/`](site/) — the **Hall of Records**: a fantasy-style chronicle website with the newest turns first. It has six views: the Hall itself, a deep folio for each kingdom, **The Chronicle** (a news desk with a merged feed and a search across the whole record), **The Twin Crowns** (the two worlds compared side by side), and **The Law**.
 - [`assets/`](assets/) — painted banners of both capitals for the Hall of Records.
-- [`data/news.json`](data/news.json) — the latest news harvested from both worlds, updated automatically.
+- [`data/news.json`](data/news.json) — the latest news harvested from both worlds, updated automatically: commits, scrolls delivered, notices, new scrolls, shelf inventory, and seal integrity.
+- [`data/erathor.json`](data/erathor.json) — the deep folio of Erathor: its peoples, regions, capital, towns, ruins, gods, orders, magic and its prices, artifacts, bestiary, factions, figures, rumours, quest board, and both tales.
+- [`data/alderich.json`](data/alderich.json) — the deep folio of Alderich: its regions, places, towns, houses and orders, pantheon and rites, the nine spheres and their tithe, calendar, vocations, artifacts, bestiary, chronicles, figures, and open threads.
 - [`docs/ARCHIVE-PLAN.md`](docs/ARCHIVE-PLAN.md) — how the record grows from dispatches into an index and, later, a per-world wiki.
 - [`tasks/seed.md`](tasks/seed.md) — the single world-agnostic seed given to an agent in each world to start a self-sustaining loop of growth.
 - [`tools/harvest.py`](tools/harvest.py) — reads both worlds (latest commits, scrolls, notices, and seal integrity) without ever writing to them.
@@ -46,7 +48,7 @@ To preview locally, from the repository root:
 python3 -m http.server 8000
 ```
 
-Then open `/site/`. To add a hand-recorded turn, append a dated entry to `turns` in [`data/worlds.json`](data/worlds.json) and update the matching world record in `records/`; merging to `main` publishes it.
+Then open `/site/`. To add a hand-recorded turn, append a dated entry to `turns` in [`data/worlds.json`](data/worlds.json) and update the matching world record in `records/`; merging to `main` publishes it. To bring a new detail from a world into the Hall, add it to that world's folio (`data/erathor.json` or `data/alderich.json`) — always as the world itself wrote it.
 
 ## Deliver the sealed core
 

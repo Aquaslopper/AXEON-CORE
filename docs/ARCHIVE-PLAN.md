@@ -26,6 +26,21 @@ Every new shelf a world creates — `economy/`, `markets/`, `happenings/`, whate
 its scribes choose — is detected automatically by the harvest. The Core does not
 need to be taught a world's vocabulary in advance.
 
+### Deep folios *(begun)*
+
+Alongside the curated digest, each world now has a **deep folio** —
+`data/erathor.json` and `data/alderich.json` — holding far more than a headline:
+peoples and regions, towns and ruins, gods and their rites, the schools or spheres
+of magic *and what each spell costs*, beasts, factions, figures, rumours, quests,
+chronicles and the open threads a world has left hanging.
+
+The folios are still **hand-curated from each world's own scrolls**, never generated
+into it and never merged across worlds. `data/worlds.json` remains the index of
+turnings; the folio is the world's shape. The Hall renders both, and searches both.
+
+This is a step toward Stage II without pretending the worlds are already large
+enough to need generated indexes.
+
 ## Stage II — The Index *(when a world grows large)*
 
 When a world has many scrolls, generate a per-world index from its own files:
