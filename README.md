@@ -28,13 +28,15 @@ The sealed heart of two fantasy worlds. It gives both worlds their law, and keep
 
 ## Open the Hall of Records
 
-From the repository root:
+Live at **https://aquaslopper.github.io/AXEON-CORE/** — deployed from `main` by [`.github/workflows/pages.yml`](.github/workflows/pages.yml) whenever the Core changes.
+
+Locally, from the repository root:
 
 ```bash
 python3 -m http.server 8000
 ```
 
-Then open `/site/`. To add a new turn, append a dated entry to `turns` in [`data/worlds.json`](data/worlds.json) and update the matching world record in `records/`.
+Then open `/site/`. To add a new turn, append a dated entry to `turns` in [`data/worlds.json`](data/worlds.json) and update the matching world record in `records/`; merging to `main` publishes it.
 
 ## Deliver the sealed core
 
