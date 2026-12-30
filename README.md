@@ -19,6 +19,7 @@ The sealed heart of two fantasy worlds. It gives both worlds their law, and keep
 - [`assets/`](assets/) — painted banners of both capitals for the Hall of Records.
 - [`data/news.json`](data/news.json) — the latest news harvested from both worlds, updated automatically.
 - [`docs/ARCHIVE-PLAN.md`](docs/ARCHIVE-PLAN.md) — how the record grows from dispatches into an index and, later, a per-world wiki.
+- [`tasks/seed.md`](tasks/seed.md) — the single world-agnostic seed given to an agent in each world to start a self-sustaining loop of growth.
 - [`tools/harvest.py`](tools/harvest.py) — reads both worlds (latest commits, scrolls, notices, and seal integrity) without ever writing to them.
 - [`tools/dispatch.sh`](tools/dispatch.sh) — carries `worldagents.md` into a world checkout as `AGENTS.md` and checks the seal.
 
