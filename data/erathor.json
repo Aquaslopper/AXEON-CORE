@@ -5,19 +5,19 @@
   "repository": "Aquaslopper/Erathor",
   "source": "https://github.com/Aquaslopper/Erathor",
   "branch": "main",
-  "generatedAt": "2026-12-30T06:06:37Z",
+  "generatedAt": "2026-12-30T13:17:14Z",
   "commit": {
-    "sha": "8541e11",
-    "title": "Update README with Rival Kingdom link and status",
-    "date": "2026-12-30T05:46:04Z"
+    "sha": "07a4453",
+    "title": "Merge pull request #6 from Aquaslopper/arena/e5a58049-erathor",
+    "date": "2026-12-30T06:54:26Z"
   },
   "intro": "A fantasy kingdom in the classic style — knights, clerics, sorcerers, elementals, ancient ruins, haunted dungeons, and a throne that is not yet secure. Built in the open, one scroll at a time. Rival Kingdom: https://github.com/Aquaslopper/Alderich",
   "stats": {
-    "documents": 24,
+    "documents": 25,
     "shelves": 8,
     "tables": 25,
-    "threads": 13,
-    "words": 13196
+    "threads": 21,
+    "words": 17578
   },
   "shelves": [
     {
@@ -51,6 +51,12 @@
                 "Stories — Tale II, What the Second Hand Writes Next, is told: the temple book begins the return road, and writes one name. See stories/tale-002-the-second-hand.md.",
                 "The far shore — Tale III, The Grey Gull, is told: a keeper of the River Steps lanterns sails west from Gullhaven with a lantern of the Lantern Quarter, to ask whether any flame across the western sea will not die. See stories/tale-003-the-grey-gull.md.",
                 "The far kingdom of Alderich, the overdue Grey Gull, Avran of Aurenhold, and the Far Lantern are entered into the Canon Sheet, the Atlas, the rolls of notable figures, and the artifacts; a new rumour is pinned at the Gull & Anchor, and the Atlas & Codex gains the far shore.",
+                "Stories — Tale IV, The First Lantern Up, is told: the temple book walks the sixty-one lamps of the mountain road upward, an hour ahead of the lighters; the road is found kept by Brenna Marlow, paid for with the King's name; the expedition book is recovered from the cairn at the Barrow's mouth, and…",
+                "Lore — The name in the wick is set down in lore/magic.md: a lamp may burn on a spoken name of the blood royal, and a name is spent, not borrowed.",
+                "Geography — the mountain road is counted as sixty-one lamps, and the entrance of the Dragonspire Barrow is mapped at last (geography/dungeons-and-ruins.md).",
+                "People — Perrin Ash, Sister Ivett, and Cleric Oren Tallow take their rows in the rolls; Brenna Marlow is named keeper of the road.",
+                "The watch on the far shore — a stranger was paid for the moth-ledgers' figures and counted every dark street of Aurenhold before sailing on the winter tide. Three new rumours are pinned to the board, and one old one — the book writes the road — is at last marked Confirmed.",
+                "Tidying — the Canon Sheet's dates are reconciled with the Chronicle (the Ashen War of 87 FY and the second Emberhost rising of 325 FY had been written as one).",
                 "The Atlas is raised to the web. The Interactive Atlas & Codex is served from this repo by GitHub Pages at aquaslopper.github.io/Erathor, and the README now presents the live kingdom."
               ]
             },
@@ -83,7 +89,7 @@
             }
           ],
           "threads": [],
-          "words": 378
+          "words": 614
         },
         {
           "path": "README.md",
@@ -180,6 +186,7 @@
                 "Read stories/tale-001-the-last-lantern.md — 10 minutes, the heart of the present mystery.",
                 "Read stories/tale-002-the-second-hand.md — what the second hand writes next.",
                 "Read stories/tale-003-the-grey-gull.md — the lantern-keeper who sailed west.",
+                "Read stories/tale-004-the-first-lantern-up.md — the road up the mountain, the lamps that burn on a name, and the stair below the last dragon.",
                 "Open the Atlas (or index.html) and click the towns on the map.",
                 "Glance at the Quest Board and pick a hook of your own."
               ]
@@ -207,7 +214,7 @@
             {
               "type": "prose",
               "caption": "The present crisis: The Dimming",
-              "text": "And beyond the western sea, a rumour of another kingdom — and a lantern-keeper sailing west to ask whether any flame there will not die. See Tale III."
+              "text": "And beyond the western sea, a rumour of another kingdom — and a lantern-keeper sailing west to ask whether any flame there will not die. See Tale III. A ledger on each shore has begun to keep the other's lamps, and someone across the water has been paying for a count of our dark streets. See Tale IV."
             },
             {
               "type": "prose",
@@ -291,7 +298,7 @@
                 "A classic-style RPG ruleset — classes, spell guilds, and dungeon crawling in the spirit of the old west-coast computer epics",
                 "Generators — more tools like the rumour generator: tavern names, dungeon rooms, dragon hoards, cursed artifacts",
                 "An anthology — many voices, one kingdom: every contributor a traveller with a tale to tell by lantern-light",
-                "The far shore — the kingdom of Alderich across the western sea, and the road between; the Grey Gull is overdue"
+                "The far shore — the kingdom of Alderich across the western sea, and the road between; the Grey Gull is overdue, a counting-house lamp waits under a black scale, and our cipher-man's report is being read in a hall we have never seen"
               ]
             },
             {
@@ -311,7 +318,7 @@
             }
           ],
           "threads": [],
-          "words": 900
+          "words": 975
         },
         {
           "path": "hall-of-bards.md",
@@ -371,8 +378,8 @@
                 ],
                 [
                   "The Keeper",
-                  "Chronicler",
-                  "Told Tale II, What the Second Hand Writes Next, and Tale III, The Grey Gull; left the return road and the western road both half-written"
+                  "Chronicler, Cartographer",
+                  "Told Tale II, What the Second Hand Writes Next, Tale III, The Grey Gull, and Tale IV, The First Lantern Up; counted the mountain road's sixty-one lamps and mapped the Barrow's mouth; set down The name in the wick; left the stair below the dragon, the far lantern, and the western road all half-written"
                 ]
               ]
             },
@@ -383,7 +390,7 @@
             }
           ],
           "threads": [],
-          "words": 173
+          "words": 203
         }
       ]
     },
@@ -412,7 +419,10 @@
                 "Gods: Aurel · Mora · Kharr · Syl, and the Unnamed Below.",
                 "Peoples: Sylvari (elves) · Ironkin (dwarves) · Fenlings · Ashen Clans · the Vael (vanished) · the Emberhost (devils).",
                 "Erathor the First — founder, 412 years ago. House name: Aurelith.",
-                "Current: Queen-Regent Elira, ruling for Prince Rowan (aged 9). Missing: her husband King Therion II. Rival claimant: Duke Cassian of the Ashen Marches."
+                "Current: Queen-Regent Elira, ruling for Prince Rowan (aged 9). Missing: her husband King Therion II. Rival claimant: Duke Cassian of the Ashen Marches.",
+                "The temple's keepers: Mother Sella (Lantern-Keeper) · Wren Halloway (lighter) · Sister Ivett (moth-ledgers).",
+                "The mountain: Brenna Marlow (standard-bearer, keeper of the road, unseen) · Perrin Ash (road-keeper at Highspire) · Cleric Oren Tallow (fourth rider, missing).",
+                "The Grey Gull's master: Avran of Aurenhold. Her ferryman: Captain Sef."
               ]
             },
             {
@@ -441,8 +451,16 @@
                   "Erathor the First unites the valleys; Aurenhold founded; the First Flame lit"
                 ],
                 [
+                  "87 FY",
+                  "The Ashen War — the Marches hold against the Emberhost; Emberwatch is founded"
+                ],
+                [
+                  "190 FY",
+                  "The Storm Peaks war under Therion I; the Ruins of Kharum are sealed"
+                ],
+                [
                   "325 FY",
-                  "The Ashen War — the Marches hold against the Emberhost"
+                  "The second Emberhost rising, ended at the Emberdeep; Emberwatch gains its second wall"
                 ],
                 [
                   "409 FY",
@@ -451,6 +469,10 @@
                 [
                   "409–412 FY",
                   "The Dimming — Aurenhold's lanterns begin to die"
+                ],
+                [
+                  "412 FY, third winter",
+                  "The road up — the temple book walks the sixty-one lamps of the mountain road upward; the road is found kept, and the lamps burn on the King's name"
                 ]
               ]
             },
@@ -460,12 +482,19 @@
               "text": "Aurenhold · Gullhaven · Stonebridge · Duskmere · Highspire · Emberwatch · Thornrest — and the dungeons: Dragonspire Barrow, Sunken Temple of Vael, Emberdeep Mines, Ruins of Kharum, the Hollow Tower, Barrow of the Lantern Knights."
             },
             {
+              "type": "prose",
+              "caption": "Places (tier one — do not rename)",
+              "text": "Roads that have names: the Lantern Road (Aurenhold to Gullhaven, the Crown's own road) and the mountain road (Highspire to the Barrow, counted as sixty-one lamps, lamp sixty-one at the Barrow's mouth)."
+            },
+            {
               "type": "list",
               "caption": "Beyond the western sea (foreign, rumoured)",
               "items": [
                 "Alderich — the far kingdom across the western sea, as its own people name it. Capital Alderhelm; the royal sigil is a tree entwined with a crown. Its lamps are not the Lantern Order's, and a grey lamp is said to burn there without heat. (Rumour; the Order does not confirm it.)",
                 "The Grey Gull — the cog that carried Avran of Aurenhold west in the third winter of the Dimming. Overdue.",
-                "Mirrormere — a still lake of the far kingdom, said to show not faces but fates. (Rumour.)"
+                "Mirrormere — a still lake of the far kingdom, said to show not faces but fates. (Rumour.)",
+                "The Hollow Quay — a harbour named in the far-shore entries copied out of the mountain book, where a counting-house is said to hold a lamp that burns with no oil under a black scale. (Rumour; no chart of ours shows it.)",
+                "The far lantern — the lamp Avran carried. Where it rests, and whether the keeper standing in that doorway is Avran himself, is Unresolved."
               ]
             },
             {
@@ -479,8 +508,10 @@
               "text": "Contradicting a rumour is storytelling. Contradicting a fact is an error — unless you mark it legend."
             }
           ],
-          "threads": [],
-          "words": 422
+          "threads": [
+            "The far lantern — the lamp Avran carried. Where it rests, and whether the keeper standing in that doorway is Avran himself, is Unresolved."
+          ],
+          "words": 648
         },
         {
           "path": "lore/gods-and-faith.md",
@@ -683,10 +714,37 @@
               "type": "prose",
               "caption": "The Below, and why everyone locks their doors",
               "text": "Where a ley-line is cracked — in the Emberdeep mines, in an overworked Spire, in a dungeon whose seals have rotted — the Below leaks through. That is where imps come from. That is what the Lanterns of Aurenhold may be lighting against."
+            },
+            {
+              "type": "prose",
+              "caption": "The name in the wick",
+              "text": "The older lighters will tell you, if the temple door is shut and the lamps are lit, that a lamp has three things that can feed it: oil, wick, and a name."
+            },
+            {
+              "type": "prose",
+              "caption": "The name in the wick",
+              "text": "Oil is the honest way, and the way of the city. A wick is the lamp's patience. A name is the old way, the mountain way, the way of the First Flame itself — for the songs hold that Erathor the First lit the tower-flame at Aurenhold by saying his own name into the dark and being answered. A name of the blood royal, spoken aloud to a wick, will light a lamp that has no oil in it and hold it steady, low, and without heat enough to melt the snow."
+            },
+            {
+              "type": "prose",
+              "caption": "The name in the wick",
+              "text": "The price is the whole of the law, and the law is this: a name is spent, not borrowed. Every speaking wears a little off it, the way a thumb wears a coin flat, and the wearing does not show until the name is thin. The Order's ledgers record eleven hundred speakings of one name on the Dragonspire road in three years, and the keeper who made them wrote that she could not, at the last lamp, say it whole."
+            },
+            {
+              "type": "prose",
+              "caption": "The name in the wick",
+              "text": "The Order's rule is older than the Dimming and has lately been read aloud in the temple: no living royal name is to be spoken to a wick. The Queen-Regent has heard the rule read. She has not asked why the reading was ordered, which the temple takes as an answer."
+            },
+            {
+              "type": "prose",
+              "caption": "The name in the wick",
+              "text": "What a lamp burns when a name is spent has not been recorded. No lighter has come back to record it. — Unresolved."
             }
           ],
-          "threads": [],
-          "words": 503
+          "threads": [
+            "No lighter has come back to record it. — Unresolved."
+          ],
+          "words": 789
         },
         {
           "path": "lore/races-and-peoples.md",
@@ -912,10 +970,15 @@
               "type": "prose",
               "caption": "The far shore",
               "text": "Beyond the western sea lie shores no Erathorian keel has charted. In the third winter of the Dimming a rumour came up the Tidewater Coast of one of them: a kingdom that calls itself Alderich, whose king's sigil is a tree entwined with a crown, where a grey lamp burns without heat and a lake shows fates. The Lantern Order sent the cog Grey Gull west from Gullhaven with a lantern of the Lantern Quarter, to ask whether any flame there will not go out. She is overdue. Whether Alderich is a true shore, an echo, or a face the western sea has shown us, the Wardens' maps do not say."
+            },
+            {
+              "type": "prose",
+              "caption": "The far shore",
+              "text": "Since the mountain road was walked, the temple's book has begun to carry entries in a hand that is not Erathorian: a hall of a hundred lamps, a lake still as a held breath, a grey lamp that gives no heat, and a lamp that burns with no oil set down in a counting-house at a quay they call the Hollow, under a black scale. Where that quay is, no chart of ours will say. (Rumour.)"
             }
           ],
           "threads": [],
-          "words": 496
+          "words": 574
         },
         {
           "path": "geography/aurenhold.md",
@@ -1047,7 +1110,7 @@
               "type": "list",
               "caption": "Entry notes",
               "items": [
-                "Dragonspire Barrow — entered, so far, by the King and by no one who has returned to file a report. The Crown's official position is that he is exploring. See ../people/royal-house.md.",
+                "Dragonspire Barrow — entered, so far, by the King and by no one who has returned to file a report. The Crown's official position is that he is exploring. See ../people/royal-house.md. The road up. The Barrow is approached by the mountain road, which the Order counts as sixty-one lamps: lamp one at…",
                 "Sunken Temple — reachable only by Fenling boat, at slack water, with a Mora priest who is willing to lie to the marsh. Widow Fen knows a priest. See towns.md.",
                 "Emberdeep — no party enters without a Spirit-ward and a written bargain with the garrison. The garrison's bargains are written so the party can read them twice.",
                 "Kharum — the golem's patrol route is timed to the minute. It has never varied. The kingdom's thieves consider this a challenge and its scholars consider this a warning."
@@ -1060,7 +1123,7 @@
             }
           ],
           "threads": [],
-          "words": 345
+          "words": 529
         },
         {
           "path": "geography/towns.md",
@@ -1135,7 +1198,7 @@
                 "Tavern rumour: “The Tower's top floor has a door this year. Last year there were four. The year before, students.”",
                 "Shops: the best spell-component seller in the kingdom; boots, constantly",
                 "Temple/Guild: Shrine of Aurel; the Conclave Academy — all schools to Lv. 5, if you can pass the entrance humiliation",
-                "Notable: High Sorcerer Veska, head of the Conclave, who grades entrance essays and omens"
+                "Notable: High Sorcerer Veska, head of the Conclave, who grades entrance essays and omens; and Perrin Ash, road-keeper of the storm-lamps, whose storm-store below the town has been robbed a keg at a time for three summers — paid for, always, in very old coin"
               ]
             },
             {
@@ -1172,7 +1235,7 @@
             }
           ],
           "threads": [],
-          "words": 749
+          "words": 780
         }
       ]
     },
@@ -1200,6 +1263,7 @@
                 "Tale I — The Last Lantern of Aurenhold",
                 "Tale II — What the Second Hand Writes Next",
                 "Tale III — The Grey Gull",
+                "Tale IV — The First Lantern Up",
                 "Your tale here."
               ]
             },
@@ -1220,7 +1284,7 @@
             }
           ],
           "threads": [],
-          "words": 158
+          "words": 166
         },
         {
           "path": "stories/chronicle.md",
@@ -1275,6 +1339,10 @@
                   "Word comes up the Tidewater Coast of a far shore beyond the western sea; the Lantern Order sends the Grey Gull west from Gullhaven with a lantern of the Lantern Quarter, to ask whether any flame there will not die"
                 ],
                 [
+                  "412 FY, third winter",
+                  "The road up — the temple book walks the sixty-one lamps of the Dragonspire road upward, an hour ahead of the lighters. The road is found kept by a hand unseen for three years, paid for with the King's name; and the King's name is found to be what the lamps burn"
+                ],
+                [
                   "409–412 FY",
                   "The Dimming — Aurenhold's lanterns begin to die, street by street"
                 ]
@@ -1307,6 +1375,12 @@
                   "The Grey Gull",
                   "412 FY, winter",
                   "Gullhaven & the western sea"
+                ],
+                [
+                  "Tale IV",
+                  "The First Lantern Up",
+                  "412 FY, winter",
+                  "Aurenhold, Highspire & the mountain road"
                 ]
               ]
             },
@@ -1317,7 +1391,7 @@
             }
           ],
           "threads": [],
-          "words": 311
+          "words": 390
         },
         {
           "path": "stories/tale-001-the-last-lantern.md",
@@ -1812,6 +1886,284 @@
             "Next in the Chronicle: what Avran found across the western sea, and whether the grey lamp is a flame, a door, or an answer."
           ],
           "words": 1123
+        },
+        {
+          "path": "stories/tale-004-the-first-lantern-up.md",
+          "url": "https://github.com/Aquaslopper/Erathor/blob/main/stories/tale-004-the-first-lantern-up.md",
+          "shelf": "stories",
+          "title": "Tale IV — The First Lantern Up",
+          "summary": "As told in Aurenhold, in the 412th year after the Founding, the third winter of the Dimming. Recorded by the Royal Scribe from the telling of Kael Vane, formerly of the Crown's knights, in the Temple of Aurel, over three nights. He spoke of lamps. When the telling came near the King he stopped, and began again at the next lamp.",
+          "blocks": [
+            {
+              "type": "prose",
+              "caption": "",
+              "text": "As told in Aurenhold, in the 412th year after the Founding, the third winter of the Dimming. Recorded by the Royal Scribe from the telling of Kael Vane, formerly of the Crown's knights, in the Temple of Aurel, over three nights. He spoke of lamps. When the telling came near the King he stopped, and began again at the next lamp."
+            },
+            {
+              "type": "prose",
+              "caption": "",
+              "text": "---"
+            },
+            {
+              "type": "prose",
+              "caption": "",
+              "text": "Kael Vane came to the temple door on the eighth night, and asked to see the book, and was refused. He came on the ninth night and was refused again. On the tenth night Mother Sella let him in and set him at the table with the book closed between them and said, \"Tell it as you would tell it to a child, and if you lie I will hear the lie in the lamps.\""
+            },
+            {
+              "type": "prose",
+              "caption": "",
+              "text": "\"There are two roads now,\" Kael said. \"I will tell you about the one that goes up. The other one, the man in Gullhaven walked. I never saw his face.\""
+            },
+            {
+              "type": "prose",
+              "caption": "",
+              "text": "He meant what the Order had heard that week from the Tidewater, and had not written down: that a stranger had spent the turn of the month at the Gull & Anchor buying gossip by the cup, and had bought the moth-ledgers' figures from a harbour clerk for more than a season's wages, and had asked, over and over, in an accent flat as a table, one question — how long does a lamp take to die? He had counted the dark streets of Aurenhold on foot, one by one, and written the count in a cipher, and gone out on the winter tide. Old Bram, who admits to nothing, admitted to him."
+            },
+            {
+              "type": "prose",
+              "caption": "",
+              "text": "\"That is the other road,\" Kael said. \"It goes out. We went up.\""
+            },
+            {
+              "type": "prose",
+              "caption": "",
+              "text": "---"
+            },
+            {
+              "type": "prose",
+              "caption": "",
+              "text": "The book, on the seventh night, had written the return road down to the last lamp and one name, and had stopped."
+            },
+            {
+              "type": "prose",
+              "caption": "",
+              "text": "On the eighth night it had written again."
+            },
+            {
+              "type": "prose",
+              "caption": "",
+              "text": "Sister Ivett, who keeps the moth-ledgers and has not smiled since the Dimming began, was the one who found it, because she is the one who checks. The entry was for a lamp at the second switchback above the snow-line cairn: lit. moths present. counted, eleven."
+            },
+            {
+              "type": "prose",
+              "caption": "",
+              "text": "That lamp has been out for three years. No lighter has been above the cairn since the King's expedition; the Order closed the mountain road that autumn, for snow, and for grief, and had not opened it since."
+            },
+            {
+              "type": "prose",
+              "caption": "",
+              "text": "\"Then either the book is lying,\" Mother Sella said, \"or the road is not empty.\""
+            },
+            {
+              "type": "prose",
+              "caption": "",
+              "text": "\"Books count from the front,\" Kael said, when they asked him what up meant. He had been three years waiting for someone to ask him anything about that road. \"Lamps are counted in the order the Order counts them — from the snow-line cairn above Highspire, sixty-one of them, up to the mouth of the Barrow. That is how the book wrote the road the first time, and why the last thing it wrote was the name under the last lamp. But a road is not walked from the front. It is walked from the bottom. On the eighth night the book stopped counting and started walking — and it went up.\""
+            },
+            {
+              "type": "prose",
+              "caption": "",
+              "text": "He put one finger on the table, and then another, and walked them slowly across it while the temple bells rang for the lighting and nobody in the room moved."
+            },
+            {
+              "type": "prose",
+              "caption": "",
+              "text": "\"It writes an hour before dusk,\" he said. \"It writes each lamp before the hand that lights it comes to it. Somebody is ahead of us on that road, and the book is keeping their ledger.\""
+            },
+            {
+              "type": "prose",
+              "caption": "",
+              "text": "---"
+            },
+            {
+              "type": "prose",
+              "caption": "",
+              "text": "They went up with two kegs of oil, forty wicks, a pole each, and the book."
+            },
+            {
+              "type": "prose",
+              "caption": "",
+              "text": "Road-keeper Perrin Ash kept the storm-lamps for thirty years and gave them the oil without payment, which no one had known him to do. He would not go above the cairn. He stood in his door below Highspire with his hands inside his sleeves and said the thing that Kael repeated to the temple, and that Mother Sella wrote down in her own hand and did not read aloud:"
+            },
+            {
+              "type": "prose",
+              "caption": "",
+              "text": "\"The road up was never ours. The Order keeps the city. The road keeps itself. And I will tell you this, and then I will shut my door — for three summers someone has been taking oil out of my store. A keg at a time. Never a whole winter's worth. And leaving coin for it under the stone, Ironkin-struck, old as my grandmother's marriage. I never reported it, and I never will. I was glad somebody was going up.\""
+            },
+            {
+              "type": "prose",
+              "caption": "",
+              "text": "The first lamp above the cairn was burning."
+            },
+            {
+              "type": "prose",
+              "caption": "",
+              "text": "It had no oil. The reservoir was dry and had been dry long enough to crack, and the wick stood up out of it black and ungreased, and the flame sat on it low and steady as a held breath, the way a flame sits when someone is standing very close and not saying anything."
+            },
+            {
+              "type": "prose",
+              "caption": "",
+              "text": "\"Don't touch it,\" Kael said. \"That is a lit lamp, whatever it is.\""
+            },
+            {
+              "type": "prose",
+              "caption": "",
+              "text": "They walked the road as a blind man walks a wall. At every dusk Wren Halloway opened the book and read one line — one, because each line was paid for — and what the line said was already burning when they came to it. And beneath each entry, in the steadier hand, a second line had begun to appear, in the hand of a lighter of seventeen who was standing right there:"
+            },
+            {
+              "type": "prose",
+              "caption": "",
+              "text": "lit by me."
+            },
+            {
+              "type": "prose",
+              "caption": "",
+              "text": "Wren did not read those lines aloud. She did not need to. The book had begun writing her into the road, one lamp at a time, an hour before she put her pole to the wick, and both of them knew that if she read a lamp she had lit and had not lit it, that lamp would go out and would not take again."
+            },
+            {
+              "type": "prose",
+              "caption": "",
+              "text": "She paid for it as she had paid before. On the second night, the tune her mother used to hum while she worked the wicks. On the third, the smell of the kindling-oil itself — the smell of her whole childhood, gone so cleanly that she stood in the road holding the keg and could not say what it was for."
+            },
+            {
+              "type": "prose",
+              "caption": "",
+              "text": "\"It takes from readers,\" Kael said, when she told him."
+            },
+            {
+              "type": "prose",
+              "caption": "",
+              "text": "\"I stopped reading ahead,\" Wren said. \"It has begun reading me.\""
+            },
+            {
+              "type": "prose",
+              "caption": "",
+              "text": "---"
+            },
+            {
+              "type": "prose",
+              "caption": "",
+              "text": "They found the road being kept."
+            },
+            {
+              "type": "prose",
+              "caption": "",
+              "text": "Not by the Order: the Order's lamp-irons are cast square, and these had been patched with iron that had been hammered by a hand that knew Ironkin work and had no Ironkin's patience — spliced, re-wicked, re-glazed in eleven different ways, one lamp held together with gold wire. They found a keg-ring in the snow with the frost melted out of it, still faintly warm. They found a brazier set in the lee of a rock with the ashes of a fire that had been out two days and had been carefully buried. They found a boot-print in the frozen mud, narrow, a lighter's boot, going up."
+            },
+            {
+              "type": "prose",
+              "caption": "",
+              "text": "They found the King's camp: a ring of stones and a standard-hole and nothing else. They found where the cleric had set his shrine — a cairn of flat stones with a hollow in the top where a lamp had stood, and inside the hollow, wrapped in oiled cloth against three winters, a handful of grave-wheat and a priest's sealing-coin, put there by someone who had come back down to do it."
+            },
+            {
+              "type": "prose",
+              "caption": "",
+              "text": "And every dusk, an hour before the lighters came to it, the book wrote the next lamp."
+            },
+            {
+              "type": "prose",
+              "caption": "",
+              "text": "---"
+            },
+            {
+              "type": "prose",
+              "caption": "",
+              "text": "The sixty-first lamp stands at the mouth of the Barrow, and it was burning when they came up the last stair at dusk, and it had been burning a long time. The snow for ten paces around it was melted to the stone."
+            },
+            {
+              "type": "prose",
+              "caption": "",
+              "text": "On the cairn beside it, dry in a place where nothing is dry, lay the expedition book: the King's own, in its waxed cover, open at the middle, a fold of the dragon's gold cloth under it still."
+            },
+            {
+              "type": "prose",
+              "caption": "",
+              "text": "Brenna Marlow's hand ran down every page."
+            },
+            {
+              "type": "prose",
+              "caption": "",
+              "text": "Sixty-one lamps, each entered the night it was lit, in the order she had ridden them into light three years ago. Then the entries changed. Weather. The depth of snow at the third switchback, measured. A list of what had been carried up, season by season — oil, nine kegs. wicks, forty. coin, Ironkin, old. salt. thread. a needle. A page of attempts at a sentence that always began When the King — and never finished. And between the lists, in the plain hand of a woman writing to no one:"
+            },
+            {
+              "type": "quote",
+              "caption": "",
+              "text": "The lamps do not burn on oil up here. I have lit sixty-one and spent nothing but his name. It does not go out of the wick so much as out of the mouth. A lamp takes one speaking. I have spoken it eleven hundred times. It is thinner every time. On the last lamp I could not say it whole, and the lamp took what I gave it and burned lower for it. I do not know what we will burn when the name is spent. I think we are not the first to ask."
+            },
+            {
+              "type": "prose",
+              "caption": "",
+              "text": "The last entry was dated that evening. It described the sixtieth lamp, the one behind them on the stair — how it had been dark and then lit, and the moths that had come to it, and the lighter, second hand, present. It was written in ink that had not finished drying."
+            },
+            {
+              "type": "prose",
+              "caption": "",
+              "text": "Kael read it twice. Then he turned the page — a page the expedition had left blank — and found a hand he did not know: smaller, tighter, a clerk's hand, and it was not writing about the mountain at all."
+            },
+            {
+              "type": "quote",
+              "caption": "",
+              "text": "A hall of a hundred lamps, and none of them Aurenhold's. A lake so still it shows the road before you walk it. A grey lamp that gives no heat and will not go out. A lamp that burns with no oil set down beside it, in a counting-house at the quay they call the Hollow, with a black scale nailed above the beam and a room of men who will not say what it wants. And in the door of that room, a keeper from the west, standing with his hat in his hands."
+            },
+            {
+              "type": "prose",
+              "caption": "",
+              "text": "\"That is the other road,\" Kael said. \"There is no crossing on it. Some other book, over there, is keeping our lamps the way ours keeps theirs. Two ledgers. Two shores. The same evening.\""
+            },
+            {
+              "type": "prose",
+              "caption": "",
+              "text": "---"
+            },
+            {
+              "type": "prose",
+              "caption": "",
+              "text": "They came down in three days, and the lamps behind them went out one by one, which is the way of lamps, and the temple did not write a word of it in the Chronicle until the fourth night, when Wren opened the book at dusk and found the page for the sixty-second lamp."
+            },
+            {
+              "type": "prose",
+              "caption": "",
+              "text": "There is no sixty-second lamp."
+            },
+            {
+              "type": "prose",
+              "caption": "",
+              "text": "There is the mouth of the Barrow, and behind the mouth, going down and west into the dark where the last dragon is not, a stair."
+            },
+            {
+              "type": "prose",
+              "caption": "",
+              "text": "The book wrote the lamp, and wrote it lit, and wrote beneath it, in the steadier hand: the road does not end here. I have been three years finding that out."
+            },
+            {
+              "type": "prose",
+              "caption": "",
+              "text": "And under that, in the second hand, in Wren Halloway's own writing, an hour before she read it:"
+            },
+            {
+              "type": "prose",
+              "caption": "",
+              "text": "light it."
+            },
+            {
+              "type": "prose",
+              "caption": "",
+              "text": "---"
+            },
+            {
+              "type": "prose",
+              "caption": "",
+              "text": "End of Tale IV. The mountain road is kept by a hand no one has seen for three years, and paid for with the King's name, which is running out. The expedition book is in the temple now, beside the lantern-book, and the two of them disagree about only one page. Beyond the western sea, another ledger is keeping our lamps, and a keeper from the west stands in a doorway he was not sent to find. And below the last dragon there is a stair, and a sixty-second lamp, and no one has built it yet."
+            },
+            {
+              "type": "prose",
+              "caption": "",
+              "text": "Next in the Chronicle: what is written at the bottom of the stair, and what the temple will spend when the King's name is spent."
+            }
+          ],
+          "threads": [
+            "Next in the Chronicle: what is written at the bottom of the stair, and what the temple will spend when the King's name is spent."
+          ],
+          "words": 2049
         }
       ]
     },
@@ -1961,27 +2313,33 @@
                 ],
                 [
                   "Wren Halloway (17)",
-                  "Lantern-lighter's apprentice, Aurenhold",
-                  "To be taken seriously before the Quarter goes dark",
-                  "She found her mother's lantern-book written in a hand that is not her mother's. It writes like the standard-bearer's — and it takes a memory for every page she reads ahead"
+                  "Lantern-lighter's apprentice, Aurenhold; now the Order's road-lighter",
+                  "To be taken seriously before the Quarter goes dark — and to be let up the road again",
+                  "The book writes her into the road an hour before she walks it; she has lost her mother's laugh, her mother's bread, a tune, and the smell of kindling-oil. The last line in her own hand, written before she read it, says light it"
                 ],
                 [
                   "Kael Vane (26)",
                   "Former Crown knight, now Free Company",
-                  "One clean job, then a farm",
-                  "He rode in the Dragonspire expedition's escort. He does not discuss the return road — except to the book, and only in its own words"
+                  "One clean job, then a farm — or one honest climb",
+                  "He rode in the Dragonspire expedition's escort. He has told the temple the truth about the road up, and not one word about the chamber he did not enter"
                 ],
                 [
                   "Brenna Marlow",
-                  "Standard-bearer of the Dragonspire expedition (whereabouts unknown)",
-                  "To be believed about the road",
-                  "She wrote the expedition book on the return road, in her own hand. Not seen in Aurenhold since the expedition returned. The temple book now writes in her hand"
+                  "Standard-bearer of the Dragonspire expedition; keeper of the mountain road (unseen)",
+                  "To be believed about the road — and to say the King's name whole, one more time",
+                  "She has kept the sixty-one lamps of the road for three years, alone, buying light with the King's name. Her expedition book was found on the cairn at the Barrow's mouth, the ink still wet"
                 ],
                 [
                   "Avran of Aurenhold",
                   "Keeper of the River Steps lanterns; master of the Grey Gull",
                   "To learn whether any flame burns that will not die — and to come home",
-                  "He carried a lantern of the Lantern Quarter whose oil is long spent and whose wick still burns; the Grey Gull is overdue, and the Order keeps its ledger"
+                  "He carried a lantern of the Lantern Quarter whose oil is long spent and whose wick still burns; the Grey Gull is overdue, and the Order keeps its ledger. The far-shore entries speak of a keeper from the west in a counting-house door — Unresolved whether it is him"
+                ],
+                [
+                  "Perrin Ash",
+                  "Road-keeper of the Storm Peaks storm-lamps, below Highspire",
+                  "To be left alone with his lamps, and to be forgiven one silence",
+                  "Oil has gone out of his store each summer for three years, and old Ironkin coin has appeared under the stone. He never reported it"
                 ],
                 [
                   "Mira Quill (22)",
@@ -2018,6 +2376,24 @@
                   "Keeper of Thornrest's gates",
                   "The wood left alone, and left standing",
                   "She was the Warden who found the child with the lantern. She has not spoken of it since"
+                ],
+                [
+                  "Sister Ivett",
+                  "Keeper of the moth-ledgers, Temple of Aurel",
+                  "An honest count, and the Order's nerve kept",
+                  "She has begun counting lamps that are not there, and has not yet told the Queen"
+                ],
+                [
+                  "Cleric Oren Tallow",
+                  "Cleric of Aurel; fourth rider of the Dragonspire expedition (missing)",
+                  "To have been right about the barrow",
+                  "His shrine-cairn on the road has been tended, and grave-wheat left in it, by someone who came down to do it"
+                ],
+                [
+                  "The freight consultant (name unrecorded)",
+                  "Stranger out of Gullhaven, winter 412 FY; a cipher-writer with a flat accent",
+                  "To know how long a lamp takes to die — and to be paid for knowing it",
+                  "He bought the moth-ledgers' figures, walked and counted every dark street, and sailed on the winter tide. Someone across the sea is reading what he wrote"
                 ]
               ]
             },
@@ -2028,7 +2404,7 @@
             }
           ],
           "threads": [],
-          "words": 587
+          "words": 866
         },
         {
           "path": "people/royal-house.md",
@@ -2378,7 +2754,12 @@
                 [
                   "The Far Lantern",
                   "A lantern of the Lantern Quarter; its oil is long spent, its wick burns with a low and steady light. Carried west from Gullhaven by Avran of Aurenhold",
-                  "To be set down beside a grey lamp on a far shore. Whether it carries a soul, or feeds on the dark it is carried through, is Unresolved"
+                  "To be set down beside a grey lamp on a far shore. The far-shore entries say it now rests in a counting-house at a quay they call the Hollow, under a black scale, and that a room of men will not say what it wants. Whether it carries a soul, or feeds on the dark it is carried through, is Unresolved"
+                ],
+                [
+                  "The Expedition Book",
+                  "The King's own campaign book of the Dragonspire expedition, waxed cover, dragon's gold cloth folded inside. Found dry on the cairn at the Barrow's mouth, the ink of its last entry still wet",
+                  "To be read in the order it was written, and never aloud past the last page. It keeps a true account of every lamp, and one page that is not in Brenna Marlow's hand at all"
                 ]
               ]
             },
@@ -2389,7 +2770,7 @@
             }
           ],
           "threads": [],
-          "words": 839
+          "words": 948
         }
       ]
     },
@@ -2514,14 +2895,17 @@
               "items": [
                 "The King's return road — Kael Vane rode it. Write the expedition, or the standard-bearer's descent, or the cleric who never came back. A story, from any one voice.",
                 "A lantern that must not go out — Prince Rowan's gift is becoming public. Who offers to teach him? Who offers to use him? A story.",
-                "The return road, half-written — The temple book has begun writing the Dragonspire return road, lantern by lantern, and has written one name: Brenna Marlow, the standard-bearer, unseen in Aurenhold since the expedition returned. Find her — or read what the second hand writes when it reaches the end…"
+                "The return road, half-written — The temple book wrote the Dragonspire return road, lamp by lamp, ending in one name: Brenna Marlow. It has now begun walking the road upward, and the road is found kept by a hand no one has seen for three years. Find her — or write what is at the top of the road.…",
+                "The sixty-second lamp — The book has written a lamp that does not exist: past the Barrow's mouth, at the head of a stair that goes down and west. Beneath it: light it. Somebody must build it. A story, and a climb.",
+                "What the temple spends when the name is spent — Lamps on the mountain burn on the King's name, one speaking to a wick, and the name is thinner each year. The Order will not say it aloud. A story, or a Council scene in the Palace.",
+                "The name is the oil — resolve it — Can a lamp be lit on another name? A dead king's? A living boy's? Prince Rowan's? A story, and a terrible question."
               ]
             },
             {
               "type": "list",
               "caption": "New places to map",
               "items": [
-                "The Dragonspire Barrow — first full entry: what is below the last dragon? (Danger ☠☠☠☠. It will not stay unmapped.)",
+                "Below the last dragon — the Barrow's mouth has been described, and the stair past it goes down and west. Map the stair. (Danger ☠☠☠☠. It will not stay unmapped.)",
                 "A town of your own — follow the five doors in ../geography/towns.md. Inn, tavern, smithy, shop, temple. A place.",
                 "A dungeon never described — give it a guardian with a want, a price, and a way out. A place."
               ]
@@ -2532,7 +2916,8 @@
               "items": [
                 "Vael door, Gullhaven harbour — Mira Quill stole its handle. Somebody has to open the door. A story.",
                 "Widow Fen has a priest — Brother Tomas has been inside the Sunken Temple. Write the descent. A story.",
-                "Duke Cassian, in his own words — make him right about something. A portrait."
+                "Duke Cassian, in his own words — make him right about something. A portrait.",
+                "Road-keeper Perrin Ash — thirty years of storm-lamps, and oil taken from his store for three summers. Who did he see, and why will he not say? A story."
               ]
             },
             {
@@ -2548,8 +2933,9 @@
               "type": "list",
               "caption": "The far shore (word from across the western sea)",
               "items": [
-                "The Grey Gull's answer — Avran of Aurenhold sailed west from Gullhaven with a lantern of the Lantern Quarter and has not returned. Write the crossing, the far shore, or the grey lamp that burns without heat. A story.",
-                "What the far shore says of us — Rumours over there speak of Erathor's dying lanterns, a king in a barrow, a boy who lights lamps by touch. Resolve one from this side of the water. A rumour."
+                "The Grey Gull's answer — Avran of Aurenhold sailed west from Gullhaven with a lantern of the Lantern Quarter and has not returned. The mountain book writes of a keeper from the west standing in a counting-house door. Write the crossing, the far shore, or the grey lamp that burns without heat. A…",
+                "What the far shore says of us — Rumours over there speak of Erathor's dying lanterns, a king in a barrow, a boy who lights lamps by touch. Resolve one from this side of the water. A rumour.",
+                "The freight consultant — a stranger bought the moth-ledgers' figures, counted every dark street in Aurenhold, and wrote it in cipher for someone across the sea. Find out who paid him, or write what his masters now believe of us. A story — and an eye kept on Alderich."
               ]
             },
             {
@@ -2566,7 +2952,7 @@
           "threads": [
             "Invent a tavern rumour — add it to rumors.md, marked Unresolved. The kingdom will argue about it for you."
           ],
-          "words": 523
+          "words": 762
         },
         {
           "path": "tavern/rumors.md",
@@ -2592,8 +2978,14 @@
                 "The Prince lights lanterns by touch. Unresolved — and therefore dangerous. The Lantern Order watches. Duke Cassian's agents, if anyone were asking, also watch. — Heard everywhere, denied in Palace Hill.",
                 "A moth-count is a war-count. Unresolved. Where lantern-moths have vanished, the Order says, the Flame's reach has been cut — not blown out. Cut things have cutters. — Heard from Mother Sella's own ment collectors, who now keep ledgers of absences.",
                 "The Hollow Tower has a new top floor. Unresolved. High Sorcerer Veska's entrance exam asked about a door that did not exist yet. This year's students are advised not to count floors from inside. — Heard at the Falling Star, Highspire.",
-                "The book writes the road. Unresolved. The Quarter's lantern-book, kept in two hands at the Temple of Aurel, has begun writing entries for lanterns no lighter in Aurenhold has ever lit — down a mountain, in order. The last entry is a name. — Heard at the Lantern's Rest, from a lighter who asked not…",
-                "The far shore. Unresolved. A rumour comes up the Tidewater Coast of a shore beyond the western sea — a kingdom whose king's sigil is a tree entwined with a crown, where a grey lamp burns without heat and a lake shows fates. The Lantern Order sent a lantern-keeper west to ask whether any flame there…"
+                "The book writes the road. Confirmed — see Tale II and Tale IV. The Quarter's lantern-book, kept in two hands at the Temple of Aurel, wrote the Dragonspire road lamp by lamp, and then began to walk it upward, an hour ahead of the lighters.",
+                "The far shore. Unresolved. A rumour comes up the Tidewater Coast of a shore beyond the western sea — a kingdom whose king's sigil is a tree entwined with a crown, where a grey lamp burns without heat and a lake shows fates. The Lantern Order sent a lantern-keeper west to ask whether any flame there…",
+                "The man who counted the lamps. Unresolved. A stranger spent the turn of the month at the Gull & Anchor, papered as a freight consultant, with an accent flat as a table. He bought a harbour clerk's copy of the moth-ledgers for more than a season's wages, asked one question over and over — how long…",
+                "The road keeps itself. Unresolved. Oil has been taken out of Road-keeper Perrin Ash's storm-store below Highspire each summer for three years — a keg at a time, never more — with old Ironkin coin left under the stone in payment. Perrin has never reported it. He says he was glad somebody was going…",
+                "The name is the oil. Unresolved — and the Order will not say it aloud. The lamps on the mountain road burn with dry reservoirs and black wicks; the keeper's own book says a lamp takes one speaking of the King's name, that she has spoken it eleven hundred times, and that it is thinner every time.…",
+                "The sixty-second lamp. Unresolved. The temple book has written a lamp that does not exist: the sixty-second, past the mouth of the Barrow, at the head of a stair that goes down and west. Beneath it, in the second hand, one line: light it. No one has built that lamp. Someone has been asked to. —…",
+                "A lamp in a counting-house. Unresolved. The far-shore entries copied out of the mountain book describe a lamp that burns with no oil, set beside a grey lamp that gives no heat, in a counting-house at a quay they call the Hollow — with a black scale nailed above the beam, and a room of men who will…",
+                "A door that pays. Unresolved. A lighter's apprentice reports that the door in Gullhaven harbour has begun making sounds at slack water — and that somebody has already offered to pay for it, quietly, in Ashen Marches coin. No one will say whether the coin came up the coast or down it. — Rolled at…"
               ]
             },
             {
@@ -2610,15 +3002,32 @@
             "The Prince lights lanterns by touch. Unresolved — and therefore dangerous. The Lantern Order watches. Duke Cassian's agents, if anyone were asking, also watch. — Heard everywhere, denied in Palace Hill.",
             "A moth-count is a war-count. Unresolved. Where lantern-moths have vanished, the Order says, the Flame's reach has been cut — not blown out. Cut things have cutters. — Heard from Mother Sella's own ment collectors, who now keep ledgers of absences.",
             "The Hollow Tower has a new top floor. Unresolved. High Sorcerer Veska's entrance exam asked about a door that did not exist yet. This year's students are advised not to count floors from inside. — Heard at the Falling Star, Highspire.",
-            "The book writes the road. Unresolved. The Quarter's lantern-book, kept in two hands at the Temple of Aurel, has begun writing entries for lanterns no lighter in Aurenhold has ever lit — down a mountain, in order. The last entry is a name. — Heard at the Lantern's Rest, from a lighter who asked not…",
-            "The far shore. Unresolved. A rumour comes up the Tidewater Coast of a shore beyond the western sea — a kingdom whose king's sigil is a tree entwined with a crown, where a grey lamp burns without heat and a lake shows fates. The Lantern Order sent a lantern-keeper west to ask whether any flame there…"
+            "The far shore. Unresolved. A rumour comes up the Tidewater Coast of a shore beyond the western sea — a kingdom whose king's sigil is a tree entwined with a crown, where a grey lamp burns without heat and a lake shows fates. The Lantern Order sent a lantern-keeper west to ask whether any flame there…",
+            "The man who counted the lamps. Unresolved. A stranger spent the turn of the month at the Gull & Anchor, papered as a freight consultant, with an accent flat as a table. He bought a harbour clerk's copy of the moth-ledgers for more than a season's wages, asked one question over and over — how long…",
+            "The road keeps itself. Unresolved. Oil has been taken out of Road-keeper Perrin Ash's storm-store below Highspire each summer for three years — a keg at a time, never more — with old Ironkin coin left under the stone in payment. Perrin has never reported it. He says he was glad somebody was going…",
+            "The name is the oil. Unresolved — and the Order will not say it aloud. The lamps on the mountain road burn with dry reservoirs and black wicks; the keeper's own book says a lamp takes one speaking of the King's name, that she has spoken it eleven hundred times, and that it is thinner every time.…",
+            "The sixty-second lamp. Unresolved. The temple book has written a lamp that does not exist: the sixty-second, past the mouth of the Barrow, at the head of a stair that goes down and west. Beneath it, in the second hand, one line: light it. No one has built that lamp. Someone has been asked to. —…",
+            "A lamp in a counting-house. Unresolved. The far-shore entries copied out of the mountain book describe a lamp that burns with no oil, set beside a grey lamp that gives no heat, in a counting-house at a quay they call the Hollow — with a black scale nailed above the beam, and a room of men who will…",
+            "A door that pays. Unresolved. A lighter's apprentice reports that the door in Gullhaven harbour has begun making sounds at slack water — and that somebody has already offered to pay for it, quietly, in Ashen Marches coin. No one will say whether the coin came up the coast or down it. — Rolled at…"
           ],
-          "words": 494
+          "words": 967
         }
       ]
     }
   ],
   "threads": [
+    {
+      "text": "The far lantern — the lamp Avran carried. Where it rests, and whether the keeper standing in that doorway is Avran himself, is Unresolved.",
+      "document": "The Canon Sheet",
+      "path": "lore/canon.md",
+      "url": "https://github.com/Aquaslopper/Erathor/blob/main/lore/canon.md"
+    },
+    {
+      "text": "No lighter has come back to record it. — Unresolved.",
+      "document": "Magic in Erathor",
+      "path": "lore/magic.md",
+      "url": "https://github.com/Aquaslopper/Erathor/blob/main/lore/magic.md"
+    },
     {
       "text": "Next in the Chronicle: what the second hand writes next.",
       "document": "Tale I — The Last Lantern of Aurenhold",
@@ -2636,6 +3045,12 @@
       "document": "Tale III — The Grey Gull",
       "path": "stories/tale-003-the-grey-gull.md",
       "url": "https://github.com/Aquaslopper/Erathor/blob/main/stories/tale-003-the-grey-gull.md"
+    },
+    {
+      "text": "Next in the Chronicle: what is written at the bottom of the stair, and what the temple will spend when the King's name is spent.",
+      "document": "Tale IV — The First Lantern Up",
+      "path": "stories/tale-004-the-first-lantern-up.md",
+      "url": "https://github.com/Aquaslopper/Erathor/blob/main/stories/tale-004-the-first-lantern-up.md"
     },
     {
       "text": "Invent a tavern rumour — add it to rumors.md, marked Unresolved. The kingdom will argue about it for you.",
@@ -2686,13 +3101,43 @@
       "url": "https://github.com/Aquaslopper/Erathor/blob/main/tavern/rumors.md"
     },
     {
-      "text": "The book writes the road. Unresolved. The Quarter's lantern-book, kept in two hands at the Temple of Aurel, has begun writing entries for lanterns no lighter in Aurenhold has ever lit — down a mountain, in order. The last entry is a name. — Heard at the Lantern's Rest, from a lighter who asked not…",
+      "text": "The far shore. Unresolved. A rumour comes up the Tidewater Coast of a shore beyond the western sea — a kingdom whose king's sigil is a tree entwined with a crown, where a grey lamp burns without heat and a lake shows fates. The Lantern Order sent a lantern-keeper west to ask whether any flame there…",
       "document": "Rumours of Erathor",
       "path": "tavern/rumors.md",
       "url": "https://github.com/Aquaslopper/Erathor/blob/main/tavern/rumors.md"
     },
     {
-      "text": "The far shore. Unresolved. A rumour comes up the Tidewater Coast of a shore beyond the western sea — a kingdom whose king's sigil is a tree entwined with a crown, where a grey lamp burns without heat and a lake shows fates. The Lantern Order sent a lantern-keeper west to ask whether any flame there…",
+      "text": "The man who counted the lamps. Unresolved. A stranger spent the turn of the month at the Gull & Anchor, papered as a freight consultant, with an accent flat as a table. He bought a harbour clerk's copy of the moth-ledgers for more than a season's wages, asked one question over and over — how long…",
+      "document": "Rumours of Erathor",
+      "path": "tavern/rumors.md",
+      "url": "https://github.com/Aquaslopper/Erathor/blob/main/tavern/rumors.md"
+    },
+    {
+      "text": "The road keeps itself. Unresolved. Oil has been taken out of Road-keeper Perrin Ash's storm-store below Highspire each summer for three years — a keg at a time, never more — with old Ironkin coin left under the stone in payment. Perrin has never reported it. He says he was glad somebody was going…",
+      "document": "Rumours of Erathor",
+      "path": "tavern/rumors.md",
+      "url": "https://github.com/Aquaslopper/Erathor/blob/main/tavern/rumors.md"
+    },
+    {
+      "text": "The name is the oil. Unresolved — and the Order will not say it aloud. The lamps on the mountain road burn with dry reservoirs and black wicks; the keeper's own book says a lamp takes one speaking of the King's name, that she has spoken it eleven hundred times, and that it is thinner every time.…",
+      "document": "Rumours of Erathor",
+      "path": "tavern/rumors.md",
+      "url": "https://github.com/Aquaslopper/Erathor/blob/main/tavern/rumors.md"
+    },
+    {
+      "text": "The sixty-second lamp. Unresolved. The temple book has written a lamp that does not exist: the sixty-second, past the mouth of the Barrow, at the head of a stair that goes down and west. Beneath it, in the second hand, one line: light it. No one has built that lamp. Someone has been asked to. —…",
+      "document": "Rumours of Erathor",
+      "path": "tavern/rumors.md",
+      "url": "https://github.com/Aquaslopper/Erathor/blob/main/tavern/rumors.md"
+    },
+    {
+      "text": "A lamp in a counting-house. Unresolved. The far-shore entries copied out of the mountain book describe a lamp that burns with no oil, set beside a grey lamp that gives no heat, in a counting-house at a quay they call the Hollow — with a black scale nailed above the beam, and a room of men who will…",
+      "document": "Rumours of Erathor",
+      "path": "tavern/rumors.md",
+      "url": "https://github.com/Aquaslopper/Erathor/blob/main/tavern/rumors.md"
+    },
+    {
+      "text": "A door that pays. Unresolved. A lighter's apprentice reports that the door in Gullhaven harbour has begun making sounds at slack water — and that somebody has already offered to pay for it, quietly, in Ashen Marches coin. No one will say whether the coin came up the coast or down it. — Rolled at…",
       "document": "Rumours of Erathor",
       "path": "tavern/rumors.md",
       "url": "https://github.com/Aquaslopper/Erathor/blob/main/tavern/rumors.md"

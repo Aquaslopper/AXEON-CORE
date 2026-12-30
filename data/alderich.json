@@ -5,19 +5,19 @@
   "repository": "Aquaslopper/Alderich",
   "source": "https://github.com/Aquaslopper/Alderich",
   "branch": "main",
-  "generatedAt": "2026-12-30T06:06:51Z",
+  "generatedAt": "2026-12-30T13:17:23Z",
   "commit": {
-    "sha": "2280b33",
-    "title": "Fix formatting and update Rival Kingdom link",
-    "date": "2026-12-30T05:45:16Z"
+    "sha": "7502377",
+    "title": "Merge pull request #6 from Aquaslopper/arena/15a60f89-alderich",
+    "date": "2026-12-30T06:48:47Z"
   },
   "intro": "\"Know the realm before you claim it.\" — inscription above the gates of Alderhelm Rival Kingdom: https://github.com/Aquaslopper/Erathor",
   "stats": {
-    "documents": 37,
-    "shelves": 4,
-    "tables": 10,
-    "threads": 40,
-    "words": 17618
+    "documents": 42,
+    "shelves": 5,
+    "tables": 23,
+    "threads": 63,
+    "words": 24135
   },
   "shelves": [
     {
@@ -464,7 +464,7 @@
             }
           ],
           "threads": [],
-          "words": 554
+          "words": 577
         },
         {
           "path": "codex/factions.md",
@@ -775,7 +775,7 @@
             }
           ],
           "threads": [],
-          "words": 774
+          "words": 809
         },
         {
           "path": "codex/index.md",
@@ -836,13 +836,25 @@
               ]
             },
             {
+              "type": "prose",
+              "caption": "Intelligence Dossiers",
+              "text": "Records gathered beyond the borders of Alderich and kept under guild seal:"
+            },
+            {
+              "type": "list",
+              "caption": "Intelligence Dossiers",
+              "items": [
+                "The Erathor Dossier — Nightscale field-intelligence from the far kingdom of Erathor across the western sea: Crown & Factions, Geography & Defenses, Magic, Faith & Relics, and The Dimming & Parallels."
+              ]
+            },
+            {
               "type": "quote",
-              "caption": "Chronicles and Quest Scrolls",
+              "caption": "Intelligence Dossiers",
               "text": "The Codex is never finished. Scribe what you find."
             }
           ],
           "threads": [],
-          "words": 557
+          "words": 604
         },
         {
           "path": "codex/magic.md",
@@ -2925,6 +2937,1235 @@
           "words": 522
         }
       ]
+    },
+    {
+      "key": "Rival",
+      "title": "Rival",
+      "holds": "Scrolls kept in Rival.",
+      "documents": [
+        {
+          "path": "Rival/README.md",
+          "url": "https://github.com/Aquaslopper/Alderich/blob/main/Rival/README.md",
+          "shelf": "Rival",
+          "title": "The Erathor Dossier — Spy's Report from the Far Shore",
+          "summary": "Compiled from ciphered field-ledgers delivered to Kerrin of the Quays at the Hollow Quay, Stormhaven, at the close of Stillmoon, Year 412 of the Fourth Age, by an agent of the Nightscale dispatched across the western sea after the Duskmoon ship.",
+          "blocks": [
+            {
+              "type": "prose",
+              "caption": "",
+              "text": "Compiled from ciphered field-ledgers delivered to Kerrin of the Quays at the Hollow Quay, Stormhaven, at the close of Stillmoon, Year 412 of the Fourth Age, by an agent of the Nightscale dispatched across the western sea after the Duskmoon ship."
+            },
+            {
+              "type": "quote",
+              "caption": "",
+              "text": "\"They are of Erathor, a kingdom beyond the western sea, where the sun goes down.\" — The Far Shore"
+            },
+            {
+              "type": "prose",
+              "caption": "",
+              "text": "---"
+            },
+            {
+              "type": "prose",
+              "caption": "Provenance & Price",
+              "text": "When the crewless ship bearing a black scale drifted into the Hollow Quay at the turn of Duskmoon, the Faceless Hand sent an ink-hand west out of Saltmere's Grey Market aboard a fast smuggling cutter to learn what shore lay beyond the Sea-Lords' towers. That agent landed at Gullhaven under a freight-consultant's papers, walked the Lantern Road from the Tidewater Coast to Aurenhold, Stonebridge, Highspire, Duskmere, and Emberwatch, and bought border-gossip at the edge of Thornrest before returning on the winter tide."
+            },
+            {
+              "type": "prose",
+              "caption": "Provenance & Price",
+              "text": "The Price: By the law of the Nightscale, secrets bought of the Hand carry a silence owed forever. The Crown may read these pages; the Hand keeps the original cipher and reserves the right to name its fee when the Hall of the Sun next asks a question of the Far Lantern."
+            },
+            {
+              "type": "prose",
+              "caption": "Provenance & Price",
+              "text": "---"
+            },
+            {
+              "type": "prose",
+              "caption": "Executive Assessment",
+              "text": "Erathor is real. It is neither a sailor's tall tale nor a mere mirage upon Mirrormere, though its likeness to Alderich is uncanny enough to trouble any clerk of Aldur:"
+            },
+            {
+              "type": "list",
+              "caption": "Executive Assessment",
+              "items": [
+                "A Kingdom Divided at the Head: King Therion II vanished into the Dragonspire Barrow three winters ago (409 FY). Queen-Regent Elira rules for nine-year-old Prince Rowan, while Duke Cassian of the Ashen Marches has built a new garrison wall facing inward toward Aurenhold rather than toward the…",
+                "A Dying Mandate (The Dimming): Under the Oath of the Lantern, the Crown holds only so long as the lights of Aurenhold burn. Since 409 FY, street-lanterns lit from the First Flame have been dying without wind. Where Lantern Moths vanish, the Lantern Order believes the Flame's reach is being cut from…",
+                "A Strange Resurgence: Very recently in the winter of 412 FY, an apprentice named Wren Halloway spoke the missing King's name aloud at the market cross; the Lantern Quarter relit itself, the First Flame burned higher, and a two-handed temple ledger began writing the Dragonspire return road in…",
+                "The Child-Key: Prince Rowan can light street-lanterns by touch—and on Sun Street, witnesses saw lamps ignite before his hand reached them. Both the Lantern Order and Duke Cassian's agents watch the boy closely.",
+                "What Erathor Knows of Us: Rumours of Alderich (\"the far shore,\" our tree-and-crown sigil, Mirrormere, and our grey lamp) are already circulating at Gullhaven's Gull & Anchor. Their Lantern Order dispatched Avran aboard the Grey Gull in secret; back in Gullhaven, the ship is listed as overdue…"
+              ]
+            },
+            {
+              "type": "prose",
+              "caption": "Executive Assessment",
+              "text": "---"
+            },
+            {
+              "type": "table",
+              "caption": "Contents of the Dossier",
+              "head": [
+                "Scroll",
+                "Scope"
+              ],
+              "rows": [
+                [
+                  "crown-and-factions.md",
+                  "House Aurelith, the succession crisis, all eight factions, party archetypes, and eighteen named figures with wants and secrets"
+                ],
+                [
+                  "geography-and-defenses.md",
+                  "The seven regions, travel times, Aurenhold's four districts, the six outer towns, and the six dungeons & ruins with danger ratings"
+                ],
+                [
+                  "magic-faith-and-relics.md",
+                  "Gods, Elemental Courts, seven peoples, the Price Law, the Seven Schools, six Great Artifacts, and the Bestiary"
+                ],
+                [
+                  "the-dimming-and-parallels.md",
+                  "Chronicle timeline, intelligence from Tales I–III, all ten tavern rumours, quest-board notices, and Alderich–Erathor parallels"
+                ]
+              ]
+            },
+            {
+              "type": "prose",
+              "caption": "Contents of the Dossier",
+              "text": "---"
+            },
+            {
+              "type": "list",
+              "caption": "Unresolved",
+              "items": [
+                "Whether the crewless ship that reached Stormhaven in Duskmoon was a precursor of Avran's voyage or an independent crossing from Gullhaven's harbour—where a salvaged Vael door-handle grows heavier the further inland it is kept. Unresolved.",
+                "Whether the Nightscale spy returned untouched, or left a memory behind in Aurenhold under Erathor's Price Law. Unresolved."
+              ]
+            }
+          ],
+          "threads": [
+            "Whether the crewless ship that reached Stormhaven in Duskmoon was a precursor of Avran's voyage or an independent crossing from Gullhaven's harbour—where a salvaged Vael door-handle grows heavier the further inland it is kept. Unresolved.",
+            "Whether the Nightscale spy returned untouched, or left a memory behind in Aurenhold under Erathor's Price Law. Unresolved."
+          ],
+          "words": 666
+        },
+        {
+          "path": "Rival/crown-and-factions.md",
+          "url": "https://github.com/Aquaslopper/Alderich/blob/main/Rival/crown-and-factions.md",
+          "shelf": "Rival",
+          "title": "Crown, Factions & Notable Figures of Erathor",
+          "summary": "Intelligence on the political order of Erathor in the 412th Year after the Founding (412 FY), gathered across Aurenhold, Gullhaven, Stonebridge, Duskmere, Highspire, Emberwatch, and the Thornwood border.",
+          "blocks": [
+            {
+              "type": "prose",
+              "caption": "",
+              "text": "Intelligence on the political order of Erathor in the 412th Year after the Founding (412 FY), gathered across Aurenhold, Gullhaven, Stonebridge, Duskmere, Highspire, Emberwatch, and the Thornwood border."
+            },
+            {
+              "type": "quote",
+              "caption": "",
+              "text": "\"No one agrees on the cure. That disagreement is the story.\" — common assessment in Aurenhold"
+            },
+            {
+              "type": "prose",
+              "caption": "",
+              "text": "---"
+            },
+            {
+              "type": "prose",
+              "caption": "The Royal House of Aurelith",
+              "text": "Erathor counts its years from the Founding (0 FY), when Erathor the First—a river-warden of no great house—united the quarrelling valleys, relit the tower-flame at Aurenhold, and swore the Oath of the Lantern before all four Elemental Courts: \"So long as the lights of Aurenhold burn, the Crown holds. No Court, no god, no devil shall take this city in the dark.\""
+            },
+            {
+              "type": "table",
+              "caption": "Royal Lineage",
+              "head": [
+                "Sovereign",
+                "Reign (FY)",
+                "Remembered For"
+              ],
+              "rows": [
+                [
+                  "Erathor I",
+                  "0–61",
+                  "The Founding, the First Flame, the Oath of the Lantern"
+                ],
+                [
+                  "Sable the Quiet",
+                  "62–98",
+                  "First census; taxed the Thornwood (once)"
+                ],
+                [
+                  "Maud the Bridge-Builder",
+                  "99–140",
+                  "Built/held Stonebridge; paid the Ironkin on time"
+                ],
+                [
+                  "Therion I",
+                  "141–190",
+                  "The Storm Peaks war; sealed the Ruins of Kharum (190 FY); died campaigning"
+                ],
+                [
+                  "Five quiet reigns",
+                  "191–386",
+                  "Prosperity, marriages, maps (recorded in the Royal Archives, skipped in songs)"
+                ],
+                [
+                  "Therion II",
+                  "387–409",
+                  "The Ashen progress; rode into Dragonspire Barrow in 409 FY; missing"
+                ],
+                [
+                  "Elira, Queen-Regent",
+                  "409–present",
+                  "Governs for nine-year-old Prince Rowan"
+                ]
+              ]
+            },
+            {
+              "type": "list",
+              "caption": "The Succession Crisis",
+              "items": [
+                "The Missing King: In 409 FY, King Therion II entered the Dragonspire Barrow in the Storm Peaks to \"settle the dragon question once and for all.\" Four riders entered: the King, his standard-bearer Brenna Marlow, an Aurel cleric, and Kael Vane. Only Kael Vane returned to Aurenhold (after Brenna…",
+                "The Regency: Queen-Regent Elira holds Palace Hill—though half of Palace Hill is closed even to her. Privately, she has drafted the King's obituary three times.",
+                "The Child-Heir: Prince Rowan (aged 9) has begun lighting street-lanterns by touch, and in recent nights lamps on Sun Street have ignited before his hand reached them. Under the Lantern Oath, no coronation can occur while the First Flame burns low, because the Flame is the coronation.",
+                "The Rival Claimant: Duke Cassian of the Ashen Marches (cousin to Therion II) argues openly that a throne three years empty is empty. He has not yet raised a war-banner, but he has built a new garrison wall—and the wall faces Aurenhold, not the volcano."
+              ]
+            },
+            {
+              "type": "prose",
+              "caption": "The Succession Crisis",
+              "text": "---"
+            },
+            {
+              "type": "prose",
+              "caption": "Factions & Guilds",
+              "text": "Erathor has no unified front; loyalties overlap and clash in every tavern."
+            },
+            {
+              "type": "table",
+              "caption": "Factions & Guilds",
+              "head": [
+                "Faction",
+                "Stands For",
+                "At Odds With",
+                "Seat / Entry"
+              ],
+              "rows": [
+                [
+                  "The Crown (Regency)",
+                  "Order, the Lantern Road, the Lantern Oath",
+                  "Duke Cassian's impatience; shrinking certainty",
+                  "Palace Hill, Aurenhold"
+                ],
+                [
+                  "The Lantern Order",
+                  "Clerics of Aurel; keeping the First Flame, street-lanterns, and barrow/Spire wards",
+                  "The Below; anyone cutting corners on seals",
+                  "Temple of Aurel, Aurenhold; Mother Sella"
+                ],
+                [
+                  "The Conclave of Spires",
+                  "Ley-line sorcery, geometry, and study",
+                  "Lantern Order theology; student survival rates",
+                  "Conclave Academy at Highspire; Aurenhold guildhalls"
+                ],
+                [
+                  "The Thornwood Wardens",
+                  "The forest and its shifting border-paths",
+                  "Loggers, poachers, inquisitive travellers",
+                  "Thornrest (by invitation only)"
+                ],
+                [
+                  "The Ironkin Council",
+                  "Kharr's law: written debts, finished work, banking & steel",
+                  "Anyone late on seasonal repayments",
+                  "Stonebridge, Ironvein Mountains"
+                ],
+                [
+                  "The Ashen Clans",
+                  "Humans and orcs of the volcanic Marches; autonomy",
+                  "Being governed from 400 miles away in Aurenhold",
+                  "Emberwatch & clan-halls"
+                ],
+                [
+                  "The Free Companies",
+                  "Coin, comradeship, clean exits",
+                  "Staying bought",
+                  "Any tavern"
+                ],
+                [
+                  "Duke Cassian's Party",
+                  "Settling the succession under Marcher rule",
+                  "The Queen-Regent's legitimacy",
+                  "Ashen Marches (officially denied as a faction)"
+                ]
+              ]
+            },
+            {
+              "type": "prose",
+              "caption": "Party Archetypes (Classic Professions)",
+              "text": "Adventuring companies in Erathor commonly organize around six professions: Knight (Crown or clan), Cleric (Lantern Order or Mora's marsh-priests), Sorcerer (Conclave-trained, spending ley-line patience), Ranger (Warden-trained), Thief (Free Company or Gullhaven-born, invariably claiming to be \"retired\"), and Druid (Syl's wild road; shunned in guildhalls, welcomed outdoors)."
+            },
+            {
+              "type": "prose",
+              "caption": "Party Archetypes (Classic Professions)",
+              "text": "---"
+            },
+            {
+              "type": "table",
+              "caption": "Primary Figures Observed or Verified",
+              "head": [
+                "Name",
+                "Role & Station",
+                "Desires",
+                "Hidden Leverage / Secrets"
+              ],
+              "rows": [
+                [
+                  "Queen-Regent Elira",
+                  "Widow-in-waiting; regent for Rowan",
+                  "Time; a kingdom that survives winter",
+                  "Has written King Therion II's obituary three times; half of Palace Hill is barred to her"
+                ],
+                [
+                  "Prince Rowan (9)",
+                  "Heir to the Lantern Oath",
+                  "To light the street-lanterns himself like in the stories",
+                  "Lamps now light before he touches them; the two-handed temple book records his movements in advance"
+                ],
+                [
+                  "Duke Cassian",
+                  "Lord of the Ashen Marches; King's cousin",
+                  "A settled succession—his own, soon",
+                  "His new garrison wall faces Aurenhold, not the volcano; his agents watch Rowan and his letters are read by Marshal Corvath"
+                ],
+                [
+                  "Mother Sella",
+                  "Lantern-Keeper, Temple of Aurel",
+                  "To preserve the Flame and the Order's nerve",
+                  "Has stopped recording which nights she sleeps; suppresses news of the two-handed book from both Queen and Order"
+                ],
+                [
+                  "Wren Halloway (17)",
+                  "Lantern-lighter's apprentice, Aurenhold",
+                  "To be taken seriously before the Quarter goes dark",
+                  "Holds/tends her mother's lantern-book, which writes nightly entries in Brenna Marlow's hand an hour before dusk; pays personal memories (her mother's laugh, smell of her bread) when reading ahead"
+                ],
+                [
+                  "Kael Vane (26)",
+                  "Ex-Crown knight, now Free Company",
+                  "One clean job, then a farm",
+                  "Sole returned escort from Dragonspire Barrow; will not finish sentences about reaching the barrow, except to the temple book"
+                ],
+                [
+                  "Brenna Marlow",
+                  "Standard-bearer of the Dragonspire expedition",
+                  "To be believed about the return road",
+                  "Sent down the mountain at midnight with dragon-gold cloth; vanished after the expedition; the temple book now writes in her hand—and recently wrote her own name at the Barrow's mouth"
+                ],
+                [
+                  "Avran of Aurenhold",
+                  "Second-rank keeper of River Steps lanterns; master of Grey Gull",
+                  "To learn if any flame across the sea will not die—and return home",
+                  "Currently waiting at Stormhaven's Hollow Quay in Alderich; carries the oil-less Far Lantern; secret mission unknown to the Crown"
+                ],
+                [
+                  "Mira Quill (22)",
+                  "Gullhaven thief (\"retired\")",
+                  "One score large enough to retire on",
+                  "Stole a salvaged Vael door-handle from Gullhaven harbour; the handle grows heavier inland"
+                ],
+                [
+                  "Brother Tomas",
+                  "Cleric of Mora, Duskmere",
+                  "To baptize the Sunken Temple properly once",
+                  "Has already entered the Sunken Temple; claims \"the water remembers him\""
+                ],
+                [
+                  "High Sorcerer Veska",
+                  "Head of the Conclave, Highspire",
+                  "Untangling the ley-lines—and taking credit",
+                  "Her latest entrance exam asked about a door that does not exist yet (corresponding to the Hollow Tower's shifting top floor)"
+                ],
+                [
+                  "Master Tolka Ironvein",
+                  "Smith & bridge-warden, Stonebridge",
+                  "Bridge intact, ledgers balanced",
+                  "Keeps a stone from the Ruins of Kharum in her house that \"keeps the soup warm\""
+                ],
+                [
+                  "Marshal Una Corvath",
+                  "Garrison commander, Emberwatch",
+                  "Wall held, clans paid, ink dry",
+                  "Has read all of Duke Cassian's letters and holds private opinions; recently sealed an Emberdeep shaft after an empty cart returned full"
+                ],
+                [
+                  "Warden-Prime Alyss",
+                  "Keeper of Thornrest's gates",
+                  "The wood left alone and standing",
+                  "Found a twelve-year-old human child walking out of Thornwood last spring holding an undying lantern; has stayed silent since"
+                ]
+              ]
+            },
+            {
+              "type": "list",
+              "caption": "Secondary Contacts & Gatekeepers",
+              "items": [
+                "Old Bram — Retainer at The Lantern's Rest (Aurenhold), who sees everything and admits nothing (save to Wren Halloway).",
+                "Imogen — Royal Stables carter (Aurenhold), experienced along the Lantern Road in supernatural weather.",
+                "Master Khaz — Ironkin smith at Dawnbrand Smithy (Aurenhold); sells steel and buys secrets.",
+                "Captain Sef — Gullhaven ferryman; charges extra for mysteries, carries them free; rowed Avran past the breakwater and keeps the Grey Gull pinned under the notices at The Gull & Anchor.",
+                "Packrat Priya — General-store keeper in Gullhaven (\"if it fits in a pack, I've sold it twice\").",
+                "Widow Fen — Duskmere boat-guide who rows parties to the Sunken Temple and knows a Mora priest willing to lie to the marsh."
+              ]
+            },
+            {
+              "type": "prose",
+              "caption": "Secondary Contacts & Gatekeepers",
+              "text": "---"
+            },
+            {
+              "type": "list",
+              "caption": "Unresolved",
+              "items": [
+                "Whether Queen-Regent Elira knows of Mother Sella's concealment of the two-handed book, and what Duke Cassian's agents in Aurenhold will do if they learn the book writes Prince Rowan's path before dusk. Unresolved.",
+                "Whether Marshal Una Corvath at Emberwatch would hold the Marcher wall for the Regency or for Duke Cassian if civil war breaks. Unresolved.",
+                "Where Brenna Marlow has been for three years, and whether the Return Road written in the temple book heralds her arrival—or something walking behind her. Unresolved."
+              ]
+            }
+          ],
+          "threads": [
+            "Whether Queen-Regent Elira knows of Mother Sella's concealment of the two-handed book, and what Duke Cassian's agents in Aurenhold will do if they learn the book writes Prince Rowan's path before dusk. Unresolved.",
+            "Whether Marshal Una Corvath at Emberwatch would hold the Marcher wall for the Regency or for Duke Cassian if civil war breaks. Unresolved.",
+            "Where Brenna Marlow has been for three years, and whether the Return Road written in the temple book heralds her arrival—or something walking behind her. Unresolved."
+          ],
+          "words": 1531
+        },
+        {
+          "path": "Rival/geography-and-defenses.md",
+          "url": "https://github.com/Aquaslopper/Alderich/blob/main/Rival/geography-and-defenses.md",
+          "shelf": "Rival",
+          "title": "Geography, Towns & Defenses of Erathor",
+          "summary": "Surveyed along the Lantern Road and coastal approaches in the winter of 412 FY.",
+          "blocks": [
+            {
+              "type": "prose",
+              "caption": "",
+              "text": "Surveyed along the Lantern Road and coastal approaches in the winter of 412 FY."
+            },
+            {
+              "type": "quote",
+              "caption": "",
+              "text": "\"Every town keeps the same five doors: an inn, a tavern, a smithy, a shop, and a temple or guildhall. The wise traveller checks all five, in that order, and the tavern twice.\" — Erathorian road saying"
+            },
+            {
+              "type": "prose",
+              "caption": "",
+              "text": "---"
+            },
+            {
+              "type": "prose",
+              "caption": "Strategic Layout & Regions",
+              "text": "Erathor occupies the green heart of a western continent, bounded by the Western Sea on the west, the Storm Peaks to the north-west, and the Ironvein Mountains to the north-east. Roads radiate outward from Aurenhold; the kingdom measures distance along the Lantern Road in lanterns lit from the capital outward (\"three lanterns from the city\")."
+            },
+            {
+              "type": "pre",
+              "caption": "Strategic Layout & Regions",
+              "lang": "",
+              "text": "                       ~  STORM PEAKS  ~\n                 /   /\\      /\\      /\\   \\\n        WESTERN  /  /  \\    /  \\    /  \\   \\   IRONVEIN\n          SEA   ~  ~~~~  ~~~  ~~~~  ~~~~    MOUNTAINS [Ironkin]\n        ~~~~~~~        \\  Kharum ruins  /   /\\/\\/\\/\\\n      ~  GULLHAVEN ~    \\_____________/   /\\/\\/\\  STONE-\n    ~~~~~  (port)  ~~~         |         /\\/\\/ \\/ BRIDGE\n           \\                AURENHOLD  Crownlands   |\n            \\   THORNWOOD    (capital)  farmlands --+\n             \\  ♣♣♣♣♣♣♣♣♣♣\n              \\ ♣ THORNREST ♣ (Sylvari)\n               \\♣♣♣♣♣♣♣♣♣♣\n                \\\n                 DUSKMERE (marsh)        ASHEN MARCHES\n                ~ Fenling channels ~     /\\/\\/\\  EMBERWATCH\n                 ~  Sunken Temple  ~    /_volcano_/  (Below leaks)\n                    ~~~~~~~~~~~~~~     ~~~EMBERDEEP~~~"
+            },
+            {
+              "type": "table",
+              "caption": "Strategic Layout & Regions",
+              "head": [
+                "Region",
+                "Terrain & Character",
+                "Peoples",
+                "Strategic Notes"
+              ],
+              "rows": [
+                [
+                  "Crownlands",
+                  "Rolling farmlands, Lantern Road",
+                  "Humans",
+                  "Kingdom's breadbasket and heart"
+                ],
+                [
+                  "Thornwood",
+                  "Old forest; shifting paths",
+                  "Sylvari, druids, Wardens",
+                  "Maps never hold twice; Thornrest lies within"
+                ],
+                [
+                  "Ironvein Mountains",
+                  "Mines, forges, lake-cities",
+                  "Ironkin",
+                  "Source of iron, steel, and state/private loans"
+                ],
+                [
+                  "Storm Peaks",
+                  "Bare, haunted heights",
+                  "Goats, hermits, Ruin Golems",
+                  "Broken Vael Spires; Dragonspire Barrow; severe weather"
+                ],
+                [
+                  "Tidewater Coast",
+                  "Cliffs, ports, smuggler coves",
+                  "Gullhaven sailors, Mora priests",
+                  "Salt, fish, smuggling; western sea approaches"
+                ],
+                [
+                  "Duskmere",
+                  "Warm marsh, black water",
+                  "Fenlings, Mora marsh-priests",
+                  "Shifting channels (some existing \"only on Tuesdays\")"
+                ],
+                [
+                  "Ashen Marches",
+                  "Volcanic, ash-grey, fortified",
+                  "Ashen Clans, Emberwatch garrison",
+                  "Front line against the Below—and Duke Cassian's seat"
+                ]
+              ]
+            },
+            {
+              "type": "list",
+              "caption": "Travel Times from Aurenhold",
+              "items": [
+                "Stonebridge: 1 day",
+                "Thornrest: 3 days (if the Thornwood permits)",
+                "Gullhaven: 4 days",
+                "Duskmere: 5 days",
+                "Highspire: 6 days (heavy winter gear essential)",
+                "Emberwatch: 8 days"
+              ]
+            },
+            {
+              "type": "prose",
+              "caption": "Travel Times from Aurenhold",
+              "text": "---"
+            },
+            {
+              "type": "prose",
+              "caption": "The Capital: Aurenhold (City of Lanterns)",
+              "text": "Founded 412 years ago around the tower where Erathor I relit the First Flame. White walls, grey roofs, and a hundred street-lanterns that burned without oil or smoke until 409 FY."
+            },
+            {
+              "type": "list",
+              "caption": "Districts",
+              "items": [
+                "Palace Hill: Houses the Aurelith palace, the regent's court, and the tower-temple of Aurel above them. Closed to the public since 409 FY; half of it is barred even to Queen-Regent Elira.",
+                "The Lantern Quarter: Streets laid out like a rising sun (beginning down Sun Street to the old market cross). Lamps must be hand-lit nightly from the temple hearth. The Dimming began here.",
+                "Old Market & Guilds' Row: Commercial heart and magical guildhalls.",
+                "The River Steps: Ferry, fish market, and smuggler stairs. Avran served here as second-rank lantern-keeper before sailing west."
+              ]
+            },
+            {
+              "type": "list",
+              "caption": "Key Locations in Aurenhold",
+              "items": [
+                "Temple of Aurel: Healing, wards, weapon blessings; led by Mother Sella. Houses the First Flame, which burned visibly lower for three years until relighting higher during the events of Tale I/II.",
+                "Great Guildhalls: Teach Flame, Mind, Body, Spirit to Level 5; Tide to Level 3. Stone and Gale are not taught here (seekers are sent to Stonebridge and Highspire).",
+                "Dawnbrand Smithy: Run by Master Khaz of the Ironkin (buys secrets as readily as coin).",
+                "The Lantern's Rest (Inn): Premier eavesdropping hub; retainer Old Bram.",
+                "Royal Stables & Carters: Horses, mules, and Imogen the all-weather carter."
+              ]
+            },
+            {
+              "type": "prose",
+              "caption": "Key Locations in Aurenhold",
+              "text": "---"
+            },
+            {
+              "type": "list",
+              "caption": "1. Gullhaven (Western Port)",
+              "items": [
+                "Role: Primary western harbour; customs officers are bribable; centre of coastal smuggling.",
+                "Inn: The Gull & Anchor (\"No questions. Clean sheets.\")",
+                "Shops: Sail-chandlers, tanner, Packrat Priya's general store.",
+                "Faith & Magic: Shrine of Mora; Guildhalls of Tide (Lv. 2) and Gale (Lv. 1).",
+                "Intelligence Note: A Vael door washed ashore on a Tuesday and remains shut; Mira Quill holds its stolen handle inland. Since the Grey Gull became overdue, the west breakwater lamp burned without oil, grey sea-weed unknown to Tidewater waters drifted ashore, moths gathered facing west, and Fenlings…"
+              ]
+            },
+            {
+              "type": "list",
+              "caption": "2. Stonebridge (Ironvein Crossing)",
+              "items": [
+                "Role: Fortified bridge-town built around an ancient flood-proof bridge older than the kingdom.",
+                "Inn: The Keystone",
+                "Shops: Ironkin steelworks, ropewalk, mountain outfitters.",
+                "Faith & Magic: Shrine of Kharr; Guildhall of Stone (Lv. 3).",
+                "Intelligence Note: This year's Feast of First Light flame failed to arrive lit at Stonebridge despite the carrier's oath. Bridge-warden Master Tolka Ironvein keeps an anomalous Kharum stone in her house."
+              ]
+            },
+            {
+              "type": "list",
+              "caption": "3. Duskmere (Marsh Town on Stilts)",
+              "items": [
+                "Role: Boardwalk town; Mora priests baptize both the living and the dead.",
+                "Inn: The Fenlight (windows lit with captured marsh-fire).",
+                "Shops: Boat-wrights, reed-and-leather goods, poultices.",
+                "Faith & Magic: Temple of Mora (marsh rite); Guildhalls of Body (Lv. 2) and Tide (Lv. 2).",
+                "Intelligence Note: Channels are shifting unnaturally; locals blame the Sunken Temple. Access requires Fenling boats and Widow Fen's routes."
+              ]
+            },
+            {
+              "type": "list",
+              "caption": "4. Highspire Town / Spirefall (Academy Town)",
+              "items": [
+                "Role: Wind-scoured town under the Hollow Tower; high student mortality.",
+                "Inn: The Falling Star",
+                "Shops: Kingdom's finest spell-component merchant; bootmakers.",
+                "Faith & Magic: Shrine of Aurel; the Conclave Academy teaching all seven schools to Level 5 (guarded by High Sorcerer Veska's entrance ordeal)."
+              ]
+            },
+            {
+              "type": "list",
+              "caption": "5. Emberwatch (Volcanic Frontier)",
+              "items": [
+                "Role: Palisade town holding the border against the Below; garrisoned by legionaries, miners, and Ashen Clan warriors.",
+                "Inn: The Last Wall",
+                "Shops: Ash-steel smiths, miners' outfitters, weekly sold-out warding-charm shop.",
+                "Faith & Magic: Garrison shrine of Aurel & Kharr; Guildhalls of Spirit (Lv. 2) and Flame (Lv. 2).",
+                "Intelligence Note: Marshal Una Corvath recently sealed an Emberdeep shaft after an empty mine-cart returned full with no pusher."
+              ]
+            },
+            {
+              "type": "list",
+              "caption": "6. Thornrest (Sylvari Grove-Town)",
+              "items": [
+                "Role: Hidden Sylvan heart of the Thornwood; reachable only by daylight escort under a Warden.",
+                "Inn: The Guests' Longhouse",
+                "Shops: Priceless woodcraft, unpurchasable poisons.",
+                "Faith & Magic: Syl-shrines; no guildhall (druidic instruction for Wardens only).",
+                "Intelligence Note: Warden-Prime Alyss guards the gates and keeps silent regarding a twelve-year-old human child who walked out of the wood last spring bearing an unquenchable lantern."
+              ]
+            },
+            {
+              "type": "prose",
+              "caption": "6. Thornrest (Sylvari Grove-Town)",
+              "text": "---"
+            },
+            {
+              "type": "table",
+              "caption": "Dungeons, Ruins & Defensive Hazards",
+              "head": [
+                "Site",
+                "Region",
+                "Threat",
+                "Tactical Notes"
+              ],
+              "rows": [
+                [
+                  "Dragonspire Barrow",
+                  "Storm Peaks",
+                  "☠☠☠☠",
+                  "Tomb of the last dragon; entered by Therion II in 409 FY. No official survey has returned"
+                ],
+                [
+                  "Sunken Temple of Vael",
+                  "Under Duskmere lake",
+                  "☠☠☠",
+                  "Drowned Spire-temple; golems, black water, pre-Mora tide-magic. Reachable only by Fenling boat at slack water with a Mora priest willing to lie to the marsh"
+                ],
+                [
+                  "The Emberdeep Mines",
+                  "Ashen Marches",
+                  "☠☠☠☠☠",
+                  "Active breach of the Below; ash-steel, Ember Imps, unmappable shafts. Entry requires Spirit-wards and a doubly-read written contract with Emberwatch's garrison"
+                ],
+                [
+                  "Ruins of Kharum",
+                  "Ironvein foothills",
+                  "☠☠☠",
+                  "Vael fortress-palace; sealed in 190 FY. Guardian Ruin Golem patrols on an exact minute-timed route (recently rumoured to have shifted by one step)"
+                ],
+                [
+                  "The Hollow Tower",
+                  "Highspire",
+                  "☠☠☠",
+                  "Conclave trial-tower; top floor alters its doors and count of rooms—students warned never to count floors from inside"
+                ],
+                [
+                  "Barrow of the Lantern Knights",
+                  "Crownlands (off Lantern Road)",
+                  "☠☠",
+                  "Tomb of the first expedition; re-sealed yearly by the Lantern Order. The seals themselves form a lock/puzzle"
+                ]
+              ]
+            },
+            {
+              "type": "prose",
+              "caption": "Dungeons, Ruins & Defensive Hazards",
+              "text": "---"
+            },
+            {
+              "type": "list",
+              "caption": "Unresolved",
+              "items": [
+                "What lies behind the shut Vael door washed onto Gullhaven's shore, and whether its inland handle draws toward it—or toward Stormhaven across the western sea. Unresolved.",
+                "Whether the Ruin Golem of Kharum truly altered its patrol by one step, and what orders older than the kingdom could cause it. Unresolved.",
+                "What the Hollow Tower's new single top-floor door opens onto, and why High Sorcerer Veska asked about it before it existed. Unresolved."
+              ]
+            }
+          ],
+          "threads": [
+            "What lies behind the shut Vael door washed onto Gullhaven's shore, and whether its inland handle draws toward it—or toward Stormhaven across the western sea. Unresolved.",
+            "Whether the Ruin Golem of Kharum truly altered its patrol by one step, and what orders older than the kingdom could cause it. Unresolved.",
+            "What the Hollow Tower's new single top-floor door opens onto, and why High Sorcerer Veska asked about it before it existed. Unresolved."
+          ],
+          "words": 1399
+        },
+        {
+          "path": "Rival/magic-faith-and-relics.md",
+          "url": "https://github.com/Aquaslopper/Alderich/blob/main/Rival/magic-faith-and-relics.md",
+          "shelf": "Rival",
+          "title": "Magic, Faith, Peoples, Artifacts & Bestiary of Erathor",
+          "summary": "An intelligence compendium of Erathor's spiritual powers, arcane rules, non-human allies, relics, and hazards.",
+          "blocks": [
+            {
+              "type": "prose",
+              "caption": "",
+              "text": "An intelligence compendium of Erathor's spiritual powers, arcane rules, non-human allies, relics, and hazards."
+            },
+            {
+              "type": "quote",
+              "caption": "",
+              "text": "\"Every spell costs something — exhaustion, memory, years, appetite, luck. Erathor's mages pay willingly. Its fools pay anyway.\" — The Price Law of Erathor"
+            },
+            {
+              "type": "prose",
+              "caption": "",
+              "text": "---"
+            },
+            {
+              "type": "prose",
+              "caption": "Gods, Faiths & the Elemental Courts",
+              "text": "Erathorian clerics treat their gods as present forces rather than distant abstractions. Older than the gods stand the four Elemental Courts (Flame, Tide, Stone, Gale), who fought over the world before the gods \"housed\" the quarrel by raising towers along the ley-lines. Even Aurel's temples keep a small court-shrine beside the altar like a chair left for a dangerous guest."
+            },
+            {
+              "type": "table",
+              "caption": "Gods, Faiths & the Elemental Courts",
+              "head": [
+                "Power",
+                "Domain",
+                "Symbol",
+                "Holy Day & Notes"
+              ],
+              "rows": [
+                [
+                  "Aurel, the Lantern-Bearer",
+                  "Light, oaths, roads, hearth-flame",
+                  "A lit lantern",
+                  "Feast of First Light — street-lanterns across Erathor relit hand-to-hand from Aurenhold's First Flame. Patron of the Crown; enemy of the Below"
+                ],
+                [
+                  "Mora, the Tide-Mother",
+                  "Sea, dreams, mercy, change",
+                  "Wave over a crescent moon",
+                  "Tidegiving — forgiveness of sea-debts (lost cargo, promises to drowned kin); prized by smugglers. Remembers every drowned sailor by name"
+                ],
+                [
+                  "Kharr, the Ironfather",
+                  "Stone, forge, endurance, kin-law",
+                  "Anvil under a hammer",
+                  "The Hammerfall — Ironkin smithing contest; the losing anvil is thrown off a mountain"
+                ],
+                [
+                  "Syl, Lady of Thorns",
+                  "Forest, wild beasts, birth & rot",
+                  "Thorn through a leaf",
+                  "Thornnight — the single night Thornwood's paths are said to lead somewhere unmapped"
+                ],
+                [
+                  "The Unnamed Below",
+                  "Debt, underground fire, hunger",
+                  "Never carved",
+                  "Master of the Emberhost; reason for the Lantern Order's wards"
+                ]
+              ]
+            },
+            {
+              "type": "prose",
+              "caption": "Gods, Faiths & the Elemental Courts",
+              "text": "---"
+            },
+            {
+              "type": "table",
+              "caption": "Peoples of Erathor",
+              "head": [
+                "People",
+                "Homeland",
+                "Intelligence Assessment"
+              ],
+              "rows": [
+                [
+                  "Humans",
+                  "Crownlands, ports, Marches",
+                  "Numerous, short-lived, adaptable; hold most thrones and offices"
+                ],
+                [
+                  "Sylvari",
+                  "Thornwood (Thornrest)",
+                  "Elves older in memory than the Crown; regard humans as brief weather. Each carries a namesake tree planted at birth; harming it after death is murder. Trade woodcraft and poison for iron and salt"
+                ],
+                [
+                  "Ironkin",
+                  "Ironvein Mountains",
+                  "Dwarves under the Council of Kharr. Smiths, engineers, and Erathor's bankers; keep all debts and grudges in exact written order"
+                ],
+                [
+                  "Fenlings",
+                  "Duskmere",
+                  "Small, swift, amphibious boat-wrights and guides who know marsh channels that shift by the day"
+                ],
+                [
+                  "Ashen Clans",
+                  "Ashen Marches",
+                  "Humans and orcs descended from miners and legionaries of the Ashen Wars (87 FY & 325 FY). Only army in Erathor to have fought devils and come home. Indifferent to Aurenhold's politics"
+                ],
+                [
+                  "The Vael",
+                  "Vanished (~2800 yrs ago)",
+                  "Pre-human/pre-elf builders of the Spires and Ruin Golems; taught early sorcerers to tap ley-lines directly. Vanished in a single generation during The Sundering"
+                ],
+                [
+                  "The Emberhost",
+                  "The Below",
+                  "Organized devils (imps, debt-collectors, greater lords). They do not invade; they contract. An Emberhost lord's signature is utterly binding"
+                ]
+              ]
+            },
+            {
+              "type": "prose",
+              "caption": "Peoples of Erathor",
+              "text": "---"
+            },
+            {
+              "type": "prose",
+              "caption": "Magic: The Three Roads & Seven Schools",
+              "text": "Power flows through ley-lines, surfacing at hills, springs, standing stones, and ruined Vael Spires. Where lines crack (Emberdeep, overworked Spires, rotted seals), the Below leaks through."
+            },
+            {
+              "type": "list",
+              "caption": "Magic: The Three Roads & Seven Schools",
+              "items": [
+                "Faith (Lantern Order & god-clerics): Borrowed power that can be withdrawn.",
+                "Study (Conclave of Spires sorcerers): Geometry and will drawn straight from ley-lines.",
+                "The Wild (Druids & Thornwood Wardens): Old bargains with living places; potent outdoors, helpless inside city walls."
+              ]
+            },
+            {
+              "type": "prose",
+              "caption": "Magic: The Three Roads & Seven Schools",
+              "text": "Unlike Alderich's Nine Spheres (which divide Light and Dark separately), Erathor teaches Seven Schools across Guild Levels 1–5 (only Aurenhold's great halls and Highspire's Conclave Academy teach to Level 5; higher study is solitary and perilous). Every working obeys The Price Law:"
+            },
+            {
+              "type": "table",
+              "caption": "Magic: The Three Roads & Seven Schools",
+              "head": [
+                "School",
+                "Temperament",
+                "Sample Spells (Lv. 1–3) & Exact Prices"
+              ],
+              "rows": [
+                [
+                  "Flame",
+                  "Proud, quick, hungry",
+                  "Spark (Lv. 1: lights fires/lanterns — singed eyebrows) · Ember Shield (Lv. 2: heat cloak — dehydration) · Flame Arrow (Lv. 3: homing bolt — a memory of warmth sacrificed)"
+                ],
+                [
+                  "Tide",
+                  "Patient, remembering, drowning",
+                  "Clearwater (Lv. 1: purifies water — day of salt on tongue) · Mend the Net (Lv. 2: repairs sails/skin — dreams of knots) · Still the Channel (Lv. 3: calms boat-length water, smuggler staple — water keeps your standing shape)"
+                ],
+                [
+                  "Stone",
+                  "Stubborn, enduring, slow to forgive",
+                  "Rootfoot (Lv. 1: immovable stance — must release before walking) · Stonefriend (Lv. 2: eases stone/reads cracks — ears ring like struck rock) · Skin of Granite (Lv. 3: shield-hard flesh — week of joint ache, cannot swim)"
+                ],
+                [
+                  "Gale",
+                  "Restless, fickle, gossiping",
+                  "Gust (Lv. 1: directed wind — loose papers/dignity) · Far-Ear (Lv. 2: hears named voice across town — hears every voice briefly) · Veil of Dust (Lv. 3: hides party in weather — weather follows you after)"
+                ],
+                [
+                  "Mind",
+                  "Quiet, invasive, never alone",
+                  "Soothe (Lv. 1: calms fear — borrows caster's calm) · Charm of Manners (Lv. 2: makes boors listenable — caster must listen to everything in turn) · Dream of the Door (Lv. 3: shows a real door — sleeper dreams of it nightly thereafter)"
+                ],
+                [
+                  "Body",
+                  "Honest, tireless, literal",
+                  "Mend Flesh (Lv. 1: knits small wounds — caster feels the wound briefly) · Second Wind (Lv. 2: bursts past collapse — borrowed from tomorrow) · Bear's Vigor (Lv. 3: hour of great strength — sleep, hunger, day of clumsiness)"
+                ],
+                [
+                  "Spirit",
+                  "Stern, luminous, judgmental",
+                  "Light (Lv. 1: steady flame — caster's shadow visibly deepens) · Blessing of the Road (Lv. 2: guards sleep — watcher dreams instead) · Turn the Restless (Lv. 3: drives off walking dead — a night of hearing them arrive)"
+                ]
+              ]
+            },
+            {
+              "type": "prose",
+              "caption": "Magic: The Three Roads & Seven Schools",
+              "text": "---"
+            },
+            {
+              "type": "prose",
+              "caption": "Great Artifacts",
+              "text": "Erathorian lore holds that every relic wants something:"
+            },
+            {
+              "type": "table",
+              "caption": "Great Artifacts",
+              "head": [
+                "Artifact",
+                "Power & Function",
+                "What It Wants / Price"
+              ],
+              "rows": [
+                [
+                  "The First Lantern",
+                  "Original lamp of 0 FY; shadows fall true in its light, making lies impossible",
+                  "To be carried, not stored (kings who locked it away grew dim themselves)"
+                ],
+                [
+                  "Dawnbrand",
+                  "Sword of Erathor I; cuts wards, golem-stone, and excuses",
+                  "A bearer who has sworn an oath and kept it—and it knows"
+                ],
+                [
+                  "The Chalice of Tides",
+                  "Turns any water healing; once yearly reveals a drowned shore",
+                  "One memory of the sea, freely given and never returned (compare Alderich's Sea-Lord's Sextant)"
+                ],
+                [
+                  "The Key of Vael",
+                  "Opens any Vael door, Spire, or seal",
+                  "Nothing—which terrifies scholars, for the Vael built it to be used"
+                ],
+                [
+                  "Crown of Thorns",
+                  "Regalia of the Ashen Marches' clan-lords",
+                  "A head that has bled for the Marches; it keeps count"
+                ],
+                [
+                  "The Far Lantern",
+                  "Lantern Quarter lamp carried west by Avran; burns steadily with oil long spent",
+                  "To be set beside a grey lamp on the far shore; currently held by the Nightscale at Stormhaven's Hollow Quay"
+                ]
+              ]
+            },
+            {
+              "type": "prose",
+              "caption": "Great Artifacts",
+              "text": "---"
+            },
+            {
+              "type": "table",
+              "caption": "Bestiary & Dragons",
+              "head": [
+                "Creature",
+                "Habitat",
+                "Threat",
+                "Intelligence Notes"
+              ],
+              "rows": [
+                [
+                  "Lantern Moth",
+                  "Around lit lamps, kingdom-wide",
+                  "Harmless",
+                  "Feeds on light. Vital indicator: streets with moths remain connected to the First Flame; their sudden absence warns that a lamp's connection has been cut"
+                ],
+                [
+                  "Thornwolf",
+                  "Thornwood & west",
+                  "☠☠",
+                  "Bark-dark pack hunter; bound by an old wood-bargain never to hunt inside lamplight, even a candle's"
+                ],
+                [
+                  "Stoneback",
+                  "Crownlands farms",
+                  "🌱–☠",
+                  "Cart-sized boar with schist-like hide"
+                ],
+                [
+                  "Mire Lurker",
+                  "Duskmere channels",
+                  "☠☠☠",
+                  "Long-armed ambush predator; pacified by Fenling offerings"
+                ],
+                [
+                  "Ember Imp",
+                  "Cracked ley-lines / Below leaks",
+                  "☠☠",
+                  "Minor Emberhost devil; grants small wishes for collectible debts"
+                ],
+                [
+                  "Ash-Goat",
+                  "Ashen Marches",
+                  "🌱",
+                  "Economic staple; milk tastes of smoked honey"
+                ],
+                [
+                  "Ruin Golem",
+                  "Vael ruins & Spires",
+                  "☠☠☠☠",
+                  "Unbribable stone sentinel obeying pre-kingdom orders; can only be rerouted"
+                ],
+                [
+                  "Tide Serpent",
+                  "Western sea (rare)",
+                  "☠☠☠",
+                  "Appears once a generation like a storm asking a question"
+                ]
+              ]
+            },
+            {
+              "type": "prose",
+              "caption": "Bestiary & Dragons",
+              "text": "Dragons: Believed extinct—except for the last dragon memorialized in Dragonspire Barrow, said either to sleep or to be listening."
+            },
+            {
+              "type": "prose",
+              "caption": "Bestiary & Dragons",
+              "text": "---"
+            },
+            {
+              "type": "list",
+              "caption": "Unresolved",
+              "items": [
+                "Why The Chalice of Tides in Erathor and the Sea-Lord's Sextant in Alderich exact the exact same price (one memory of the sea, never returned), and whether Mora and Thalor remember the same drowned mariners. Unresolved.",
+                "Where Dawnbrand and The Key of Vael currently rest, and whether anyone has tried the Key upon the sealed Vael door at Gullhaven. Unresolved.",
+                "Whether the Emberhost's contracts bind beyond the western sea, or whether the Mournland Cults answer to another master entirely. Unresolved."
+              ]
+            }
+          ],
+          "threads": [
+            "Why The Chalice of Tides in Erathor and the Sea-Lord's Sextant in Alderich exact the exact same price (one memory of the sea, never returned), and whether Mora and Thalor remember the same drowned mariners. Unresolved.",
+            "Where Dawnbrand and The Key of Vael currently rest, and whether anyone has tried the Key upon the sealed Vael door at Gullhaven. Unresolved.",
+            "Whether the Emberhost's contracts bind beyond the western sea, or whether the Mournland Cults answer to another master entirely. Unresolved."
+          ],
+          "words": 1509
+        },
+        {
+          "path": "Rival/the-dimming-and-parallels.md",
+          "url": "https://github.com/Aquaslopper/Alderich/blob/main/Rival/the-dimming-and-parallels.md",
+          "shelf": "Rival",
+          "title": "The Dimming, Field Tales, Rumours & Parallels with Alderich",
+          "summary": "Chronological intelligence on Erathor's present crisis (412 FY) and a comparison between the twin kingdoms across the western sea.",
+          "blocks": [
+            {
+              "type": "prose",
+              "caption": "",
+              "text": "Chronological intelligence on Erathor's present crisis (412 FY) and a comparison between the twin kingdoms across the western sea."
+            },
+            {
+              "type": "prose",
+              "caption": "",
+              "text": "---"
+            },
+            {
+              "type": "table",
+              "caption": "Chronicle of Erathor (Verified Timeline)",
+              "head": [
+                "Date",
+                "Event"
+              ],
+              "rows": [
+                [
+                  "~3000 yrs ago",
+                  "Vael Imperium rises; Spires built along ley-lines"
+                ],
+                [
+                  "~2800 yrs ago",
+                  "The Sundering — Vael vanish in one generation; Spires break; Ruin Golems walk on"
+                ],
+                [
+                  "0 FY (412 yrs ago)",
+                  "Erathor the First relights the tower-flame at Aurenhold, swears the Lantern Oath before the four Elemental Courts, and founds the kingdom"
+                ],
+                [
+                  "87 FY",
+                  "First Ashen War — Marches hold against the Emberhost; Emberwatch founded"
+                ],
+                [
+                  "190 FY",
+                  "Storm Peaks war under Therion I; Ruins of Kharum sealed"
+                ],
+                [
+                  "325 FY",
+                  "Second Emberhost rising halted at Emberdeep; Emberwatch gains its second wall"
+                ],
+                [
+                  "409 FY",
+                  "King Therion II enters Dragonspire Barrow and fails to return"
+                ],
+                [
+                  "409–412 FY",
+                  "The Dimming — Aurenhold's street-lanterns die without wind; First Flame dims"
+                ],
+                [
+                  "412 FY (winter)",
+                  "Quarter relights when Therion's name is spoken; two-handed book begins writing the Dragonspire return road; rumours of Alderich reach Gullhaven; Avran sails west on the Grey Gull"
+                ]
+              ]
+            },
+            {
+              "type": "prose",
+              "caption": "Chronicle of Erathor (Verified Timeline)",
+              "text": "---"
+            },
+            {
+              "type": "prose",
+              "caption": "1. The Relighting of the Lantern Quarter (Tale I)",
+              "text": "On an evening when all lanterns in the Quarter died street by street—even extinguishing a four-hundred-year-old coal from the temple hearth—Wren Halloway met Kael Vane at the market cross. Kael revealed that four riders entered Dragonspire Barrow (Therion II, standard-bearer Brenna Marlow, an Aurel cleric, and Kael), and that at midnight the King sent Brenna down with a street-long dragon's gold cloth and orders to light every return-road lantern ahead of her, recording each in the expedition book. Wren laid her hand on her mother's stolen lantern-book—which had begun writing entries by itself—and spoke Therion's name aloud. The market cross relit, moths returned in a storm, the Quarter relit behind her, and the First Flame in the temple burned visibly higher."
+            },
+            {
+              "type": "prose",
+              "caption": "2. The Second Hand & the Return Road (Tale II)",
+              "text": "Under Mother Sella's strict quarantine (two hands only, never out of the temple), the book continued writing each night's entries an hour before dusk—predicting moth absences and street lights even when Wren deliberately walked another route."
+            },
+            {
+              "type": "list",
+              "caption": "2. The Second Hand & the Return Road (Tale II)",
+              "items": [
+                "Cost to Readers: Reading ahead costs Wren cherished memories (her mother's laugh; the smell of her mother's bread). Kael Vane recognized the handwriting as Brenna Marlow's (\"or the hand she taught the road\").",
+                "The Prince: On the fifth night, the book foretold Prince Rowan walking Sun Street after hours, with lamps igniting before his fingers reached them. Mother Sella ordered absolute secrecy from the Queen, the Order, and Duke Cassian's spies.",
+                "The Mountain Road: From the seventh night onward, the second hand stopped recording Aurenhold and began writing the Dragonspire return road backward from the top, lantern by lantern down to the Barrow's mouth, ending on a single lone name: Brenna Marlow. As Kael observed: \"Books don't write up…"
+              ]
+            },
+            {
+              "type": "prose",
+              "caption": "3. Departure of the Grey Gull (Tale III)",
+              "text": "When word of Alderich (tree-and-crown sigil, heatless grey lamp, fate-showing lake) reached Gullhaven, the Lantern Order secretly dispatched Avran aboard the unflagged cog Grey Gull with a locked Lantern Quarter lamp burning without oil. Captain Sef rowed Avran past the breakwater. As the ship came about, every west-breakwater lamp lit itself, and moths rose over the sea facing west. Since the Grey Gull became overdue, harbour lamps burn brighter on a west wind, strange grey weed has washed ashore, and Fenlings leave offerings on the western coast."
+            },
+            {
+              "type": "prose",
+              "caption": "3. Departure of the Grey Gull (Tale III)",
+              "text": "---"
+            },
+            {
+              "type": "list",
+              "caption": "The Ten Rumours of Erathor",
+              "items": [
+                "The Feast flame that never arrived (Unresolved): Feast of First Light procession reached Stonebridge dark despite leaving Aurenhold lit.",
+                "The child in the Thornwood (Unresolved): A human child (age 12) emerged last spring holding an undying lantern; Warden-Prime Alyss refuses to speak of it.",
+                "Mira Quill's door-handle (Unresolved): The Vael door in Gullhaven harbour grows heavier inland every year its salvaged handle is kept away.",
+                "The mine-cart from the Emberdeep (Unresolved): An empty cart sent down returned full with no one pushing; Marshal Corvath sealed the shaft.",
+                "Lanterns relight on the King's name (Confirmed — verified in Tale I).",
+                "Prince Rowan lights lanterns by touch (Unresolved, corroborated by Tale II): Watched by both the Order and Duke Cassian's agents.",
+                "A moth-count is a war-count (Unresolved): Mother Sella's collectors keep ledgers of absences; where moths vanish, the Flame's reach is cut (\"Cut things have cutters\").",
+                "The Hollow Tower's new top floor (Unresolved): Four doors last year, one door this year; Veska's exam anticipated it.",
+                "The book writes the road (Unresolved, corroborated by Tale II): Leaked in whispers at The Lantern's Rest.",
+                "The far shore (Unresolved — Confirmed from our side): Gullhaven's tavern talk of Alderich and the overdue Grey Gull."
+              ]
+            },
+            {
+              "type": "list",
+              "caption": "Open Notices at The Lantern's Rest (Selected)",
+              "items": [
+                "Active rewards/challenges exist around: the King's return road; who will teach or use Prince Rowan; finding Brenna Marlow; mapping Dragonspire Barrow; opening Gullhaven's Vael door; descending the Sunken Temple; hearing Duke Cassian's side; and—under \"The far shore\"—learning the Grey Gull's answer…"
+              ]
+            },
+            {
+              "type": "prose",
+              "caption": "Open Notices at The Lantern's Rest (Selected)",
+              "text": "---"
+            },
+            {
+              "type": "prose",
+              "caption": "Structural Parallels: Alderich & Erathor",
+              "text": "No scholar in Alderhelm can explain why two kingdoms separated by an uncharted western sea mirror one another in name, date, and crisis:"
+            },
+            {
+              "type": "table",
+              "caption": "Structural Parallels: Alderich & Erathor",
+              "head": [
+                "Element",
+                "Alderich (East)",
+                "Erathor (West)"
+              ],
+              "rows": [
+                [
+                  "Founding Date",
+                  "Year 412 of the Fourth Age (House Alderich)",
+                  "412 FY (Years after Founding; House Aurelith)"
+                ],
+                [
+                  "Eastern / Western Wood",
+                  "Thornwood & Thornwood Wardens (Warden Cassa)",
+                  "Thornwood & Thornwood Wardens (Warden-Prime Alyss)"
+                ],
+                [
+                  "Volcanic / Border March",
+                  "Ashen Marches & Embervein Clans (Ashen Peaks, Borin Stonehand)",
+                  "Ashen Marches & Ashen Clans / Ironkin (Ironvein Mountains)"
+                ],
+                [
+                  "High Lady Named Elira",
+                  "High Matron Elira (Sanctum of Light; named on the broken Spire leaf)",
+                  "Queen-Regent Elira (House Aurelith; ruling for Rowan)"
+                ],
+                [
+                  "Precursor Ruin & Blight",
+                  "Empire of Velmora / Mournlands / Crowned Lich",
+                  "Vael Imperium (The Sundering) / The Below & Emberhost"
+                ],
+                [
+                  "Magic & Cost",
+                  "Nine Spheres + Tithe of the Spheres (flesh/memory)",
+                  "Seven Schools + The Price Law (exhaustion/memory/years)"
+                ],
+                [
+                  "Miracle Lakes",
+                  "Lake Mirrormere (shows fates; Veil lamps)",
+                  "Duskmere (shifting channels; Sunken Temple; Mora's marsh-rite)"
+                ],
+                [
+                  "Twin Lamps",
+                  "Grey Lamp of Tobin (heatless, drifted south against current) + Far Lantern (oil-less, leans south at dusk)",
+                  "First Flame of Aurenhold + Avran's Lantern (oil-less, Quarter lamp) + Thornwood child's lantern"
+                ],
+                [
+                  "Sea-God Memory Price",
+                  "Thalor / Sea-Lord's Sextant (takes one memory of the sea)",
+                  "Mora / Chalice of Tides (takes one memory of the sea)"
+                ]
+              ]
+            },
+            {
+              "type": "prose",
+              "caption": "Structural Parallels: Alderich & Erathor",
+              "text": "---"
+            },
+            {
+              "type": "list",
+              "caption": "Unresolved",
+              "items": [
+                "Whether the Far Lantern resting in Kerrin's counting-house at Stormhaven—whose flame leans south toward the Mournlands and flashes white at the names of the dead—is drawing strength from the same fire now feeding Aurenhold's First Flame, or cutting it. Unresolved.",
+                "Whether Queen-Regent Elira of Erathor and High Matron Elira of Alderich share more than a name, and why a leaf of the Tome of the First Circle in Alderhelm bore nine names ending in Archmage Vell and Elira. Unresolved.",
+                "What happens if Maren the Lampwright's grey lamp of Tobin and Avran's Far Lantern are set side by side at Mirrormere—and whether the moths of Gullhaven are waiting for the answer. Unresolved."
+              ]
+            }
+          ],
+          "threads": [
+            "The Feast flame that never arrived (Unresolved): Feast of First Light procession reached Stonebridge dark despite leaving Aurenhold lit.",
+            "The child in the Thornwood (Unresolved): A human child (age 12) emerged last spring holding an undying lantern; Warden-Prime Alyss refuses to speak of it.",
+            "Mira Quill's door-handle (Unresolved): The Vael door in Gullhaven harbour grows heavier inland every year its salvaged handle is kept away.",
+            "The mine-cart from the Emberdeep (Unresolved): An empty cart sent down returned full with no one pushing; Marshal Corvath sealed the shaft.",
+            "Prince Rowan lights lanterns by touch (Unresolved, corroborated by Tale II): Watched by both the Order and Duke Cassian's agents.",
+            "A moth-count is a war-count (Unresolved): Mother Sella's collectors keep ledgers of absences; where moths vanish, the Flame's reach is cut (\"Cut things have cutters\").",
+            "The Hollow Tower's new top floor (Unresolved): Four doors last year, one door this year; Veska's exam anticipated it.",
+            "The book writes the road (Unresolved, corroborated by Tale II): Leaked in whispers at The Lantern's Rest.",
+            "The far shore (Unresolved — Confirmed from our side): Gullhaven's tavern talk of Alderich and the overdue Grey Gull.",
+            "Whether the Far Lantern resting in Kerrin's counting-house at Stormhaven—whose flame leans south toward the Mournlands and flashes white at the names of the dead—is drawing strength from the same fire now feeding Aurenhold's First Flame, or cutting it. Unresolved.",
+            "Whether Queen-Regent Elira of Erathor and High Matron Elira of Alderich share more than a name, and why a leaf of the Tome of the First Circle in Alderhelm bore nine names ending in Archmage Vell and Elira. Unresolved.",
+            "What happens if Maren the Lampwright's grey lamp of Tobin and Avran's Far Lantern are set side by side at Mirrormere—and whether the moths of Gullhaven are waiting for the answer. Unresolved."
+          ],
+          "words": 1307
+        }
+      ]
     }
   ],
   "threads": [
@@ -3167,6 +4408,126 @@
       "document": "The Three of the Grey Wind",
       "path": "chronicles/the-three-of-the-grey-wind.md",
       "url": "https://github.com/Aquaslopper/Alderich/blob/main/chronicles/the-three-of-the-grey-wind.md"
+    },
+    {
+      "text": "Whether the crewless ship that reached Stormhaven in Duskmoon was a precursor of Avran's voyage or an independent crossing from Gullhaven's harbour—where a salvaged Vael door-handle grows heavier the further inland it is kept. Unresolved.",
+      "document": "The Erathor Dossier — Spy's Report from the Far Shore",
+      "path": "Rival/README.md",
+      "url": "https://github.com/Aquaslopper/Alderich/blob/main/Rival/README.md"
+    },
+    {
+      "text": "Whether the Nightscale spy returned untouched, or left a memory behind in Aurenhold under Erathor's Price Law. Unresolved.",
+      "document": "The Erathor Dossier — Spy's Report from the Far Shore",
+      "path": "Rival/README.md",
+      "url": "https://github.com/Aquaslopper/Alderich/blob/main/Rival/README.md"
+    },
+    {
+      "text": "Whether Queen-Regent Elira knows of Mother Sella's concealment of the two-handed book, and what Duke Cassian's agents in Aurenhold will do if they learn the book writes Prince Rowan's path before dusk. Unresolved.",
+      "document": "Crown, Factions & Notable Figures of Erathor",
+      "path": "Rival/crown-and-factions.md",
+      "url": "https://github.com/Aquaslopper/Alderich/blob/main/Rival/crown-and-factions.md"
+    },
+    {
+      "text": "Whether Marshal Una Corvath at Emberwatch would hold the Marcher wall for the Regency or for Duke Cassian if civil war breaks. Unresolved.",
+      "document": "Crown, Factions & Notable Figures of Erathor",
+      "path": "Rival/crown-and-factions.md",
+      "url": "https://github.com/Aquaslopper/Alderich/blob/main/Rival/crown-and-factions.md"
+    },
+    {
+      "text": "Where Brenna Marlow has been for three years, and whether the Return Road written in the temple book heralds her arrival—or something walking behind her. Unresolved.",
+      "document": "Crown, Factions & Notable Figures of Erathor",
+      "path": "Rival/crown-and-factions.md",
+      "url": "https://github.com/Aquaslopper/Alderich/blob/main/Rival/crown-and-factions.md"
+    },
+    {
+      "text": "What lies behind the shut Vael door washed onto Gullhaven's shore, and whether its inland handle draws toward it—or toward Stormhaven across the western sea. Unresolved.",
+      "document": "Geography, Towns & Defenses of Erathor",
+      "path": "Rival/geography-and-defenses.md",
+      "url": "https://github.com/Aquaslopper/Alderich/blob/main/Rival/geography-and-defenses.md"
+    },
+    {
+      "text": "Whether the Ruin Golem of Kharum truly altered its patrol by one step, and what orders older than the kingdom could cause it. Unresolved.",
+      "document": "Geography, Towns & Defenses of Erathor",
+      "path": "Rival/geography-and-defenses.md",
+      "url": "https://github.com/Aquaslopper/Alderich/blob/main/Rival/geography-and-defenses.md"
+    },
+    {
+      "text": "What the Hollow Tower's new single top-floor door opens onto, and why High Sorcerer Veska asked about it before it existed. Unresolved.",
+      "document": "Geography, Towns & Defenses of Erathor",
+      "path": "Rival/geography-and-defenses.md",
+      "url": "https://github.com/Aquaslopper/Alderich/blob/main/Rival/geography-and-defenses.md"
+    },
+    {
+      "text": "Why The Chalice of Tides in Erathor and the Sea-Lord's Sextant in Alderich exact the exact same price (one memory of the sea, never returned), and whether Mora and Thalor remember the same drowned mariners. Unresolved.",
+      "document": "Magic, Faith, Peoples, Artifacts & Bestiary of Erathor",
+      "path": "Rival/magic-faith-and-relics.md",
+      "url": "https://github.com/Aquaslopper/Alderich/blob/main/Rival/magic-faith-and-relics.md"
+    },
+    {
+      "text": "Where Dawnbrand and The Key of Vael currently rest, and whether anyone has tried the Key upon the sealed Vael door at Gullhaven. Unresolved.",
+      "document": "Magic, Faith, Peoples, Artifacts & Bestiary of Erathor",
+      "path": "Rival/magic-faith-and-relics.md",
+      "url": "https://github.com/Aquaslopper/Alderich/blob/main/Rival/magic-faith-and-relics.md"
+    },
+    {
+      "text": "Whether the Emberhost's contracts bind beyond the western sea, or whether the Mournland Cults answer to another master entirely. Unresolved.",
+      "document": "Magic, Faith, Peoples, Artifacts & Bestiary of Erathor",
+      "path": "Rival/magic-faith-and-relics.md",
+      "url": "https://github.com/Aquaslopper/Alderich/blob/main/Rival/magic-faith-and-relics.md"
+    },
+    {
+      "text": "The Feast flame that never arrived (Unresolved): Feast of First Light procession reached Stonebridge dark despite leaving Aurenhold lit.",
+      "document": "The Dimming, Field Tales, Rumours & Parallels with Alderich",
+      "path": "Rival/the-dimming-and-parallels.md",
+      "url": "https://github.com/Aquaslopper/Alderich/blob/main/Rival/the-dimming-and-parallels.md"
+    },
+    {
+      "text": "The child in the Thornwood (Unresolved): A human child (age 12) emerged last spring holding an undying lantern; Warden-Prime Alyss refuses to speak of it.",
+      "document": "The Dimming, Field Tales, Rumours & Parallels with Alderich",
+      "path": "Rival/the-dimming-and-parallels.md",
+      "url": "https://github.com/Aquaslopper/Alderich/blob/main/Rival/the-dimming-and-parallels.md"
+    },
+    {
+      "text": "Mira Quill's door-handle (Unresolved): The Vael door in Gullhaven harbour grows heavier inland every year its salvaged handle is kept away.",
+      "document": "The Dimming, Field Tales, Rumours & Parallels with Alderich",
+      "path": "Rival/the-dimming-and-parallels.md",
+      "url": "https://github.com/Aquaslopper/Alderich/blob/main/Rival/the-dimming-and-parallels.md"
+    },
+    {
+      "text": "The mine-cart from the Emberdeep (Unresolved): An empty cart sent down returned full with no one pushing; Marshal Corvath sealed the shaft.",
+      "document": "The Dimming, Field Tales, Rumours & Parallels with Alderich",
+      "path": "Rival/the-dimming-and-parallels.md",
+      "url": "https://github.com/Aquaslopper/Alderich/blob/main/Rival/the-dimming-and-parallels.md"
+    },
+    {
+      "text": "Prince Rowan lights lanterns by touch (Unresolved, corroborated by Tale II): Watched by both the Order and Duke Cassian's agents.",
+      "document": "The Dimming, Field Tales, Rumours & Parallels with Alderich",
+      "path": "Rival/the-dimming-and-parallels.md",
+      "url": "https://github.com/Aquaslopper/Alderich/blob/main/Rival/the-dimming-and-parallels.md"
+    },
+    {
+      "text": "A moth-count is a war-count (Unresolved): Mother Sella's collectors keep ledgers of absences; where moths vanish, the Flame's reach is cut (\"Cut things have cutters\").",
+      "document": "The Dimming, Field Tales, Rumours & Parallels with Alderich",
+      "path": "Rival/the-dimming-and-parallels.md",
+      "url": "https://github.com/Aquaslopper/Alderich/blob/main/Rival/the-dimming-and-parallels.md"
+    },
+    {
+      "text": "The Hollow Tower's new top floor (Unresolved): Four doors last year, one door this year; Veska's exam anticipated it.",
+      "document": "The Dimming, Field Tales, Rumours & Parallels with Alderich",
+      "path": "Rival/the-dimming-and-parallels.md",
+      "url": "https://github.com/Aquaslopper/Alderich/blob/main/Rival/the-dimming-and-parallels.md"
+    },
+    {
+      "text": "The book writes the road (Unresolved, corroborated by Tale II): Leaked in whispers at The Lantern's Rest.",
+      "document": "The Dimming, Field Tales, Rumours & Parallels with Alderich",
+      "path": "Rival/the-dimming-and-parallels.md",
+      "url": "https://github.com/Aquaslopper/Alderich/blob/main/Rival/the-dimming-and-parallels.md"
+    },
+    {
+      "text": "The far shore (Unresolved — Confirmed from our side): Gullhaven's tavern talk of Alderich and the overdue Grey Gull.",
+      "document": "The Dimming, Field Tales, Rumours & Parallels with Alderich",
+      "path": "Rival/the-dimming-and-parallels.md",
+      "url": "https://github.com/Aquaslopper/Alderich/blob/main/Rival/the-dimming-and-parallels.md"
     }
   ]
 }
