@@ -28,7 +28,7 @@
       "claimant": "Duke Cassian of the Ashen Marches",
       "missing": "King Therion II, since 409 FY",
       "crisis": "The Dimming",
-      "crisisDetail": "Three years ago King Therion II rode to the Dragonspire Barrow and never returned. In Aurenhold, the sacred street-lanterns lit from the First Flame have begun to die, one by one, though no wind can reach them. Sorcerers blame the ley-lines; clerics say the Flame is abandoning the city. No one agrees on the cure. That disagreement is the story.",
+      "crisisDetail": "Three years ago King Therion II rode to the Dragonspire Barrow and never returned. In Aurenhold, the sacred street-lanterns lit from the First Flame have begun to die, one by one, though no wind can reach them. Sorcerers blame the ley-lines; clerics say the Flame is abandoning the city. No one agrees on the cure. That disagreement is the story. In the third winter of the Dimming a rumour of a far shore has carried the Grey Gull west from Gullhaven, with Avran of Aurenhold bearing a lantern of the Lantern Quarter to ask whether any flame there will not die; the cog is overdue.",
       "voice": "Classic high fantasy; clear prose, a little archaism, magic always with a price, every tale leaves a door ajar.",
       "canon": {
         "gods": [
@@ -71,6 +71,12 @@
           "Mind",
           "Body",
           "Spirit (levels 1–5)"
+        ],
+        "beyond the western sea (rumoured)": [
+          "Alderich — the far kingdom across the western sea, capital Alderhelm, sigil a tree entwined with a crown",
+          "The Grey Gull — the cog that carried Avran of Aurenhold west from Gullhaven; overdue",
+          "Mirrormere — a still lake of the far kingdom, said to show not faces but fates",
+          "The Far Lantern — a lantern of the Lantern Quarter, oil spent, wick still burning"
         ]
       },
       "canonRule": "Contradicting a rumour is storytelling. Contradicting a fact is an error — unless you mark it legend.",
@@ -94,6 +100,10 @@
         {
           "when": "409 FY",
           "what": "King Therion II rides to the Dragonspire Barrow and does not return"
+        },
+        {
+          "when": "412 FY",
+          "what": "Word comes up the Tidewater Coast of a far shore; the Lantern Order sends the Grey Gull west from Gullhaven with a lantern of the Lantern Quarter"
         },
         {
           "when": "409–412 FY",
@@ -132,7 +142,7 @@
         "Sanctum of Light — care of the soul"
       ],
       "crisis": "The Stirring South",
-      "crisisDetail": "The Mournlands, left behind by the Mourning and the Lich Wars, stir once more. Travelers speak of a crowned lich gathering the banners of the dead. Peace has held since Aldric's crowning four hundred and twelve years ago, but the grey wind blows from the south and the Veil draws near.",
+      "crisisDetail": "The Mournlands, left behind by the Mourning and the Lich Wars, stir once more. Travelers speak of a crowned lich gathering the banners of the dead. Peace has held since Aldric's crowning four hundred and twelve years ago, but the grey wind blows from the south and the Veil draws near. In the last days of Stillmoon, Year 412, the ash-fires of the Mournlands stood in ranks, a grey crown of fire burned on Velmora's tower, and the dead turned west together as the Grey Gull came into the Hollow Quay.",
       "voice": "Classic fantasy role-playing; nine spheres, dragons in the high peaks, the slow creep of an undead south.",
       "canon": {
         "ages": [
@@ -175,6 +185,18 @@
         {
           "when": "Year 412, Fourth Age",
           "what": "The Crown holds; the Mournlands stir again"
+        },
+        {
+          "when": "Fademoon, Year 412",
+          "what": "The forty-three lamps of the Veil are set adrift at Mirrormere; the grey lamp of Tobin drifts south and Maren the Lampwright refuses the order to surrender it"
+        },
+        {
+          "when": "Duskmoon, Year 412",
+          "what": "A crewless cog bearing a black scale comes into the Hollow Quay, Stormhaven, with word of a kingdom beyond the western sea"
+        },
+        {
+          "when": "Stillmoon, Year 412",
+          "what": "The Grey Gull brings Avran of Aurenhold and the far lantern to Stormhaven; the Faceless Hand names its price and the dead of the Mournlands turn west"
         }
       ],
       "shelves": [
@@ -188,6 +210,48 @@
     }
   ],
   "turns": [
+    {
+      "date": "Stillmoon, Year 412",
+      "world": "alderich",
+      "title": "The far lantern's price, and the watch at Barrowgate",
+      "text": "In Kerrin of the Quays' counting-house at the Hollow Quay, the lantern brought by Avran of the Grey Gull burns without oil or shadow and leans south at dusk; the Faceless Hand sends a boy with a black scale to claim the first question asked of it as its price. At Barrowgate, Ansel's watch-roll tells of ash-fires standing in ranks since Fademoon, a grey crown of fire on Velmora's tower, and the dead turning west together on the night the ship came in. Unresolved: what the lantern wants, and whether the muster at Velmora is the Crowned Lich gathering the banners of the fallen."
+    },
+    {
+      "date": "Last night of Stillmoon, Year 412",
+      "world": "alderich",
+      "title": "The Grey Gull comes into the Hollow Quay",
+      "text": "Avran of Aurenhold, master of the cog Grey Gull, brings a lantern of the Lantern Quarter — oil long spent, wick still burning — to Stormhaven and asks that it be set beside the grey lamp of Tobin at Mirrormere. The Spire, the Sanctum and the Faceless Hand each lay claim; word sent to the Hall of the Sun has not been answered. Whether the far kingdom is kin, echo, or a face shown by the Still Lake remains Unresolved."
+    },
+    {
+      "date": "Year 412, Fourth Age",
+      "world": "alderich",
+      "title": "Six new chronicles of the turning year",
+      "text": "The Cartographer's Oath, The Embervein Price, The Hearthfire, The Sunken Bell, The Account of Avran and Quest Scroll: The Snapped Bow are added to the chronicles, alongside the forty-three lamps of the Veil set adrift at Mirrormere and a crewless ship bearing a black scale. Each leaves a door ajar: the Book of the First Road, what sleeps in the deep seam, the Hearthstone's withheld memory, a bell that rang from upstream, and the grey cloth bound about Elowen's bow."
+    },
+    {
+      "date": "412 FY · winter",
+      "world": "erathor",
+      "title": "Tale III — The Grey Gull sails west",
+      "text": "Word comes up the Tidewater Coast of a kingdom beyond the western sea whose king's sigil is a tree entwined with a crown, where a grey lamp burns without heat and a lake shows fates. The Lantern Order sends Avran of Aurenhold, keeper of the River Steps lanterns, out of Gullhaven aboard the Grey Gull with a lantern of the Lantern Quarter, to ask whether any flame there will not die. As she came about, every lamp on the west breakwater lit itself and the lantern-moths faced west. The cog is overdue; what Avran found is Unresolved."
+    },
+    {
+      "date": "412 FY",
+      "world": "erathor",
+      "title": "The far shore enters the Canon and the Atlas",
+      "text": "Alderich, the Grey Gull, Avran of Aurenhold, Mirrormere and the Far Lantern are set down in the Canon Sheet among things beyond the western sea, rumoured and unconfirmed, and entered in the Atlas, the rolls of notable figures, the great artifacts, a new rumour at the Gull & Anchor and two quests on the Tavern Quest Board. The Interactive Atlas & Codex is presented live from the kingdom's own archive."
+    },
+    {
+      "date": "412 FY · winter",
+      "world": "erathor",
+      "title": "Tale II — What the Second Hand Writes Next",
+      "text": "Mother Sella rules that the lantern-book of the Temple of Aurel be kept in two hands, and never alone. Its second hand writes an hour before dusk, street by street, ahead of Wren Halloway's walk, taking a small memory for every page read early. Kael Vane says it writes like Brenna Marlow, the standard-bearer unseen since the Dragonspire expedition. Who Brenna Marlow is, where she has been these three years, and what the second hand writes at the end of the return road remain Unresolved."
+    },
+    {
+      "date": "2026-12-30",
+      "world": "core",
+      "title": "The Hall follows every new scroll from both worlds",
+      "text": "The harvest now ranks newly written tales and chronicles ahead of incidental edits to reference scrolls, carries up to thirty scrolls from each world, and the Hall opens with a single Happenings feed covering both kingdoms. The Core's curated record is brought up to date with the turns written in both worlds this day."
+    },
     {
       "date": "2026-12-30",
       "world": "core",

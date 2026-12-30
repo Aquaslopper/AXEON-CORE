@@ -47,7 +47,27 @@ MAX_PRE_CHARS = 1400
 # The archive's own front door and change-log: kept in the folio, but the news
 # reads the world's own writing, not its upkeep.
 NEWS_HOUSEKEEPING = {"readme.md", "changelog.md", "contributing.md", "index.html"}
-MAX_LATEST_SCROLLS = 10
+NEWS_EXCLUDED_PREFIXES = (".github/", "tools/", "assets/", "site/")
+# Scrolls that tell what happened in a world, rather than its reference shelves.
+NARRATIVE_PREFIXES = ("stories/", "chronicles/", "tavern/", "happenings/", "news/")
+MAX_LATEST_SCROLLS = 30
+
+def is_news_scroll(path):
+    """A scroll fit for the news: the world's own writing, not infrastructure."""
+    low = path.lower()
+    name = low.rsplit("/", 1)[-1]
+    if name in NEWS_HOUSEKEEPING or name.startswith("."):
+        return False
+    if low.startswith(NEWS_EXCLUDED_PREFIXES):
+        return False
+    return low.endswith(".md") or (low.startswith("data/") and low.endswith(".json"))
+
+def news_rank(status, path):
+    """Newly written scrolls first, then narrative scrolls, then other lore."""
+    low = path.lower()
+    added = 0 if status in ("added", "renamed") else 1
+    narrative = 0 if low.startswith(NARRATIVE_PREFIXES) else 1
+    return (added, narrative)
 
 SHELF_TITLES = {
     "(root)": "Overview",
@@ -600,7 +620,7 @@ def harvest_world(world, core_sha, previous_files):
     for path in file_paths:
         shelf = path.split("/")[0] if "/" in path else "(root)"
         shelves[shelf] = shelves.get(shelf, 0) + 1
-    new_scrolls = [p for p in file_paths if p not in previous_files] if previous_files else []
+    new_scrolls = [p for p in file_paths if p not in previous_files and is_news_scroll(p)] if previous_files else []
 
     latest_commits = []
     for c in commits:
@@ -651,44 +671,65 @@ def harvest_world(world, core_sha, previous_files):
 
     # Which scrolls did the world most recently write? Read the changed files of
     # its latest commits and keep those that are scrolls of the mirror, so the
-    # news can name the world's own newest words rather than its commits.
+    # news names the world's own newest words rather than its commits. A large
+    # commit can touch many reference scrolls at once; newly added tales and
+    # chronicles must not be buried underneath that incidental upkeep.
     scrolls_by_path = {}
     for shelf in (mirror or {}).get("shelves", []):
         for doc in shelf.get("documents", []):
             scrolls_by_path[doc["path"]] = doc
 
-    latest_scrolls = []
-    seen_scrolls = set()
+    candidates = []
     for c in commits:
         sha = c.get("sha")
-        if not sha or len(latest_scrolls) >= MAX_LATEST_SCROLLS:
+        if not sha:
             continue
         detail = get(f"/repos/{slug}/commits/{sha}")
         if not detail:
             continue
         if commits and sha == commits[0].get("sha") and not news["changedFiles"]:
             news["changedFiles"] = [f.get("filename") for f in detail.get("files", [])[:8]]
-        date = ((detail.get("commit") or {}).get("committer") or {}).get("date")
+        date = ((detail.get("commit") or {}).get("committer") or {}).get("date") or ""
         for f in detail.get("files", []):
             path = f.get("filename", "")
-            if not path or path in seen_scrolls or path not in scrolls_by_path:
+            if not path or not is_news_scroll(path) or path not in scrolls_by_path:
                 continue
-            if path.rsplit("/", 1)[-1].lower() in NEWS_HOUSEKEEPING:
-                continue
-            seen_scrolls.add(path)
-            doc = scrolls_by_path[path]
-            latest_scrolls.append({
+            status = f.get("status", "")
+            candidates.append({
                 "path": path,
-                "title": doc.get("title") or path,
-                "summary": doc.get("summary") or "",
-                "shelf": doc.get("shelf") or "",
-                "url": doc.get("url") or f"https://github.com/{slug}/blob/{branch}/{path}",
                 "date": date,
                 "sha": sha[:7],
                 "commitUrl": c.get("html_url"),
+                "status": status,
+                "rank": news_rank(status, path),
             })
-            if len(latest_scrolls) >= MAX_LATEST_SCROLLS:
-                break
+
+    # Stable sorts: rank ascending (newly written, narrative first), then newest
+    # date first, then path. Three passes keep each key in its own direction.
+    candidates.sort(key=lambda item: item["path"])
+    candidates.sort(key=lambda item: item["date"], reverse=True)
+    candidates.sort(key=lambda item: item["rank"])
+    latest_scrolls = []
+    seen_scrolls = set()
+    for item in candidates:
+        path = item["path"]
+        if path in seen_scrolls:
+            continue
+        seen_scrolls.add(path)
+        doc = scrolls_by_path[path]
+        latest_scrolls.append({
+            "path": path,
+            "title": doc.get("title") or path,
+            "summary": doc.get("summary") or "",
+            "shelf": doc.get("shelf") or "",
+            "url": doc.get("url") or f"https://github.com/{slug}/blob/{branch}/{path}",
+            "date": item["date"],
+            "sha": item["sha"],
+            "status": item["status"],
+            "commitUrl": item["commitUrl"],
+        })
+        if len(latest_scrolls) >= MAX_LATEST_SCROLLS:
+            break
     news["latestScrolls"] = latest_scrolls
     return news, mirror
 

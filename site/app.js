@@ -11,6 +11,7 @@ let data = null;
 let news = null;
 const folios = {};
 let turnFilter = 'all';
+let happeningFilter = 'all';
 let searchTerm = '';
 
 const esc = (s) => String(s == null ? '' : s).replace(/[&<>"']/g, (c) => ({
@@ -179,11 +180,21 @@ function worldScrolls(w) {
   return (n && n.latestScrolls) || [];
 }
 
+// Infrastructure and upkeep files are not happenings; only the world's own scrolls.
+const NEWS_HOUSEKEEPING = new Set(['readme.md', 'changelog.md', 'contributing.md', 'index.html']);
+function isNewsScrollPath(path) {
+  const low = String(path || '').toLowerCase();
+  const name = low.split('/').pop();
+  if (NEWS_HOUSEKEEPING.has(name) || name.startsWith('.')) return false;
+  if (/^(\.github|tools|assets|site)\//.test(low)) return false;
+  return low.endsWith('.md') || (low.startsWith('data/') && low.endsWith('.json'));
+}
+
 // The scrolls a world has added since the last harvest, as far as its mirror knows them.
 function newScrollsOf(w) {
   const n = news && news.worlds && news.worlds[w.id];
   if (!n || !n.newScrolls) return [];
-  return n.newScrolls.filter((p) => folioDoc(w.id, p));
+  return n.newScrolls.filter((p) => isNewsScrollPath(p) && folioDoc(w.id, p));
 }
 
 function newsCard(w) {
@@ -195,7 +206,7 @@ function newsCard(w) {
     <div class="news-head">${badge(w.id)} ${sealBadge(w.id)}</div>
     <p class="news-when">Last heard from: ${fmtDate(n.pushedAt)}</p>
     ${scrolls.length ? `<h3>The newest word from ${esc(w.name)}</h3>
-      <ul class="feed scroll-feed">${scrolls.slice(0, 2).map((s) => scrollNews(w, s, { excerpt: 260 })).join('')}</ul>`
+      <ul class="feed scroll-feed">${scrolls.slice(0, 4).map((s) => scrollNews(w, s, { excerpt: 240 })).join('')}</ul>`
     : `<p class="news-meta">No scrolls have been read from this world yet.</p>`}
     ${grown.length ? `<h3>New scrolls since the last harvest (${esc(grown.length)})</h3>
       <ul class="feed">${grown.slice(0, 3).map((p) => scrollNews(w, { path: p })).join('')}</ul>
@@ -250,25 +261,76 @@ function newsPanel(w) {
   </article>`;
 }
 
-function latestWordFeed() {
-  if (!news || !news.worlds) return '<p class="lede">No harvest recorded yet.</p>';
+const NARRATIVE_SHELVES = new Set(['stories', 'chronicles', 'tavern', 'happenings', 'news']);
+function happeningRank(item) {
+  const added = item.status === 'added' ? 0 : 2;
+  const shelf = String(item.shelf || (item.path || '').split('/')[0]).toLowerCase();
+  return added + (NARRATIVE_SHELVES.has(shelf) ? 0 : 1);
+}
+
+// Every newly written scroll from both worlds, newest first, with new tales and
+// chronicles ahead of incidental edits to reference shelves.
+function happeningItems() {
+  if (!news || !news.worlds) return [];
   const items = [];
   data.worlds.forEach((w) => {
-    worldScrolls(w).forEach((s) => items.push({ world: w.id, ...s }));
+    const seen = new Set();
+    worldScrolls(w).forEach((s) => {
+      if (!isNewsScrollPath(s.path) || seen.has(s.path)) return;
+      seen.add(s.path);
+      items.push({ world: w.id, ...s });
+    });
+    const n = news.worlds[w.id];
+    newScrollsOf(w).forEach((p) => {
+      if (seen.has(p)) return;
+      seen.add(p);
+      const doc = folioDoc(w.id, p);
+      items.push({
+        world: w.id, path: p, title: (doc && doc.title) || p,
+        summary: (doc && doc.summary) || '', shelf: (doc && doc.shelf) || '',
+        url: (doc && doc.url) || '', date: n && n.pushedAt, status: 'added'
+      });
+    });
   });
-  items.sort((a, b) => new Date(b.date || 0) - new Date(a.date || 0));
-  if (!items.length) return '<p class="lede">No scrolls have been read yet.</p>';
-  return `<ul class="feed word-feed">${items.map((s) => {
+  return items.sort((a, b) =>
+    happeningRank(a) - happeningRank(b) || new Date(b.date || 0) - new Date(a.date || 0)
+  );
+}
+
+function happeningsSection(limit) {
+  if (!news || !news.worlds) {
+    return `<section class="record-block" id="happenings"><h2>Happenings from the Two Worlds</h2><p class="lede">No harvest recorded yet.</p></section>`;
+  }
+  const all = happeningItems();
+  const shown = happeningFilter === 'all' ? all : all.filter((i) => i.world === happeningFilter);
+  const filters = `<div class="filters">
+    ${['all', ...data.worlds.map((w) => w.id)].map((f) =>
+      `<button class="filter-btn ${happeningFilter === f ? 'active' : ''}" data-happening-filter="${f}">${f === 'all' ? 'Both worlds' : esc(worldLabel(f))}</button>`
+    ).join('')}
+  </div>`;
+  const list = shown.slice(0, limit).map((s) => {
     const doc = folioDoc(s.world, s.path);
-    const title = s.title || (doc && doc.title) || s.path;
-    const summary = s.summary || (doc && doc.summary) || '';
-    return `<li>
-      ${badge(s.world)}
-      <div><a href="${esc(s.url || (doc && doc.url) || '')}" target="_blank" rel="noopener">${esc(title)}</a>
-      <span class="feed-meta">${esc(s.shelf || (doc && doc.shelf) || '')}${s.date ? ` · ${fmtDate(s.date)}` : ''}</span>
-      ${summary ? `<p class="news-summary">${esc(summary)}</p>` : ''}</div>
+    const excerpt = scrollExcerpt(doc, 240);
+    return `<li class="scroll-news">
+      <div class="news-head">${badge(s.world)}
+        ${s.status === 'added' ? '<span class="shelf-tag">new scroll</span>' : ''}
+        ${s.shelf ? `<span class="shelf-tag">${esc(s.shelf)}</span>` : ''}
+        ${s.date ? `<span class="news-when inline">${fmtDate(s.date)}</span>` : ''}
+      </div>
+      <h4><a href="${esc(s.url || (doc && doc.url) || '')}" target="_blank" rel="noopener">${esc(s.title || (doc && doc.title) || s.path)}</a></h4>
+      ${s.summary ? `<p class="news-summary">${esc(s.summary)}</p>` : ''}
+      ${excerpt ? `<p class="news-excerpt">${esc(excerpt)}</p>` : ''}
     </li>`;
-  }).join('')}</ul>`;
+  }).join('');
+  return `<section class="record-block" id="happenings">
+    <div class="section-head">
+      <div><h2>Happenings from the Two Worlds</h2>
+      <p class="lede" style="margin-bottom:0">The newest tales, chronicles and scrolls read from both kingdoms, newest first${news.harvestedAt ? ` · harvested ${fmtDate(news.harvestedAt)}` : ''}.</p></div>
+      ${filters}
+    </div>
+    <ul class="feed scroll-feed">${list || '<li class="feed-empty">No scrolls have been read yet.</li>'}</ul>
+    ${shown.length > limit ? `<p class="news-meta">Showing ${limit} of ${shown.length} happenings — the rest are in The Chronicle.</p>` : ''}
+  </section>`;
 }
 
 /* ---------- dispatches ---------- */
@@ -336,8 +398,10 @@ function renderHall() {
   }).join('') : '';
 
   return `<h2>Hall of Records</h2>
-    <p class="lede">The gathered memory of the two kingdoms, kept at the Core. Newest turns appear first.</p>
-    <h2 style="font-size:20px">The Newest Word</h2>
+    <p class="lede">The gathered memory of the two kingdoms, kept at the Core. Newest happenings appear first.</p>
+    ${happeningsSection(12)}
+    <div class="ornament">&#10038; &#10022; &#10038;</div>
+    <h2 style="font-size:20px">The Newest Word at the Core</h2>
     <ul class="dispatch-list">${newest}</ul>
     ${newsSection()}
     <div class="ornament">&#10038; &#10022; &#10038;</div>
@@ -598,9 +662,7 @@ function renderChronicle() {
       <div id="search-results" aria-live="polite">${searchResults()}</div>
     </section>
     <div class="ornament">&#10038; &#10022; &#10038;</div>
-    <h2>The Latest Word</h2>
-    <p class="lede">The newest scrolls written in the two worlds, newest first — the world's own words, read from its own archive.</p>
-    ${latestWordFeed()}
+    ${happeningsSection(60)}
     <div class="ornament">&#10038; &#10022; &#10038;</div>
     <h2>Word from the Worlds</h2>
     <p class="lede">${news && news.harvestedAt ? `Harvested by the Core at ${fmtDate(news.harvestedAt)}` : 'Not yet harvested'}. The newest scrolls, the open doors, and the shelves of each world, read straight from its own archive.</p>
@@ -740,6 +802,12 @@ document.addEventListener('click', (e) => {
   const filter = e.target.closest('[data-filter]');
   if (filter) {
     turnFilter = filter.dataset.filter;
+    render(true);
+    return;
+  }
+  const happening = e.target.closest('[data-happening-filter]');
+  if (happening) {
+    happeningFilter = happening.dataset.happeningFilter;
     render(true);
     return;
   }

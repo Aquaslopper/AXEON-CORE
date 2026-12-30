@@ -21,8 +21,12 @@ outside the Core.
   touched, accepted scrolls (PRs), open notices, scroll count, shelf inventory,
   newly appearing files, and seal integrity. The news of the Hall reads the
   world's own scrolls — not its commits or pull requests.
-- The Hall of Records shows the newest news first and flags any world whose
-  `AGENTS.md` no longer matches the sealed Core.
+- Newly written scrolls are ranked ahead of incidental edits to reference
+  scrolls, so a large commit cannot bury a new tale or chronicle. Up to thirty
+  scrolls per world are carried into the news.
+- The Hall of Records opens with **Happenings from the Two Worlds** — one
+  chronological feed of both worlds' new scrolls, filterable by kingdom — and
+  flags any world whose `AGENTS.md` no longer matches the sealed Core.
 
 Every new shelf a world creates — `economy/`, `markets/`, `happenings/`, whatever
 its scribes choose — is detected automatically by the harvest. The Core does not
