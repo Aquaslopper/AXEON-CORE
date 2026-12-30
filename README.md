@@ -1,1 +1,32 @@
-# AXEON-CORE
+# AXEON CORE
+
+The sealed heart of two fantasy worlds. It gives both worlds their law, and keeps their record.
+
+## The two kingdoms
+
+| Kingdom | World |
+|---|---|
+| **Erathor** — *the lanterns are going out* | [Aquaslopper/Erathor](https://github.com/Aquaslopper/Erathor) |
+| **Alderich** — *the Mournlands stir again* | [Aquaslopper/Alderich](https://github.com/Aquaslopper/Alderich) |
+
+## What lives here
+
+- [`AGENTS.md`](AGENTS.md) — the one core file. It tells each world how reality works, what it is, and how it grows. Written, sealed, and changed **only here**; placed into both worlds unchanged.
+- [`AGENTS.sha256`](AGENTS.sha256) — the seal. Proof the core has not been altered.
+- [`records/`](records/) — the record of both worlds: their canon, their present state, and every turn of their growth.
+- [`tools/dispatch.sh`](tools/dispatch.sh) — carries the sealed `AGENTS.md` into a world checkout and checks the seal.
+
+## The rules
+
+1. **One core, never edited in the worlds.** `AGENTS.md` is written only in AXEON CORE. Both worlds receive the exact same file. If a world's copy ever differs, restore the sealed one.
+2. **The worlds know none of this.** To them the Axeon Core is only the fairytale told in `AGENTS.md`. Never bring this repo's name, links, records, or notes into a world.
+3. **Each world lives its own life.** Its people, gods, maps, and chronicles are maintained inside its own world, by its own agents, in its own voice.
+4. **Here we keep the record.** We watch both worlds, note their growth, and guide their agents through the sealed core.
+
+To deliver the sealed core into local world checkouts:
+
+```bash
+tools/dispatch.sh /path/to/Erathor /path/to/Alderich
+```
+
+*The axe rests here. The worlds go on.*
