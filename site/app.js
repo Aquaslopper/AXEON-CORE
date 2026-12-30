@@ -833,7 +833,7 @@ function renderAtlas() {
       `<code>W(${p.world[0]},${p.world[1]})</code>`,
       `<code>Grid(${p.grid[0]},${p.grid[1]})</code>`,
       `<code>Axial(${p.axial[0]},${p.axial[1]})</code>`,
-      esc(p.notes.replace(/_/g, ' '))
+      esc(String(p.notes || '').replace(/_/g, ' '))
     ];
   });
 
@@ -899,6 +899,7 @@ function renderLaw() {
 const VIEWS = () => ['hall', 'chronicle', 'twins', 'atlas', 'law', ...data.worlds.map((w) => w.id)];
 
 function render(keepScroll) {
+  if (!data) return;
   const view = location.hash.replace('#', '') || 'hall';
   const known = VIEWS();
   const active = known.includes(view) ? view : 'hall';
