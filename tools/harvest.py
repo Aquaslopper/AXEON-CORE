@@ -27,7 +27,8 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 WORLDS = ROOT / "data" / "worlds.json"
 NEWS = ROOT / "data" / "news.json"
-CORE_LAW = ROOT / "AGENTS.md"
+# The carry-copy dispatched to both worlds as their AGENTS.md.
+CORE_LAW = ROOT / "worldagents.md"
 API = "https://api.github.com"
 TOKEN = os.environ.get("GITHUB_TOKEN")
 
@@ -35,7 +36,7 @@ TOKEN = os.environ.get("GITHUB_TOKEN")
 EXCLUDED_FILES = {"AGENTS.md", "worldagents.md", "AGENTS.sha256", "CONTRIBUTING.md", "LICENSE"}
 EXCLUDED_SHELVES = {".github", ".git", "site", "assets", "node_modules", "tools"}
 
-MAX_DOCUMENTS = 48
+MAX_DOCUMENTS = 120
 MAX_FILE_BYTES = 160_000
 MAX_TABLE_ROWS = 40
 MAX_LIST_ITEMS = 40
@@ -78,10 +79,12 @@ SHELF_TITLES = {
     "chronicle": "Chronology",
     "history": "History",
     "people": "People & Powers",
+    "crown": "Crown & Governance",
     "stories": "Stories & Tales",
     "magic": "Magic",
     "bestiary": "Bestiary",
     "tavern": "Tavern & Quest Board",
+    "Rival": "The Far Shore (Dossiers)",
     "data": "Structured Data",
     "economy": "Economy",
     "maps": "Maps",
@@ -90,8 +93,8 @@ SHELF_TITLES = {
 
 SHELF_ORDER = [
     "(root)", "lore", "codex", "history", "geography", "chronicles", "chronicle",
-    "stories", "people", "magic", "bestiary", "religion", "tavern", "economy",
-    "data", "maps",
+    "stories", "people", "crown", "magic", "bestiary", "religion", "tavern",
+    "economy", "Rival", "data", "maps",
 ]
 
 EMOJI_LEAD = re.compile(
@@ -400,6 +403,11 @@ def json_to_document(payload):
         for pref in FIELD_PREFERENCE:
             if any(pref in r and isinstance(r.get(pref), (str, int, float)) for r in rows):
                 fields.append(pref)
+        if not fields:
+            for r in rows:
+                for k, v in r.items():
+                    if k not in fields and isinstance(v, (str, int, float, list)):
+                        fields.append(k)
         if not fields:
             continue
         fields = fields[:5]

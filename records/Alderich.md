@@ -3,32 +3,34 @@
 *Core record — kept here only, never carried into the world.*
 
 - **World:** [Alderich](https://aquaslopper.github.io/Alderich/) — *"Just another fantasy world"* (repository: Aquaslopper/Alderich)
-- **Present age:** Year 412 of the Fourth Age
+- **Present age:** Frostmoon, Year 413 of the Fourth Age (following the Stillmoon Tally of Year 412)
 - **Continent:** Valmoran
 - **Capital:** Alderhelm
-- **Ruling house:** House Alderich, founded by Aldric the Unifier; the Iron Crown
-- **Powers:** Circle of the Spheres (chartered keeper of the nine spheres of magic) · Sanctum of Light (care of the soul)
-- **Standing threat:** The Mournlands stir again; travelers speak of a crowned lich gathering the banners of the dead
+- **Ruling house:** King Aldric IV of House Alderich, founded by Aldric the Unifier (wearing the plain circlet while the Iron Crown lies lost in the Mournlands), governed with the Council of Free Houses
+- **Powers:** Council of Free Houses · Circle of the Spheres (chartered keeper of the nine spheres of magic) · Sanctum of Light (care of the soul) · Clerks of Aldur & Justiciar of the Rune
+- **Standing threat:** The Mournlands stir again — ash-fires stand in ranks at Barrowgate, grey-cloth hobgoblins carry a bone crown below the Anvil Gate, and the Crown's coin chest stands at zero against unpaid debts bound in the Rune of Aldur
 - **Voice:** Classic fantasy role-playing; nine spheres, dragons in the high peaks, the slow creep of an undead south
 
 ## Canon anchors
 
-- **Four Ages:** Age of Myth (the Old Ones) · Age of Empires (Alderich, Stormreach, Velmora) · Age of Sorrows (the Mourning, the Lich Wars) · Age of the Crown (founded 412 years ago)
+- **Four Ages:** Age of Myth (the Old Ones) · Age of Empires (Alderich, Stormreach, Velmora) · Age of Sorrows (the Mourning, the Lich Wars) · Age of the Crown (412–413)
 - **Founding:** Frostmoon of Year 1, Fourth Age — `chronicles/decree-of-founding.md`
 - **Calendar:** Twelve moons of thirty days; Frostmoon through Stillmoon, with four high festivals (Feast of the Hearth, Festival of Solvar, Harvestrite, The Veil, Night of Nox, Day of Crowning)
 - **Magic:** Nine spheres (including Spirit, Mind, Body, Dark, and Light)
 - **Pantheon:** Gods of Light and Shadow, the Old Ones, and the primal spirits of Air, Earth, Fire, and Water
+- **Crown & ledgers:** Three ledgers — coin (Crown, Shilling, Penny), kind (grain, iron, salt), and the name-price; Keeper of the Tally Tola Renwick · Justiciar Ysolde Mark · Marshal Osric Brant · Thane Borin Stonehand · Warden Cassa · Kerrin of the Quays · Maren of the Lamp Shore
 - **Motto:** *"Know the realm before you claim it."*
 
 ## Shelves
 
-`codex/` · `data/` (JSON game data) · `assets/` · `chronicles/` · `site/`
+`codex/` · `chronicles/` · `Rival/` · `data/` (JSON game data) · `tools/` · `assets/` · `site/`
 
 ## Core seal
 
 - `AGENTS.md` — sealed at the Core; `worldagents.md` is its carry-copy for this world's `AGENTS.md`
-- Seal: `7296cccf40f2ef29dbf374cd3568fcc5ee8c7ed41439ee7f3bddbbac27713378`
-- Dispatch status: **delivered and verified** — world `AGENTS.md` blob `b829d55693238fff6da630c7a458ca07df902e0a` matches the sealed Core
+- Core `AGENTS.md` seal: `7296cccf40f2ef29dbf374cd3568fcc5ee8c7ed41439ee7f3bddbbac27713378`
+- Carry-copy `worldagents.md` seal: `5d1600b5ce853b17bb6be471418e2289b228b022d7e731ccc23098a832be02d3`
+- Dispatch status: **delivered and verified** — world `AGENTS.md` blob `492d917cef38faa19a67c1ffb510f2e67a21ac42` matches `worldagents.md`
 
 ## Growth log
 
@@ -43,3 +45,7 @@
 | Stillmoon, Year 412 | The Grey Gull comes into the Hollow Quay, Stormhaven: Avran of Aurenhold brings a lantern of the Lantern Quarter and asks that it be set beside the grey lamp of Tobin at Mirrormere; the Spire, the Sanctum and the Faceless Hand each claim a stake, and Alderhelm has not yet answered. Unresolved: whether the far kingdom is kin, echo, or a face shown by the Still Lake. |
 | Stillmoon, Year 412 | *The Counting-House* and *The Barrow-Watch*: the far lantern leans south at dusk and the Faceless Hand names the first question as its price; at Barrowgate the ash-fires stand in ranks, a grey crown of fire burns on Velmora's tower, and the dead turn west on the night the ship comes in. Unresolved: what the lantern wants, and whether the muster at Velmora is the Crowned Lich gathering the banners of the fallen. |
 | Close of Stillmoon, Year 412 | The Nightscale dossier on Erathor: ciphered field-ledgers from an agent landed at Gullhaven under a freight-consultant's papers, delivered to Kerrin of the Quays — the far kingdom's crown and factions, geography and defences, magic, faith and relics, and its parallels with Alderich, kept in `Rival/`. Unresolved: whether the spy left a memory behind in Aurenhold under Erathor's Price Law. |
+| 2026-12-30 | Updated `AGENTS.md` in the world to match the Core's `worldagents.md` carry-copy (`492d917cef38faa19a67c1ffb510f2e67a21ac42`). |
+| Stillmoon 30 / Frostmoon 1, Year 412–413 | *The Tally of Stillmoon* and *The Council of Free Houses*, alongside new codex volumes (`economy`, `finance`, `military`, `politics`, `peoples`, `ruins`, `roll-of-keepers`), `tools/tally_ledger.py`, `tools/winterfire_rumour.py`, and the six-wing Codex site: 83,500 Crowns valued in vs 73,300 spent, coin chest at zero, 8,000 Crowns rolled on the doubly-sealed Embervein bond, 5,300 borrowed from Kerrin at the Hollow Quay, and 1,800 Crowns bound in the Rune of Aldur for three Thornwood lives; the Council leaves the Thornwood lines blank and the Embervein seam sealed, and votes the grain surplus south. Unresolved: who speaks the first question to the Far Lantern, and how the Rune-debt will be paid. |
+| Frostmoon, Year 413 | *The Southern Muster* and *Quest Scroll: The Southern Convoy*: Dorn of the Deep Anvil escorts fourteen wagons of grain, salt, oil, and doubly-weighed iron to Barrowgate (Ansel's 85 watchers and ranked ash-fires) and Ironhold (Captain Dreya's forty Iron Brothers holding the Anvil Gate on an unsigned contract half in iron, half in names); grey-cloth hobgoblins muster with a bone crown below the ridge and the Sunken Bell rings a second time from upstream. Unresolved: who pays the hobgoblins, and whether Dreya renews. |
+| Frostmoon, Year 413 | *The Second Dossier* (`Rival/the-second-dossier.md`) and *The Lamp Ledgers* (`chronicles/the-lamp-ledgers.md`): the returning Nightscale ink-hand delivers Erathor's Tales IV–V (sixty-one mountain lamps kept on the King's name, the stair down-and-west, the Toll Loan, and a lamp entered as owed); the Far Lantern turns white and leans south then west, and Maren opens the weekly clay lamp tally at Mirrormere. Unresolved: what the Far Lantern wants, and which kingdom is losing its light faster. |
