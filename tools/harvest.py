@@ -3,7 +3,8 @@
 
 Writes three kinds of file, all read-only toward the worlds:
 
-  data/news.json      — the latest commits, scrolls, notices, shelves and seal state.
+  data/news.json      — the world's newest scrolls (title, summary, date), the latest
+                        commits, notices, shelves and seal state.
   data/<world>.json   — a mirror of that world's own archive: every scroll's title,
                         summary, tables, lists and open threads, grouped by the
                         world's own shelves. Generated, never hand-written.
@@ -42,6 +43,11 @@ MAX_PROSE_CHARS = 900
 MAX_SUMMARY_CHARS = 340
 MAX_THREAD_CHARS = 340
 MAX_PRE_CHARS = 1400
+
+# The archive's own front door and change-log: kept in the folio, but the news
+# reads the world's own writing, not its upkeep.
+NEWS_HOUSEKEEPING = {"readme.md", "changelog.md", "contributing.md", "index.html"}
+MAX_LATEST_SCROLLS = 10
 
 SHELF_TITLES = {
     "(root)": "Overview",
@@ -581,7 +587,7 @@ def harvest_world(world, core_sha, previous_files):
     if not repo:
         return None, None
     branch = repo.get("default_branch", "main")
-    commits = get(f"/repos/{slug}/commits?sha={branch}&per_page=6") or []
+    commits = get(f"/repos/{slug}/commits?sha={branch}&per_page=10") or []
     pulls = get(f"/repos/{slug}/pulls?state=all&per_page=6&sort=updated&direction=desc") or []
     issues = get(f"/repos/{slug}/issues?state=open&per_page=6&sort=updated&direction=desc") or []
     law = get(f"/repos/{slug}/contents/AGENTS.md?ref={branch}")
@@ -607,12 +613,6 @@ def harvest_world(world, core_sha, previous_files):
             "url": c.get("html_url"),
         })
 
-    changed_files = []
-    if commits:
-        detail = get(f"/repos/{slug}/commits/{commits[0].get('sha')}")
-        if detail:
-            changed_files = [f.get("filename") for f in detail.get("files", [])[:8]]
-
     news = {
         "pushedAt": repo.get("pushed_at"),
         "defaultBranch": branch,
@@ -625,7 +625,7 @@ def harvest_world(world, core_sha, previous_files):
         "newScrolls": new_scrolls,
         "treeTruncated": bool((tree or {}).get("truncated", False)),
         "latestCommits": latest_commits,
-        "changedFiles": changed_files,
+        "changedFiles": [],
         "recentScrolls": [
             {
                 "number": p.get("number"),
@@ -648,6 +648,48 @@ def harvest_world(world, core_sha, previous_files):
         ],
     }
     mirror = build_mirror(world, repo, branch, latest_commits, file_paths, sizes)
+
+    # Which scrolls did the world most recently write? Read the changed files of
+    # its latest commits and keep those that are scrolls of the mirror, so the
+    # news can name the world's own newest words rather than its commits.
+    scrolls_by_path = {}
+    for shelf in (mirror or {}).get("shelves", []):
+        for doc in shelf.get("documents", []):
+            scrolls_by_path[doc["path"]] = doc
+
+    latest_scrolls = []
+    seen_scrolls = set()
+    for c in commits:
+        sha = c.get("sha")
+        if not sha or len(latest_scrolls) >= MAX_LATEST_SCROLLS:
+            continue
+        detail = get(f"/repos/{slug}/commits/{sha}")
+        if not detail:
+            continue
+        if commits and sha == commits[0].get("sha") and not news["changedFiles"]:
+            news["changedFiles"] = [f.get("filename") for f in detail.get("files", [])[:8]]
+        date = ((detail.get("commit") or {}).get("committer") or {}).get("date")
+        for f in detail.get("files", []):
+            path = f.get("filename", "")
+            if not path or path in seen_scrolls or path not in scrolls_by_path:
+                continue
+            if path.rsplit("/", 1)[-1].lower() in NEWS_HOUSEKEEPING:
+                continue
+            seen_scrolls.add(path)
+            doc = scrolls_by_path[path]
+            latest_scrolls.append({
+                "path": path,
+                "title": doc.get("title") or path,
+                "summary": doc.get("summary") or "",
+                "shelf": doc.get("shelf") or "",
+                "url": doc.get("url") or f"https://github.com/{slug}/blob/{branch}/{path}",
+                "date": date,
+                "sha": sha[:7],
+                "commitUrl": c.get("html_url"),
+            })
+            if len(latest_scrolls) >= MAX_LATEST_SCROLLS:
+                break
+    news["latestScrolls"] = latest_scrolls
     return news, mirror
 
 

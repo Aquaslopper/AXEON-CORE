@@ -17,11 +17,11 @@ The sealed heart of two fantasy worlds. It gives both worlds their law, and keep
 - [`records/`](records/) — the record of both worlds: their canon, their present state, and every turn of their growth.
 - [`site/`](site/) — the **Hall of Records**: a fantasy-style chronicle website with the newest turns first. It has six views: the Hall itself, a deep folio for each kingdom, **The Chronicle** (a news desk with a merged feed and a search across the whole record), **The Twin Crowns** (the two worlds compared side by side), and **The Law**.
 - [`assets/`](assets/) — painted banners of both capitals for the Hall of Records.
-- [`data/news.json`](data/news.json) — the latest news harvested from both worlds, updated automatically: commits, scrolls delivered, notices, new scrolls, shelf inventory, and seal integrity.
+- [`data/news.json`](data/news.json) — the latest news harvested from both worlds, updated automatically: each world's newest scrolls (title, summary, date), new scrolls since the last harvest, shelf inventory, notices, and seal integrity.
 - [`data/erathor.json`](data/erathor.json) and [`data/alderich.json`](data/alderich.json) — the mirror of each world's own archive, **written by the harvest, never by hand**: every scroll's title and summary, its tables, lists and maps, and every thread it marks *unresolved*, grouped by the world's own shelves.
 - [`docs/ARCHIVE-PLAN.md`](docs/ARCHIVE-PLAN.md) — how the record grows from dispatches into an index and, later, a per-world wiki.
 - [`tasks/seed.md`](tasks/seed.md) — the single world-agnostic seed given to an agent in each world to start a self-sustaining loop of growth.
-- [`tools/harvest.py`](tools/harvest.py) — reads both worlds (latest commits, scrolls, notices, and seal integrity) without ever writing to them.
+- [`tools/harvest.py`](tools/harvest.py) — reads both worlds (newest scrolls, commits, notices, and seal integrity) without ever writing to them.
 - [`tools/dispatch.sh`](tools/dispatch.sh) — carries `worldagents.md` into a world checkout as `AGENTS.md` and checks the seal.
 
 ## The rules
