@@ -1,17 +1,17 @@
 {
-  "harvestedAt": "2026-12-30T03:37:30Z",
+  "harvestedAt": "2026-12-30T04:37:30Z",
   "coreSeal": {
     "blobSha": "b829d55693238fff6da630c7a458ca07df902e0a",
     "intactEverywhere": true
   },
   "worlds": {
     "erathor": {
-      "pushedAt": "2026-12-30T03:13:16Z",
+      "pushedAt": "2026-12-30T04:14:09Z",
       "defaultBranch": "main",
       "sealIntact": true,
       "sealBlob": "b829d55693238fff6da630c7a458ca07df902e0a",
       "openNotices": 0,
-      "scrollCount": 29,
+      "scrollCount": 30,
       "shelves": {
         ".github": 2,
         "(root)": 7,
@@ -20,7 +20,7 @@
         "lore": 5,
         "magic": 1,
         "people": 3,
-        "stories": 3,
+        "stories": 4,
         "tavern": 2,
         "tools": 1
       },
@@ -51,6 +51,7 @@
         "stories/README.md",
         "stories/chronicle.md",
         "stories/tale-001-the-last-lantern.md",
+        "stories/tale-002-the-second-hand.md",
         "tavern/quest-board.md",
         "tavern/rumors.md",
         "tools/tavern_rumor.py"
@@ -58,6 +59,20 @@
       "newScrolls": [],
       "treeTruncated": false,
       "latestCommits": [
+        {
+          "sha": "942e6e3",
+          "date": "2026-12-30T04:14:09Z",
+          "title": "Merge pull request #2 from Aquaslopper/arena/e2cf67ae-erathor",
+          "author": "Aquaslopper",
+          "url": "https://github.com/Aquaslopper/Erathor/commit/942e6e32e08092258a67a9cbf7306ef960a9bd03"
+        },
+        {
+          "sha": "424ef85",
+          "date": "2026-12-30T04:13:42Z",
+          "title": "Tell Tale II: What the Second Hand Writes Next",
+          "author": "Aquaslopper",
+          "url": "https://github.com/Aquaslopper/Erathor/commit/424ef85425173345ac0c64ada3b9fbc4483e4a9c"
+        },
         {
           "sha": "8a79abd",
           "date": "2026-12-30T03:13:16Z",
@@ -88,9 +103,23 @@
         }
       ],
       "changedFiles": [
-        "AGENTS.md"
+        "CHANGELOG.md",
+        "README.md",
+        "hall-of-bards.md",
+        "index.html",
+        "people/notable-figures.md",
+        "stories/README.md",
+        "stories/chronicle.md",
+        "stories/tale-002-the-second-hand.md"
       ],
       "recentScrolls": [
+        {
+          "number": 2,
+          "title": "📜 Tale II — What the Second Hand Writes Next",
+          "state": "merged",
+          "date": "2026-12-30T04:14:10Z",
+          "url": "https://github.com/Aquaslopper/Erathor/pull/2"
+        },
         {
           "number": 1,
           "title": "⚔️ Found the kingdom of Erathor: lore, atlas, towns, Tale I, tavern & interactive Codex",
@@ -102,16 +131,16 @@
       "openNoticesList": []
     },
     "alderich": {
-      "pushedAt": "2026-12-30T03:12:53Z",
+      "pushedAt": "2026-12-30T04:14:15Z",
       "defaultBranch": "main",
       "sealIntact": true,
       "sealBlob": "b829d55693238fff6da630c7a458ca07df902e0a",
       "openNotices": 0,
-      "scrollCount": 30,
+      "scrollCount": 37,
       "shelves": {
         "(root)": 2,
         "assets": 5,
-        "chronicles": 4,
+        "chronicles": 11,
         "codex": 10,
         "data": 6,
         "site": 3
@@ -126,8 +155,15 @@
         "assets/thornwood-warden.png",
         "chronicles/decree-of-founding.md",
         "chronicles/quest-the-iron-crown.md",
+        "chronicles/quest-the-lantern-of-mira.md",
+        "chronicles/the-anvil-gate-muster.md",
+        "chronicles/the-black-scale-pact.md",
+        "chronicles/the-lamps-of-the-veil.md",
         "chronicles/the-mourning.md",
+        "chronicles/the-oath-of-stillmoon.md",
+        "chronicles/the-seal-of-nine.md",
         "chronicles/the-thornwood-vow.md",
+        "chronicles/the-three-of-the-grey-wind.md",
         "codex/artifacts.md",
         "codex/bestiary.md",
         "codex/calendar.md",
@@ -151,6 +187,20 @@
       "newScrolls": [],
       "treeTruncated": false,
       "latestCommits": [
+        {
+          "sha": "dd4bf8e",
+          "date": "2026-12-30T04:14:14Z",
+          "title": "Merge pull request #2 from Aquaslopper/arena/c118ad5c-alderich",
+          "author": "Aquaslopper",
+          "url": "https://github.com/Aquaslopper/Alderich/commit/dd4bf8e5d043258f23e2550a503104ddd734964a"
+        },
+        {
+          "sha": "ea02869",
+          "date": "2026-12-30T04:13:47Z",
+          "title": "Chronicle the Year 412 turnings and grow the Alderich codex",
+          "author": "Aquaslopper",
+          "url": "https://github.com/Aquaslopper/Alderich/commit/ea02869738a503e8c4d683aad1204f73ff349880"
+        },
         {
           "sha": "dd56c2f",
           "date": "2026-12-30T03:12:52Z",
@@ -181,9 +231,23 @@
         }
       ],
       "changedFiles": [
-        "AGENTS.md"
+        "chronicles/quest-the-lantern-of-mira.md",
+        "chronicles/the-anvil-gate-muster.md",
+        "chronicles/the-black-scale-pact.md",
+        "chronicles/the-lamps-of-the-veil.md",
+        "chronicles/the-oath-of-stillmoon.md",
+        "chronicles/the-seal-of-nine.md",
+        "chronicles/the-three-of-the-grey-wind.md",
+        "codex/artifacts.md"
       ],
       "recentScrolls": [
+        {
+          "number": 2,
+          "title": "Chronicle the Year 412 turnings and grow the Alderich codex",
+          "state": "merged",
+          "date": "2026-12-30T04:14:15Z",
+          "url": "https://github.com/Aquaslopper/Alderich/pull/2"
+        },
         {
           "number": 1,
           "title": "Build the realm of Alderich",

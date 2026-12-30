@@ -191,6 +191,12 @@
     {
       "date": "2026-12-30",
       "world": "core",
+      "title": "The harvest is widened to mirror both worlds",
+      "text": "Each world's own archive is now mirrored by the six-hourly harvest: every scroll's title, summary, tables, lists and open threads, grouped by the world's own shelves, written to data/erathor.json and data/alderich.json. No part of a folio is typed by hand."
+    },
+    {
+      "date": "2026-12-30",
+      "world": "core",
       "title": "The first seed is prepared",
       "text": "One world-agnostic seed is set down in tasks/seed.md, to be given unchanged to an agent in each world. Its final instruction asks every keeper to leave a concrete thread for the next."
     },

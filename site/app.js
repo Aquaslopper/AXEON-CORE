@@ -1,5 +1,7 @@
 /* The Axeon Core — Hall of Records
-   Reads data/worlds.json and renders the chronicle. No build step, no dependencies. */
+   Reads data/worlds.json, data/news.json and the two deep folios
+   (data/erathor.json, data/alderich.json) and renders the chronicle.
+   No build step, no dependencies. The Core observes; it never writes to a world. */
 
 const content = document.getElementById('content');
 const plaque = document.getElementById('seal-plaque');
@@ -7,15 +9,17 @@ const motto = document.getElementById('motto');
 const tabs = Array.from(document.querySelectorAll('.tab'));
 let data = null;
 let news = null;
+const folios = {};
 let turnFilter = 'all';
+let searchTerm = '';
 
-const esc = (s) => String(s).replace(/[&<>"']/g, (c) => ({
+const esc = (s) => String(s == null ? '' : s).replace(/[&<>"']/g, (c) => ({
   '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;'
 }[c]));
 
 // Works both at the GitHub Pages site root (/AXEON-CORE/) and locally at /site/.
 const basePrefix = location.pathname.replace(/\/[^/]*$/, '').endsWith('/site') ? '../' : '';
-const asset = (path) => basePrefix + path.replace(/^\.\.\//, '');
+const asset = (path) => basePrefix + path.replace(/^\.\//, '').replace(/^\.\.\//, '');
 
 // Resolve the painted heraldry, panorama and hero portrait from the shared assets folder.
 document.querySelectorAll('[data-asset]').forEach((el) => { el.src = asset(el.dataset.asset); });
@@ -33,12 +37,15 @@ function resourceIcon(kind) {
     crown: '<path d="M3 17h18l-1.5-9-5 4L12 6l-2.5 6-5-4z" fill="#e8c46c" stroke="#694515" stroke-width="1.4"/><rect x="4" y="18" width="16" height="2.5" rx="1" fill="#f7dc93" stroke="#694515" stroke-width="1"/><circle cx="12" cy="14" r="1.4" fill="#8b222b"/>',
     book: '<path d="M12 7C10 5 7 5 4 5v13c3 0 6 0 8 2z" fill="#2c457d" stroke="#f7dc93" stroke-width="1.4"/><path d="M12 7c2-2 5-2 8-2v13c-3 0-6 0-8 2z" fill="#3b5792" stroke="#f7dc93" stroke-width="1.4"/><path d="M12 7v13" stroke="#f7dc93" stroke-width="1.4"/>',
     hourglass: '<path d="M6 3h12v2l-5 6 5 6v2H6v-2l5-6-5-6z" fill="#d8ae57" stroke="#694515" stroke-width="1.4"/><path d="M5 3h14M5 21h14" stroke="#f7dc93" stroke-width="2" stroke-linecap="round"/><path d="M9 19h6" fill="#f7dc93"/>',
-    seal: '<circle cx="12" cy="12" r="8" fill="#a6323b" stroke="#f7dc93" stroke-width="1.6"/><circle cx="12" cy="12" r="5.5" fill="none" stroke="#f7dc93" stroke-width=".8" opacity=".7"/><path d="M12 8v8M8.5 12h7" stroke="#f7dc93" stroke-width="1.6"/>'
+    seal: '<circle cx="12" cy="12" r="8" fill="#a6323b" stroke="#f7dc93" stroke-width="1.6"/><circle cx="12" cy="12" r="5.5" fill="none" stroke="#f7dc93" stroke-width=".8" opacity=".7"/><path d="M12 8v8M8.5 12h7" stroke="#f7dc93" stroke-width="1.6"/>',
+    quill: '<path d="M20 3c-6 1-11 5-13 11l-2 5 4-2c6-2 10-7 11-13z" fill="#f4e4bc" stroke="#694515" stroke-width="1.4"/><path d="M5 19l5-5" stroke="#694515" stroke-width="1.6" stroke-linecap="round"/>',
+    tower: '<path d="M6 21V9l-2-4 3 1 1-2h8l1 2 3-1-2 4v12z" fill="#3b5792" stroke="#f7dc93" stroke-width="1.4"/><path d="M10 21v-6h4v6" fill="#f7dc93" stroke="#694515" stroke-width="1"/><circle cx="12" cy="11" r="1.3" fill="#f7dc93"/>'
   };
   return `<svg viewBox="0 0 24 24" aria-hidden="true">${icons[kind] || icons.seal}</svg>`;
 }
 
 const worldById = (id) => data.worlds.find((w) => w.id === id);
+const folioOf = (id) => folios[id] || null;
 
 function worldLabel(id) {
   if (id === 'core') return 'The Core';
@@ -54,7 +61,8 @@ function fmtDate(iso) {
   if (!iso) return 'not yet recorded';
   const d = new Date(iso);
   if (Number.isNaN(d.getTime())) return esc(iso);
-  return esc(d.toISOString().replace('T', ' · ').slice(0, 16).replace(/-/g, '/') + ' UTC');
+  const pad = (n) => String(n).padStart(2, '0');
+  return esc(`${d.getUTCFullYear()}/${pad(d.getUTCMonth() + 1)}/${pad(d.getUTCDate())} · ${pad(d.getUTCHours())}:${pad(d.getUTCMinutes())} UTC`);
 }
 
 function sealBadge(id) {
@@ -64,6 +72,63 @@ function sealBadge(id) {
     ? '<span class="seal-ok">&#10022; Seal intact</span>'
     : '<span class="seal-warn">&#9888; Seal drifted</span>';
 }
+
+const pips = (n) => {
+  const k = Math.max(0, Math.min(5, Number(n) || 0));
+  return `<span class="pips" aria-label="threat ${k} of 5">${'&#9760;'.repeat(k)}<span class="pips-off">${'&#183;'.repeat(5 - k)}</span></span>`;
+};
+
+/* ---------- shared building blocks ---------- */
+
+function sectionBlock(id, title, lede, body) {
+  return `<section class="record-block" id="${esc(id)}">
+    <h2>${esc(title)}</h2>
+    ${lede ? `<p class="lede">${lede}</p>` : ''}
+    ${body}
+  </section>`;
+}
+
+function contentsNav(items) {
+  if (!items.length) return '';
+  return `<nav class="contents" aria-label="Contents of this folio">
+    <span class="contents-label">Contents</span>
+    ${items.map((i) => `<button class="chip" data-scroll="${esc(i.id)}">${esc(i.label)}</button>`).join('')}
+  </nav>`;
+}
+
+function table(head, rows, cls) {
+  return `<div class="table-wrap"><table class="lore-table ${cls || ''}">
+    <thead><tr>${head.map((h) => `<th>${esc(h)}</th>`).join('')}</tr></thead>
+    <tbody>${rows.map((r) => `<tr>${r.map((c) => `<td>${c}</td>`).join('')}</tr>`).join('')}</tbody>
+  </table></div>`;
+}
+
+function factsGrid(pairs) {
+  return `<div class="fact-grid">${pairs.filter(Boolean).map(([label, value]) =>
+    `<div class="fact"><span class="fact-label">${esc(label)}</span><span class="fact-value">${value}</span></div>`
+  ).join('')}</div>`;
+}
+
+function field(label, value) {
+  if (!value) return '';
+  return `<p class="card-field"><span class="card-key">${esc(label)}</span>${value}</p>`;
+}
+
+function timelineList(entries) {
+  return `<ul class="timeline">${entries.map((e) =>
+    `<li><span class="when">${esc(e.when)}</span>${esc(e.what)}</li>`
+  ).join('')}</ul>`;
+}
+
+function canonChips(w) {
+  const keys = Object.keys(w.canon || {});
+  if (!keys.length) return '';
+  return `<div class="canon-chips">${keys.map((k) =>
+    `<div class="canon-group"><h4>${esc(k)}</h4><p>${w.canon[k].map((v) => `<span class="chip static">${esc(v)}</span>`).join(' ')}</p></div>`
+  ).join('')}</div>`;
+}
+
+/* ---------- harvested news ---------- */
 
 function newsCard(w) {
   const n = news && news.worlds && news.worlds[w.id];
@@ -76,14 +141,14 @@ function newsCard(w) {
     <p class="news-when">Last heard from: ${fmtDate(n.pushedAt)}</p>
     ${n.scrollCount ? `<h3>The Archive</h3>
       <p class="news-meta"><strong>${esc(n.scrollCount)} scrolls</strong> across ${Object.keys(n.shelves || {}).length} shelves${n.treeTruncated ? ' (partial listing)' : ''}.</p>
-      ${n.newScrolls && n.newScrolls.length ? `<p class="news-meta"><strong>New scrolls since last harvest:</strong> ${n.newScrolls.map((f) => `<code>${esc(f)}</code>`).join(' ')}</p>` : ''}
+      ${n.newScrolls && n.newScrolls.length ? `<p class="news-meta"><strong>New scrolls since the last harvest:</strong> ${n.newScrolls.map((f) => `<code>${esc(f)}</code>`).join(' ')}</p>` : ''}
       <p class="news-shelves">${Object.entries(n.shelves || {}).sort((a, b) => b[1] - a[1]).map(([s, c]) => `<span>${esc(s)} <b>${esc(c)}</b></span>`).join('')}</p>` : ''}
     ${latest ? `<h3>Latest turn</h3>
       <p class="news-commit"><a href="${esc(latest.url)}" target="_blank" rel="noopener">${esc(latest.title)}</a></p>
       <p class="news-meta">${esc(latest.sha)} · ${esc(latest.author || 'unknown scribe')} · ${fmtDate(latest.date)}</p>` : ''}
     ${n.changedFiles && n.changedFiles.length ? `<p class="news-meta"><strong>Scrolls touched:</strong> ${n.changedFiles.map((f) => `<code>${esc(f)}</code>`).join(' ')}</p>` : ''}
     ${notices.length ? `<h3>Notices on the board (${esc(n.openNotices)})</h3>
-      <ul class="anchors">${notices.slice(0, 3).map((i) => `<li><a href="${esc(i.url)}" target="_blank" rel="noopener">#${esc(i.number)} ${esc(i.title)}</a></li>`).join('')}</ul>`
+      <ul class="feed">${notices.slice(0, 3).map((i) => `<li><a href="${esc(i.url)}" target="_blank" rel="noopener">#${esc(i.number)} ${esc(i.title)}</a></li>`).join('')}</ul>`
       : `<p class="news-meta">No open notices on the board.</p>`}
     ${scroll ? `<p class="news-meta"><strong>Last scroll accepted:</strong> <a href="${esc(scroll.url)}" target="_blank" rel="noopener">#${esc(scroll.number)} ${esc(scroll.title)}</a> (${esc(scroll.state)})</p>` : ''}
     <a class="gold-btn" href="${esc(w.link)}" target="_blank" rel="noopener">Visit ${esc(w.name)} &#8599;</a>
@@ -100,6 +165,63 @@ function newsSection(onlyId) {
     <div class="news-grid">${worlds.map(newsCard).join('')}</div>
     <div class="ornament">&#10038; &#10022; &#10038;</div>`;
 }
+
+// A fuller news panel, with every commit and scroll the harvest brought back.
+function newsPanel(w) {
+  const n = news && news.worlds && news.worlds[w.id];
+  if (!n) {
+    return `<article class="news-panel"><div class="panel-head">${badge(w.id)} <span class="seal-unknown">No harvest yet</span></div>
+      <p class="lede">The Core has not yet read this world.</p></article>`;
+  }
+  const commits = n.latestCommits || [];
+  const scrolls = n.recentScrolls || [];
+  return `<article class="news-panel">
+    <div class="panel-head">${badge(w.id)} ${sealBadge(w.id)}</div>
+    <p class="news-when">Last heard from: ${fmtDate(n.pushedAt)} · branch <code>${esc(n.defaultBranch || 'main')}</code></p>
+    ${factsGrid([
+      ['Scrolls', `<strong>${esc(n.scrollCount || 0)}</strong>`],
+      ['Shelves', `<strong>${Object.keys(n.shelves || {}).length}</strong>`],
+      ['New since last harvest', `<strong>${esc((n.newScrolls || []).length)}</strong>`],
+      ['Open notices', `<strong>${esc(n.openNotices || 0)}</strong>`]
+    ])}
+    ${n.newScrolls && n.newScrolls.length ? `<h3>New scrolls since the last harvest</h3>
+      <p class="scroll-chips">${n.newScrolls.map((f) => `<code>${esc(f)}</code>`).join('')}</p>` : ''}
+    <h3>The latest turns</h3>
+    <ul class="feed">${commits.map((c) =>
+      `<li><a href="${esc(c.url)}" target="_blank" rel="noopener">${esc(c.title)}</a>
+        <span class="feed-meta">${esc(c.sha)} · ${esc(c.author || 'unknown scribe')} · ${fmtDate(c.date)}</span></li>`
+    ).join('') || '<li class="feed-empty">No commits read.</li>'}</ul>
+    <h3>Scrolls delivered</h3>
+    <ul class="feed">${scrolls.map((s) =>
+      `<li><a href="${esc(s.url)}" target="_blank" rel="noopener">#${esc(s.number)} ${esc(s.title)}</a>
+        <span class="feed-meta">${esc(s.state)} · ${fmtDate(s.date)}</span></li>`
+    ).join('') || '<li class="feed-empty">No scrolls recorded.</li>'}</ul>
+    ${n.openNoticesList && n.openNoticesList.length ? `<h3>Notices on the board</h3>
+      <ul class="feed">${n.openNoticesList.map((i) => `<li><a href="${esc(i.url)}" target="_blank" rel="noopener">#${esc(i.number)} ${esc(i.title)}</a></li>`).join('')}</ul>` : ''}
+    <h3>Shelf inventory</h3>
+    <p class="news-shelves">${Object.entries(n.shelves || {}).sort((a, b) => b[1] - a[1]).map(([s, c]) => `<span>${esc(s)} <b>${esc(c)}</b></span>`).join('')}</p>
+    <a class="gold-btn" href="${esc(w.link)}" target="_blank" rel="noopener">Read ${esc(w.name)} at the source &#8599;</a>
+  </article>`;
+}
+
+function latestWordFeed() {
+  if (!news || !news.worlds) return '<p class="lede">No harvest recorded yet.</p>';
+  const items = [];
+  data.worlds.forEach((w) => {
+    const n = news.worlds[w.id];
+    if (!n) return;
+    (n.latestCommits || []).forEach((c) => items.push({ world: w.id, ...c }));
+  });
+  items.sort((a, b) => new Date(b.date || 0) - new Date(a.date || 0));
+  if (!items.length) return '<p class="lede">No turns have been read yet.</p>';
+  return `<ul class="feed word-feed">${items.map((c) => `<li>
+      ${badge(c.world)}
+      <div><a href="${esc(c.url)}" target="_blank" rel="noopener">${esc(c.title)}</a>
+      <span class="feed-meta">${esc(c.sha)} · ${esc(c.author || 'unknown scribe')} · ${fmtDate(c.date)}</span></div>
+    </li>`).join('')}</ul>`;
+}
+
+/* ---------- dispatches ---------- */
 
 function turnRow(t) {
   return `<li class="dispatch">
@@ -122,8 +244,10 @@ function dispatchSection(turns, title, lede, showFilters) {
     <ul class="dispatch-list">${filtered.map(turnRow).join('')}</ul>`;
 }
 
+/* ---------- hall of records ---------- */
+
 function renderHall() {
-  const folios = data.worlds.map((w) => `<article class="folio">
+  const foliosCards = data.worlds.map((w) => `<article class="folio">
     <div class="banner-wrap">
       <img src="${esc(asset(w.banner))}" alt="${esc(w.name)} — ${esc(w.capital)}">
       <div class="banner-caption">
@@ -140,21 +264,123 @@ function renderHall() {
     </div>
   </article>`).join('');
 
+  const newest = data.turns.slice(0, 4).map(turnRow).join('');
+
+  const doors = data.worlds.map((w) => {
+    const f = folioOf(w.id);
+    if (!f || !(f.threads || []).length) return '';
+    const open = f.threads.slice(0, 3);
+    return `<article class="door-card">
+      <div class="news-head">${badge(w.id)} <span class="door-count">${f.threads.length} open</span></div>
+      <ul class="threads">${open.map((t) => `<li>${esc(t.text)} <span class="thread-source">— <em>${esc(t.document)}</em></span></li>`).join('')}</ul>
+      <button class="filter-btn" data-view="${esc(w.id)}">All of ${esc(w.name)}'s open threads &#8594;</button>
+    </article>`;
+  }).join('');
+
+  const grown = news && news.worlds ? data.worlds.map((w) => {
+    const n = news.worlds[w.id];
+    if (!n || !n.newScrolls || !n.newScrolls.length) return '';
+    return `<div class="grown-row">${badge(w.id)}
+      <span class="grown-label">New since the last harvest:</span>
+      ${n.newScrolls.map((f) => `<code>${esc(f)}</code>`).join('')}</div>`;
+  }).join('') : '';
+
   return `<h2>Hall of Records</h2>
     <p class="lede">The gathered memory of the two kingdoms, kept at the Core. Newest turns appear first.</p>
+    <h2 style="font-size:20px">The Newest Word</h2>
+    <ul class="dispatch-list">${newest}</ul>
     ${newsSection()}
-    ${dispatchSection(data.turns, 'Latest Dispatches', 'Every recorded turn, in the order it was set down.', true)}
     <div class="ornament">&#10038; &#10022; &#10038;</div>
     <h2>The Two Kingdoms</h2>
-    <p class="lede">Each world lives its own life; here we keep its record.</p>
-    <div class="folio-grid">${folios}</div>`;
+    <p class="lede">Each world lives its own life; here we keep its record. Open a folio for its peoples, gods, places, magic, beasts, and open threads.</p>
+    <div class="folio-grid">${foliosCards}</div>
+    ${grown ? `<h2>Freshly Grown</h2>
+      <p class="lede">Scrolls the last harvest had not seen before.</p>
+      ${grown}` : ''}
+    <div class="ornament">&#10038; &#10022; &#10038;</div>
+    <h2>Doors Left Ajar</h2>
+    <p class="lede">Every turn must leave the next keeper somewhere to begin. These are the doors standing open in both worlds.</p>
+    <div class="news-grid">${doors}</div>
+    <div class="ornament">&#10038; &#10022; &#10038;</div>
+    ${dispatchSection(data.turns, 'Latest Dispatches', 'Every recorded turn, in the order it was set down.', true)}`;
 }
 
-function anchorsList(items) {
-  return `<ul class="anchors">${items.map((i) => `<li>${esc(i)}</li>`).join('')}</ul>`;
+/* ---------- the world folios (mirrored from each world's own scrolls) ---------- */
+
+function allDocuments(folio) {
+  if (!folio) return [];
+  return folio.shelves.flatMap((s) => s.documents.map((d) => ({ ...d, shelf: s })));
+}
+
+const slug = (text) => String(text).toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
+
+function blockHtml(b) {
+  const caption = b.caption ? `<h4 class="block-caption">${esc(b.caption)}</h4>` : '';
+  if (b.type === 'table') {
+    return `<div class="scroll-block">${caption}<div class="table-wrap"><table class="lore-table dense">
+      <thead><tr>${(b.head || []).map((h) => `<th>${esc(h)}</th>`).join('')}</tr></thead>
+      <tbody>${(b.rows || []).map((r) => `<tr>${r.map((c) => `<td>${esc(c)}</td>`).join('')}</tr>`).join('')}</tbody>
+    </table></div></div>`;
+  }
+  if (b.type === 'list') {
+    return `<div class="scroll-block">${caption}<ul class="anchors">${(b.items || []).map((i) => `<li>${esc(i)}</li>`).join('')}</ul></div>`;
+  }
+  if (b.type === 'pre') {
+    return `<div class="scroll-block">${caption}<pre class="scroll-map">${esc(b.text)}</pre></div>`;
+  }
+  if (b.type === 'quote') {
+    return `<div class="scroll-block">${caption}<blockquote class="scroll-quote">${esc(b.text)}</blockquote></div>`;
+  }
+  return `<div class="scroll-block">${caption}<p>${esc(b.text)}</p></div>`;
+}
+
+function documentCard(doc) {
+  return `<details class="scroll-card">
+    <summary>
+      <span class="scroll-head"><span class="scroll-title">${esc(doc.title)}</span><span class="scroll-path">${esc(doc.path)}</span></span>
+      ${doc.summary ? `<span class="scroll-summary">${esc(doc.summary)}</span>` : ''}
+    </summary>
+    <div class="scroll-body">
+      ${(doc.blocks || []).map(blockHtml).join('')}
+      <a class="source-link" href="${esc(doc.url)}" target="_blank" rel="noopener">Read this scroll in the world itself &#8599;</a>
+    </div>
+  </details>`;
+}
+
+function archiveStamp(w, f) {
+  if (!f) return '';
+  const when = f.generatedAt ? fmtDate(f.generatedAt) : 'an unknown hour';
+  const commit = f.commit && f.commit.sha ? `<code>${esc(f.commit.sha)}</code>` : 'the latest commit';
+  return `<div class="archive-stamp">
+    <p><strong>Mirrored from ${esc(w.name)}'s own archive</strong> at ${when}, from ${commit}${f.commit && f.commit.title ? ` — ${esc(f.commit.title)}` : ''}.</p>
+    <p class="news-meta">${esc(f.stats.documents)} scrolls across ${esc(f.stats.shelves)} shelves · ${esc(f.stats.tables)} tables · ${esc(f.stats.threads)} open threads · ${esc(Number(f.stats.words).toLocaleString('en-GB'))} words.
+    The harvest rebuilds this mirror every six hours; nothing here is written by hand, and nothing is written back into the world.</p>
+  </div>`;
+}
+
+// Pull a short list of names out of a world's own tables or lists (best effort).
+function nameList(folio, titleRe, headRe) {
+  if (!folio) return [];
+  const names = [];
+  for (const doc of allDocuments(folio)) {
+    if (!titleRe.test(doc.title) && !titleRe.test(doc.path)) continue;
+    for (const b of doc.blocks) {
+      if (b.type === 'table' && headRe.test(b.head[0] || '')) {
+        b.rows.forEach((r) => r[0] && names.push(r[0]));
+      } else if (b.type === 'list' && !/rite|price|worship|holy|festival|calendar|moon|day/i.test(b.caption || '')) {
+        b.items.forEach((item) => {
+          const name = item.split(/ — | —|: |\.\s/)[0].replace(/\.$/, '');
+          if (name && name.length > 1 && name.length < 44) names.push(name);
+        });
+      }
+    }
+    if (names.length >= 4) break;
+  }
+  return Array.from(new Set(names)).slice(0, 12);
 }
 
 function renderWorld(w) {
+  const f = folioOf(w.id);
   const facts = [
     ['Age', w.age],
     ['Capital', w.capital],
@@ -163,12 +389,54 @@ function renderWorld(w) {
     ...(w.missing ? [['Missing', w.missing]] : []),
     ...(w.powers ? [['Powers of the realm', w.powers.join(' · ')]] : [])
   ];
-  const canonKeys = Object.keys(w.canon);
-  const half = Math.ceil(canonKeys.length / 2);
-  const canonColumn = (keys) => keys.map((k) =>
-    `<h3>${esc(k)}</h3>${anchorsList(w.canon[k])}`
-  ).join('');
   const turns = data.turns.filter((t) => t.world === w.id);
+  const parts = [];
+
+  if (f) {
+    f.shelves.forEach((shelf) => {
+      parts.push({
+        id: `${w.id}-${slug(shelf.key)}`,
+        label: shelf.title,
+        html: sectionBlock(`${w.id}-${slug(shelf.key)}`, shelf.title,
+          `${esc(shelf.holds)} <span class="shelf-count">${shelf.documents.length} ${shelf.documents.length === 1 ? 'scroll' : 'scrolls'}</span>`,
+          shelf.documents.map(documentCard).join(''))
+      });
+    });
+
+    if ((f.threads || []).length) {
+      parts.push({
+        id: `${w.id}-threads`,
+        label: 'Open Threads',
+        html: sectionBlock(`${w.id}-threads`, 'Doors Left Ajar',
+          'Everything this world has marked unresolved, gathered from its own scrolls — the hooks its next keeper is meant to pick up.',
+          `<ul class="threads numbered">${f.threads.map((t) =>
+            `<li>${esc(t.text)} <span class="thread-source">— <a href="${esc(t.url)}" target="_blank" rel="noopener">${esc(t.document)}</a></span></li>`
+          ).join('')}</ul>`)
+      });
+    }
+  }
+
+  parts.push({
+    id: `${w.id}-ages`,
+    label: 'Ages',
+    html: sectionBlock(`${w.id}-ages`, 'Chronicle of Ages', `The turning-points of ${esc(w.name)}, as the world keeps them.`,
+      timelineList(w.timeline || []))
+  });
+
+  parts.push({
+    id: `${w.id}-record`,
+    label: 'The Core Record',
+    html: sectionBlock(`${w.id}-record`, 'The Core Record', 'What the Core holds for this world, and how it keeps it.',
+      factsGrid([
+        ['Voice', esc(w.voice)],
+        ['Seal status', esc(w.sealStatus)],
+        ['Carry-copy', `<code>${esc(data.core.carryFile)}</code> &rarr; <code>AGENTS.md</code>`],
+        ['Seal', `<code class="wrap">${esc(data.core.seal)}</code>`],
+        ['Canon rule', `<em>${esc(w.canonRule)}</em>`]
+      ]) +
+      `<h3>Canon anchors kept at the Core</h3>${canonChips(w)}
+       <a class="gold-btn" href="${esc(w.link)}" target="_blank" rel="noopener">Visit ${esc(w.name)} &#8599;</a>`)
+  });
 
   return `<div class="world-banner">
       <img src="${esc(asset(w.banner))}" alt="${esc(w.name)} — ${esc(w.capital)}">
@@ -180,41 +448,185 @@ function renderWorld(w) {
     ).join('')}</div>
     <div class="crisis-box">
       <span class="wax-seal" aria-hidden="true">&#10038;</span>
-      <h3>Now unfolding &mdash; ${esc(w.crisis)}</h3>
+      <h3>Now unfolding — ${esc(w.crisis)}</h3>
       <p>${esc(w.crisisDetail)}</p>
     </div>
-    ${newsSection(w.id)}
-    <div class="columns">
-      <div>
-        <h2 style="font-size:20px">Canon Anchors</h2>
-        ${canonColumn(canonKeys.slice(0, half))}
-        <p class="canon-rule">${esc(w.canonRule)}</p>
-      </div>
-      <div>
-        <h2 style="font-size:20px">&nbsp;</h2>
-        ${canonColumn(canonKeys.slice(half))}
-        <h3>The Shelves</h3>
-        <ul class="shelf-list">${w.shelves.map((s) => `<li>${esc(s)}</li>`).join('')}</ul>
-      </div>
-    </div>
+    ${contentsNav(parts.map((p) => ({ id: p.id, label: p.label })))}
+    ${archiveStamp(w, f)}
+    ${f ? '' : `<p class="search-hint">The mirror of this world has not been built yet. Run <code>tools/harvest.py</code> to read its scrolls.</p>`}
+    ${parts.map((p) => p.html).join('')}
     <div class="ornament">&#10038; &#10022; &#10038;</div>
-    <div class="columns">
-      <div><h2 style="font-size:20px">Chronicle of Ages</h2>
-        <ul class="timeline">${w.timeline.map((e) =>
-          `<li><span class="when">${esc(e.when)}</span>${esc(e.what)}</li>`
-        ).join('')}</ul>
-      </div>
-      <div>
-        <h2 style="font-size:20px">Core Record</h2>
-        <p><strong>Voice:</strong> ${esc(w.voice)}</p>
-        <p><strong>Seal status:</strong> ${esc(w.sealStatus)}</p>
-        <p><strong>Carry-copy:</strong> <code>${esc(data.core.carryFile)}</code> &rarr; <code>AGENTS.md</code></p>
-        <p><strong>Seal:</strong> <code>${esc(data.core.seal)}</code></p>
-        <a class="gold-btn" href="${esc(w.link)}" target="_blank" rel="noopener">Visit ${esc(w.name)} &#8599;</a>
-        ${dispatchSection(turns, 'Recorded Turns', `Turns noted for ${esc(w.name)}.`, false)}
-      </div>
+    ${newsSection(w.id)}
+    ${dispatchSection(turns, 'Recorded Turns', `Turns noted for ${esc(w.name)}.`, false)}`;
+}
+
+/* ---------- the chronicle (news desk + search) ---------- */
+
+function flattenBlocks(doc) {
+  return (doc.blocks || []).map((b) => {
+    if (b.type === 'table') return `${b.caption || ''} ${(b.rows || []).map((r) => r.join(' ')).join(' ')}`;
+    if (b.type === 'list') return `${b.caption || ''} ${(b.items || []).join(' ')}`;
+    return `${b.caption || ''} ${b.text || ''}`;
+  }).join(' ').replace(/\s+/g, ' ').slice(0, 1600);
+}
+
+function buildIndex() {
+  const idx = [];
+  const add = (world, kind, title, text) => idx.push({ world, kind, title: String(title || ''), text: String(text || '') });
+  data.worlds.forEach((w) => {
+    add(w.id, 'World', w.name, [w.epithet, w.description, w.crisis, w.crisisDetail].filter(Boolean).join(' · '));
+    const f = folioOf(w.id);
+    if (!f) return;
+    (f.shelves || []).forEach((shelf) => {
+      (shelf.documents || []).forEach((doc) => {
+        add(w.id, shelf.title, doc.title, `${doc.summary || ''} ${flattenBlocks(doc)}`);
+      });
+    });
+    (f.threads || []).forEach((t) => add(w.id, 'Open thread', t.document, t.text));
+  });
+  data.turns.forEach((t) => add(t.world, 'Dispatch', t.title, `${t.date} · ${t.text}`));
+  if (news && news.worlds) {
+    data.worlds.forEach((w) => {
+      const n = news.worlds[w.id];
+      if (!n) return;
+      (n.latestCommits || []).forEach((c) => add(w.id, 'Commit', c.title, [c.sha, c.author].filter(Boolean).join(' · ')));
+      (n.recentScrolls || []).forEach((s) => add(w.id, 'Scroll', `#${s.number} ${s.title}`, s.state));
+    });
+  }
+  return idx;
+}
+
+let searchIndex = null;
+
+function searchResults() {
+  const q = searchTerm.trim().toLowerCase();
+  if (!q) return `<p class="search-hint">Search every folio, rumour, spell, figure and turn kept at the Core — for example <em>lantern</em>, <em>Mournlands</em>, <em>sphere</em>, <em>Tobin</em>, <em>seal</em>.</p>`;
+  if (!searchIndex) searchIndex = buildIndex();
+  const terms = q.split(/\s+/).filter(Boolean);
+  const hits = searchIndex.filter((e) => {
+    const hay = `${e.title} ${e.text} ${e.kind}`.toLowerCase();
+    return terms.every((t) => hay.includes(t));
+  }).sort((a, b) => {
+    const at = a.title.toLowerCase().includes(q) ? 0 : 1;
+    const bt = b.title.toLowerCase().includes(q) ? 0 : 1;
+    return at - bt || a.title.localeCompare(b.title);
+  });
+  if (!hits.length) return `<p class="search-hint">Nothing in the record answers to “${esc(searchTerm.trim())}”. Try a broader word.</p>`;
+  return `<p class="search-count">${hits.length} ${hits.length === 1 ? 'entry' : 'entries'} in the record</p>
+    <ul class="search-hits">${hits.slice(0, 80).map((h) => `<li>
+      ${badge(h.world)}
+      <div><p class="hit-kind">${esc(h.kind)}</p>
+      <h4>${esc(h.title)}</h4>
+      <p class="hit-text">${esc(h.text.length > 260 ? `${h.text.slice(0, 257)}…` : h.text)}</p></div>
+    </li>`).join('')}</ul>`;
+}
+
+function renderChronicle() {
+  const worlds = data.worlds;
+
+  const shape = worlds.map((w) => {
+    const f = folioOf(w.id);
+    const shelves = f ? f.shelves.map((s) => `<span class="chip static">${esc(s.title)} <b>${s.documents.length}</b></span>`).join(' ') : '';
+    return `<article class="happen-card">
+      <div class="news-head">${badge(w.id)} ${f ? `<span class="seal-ok">&#10022; Mirrored</span>` : '<span class="seal-unknown">Not yet mirrored</span>'}</div>
+      ${f ? `<p class="news-meta">${esc(f.stats.documents)} scrolls · ${esc(f.stats.tables)} tables · ${esc(f.stats.threads)} open threads · ${esc(Number(f.stats.words).toLocaleString('en-GB'))} words · mirrored ${fmtDate(f.generatedAt)}</p>
+        <p class="news-shelves">${shelves}</p>` : `<p class="news-meta">Run <code>tools/harvest.py</code> to mirror this world.</p>`}
+      <h3>Chronicle of ages</h3>
+      <ul class="timeline">${(w.timeline || []).map((t) => `<li><span class="when">${esc(t.when)}</span>${esc(t.what)}</li>`).join('')}</ul>
+    </article>`;
+  }).join('');
+
+  return `<h2>The Chronicle</h2>
+    <p class="lede">Every word the Core has read from the two worlds — harvested news, mirrored archives, and the turns we keep by hand.</p>
+    <section class="record-block" id="search">
+      <h2>Search the Record</h2>
+      <p class="lede">Every mirrored scroll, every open thread, every dispatch — searched in the browser.</p>
+      <label class="search-box">
+        <span class="search-icon" aria-hidden="true">&#9906;</span>
+        <input id="record-search" type="search" placeholder="Search the record…" value="${esc(searchTerm)}" autocomplete="off" aria-label="Search the record">
+      </label>
+      <div id="search-results" aria-live="polite">${searchResults()}</div>
+    </section>
+    <div class="ornament">&#10038; &#10022; &#10038;</div>
+    <h2>The Latest Word</h2>
+    <p class="lede">Every turn read from both worlds, newest first — the fastest way to see what has just been written.</p>
+    ${latestWordFeed()}
+    <div class="ornament">&#10038; &#10022; &#10038;</div>
+    <h2>Word from the Worlds</h2>
+    <p class="lede">${news && news.harvestedAt ? `Harvested by the Core at ${fmtDate(news.harvestedAt)}` : 'Not yet harvested'}. Commits, scrolls, notices and shelves, read straight from each world.</p>
+    <div class="news-grid">${worlds.map(newsPanel).join('')}</div>
+    <div class="ornament">&#10038; &#10022; &#10038;</div>
+    <h2>The Shape of Each World</h2>
+    <p class="lede">What the mirror holds this hour, and the ages each world keeps its own account by.</p>
+    <div class="news-grid">${shape}</div>
+    <div class="ornament">&#10038; &#10022; &#10038;</div>
+    ${dispatchSection(data.turns, 'The Core\'s Dispatches', 'Every turn recorded at the Core, newest first. Filter by world or by the Core itself.', true)}`;
+}
+
+/* ---------- the twin crowns (comparison) ---------- */
+
+function renderTwins() {
+  const e = worldById('erathor');
+  const a = worldById('alderich');
+  const ef = folioOf('erathor');
+  const af = folioOf('alderich');
+  const en = news && news.worlds && news.worlds.erathor;
+  const an = news && news.worlds && news.worlds.alderich;
+
+  const names = (list) => (list && list.length ? list.join(' · ') : '—');
+  const shelfNames = (f) => (f ? f.shelves.map((s) => s.title).join(' · ') : '—');
+  const stats = (f, key) => (f && f.stats ? String(f.stats[key]) : '—');
+
+  const rows = [
+    ['Epithet', esc(e.epithet), esc(a.epithet)],
+    ['Reckoning', esc(e.age), esc(a.age)],
+    ['Capital', esc(e.capital), esc(a.capital)],
+    ['Crown', esc(e.ruler) + (e.claimant ? `<br><span class="card-sub">Rival: ${esc(e.claimant)}</span>` : ''), esc(a.ruler)],
+    ['Powers of the realm', esc((e.powers || ['The Crown, the Lantern Order and the Conclave']).join(' · ')), esc((a.powers || []).join(' · '))],
+    ['Standing crisis', `<strong>${esc(e.crisis)}</strong><br><span class="card-sub">${esc(e.crisisDetail)}</span>`, `<strong>${esc(a.crisis)}</strong><br><span class="card-sub">${esc(a.crisisDetail)}</span>`],
+    ['Gods, as the world names them', names(nameList(ef, /god|pantheon|faith|deit/i, /god|deit|name/i)), names(nameList(af, /god|pantheon|faith|deit/i, /god|deit|name/i))],
+    ['Magic, as the world sorts it', names(nameList(ef, /magic|spell|sphere|school/i, /school|sphere|name/i)), names(nameList(af, /magic|spell|sphere|school/i, /school|sphere|name/i))],
+    ['Shelves it keeps', esc(shelfNames(ef)), esc(shelfNames(af))],
+    ['Scrolls mirrored', `${stats(ef, 'documents')} scrolls · ${stats(ef, 'tables')} tables`, `${stats(af, 'documents')} scrolls · ${stats(af, 'tables')} tables`],
+    ['Open threads', `${stats(ef, 'threads')} marked unresolved`, `${stats(af, 'threads')} marked unresolved`],
+    ['Words kept', esc(ef ? Number(ef.stats.words).toLocaleString('en-GB') : '—'), esc(af ? Number(af.stats.words).toLocaleString('en-GB') : '—')],
+    ['The archive harvest', en ? `${esc(en.scrollCount)} files on ${Object.keys(en.shelves || {}).length} shelves` : 'not yet read', an ? `${esc(an.scrollCount)} files on ${Object.keys(an.shelves || {}).length} shelves` : 'not yet read'],
+    ['The seal', en && en.sealIntact ? 'Sealed law held, verified by the Core' : 'Seal unverified', an && an.sealIntact ? 'Sealed law held, verified by the Core' : 'Seal unverified'],
+    ['Mirrored at', ef ? fmtDate(ef.generatedAt) : '—', af ? fmtDate(af.generatedAt) : '—']
+  ];
+
+  return `<h2>The Twin Crowns</h2>
+    <p class="lede">Two kingdoms under one sealed law — set side by side, as the Core keeps them. Neither world knows the other exists.</p>
+    <div class="twin-heads">
+      <button class="twin-head" data-view="erathor">
+        <img src="${esc(asset(e.banner))}" alt="${esc(e.name)} — ${esc(e.capital)}">
+        <span class="realm">${esc(e.name)}</span><span class="epithet">${esc(e.epithet)}</span>
+      </button>
+      <button class="twin-head" data-view="alderich">
+        <img src="${esc(asset(a.banner))}" alt="${esc(a.name)} — ${esc(a.capital)}">
+        <span class="realm">${esc(a.name)}</span><span class="epithet">${esc(a.epithet)}</span>
+      </button>
+    </div>
+    <div class="table-wrap"><table class="lore-table twin-table">
+      <thead><tr><th>Aspect</th><th>${esc(e.name)}</th><th>${esc(a.name)}</th></tr></thead>
+      <tbody>${rows.map(([aspect, l, r]) => `<tr><td class="aspect">${esc(aspect)}</td><td>${l}</td><td>${r}</td></tr>`).join('')}</tbody>
+    </table></div>
+    <div class="ornament">&#10038; &#10022; &#10038;</div>
+    <h2>Where the Two Agree</h2>
+    <p class="lede">The law both worlds keep, though neither is told of the other.</p>
+    <ul class="anchors">
+      <li><strong>Magic always costs.</strong> Erathor's Price Law and Alderich's tithe of the spheres are the same rule told twice.</li>
+      <li><strong>Every power wants something.</strong> Kept in the gods, the guilds, and the doors left ajar.</li>
+      <li><strong>Rumour is free; fact is not.</strong> Both worlds let a rumour be contradicted and forbid a fact to be erased.</li>
+      <li><strong>Time moves by the chronicle.</strong> Neither world jumps ahead; each advances in small, recorded turns.</li>
+    </ul>
+    <div class="twin-actions">
+      <button class="gold-btn" data-view="erathor">Open the folio of Erathor &#8594;</button>
+      <button class="gold-btn" data-view="alderich">Open the folio of Alderich &#8594;</button>
     </div>`;
 }
+
+/* ---------- the law ---------- */
 
 function renderLaw() {
   return `<h2>The Law of the Core</h2>
@@ -228,24 +640,44 @@ function renderLaw() {
       Neither may ever be altered within a world.</p>
       <code>${esc(data.core.seal)}</code>
     </div>
+    <h3>What the Hall Holds</h3>
+    ${table(['File', 'What it keeps'], [
+      ['<code>data/worlds.json</code>', 'The curated digest: each world\'s age, crown, crisis, canon anchors, chronology, shelves, and the Core\'s hand-recorded turns.'],
+      ['<code>data/erathor.json</code>', "The mirror of Erathor's own archive: every scroll's title, summary, tables, lists, maps and open threads, grouped by the world's own shelves. Rebuilt by the harvest — never edited by hand."],
+      ['<code>data/alderich.json</code>', "The same mirror for Alderich, including its structured game data (towns, factions, heroes, monsters, spells, artifacts) read from its JSON. Rebuilt by the harvest."],
+      ['<code>data/news.json</code>', 'The harvest: commits, scrolls, notices, shelves, new scrolls and seal integrity, refreshed every six hours.']
+    ])}
     <h3>How to Deliver the Law</h3>
     <p>Copy <code>${esc(data.core.carryFile)}</code> into each world as <code>AGENTS.md</code>, unchanged — or, with local world checkouts:</p>
     <pre class="command">tools/dispatch.sh /path/to/Erathor /path/to/Alderich</pre>
     <h3>How to Keep This Record</h3>
-    <p>On a schedule, <code>tools/harvest.py</code> reads both worlds — their latest commits, scrolls, notices, and whether their copy of the law still matches the seal — and writes <code>data/news.json</code>. The Core observes; it never writes into a world.</p>
-    <p>For a hand-recorded turn, add a dated entry to <code>turns</code> in <code>data/worlds.json</code> and update the matching world record in <code>records/</code>. Merging to <code>main</code> publishes it to the Hall.</p>`;
+    <p>On a schedule, <code>tools/harvest.py</code> reads both worlds and writes three kinds of file: <code>data/news.json</code> (commits, scrolls, notices, shelves, seal state, new scrolls), and <code>data/erathor.json</code> / <code>data/alderich.json</code> — a mirror of every scroll each world keeps, its tables and lists, and every thread it marks unresolved. The Core observes; it never writes into a world, and no part of a folio is typed by hand.</p>
+    <p>Only the Core's own record is written by hand: a dated entry in <code>turns</code> for a turn the Core itself takes, and the matching line in <code>records/</code>. Everything a world says about itself arrives through the harvest. Merging to <code>main</code> publishes it to the Hall.</p>
+    <h3>The Record Grows in Stages</h3>
+    <p>The plan is kept in <code>docs/ARCHIVE-PLAN.md</code>: first dispatches and harvest, then per-world indexes, later a mirror wiki. The two deep folios are the Core beginning to hold a world's full shape rather than its headlines.</p>`;
 }
 
-function render() {
+/* ---------- routing ---------- */
+
+const VIEWS = () => ['hall', 'chronicle', 'twins', 'law', ...data.worlds.map((w) => w.id)];
+
+function render(keepScroll) {
   const view = location.hash.replace('#', '') || 'hall';
-  const known = ['hall', 'law', ...data.worlds.map((w) => w.id)];
+  const known = VIEWS();
   const active = known.includes(view) ? view : 'hall';
   tabs.forEach((t) => t.classList.toggle('active', t.dataset.view === active));
-  document.title = `${active === 'hall' ? 'Hall of Records' : worldById(active)?.name || 'The Law'} · The Axeon Core`;
+  const title = active === 'hall' ? 'Hall of Records'
+    : active === 'chronicle' ? 'The Chronicle'
+    : active === 'twins' ? 'The Twin Crowns'
+    : active === 'law' ? 'The Law'
+    : (worldById(active) || {}).name;
+  document.title = `${title} · The Axeon Core`;
   if (active === 'hall') content.innerHTML = renderHall();
+  else if (active === 'chronicle') content.innerHTML = renderChronicle();
+  else if (active === 'twins') content.innerHTML = renderTwins();
   else if (active === 'law') content.innerHTML = renderLaw();
   else content.innerHTML = renderWorld(worldById(active));
-  window.scrollTo({ top: 0, behavior: 'smooth' });
+  if (!keepScroll) window.scrollTo({ top: 0, behavior: 'smooth' });
 }
 
 document.addEventListener('click', (e) => {
@@ -258,22 +690,52 @@ document.addEventListener('click', (e) => {
   const filter = e.target.closest('[data-filter]');
   if (filter) {
     turnFilter = filter.dataset.filter;
-    content.innerHTML = renderHall();
+    render(true);
+    return;
+  }
+  const jump = e.target.closest('[data-scroll]');
+  if (jump) {
+    const target = document.getElementById(jump.dataset.scroll);
+    if (target) target.scrollIntoView({ behavior: 'smooth', block: 'start' });
   }
 });
 
-window.addEventListener('hashchange', render);
+document.addEventListener('input', (e) => {
+  if (e.target && e.target.id === 'record-search') {
+    searchTerm = e.target.value;
+    const box = document.getElementById('search-results');
+    if (box) box.innerHTML = searchResults();
+  }
+});
 
-Promise.all([
-  fetch(basePrefix + 'data/worlds.json').then((r) => {
+document.addEventListener('keydown', (e) => {
+  if (e.key === '/' && !/^(INPUT|TEXTAREA|SELECT)$/.test(document.activeElement.tagName)) {
+    const box = document.getElementById('record-search');
+    if (box) { e.preventDefault(); box.focus(); }
+  }
+});
+
+window.addEventListener('hashchange', () => render());
+
+function fetchJson(path) {
+  return fetch(basePrefix + path).then((r) => {
     if (!r.ok) throw new Error(`HTTP ${r.status}`);
     return r.json();
-  }),
-  fetch(basePrefix + 'data/news.json').then((r) => r.ok ? r.json() : null).catch(() => null)
+  });
+}
+
+Promise.all([
+  fetchJson('data/worlds.json'),
+  fetchJson('data/news.json').catch(() => null),
+  fetchJson('data/erathor.json').catch(() => null),
+  fetchJson('data/alderich.json').catch(() => null)
 ])
-  .then(([json, newsJson]) => {
+  .then(([json, newsJson, erathorJson, alderichJson]) => {
     data = json;
     news = newsJson;
+    if (erathorJson) folios.erathor = erathorJson;
+    if (alderichJson) folios.alderich = alderichJson;
+
     const live = news && news.coreSeal && news.coreSeal.intactEverywhere;
     plaque.innerHTML = `<strong>${live ? 'Seal Intact' : 'The Sealed Archive'}</strong>${live ? '&#10022; Both worlds' : '&#10038; Two Kingdoms'}<code>${esc(data.core.seal.slice(0, 16))}&hellip;${esc(data.core.seal.slice(-6))}</code>`;
     motto.textContent = data.core.motto;
@@ -283,10 +745,13 @@ Promise.all([
     const totalScrolls = worldNews.reduce((n, w) => n + (w.scrollCount || 0), 0);
     const totalShelves = worldNews.reduce((n, w) => n + Object.keys(w.shelves || {}).length, 0);
     const intact = worldNews.filter((w) => w.sealIntact).length;
+    const mirrored = Object.keys(folios).reduce((n, id) => n + ((folios[id].stats || {}).documents || 0), 0);
+    const openThreads = Object.keys(folios).reduce((n, id) => n + ((folios[id].stats || {}).threads || 0), 0);
     const slots = [
       ['scroll', totalScrolls, 'Scrolls'],
       ['crown', data.worlds.length, 'Kingdoms'],
-      ['book', totalShelves, 'Shelves'],
+      ['book', mirrored, 'Mirrored'],
+      ['quill', openThreads, 'Open threads'],
       ['hourglass', data.turns.length, 'Turns'],
       ['seal', `${intact}/${data.worlds.length}`, 'Seals']
     ];
