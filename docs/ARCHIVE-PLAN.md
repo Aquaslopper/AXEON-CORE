@@ -17,8 +17,10 @@ outside the Core.
 - `data/worlds.json` — the curated digest of each world: present age, crown,
   crisis, canon anchors, chronology, shelves, and hand-recorded turns.
 - `data/news.json` — harvested every six hours by `tools/harvest.py`:
-  latest commits, scrolls touched, accepted scrolls (PRs), open notices,
-  scroll count, shelf inventory, newly appearing files, and seal integrity.
+  each world's newest scrolls (title, summary, date), latest commits, scrolls
+  touched, accepted scrolls (PRs), open notices, scroll count, shelf inventory,
+  newly appearing files, and seal integrity. The news of the Hall reads the
+  world's own scrolls — not its commits or pull requests.
 - The Hall of Records shows the newest news first and flags any world whose
   `AGENTS.md` no longer matches the sealed Core.
 

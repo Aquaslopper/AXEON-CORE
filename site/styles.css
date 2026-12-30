@@ -444,6 +444,33 @@ body {
 .news-shelves b { color: #3a2a12; }
 .news-card .gold-btn { margin-top: 6px; }
 
+/* The world's own scrolls in the news */
+.scroll-feed li { padding: 11px 0; }
+.scroll-news h4 { margin: 2px 0 5px; font-size: 14.5px; line-height: 1.4; color: #3f2810; }
+.scroll-news h4 a { text-decoration: none; border-bottom: 1px solid rgba(139, 34, 43, .35); }
+.scroll-news h4 a:hover { color: var(--wax); border-bottom-color: var(--wax); }
+.shelf-tag {
+  font-size: 10px;
+  letter-spacing: .1em;
+  text-transform: uppercase;
+  padding: 2px 7px;
+  border: 1px solid rgba(105, 69, 21, .4);
+  color: #6b4a17;
+  background: rgba(160, 126, 70, .1);
+}
+.news-when.inline { margin: 0 0 0 auto !important; }
+.news-summary { margin: 0 0 5px !important; font-size: 13px !important; line-height: 1.5 !important; color: var(--ink-soft) !important; }
+.news-excerpt {
+  margin: 0 0 4px !important;
+  padding-left: 10px;
+  border-left: 2px solid rgba(160, 126, 70, .45);
+  font-size: 13px !important;
+  line-height: 1.6 !important;
+  font-style: italic;
+  color: var(--ink-soft) !important;
+}
+.word-feed .news-summary { margin: 2px 0 0 !important; }
+
 h2 {
   margin: 0 0 4px;
   padding-bottom: 6px;

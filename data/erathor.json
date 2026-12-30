@@ -5,19 +5,19 @@
   "repository": "Aquaslopper/Erathor",
   "source": "https://github.com/Aquaslopper/Erathor",
   "branch": "main",
-  "generatedAt": "2026-12-30T04:37:21Z",
+  "generatedAt": "2026-12-30T05:56:27Z",
   "commit": {
-    "sha": "942e6e3",
-    "title": "Merge pull request #2 from Aquaslopper/arena/e2cf67ae-erathor",
-    "date": "2026-12-30T04:14:09Z"
+    "sha": "8541e11",
+    "title": "Update README with Rival Kingdom link and status",
+    "date": "2026-12-30T05:46:04Z"
   },
-  "intro": "A fantasy kingdom in the classic style — knights, clerics, sorcerers, elementals, ancient ruins, haunted dungeons, and a throne that is not yet secure. Built in the open, one scroll at a time.",
+  "intro": "A fantasy kingdom in the classic style — knights, clerics, sorcerers, elementals, ancient ruins, haunted dungeons, and a throne that is not yet secure. Built in the open, one scroll at a time. Rival Kingdom: https://github.com/Aquaslopper/Alderich",
   "stats": {
-    "documents": 23,
+    "documents": 24,
     "shelves": 8,
     "tables": 25,
-    "threads": 11,
-    "words": 11228
+    "threads": 13,
+    "words": 13196
   },
   "shelves": [
     {
@@ -48,7 +48,10 @@
               "items": [
                 "The Archive opens. index.html, the Interactive Atlas & Codex, is raised so travellers may walk the kingdom.",
                 "The first rumour generator is placed in the Gullhaven tavern (tools/tavern_rumor.py).",
-                "Stories — Tale II, What the Second Hand Writes Next, is told: the temple book begins the return road, and writes one name. See stories/tale-002-the-second-hand.md."
+                "Stories — Tale II, What the Second Hand Writes Next, is told: the temple book begins the return road, and writes one name. See stories/tale-002-the-second-hand.md.",
+                "The far shore — Tale III, The Grey Gull, is told: a keeper of the River Steps lanterns sails west from Gullhaven with a lantern of the Lantern Quarter, to ask whether any flame across the western sea will not die. See stories/tale-003-the-grey-gull.md.",
+                "The far kingdom of Alderich, the overdue Grey Gull, Avran of Aurenhold, and the Far Lantern are entered into the Canon Sheet, the Atlas, the rolls of notable figures, and the artifacts; a new rumour is pinned at the Gull & Anchor, and the Atlas & Codex gains the far shore.",
+                "The Atlas is raised to the web. The Interactive Atlas & Codex is served from this repo by GitHub Pages at aquaslopper.github.io/Erathor, and the README now presents the live kingdom."
               ]
             },
             {
@@ -80,19 +83,24 @@
             }
           ],
           "threads": [],
-          "words": 251
+          "words": 378
         },
         {
           "path": "README.md",
           "url": "https://github.com/Aquaslopper/Erathor/blob/main/README.md",
           "shelf": "(root)",
           "title": "ERATHOR",
-          "summary": "A fantasy kingdom in the classic style — knights, clerics, sorcerers, elementals, ancient ruins, haunted dungeons, and a throne that is not yet secure. Built in the open, one scroll at a time.",
+          "summary": "A fantasy kingdom in the classic style — knights, clerics, sorcerers, elementals, ancient ruins, haunted dungeons, and a throne that is not yet secure. Built in the open, one scroll at a time. Rival Kingdom: https://github.com/Aquaslopper/Alderich",
           "blocks": [
             {
               "type": "quote",
               "caption": "",
-              "text": "A fantasy kingdom in the classic style — knights, clerics, sorcerers, elementals, ancient ruins, haunted dungeons, and a throne that is not yet secure. Built in the open, one scroll at a time."
+              "text": "A fantasy kingdom in the classic style — knights, clerics, sorcerers, elementals, ancient ruins, haunted dungeons, and a throne that is not yet secure. Built in the open, one scroll at a time. Rival Kingdom: https://github.com/Aquaslopper/Alderich"
+            },
+            {
+              "type": "prose",
+              "caption": "",
+              "text": "The kingdom is live. Open the Interactive Atlas & Codex in your browser at aquaslopper.github.io/Erathor — served from this repo by GitHub Pages."
             },
             {
               "type": "prose",
@@ -123,8 +131,8 @@
               ],
               "rows": [
                 [
-                  "index.html",
-                  "The Interactive Atlas & Codex — open it in a browser (or on GitHub Pages) for a map, towns, and the codex"
+                  "index.html · 🌐 Live Atlas",
+                  "The Interactive Atlas & Codex — open it in a browser or online for a map, towns, and the codex"
                 ],
                 [
                   "lore/",
@@ -171,7 +179,8 @@
               "items": [
                 "Read stories/tale-001-the-last-lantern.md — 10 minutes, the heart of the present mystery.",
                 "Read stories/tale-002-the-second-hand.md — what the second hand writes next.",
-                "Open the Atlas (index.html) and click the towns on the map.",
+                "Read stories/tale-003-the-grey-gull.md — the lantern-keeper who sailed west.",
+                "Open the Atlas (or index.html) and click the towns on the map.",
                 "Glance at the Quest Board and pick a hook of your own."
               ]
             },
@@ -194,6 +203,11 @@
               "type": "prose",
               "caption": "The present crisis: The Dimming",
               "text": "No one agrees on the cure. That disagreement is the story."
+            },
+            {
+              "type": "prose",
+              "caption": "The present crisis: The Dimming",
+              "text": "And beyond the western sea, a rumour of another kingdom — and a lantern-keeper sailing west to ask whether any flame there will not die. See Tale III."
             },
             {
               "type": "prose",
@@ -276,7 +290,8 @@
                 "A full Atlas site — the index.html Codex grows into a browsable kingdom map with every town, dungeon, and tale",
                 "A classic-style RPG ruleset — classes, spell guilds, and dungeon crawling in the spirit of the old west-coast computer epics",
                 "Generators — more tools like the rumour generator: tavern names, dungeon rooms, dragon hoards, cursed artifacts",
-                "An anthology — many voices, one kingdom: every contributor a traveller with a tale to tell by lantern-light"
+                "An anthology — many voices, one kingdom: every contributor a traveller with a tale to tell by lantern-light",
+                "The far shore — the kingdom of Alderich across the western sea, and the road between; the Grey Gull is overdue"
               ]
             },
             {
@@ -296,7 +311,7 @@
             }
           ],
           "threads": [],
-          "words": 809
+          "words": 900
         },
         {
           "path": "hall-of-bards.md",
@@ -357,7 +372,7 @@
                 [
                   "The Keeper",
                   "Chronicler",
-                  "Told Tale II, What the Second Hand Writes Next, and left the road half-written"
+                  "Told Tale II, What the Second Hand Writes Next, and Tale III, The Grey Gull; left the return road and the western road both half-written"
                 ]
               ]
             },
@@ -368,7 +383,7 @@
             }
           ],
           "threads": [],
-          "words": 162
+          "words": 173
         }
       ]
     },
@@ -445,6 +460,15 @@
               "text": "Aurenhold · Gullhaven · Stonebridge · Duskmere · Highspire · Emberwatch · Thornrest — and the dungeons: Dragonspire Barrow, Sunken Temple of Vael, Emberdeep Mines, Ruins of Kharum, the Hollow Tower, Barrow of the Lantern Knights."
             },
             {
+              "type": "list",
+              "caption": "Beyond the western sea (foreign, rumoured)",
+              "items": [
+                "Alderich — the far kingdom across the western sea, as its own people name it. Capital Alderhelm; the royal sigil is a tree entwined with a crown. Its lamps are not the Lantern Order's, and a grey lamp is said to burn there without heat. (Rumour; the Order does not confirm it.)",
+                "The Grey Gull — the cog that carried Avran of Aurenhold west in the third winter of the Dimming. Overdue.",
+                "Mirrormere — a still lake of the far kingdom, said to show not faces but fates. (Rumour.)"
+              ]
+            },
+            {
               "type": "prose",
               "caption": "Schools of magic",
               "text": "Flame · Tide · Stone · Gale · Mind · Body · Spirit — levels 1–5, taught by guildhalls. Clerics draw on faith, sorcerers on the ley-lines, druids on the wild. Every spell states its price."
@@ -456,7 +480,7 @@
             }
           ],
           "threads": [],
-          "words": 323
+          "words": 422
         },
         {
           "path": "lore/gods-and-faith.md",
@@ -883,10 +907,15 @@
               "type": "prose",
               "caption": "Distances",
               "text": "From Aurenhold: Stonebridge 1 day, Thornrest 3 days (if the forest permits), Gullhaven 4 days, Duskmere town 5 days, Highspire 6 days (bring a coat and a second coat), Emberwatch 8 days (bring everything, and pray quietly)."
+            },
+            {
+              "type": "prose",
+              "caption": "The far shore",
+              "text": "Beyond the western sea lie shores no Erathorian keel has charted. In the third winter of the Dimming a rumour came up the Tidewater Coast of one of them: a kingdom that calls itself Alderich, whose king's sigil is a tree entwined with a crown, where a grey lamp burns without heat and a lake shows fates. The Lantern Order sent the cog Grey Gull west from Gullhaven with a lantern of the Lantern Quarter, to ask whether any flame there will not go out. She is overdue. Whether Alderich is a true shore, an echo, or a face the western sea has shown us, the Wardens' maps do not say."
             }
           ],
           "threads": [],
-          "words": 377
+          "words": 496
         },
         {
           "path": "geography/aurenhold.md",
@@ -1058,7 +1087,7 @@
                 "Tavern rumour: “The tide brought in a Vael door last Tuesday. It was shut. It is shut still. Nobody's opening it.”",
                 "Shops: sail-chandlers, a tanner, and Packrat Priya's general store (“if it fits in a pack, I've sold it twice”)",
                 "Temple/Guild: Shrine of Mora; Guildhall of Tide (Lv. 2) and Gale (Lv. 1)",
-                "Notable: Captain Sef, ferryman, who charges extra for mysteries and carries them for free"
+                "Notable: Captain Sef, ferryman, who charges extra for mysteries and carries them for free — he carried the Grey Gull's master out past the breakwater, and waits for him"
               ]
             },
             {
@@ -1143,7 +1172,7 @@
             }
           ],
           "threads": [],
-          "words": 734
+          "words": 749
         }
       ]
     },
@@ -1170,6 +1199,7 @@
               "items": [
                 "Tale I — The Last Lantern of Aurenhold",
                 "Tale II — What the Second Hand Writes Next",
+                "Tale III — The Grey Gull",
                 "Your tale here."
               ]
             },
@@ -1190,7 +1220,7 @@
             }
           ],
           "threads": [],
-          "words": 151
+          "words": 158
         },
         {
           "path": "stories/chronicle.md",
@@ -1241,6 +1271,10 @@
                   "King Therion II enters the Dragonspire Barrow and does not return"
                 ],
                 [
+                  "412 FY",
+                  "Word comes up the Tidewater Coast of a far shore beyond the western sea; the Lantern Order sends the Grey Gull west from Gullhaven with a lantern of the Lantern Quarter, to ask whether any flame there will not die"
+                ],
+                [
                   "409–412 FY",
                   "The Dimming — Aurenhold's lanterns begin to die, street by street"
                 ]
@@ -1267,6 +1301,12 @@
                   "What the Second Hand Writes Next",
                   "412 FY, winter",
                   "Aurenhold"
+                ],
+                [
+                  "Tale III",
+                  "The Grey Gull",
+                  "412 FY, winter",
+                  "Gullhaven & the western sea"
                 ]
               ]
             },
@@ -1277,7 +1317,7 @@
             }
           ],
           "threads": [],
-          "words": 248
+          "words": 311
         },
         {
           "path": "stories/tale-001-the-last-lantern.md",
@@ -1649,6 +1689,129 @@
             "Next in the Chronicle: who Brenna Marlow is, where she has been for three years, and what the second hand writes when it reaches the end of the road."
           ],
           "words": 1390
+        },
+        {
+          "path": "stories/tale-003-the-grey-gull.md",
+          "url": "https://github.com/Aquaslopper/Erathor/blob/main/stories/tale-003-the-grey-gull.md",
+          "shelf": "stories",
+          "title": "Tale III — The Grey Gull",
+          "summary": "As told in Gullhaven, in the 412th year after the Founding, the third winter of the Dimming. Recorded by the Royal Scribe from the telling of Captain Sef, ferryman, who charges extra for mysteries and carries them for free.",
+          "blocks": [
+            {
+              "type": "prose",
+              "caption": "",
+              "text": "As told in Gullhaven, in the 412th year after the Founding, the third winter of the Dimming. Recorded by the Royal Scribe from the telling of Captain Sef, ferryman, who charges extra for mysteries and carries them for free."
+            },
+            {
+              "type": "prose",
+              "caption": "",
+              "text": "---"
+            },
+            {
+              "type": "prose",
+              "caption": "",
+              "text": "The rumour came up the Tidewater Coast the way rumour does: in pieces, in the mouths of men who had not slept, and always from someone else's ship."
+            },
+            {
+              "type": "prose",
+              "caption": "",
+              "text": "A far shore, they said. Beyond the western sea, past the last of the old beacon-towers of the Tidewater, where no Erathorian keel had ever been. A kingdom there, and its king's sigil was a tree entwined with a crown. In that kingdom a lamp burned grey without heat and would not go out, and a lake showed not the face of the gazer but the fate."
+            },
+            {
+              "type": "prose",
+              "caption": "",
+              "text": "The customs officers wrote it down as nonsense and charged the tellers for the paper. The priests of Mora said the sea was full of signs, and that a wise man let them be. But the Lantern Order heard it, because the Order hears everything that concerns a flame — and for three years it had heard nothing but bad news."
+            },
+            {
+              "type": "prose",
+              "caption": "",
+              "text": "The man the Order sent was named Avran, and he was a keeper of the River Steps lanterns: a quiet man of the second rank, who had lit the lamps below the ferry landing at Aurenhold every dusk since before the Dimming, and had never once missed a night. He came down to Gullhaven on a grey morning with a locked box under his arm and a crew of lean, pale folk who kept their lanterns lit at noon and would not suffer a stranger to handle the flames."
+            },
+            {
+              "type": "prose",
+              "caption": "",
+              "text": "The box held a lantern of the Lantern Quarter — black with age, its oil long spent, its wick still burning with a low and steady light. Avran said it was to be carried west and set down beside a grey lamp, if a grey lamp could be found. He said the question he had been sent to ask was a simple one: does any flame burn there that will not go out?"
+            },
+            {
+              "type": "prose",
+              "caption": "",
+              "text": "“What does the Order pay for a question like that?” I asked him."
+            },
+            {
+              "type": "prose",
+              "caption": "",
+              "text": "“The Order keeps its own ledger,” he said. “Its prices are not written in the customs house.”"
+            },
+            {
+              "type": "prose",
+              "caption": "",
+              "text": "I carried him out past the breakwater myself, at the last slack tide of the month, because a mystery is the one cargo I carry for free. The cog was called the Grey Gull. She flew no colours and carried no manifest. Her crew had the look of the River Steps about them — the ones who keep a lamp burning at noon in a dimming year and will not say why. They took no cargo but salt, water, and the lantern, which rode in the master's cabin in its locked box and was never, at any hour, let go out."
+            },
+            {
+              "type": "prose",
+              "caption": "",
+              "text": "The harbour-master wrote the voyage down as a fishing trip. The Crown did not know of it, and the Order did not speak of it, and I did not ask, because a ferryman who asks after a secret becomes part of it."
+            },
+            {
+              "type": "prose",
+              "caption": "",
+              "text": "I will tell you what I saw from the water, because a ferryman sees what a town does not. As the Grey Gull came about, every lamp on the west breakwater lit itself at once, though the keeper had not yet come down from his supper. The moths rose off the water in a cloud, and they did not follow the ship. They faced west, hanging in the air the way birds hang before a storm, and then they were gone."
+            },
+            {
+              "type": "prose",
+              "caption": "",
+              "text": "The harbour bells rang for the lighting, and the Grey Gull went out past the towers into the grey."
+            },
+            {
+              "type": "prose",
+              "caption": "",
+              "text": "---"
+            },
+            {
+              "type": "prose",
+              "caption": "",
+              "text": "She is overdue. That is the whole of it, and it is not a small thing. The Order says nothing, and says it in a way that fills a room. The harbour-master has stopped writing her down. I keep her name on the board at the Gull & Anchor, under the notices, where the customs men do not look, and I watch the west."
+            },
+            {
+              "type": "prose",
+              "caption": "",
+              "text": "The signs have been small and stubborn. On the night the Grey Gull was a week late, the lamp at the end of the west breakwater burned without oil — the keeper swears he had not filled it, and the keeper is an honest liar, which is the best kind. The tide brought in a weed I have never seen, grey and fine as hair, that grows in no water off the Tidewater; I keep it in a bottle, and it has not died. The moths at the harbour lights have begun to gather facing west, all together, the way they gather around a lamp that is about to be lit. The Fenlings, who know the water better than any of us, have started to leave offerings on the west shore — not to Mora, and not to anything they will name."
+            },
+            {
+              "type": "prose",
+              "caption": "",
+              "text": "And there is the rumour, which is why I am telling you this at all: that the far shore knows our name. That the tales they tell over there are of a kingdom where the sun goes down, where a hundred street-lanterns are dying, where a king walked into a barrow and did not come out. If it is true, then Avran is not the first of us to cross. Something crossed before him, and has been crossing ever since, and the Grey Gull is only the first to go looking."
+            },
+            {
+              "type": "prose",
+              "caption": "",
+              "text": "I do not know whether he found the far shore. I do not know whether the grey lamp is a flame that will not die or a door that will not close. I do not know whether the Dimming is ours alone, or whether it is the world's, and the far shore is only the first place to feel it. I know that the lantern Avran carried burns without oil, and that he carried it across the water to set it beside another light, and that I have begun to wonder, some nights, what it feeds on in the dark."
+            },
+            {
+              "type": "prose",
+              "caption": "",
+              "text": "The sea gives things back, but it never says when. I will be at the breakwater when it does."
+            },
+            {
+              "type": "prose",
+              "caption": "",
+              "text": "---"
+            },
+            {
+              "type": "prose",
+              "caption": "",
+              "text": "End of Tale III. The Grey Gull is overdue; the Lantern Order keeps its ledger; the harbour lamps of Gullhaven burn a little brighter when the wind is west. The far shore — if it is a shore — has heard of Erathor."
+            },
+            {
+              "type": "prose",
+              "caption": "",
+              "text": "Next in the Chronicle: what Avran found across the western sea, and whether the grey lamp is a flame, a door, or an answer."
+            }
+          ],
+          "threads": [
+            "Next in the Chronicle: what Avran found across the western sea, and whether the grey lamp is a flame, a door, or an answer."
+          ],
+          "words": 1123
         }
       ]
     },
@@ -1815,6 +1978,12 @@
                   "She wrote the expedition book on the return road, in her own hand. Not seen in Aurenhold since the expedition returned. The temple book now writes in her hand"
                 ],
                 [
+                  "Avran of Aurenhold",
+                  "Keeper of the River Steps lanterns; master of the Grey Gull",
+                  "To learn whether any flame burns that will not die — and to come home",
+                  "He carried a lantern of the Lantern Quarter whose oil is long spent and whose wick still burns; the Grey Gull is overdue, and the Order keeps its ledger"
+                ],
+                [
                   "Mira Quill (22)",
                   "Gullhaven thief, “retired” (see: every party ever)",
                   "A score big enough to retire on",
@@ -1859,7 +2028,7 @@
             }
           ],
           "threads": [],
-          "words": 524
+          "words": 587
         },
         {
           "path": "people/royal-house.md",
@@ -2205,6 +2374,11 @@
                   "Crown of Thorns",
                   "The regalia of the Ashen Marches' clan-lords",
                   "A head that has bled for the Marches. It keeps count"
+                ],
+                [
+                  "The Far Lantern",
+                  "A lantern of the Lantern Quarter; its oil is long spent, its wick burns with a low and steady light. Carried west from Gullhaven by Avran of Aurenhold",
+                  "To be set down beside a grey lamp on a far shore. Whether it carries a soul, or feeds on the dark it is carried through, is Unresolved"
                 ]
               ]
             },
@@ -2215,7 +2389,7 @@
             }
           ],
           "threads": [],
-          "words": 776
+          "words": 839
         }
       ]
     },
@@ -2371,6 +2545,14 @@
               ]
             },
             {
+              "type": "list",
+              "caption": "The far shore (word from across the western sea)",
+              "items": [
+                "The Grey Gull's answer — Avran of Aurenhold sailed west from Gullhaven with a lantern of the Lantern Quarter and has not returned. Write the crossing, the far shore, or the grey lamp that burns without heat. A story.",
+                "What the far shore says of us — Rumours over there speak of Erathor's dying lanterns, a king in a barrow, a boy who lights lamps by touch. Resolve one from this side of the water. A rumour."
+              ]
+            },
+            {
               "type": "prose",
               "caption": "Completed",
               "text": "~~1. What does the second hand write next? — Done: Tale II, What the Second Hand Writes Next.~~"
@@ -2384,7 +2566,7 @@
           "threads": [
             "Invent a tavern rumour — add it to rumors.md, marked Unresolved. The kingdom will argue about it for you."
           ],
-          "words": 433
+          "words": 523
         },
         {
           "path": "tavern/rumors.md",
@@ -2410,7 +2592,8 @@
                 "The Prince lights lanterns by touch. Unresolved — and therefore dangerous. The Lantern Order watches. Duke Cassian's agents, if anyone were asking, also watch. — Heard everywhere, denied in Palace Hill.",
                 "A moth-count is a war-count. Unresolved. Where lantern-moths have vanished, the Order says, the Flame's reach has been cut — not blown out. Cut things have cutters. — Heard from Mother Sella's own ment collectors, who now keep ledgers of absences.",
                 "The Hollow Tower has a new top floor. Unresolved. High Sorcerer Veska's entrance exam asked about a door that did not exist yet. This year's students are advised not to count floors from inside. — Heard at the Falling Star, Highspire.",
-                "The book writes the road. Unresolved. The Quarter's lantern-book, kept in two hands at the Temple of Aurel, has begun writing entries for lanterns no lighter in Aurenhold has ever lit — down a mountain, in order. The last entry is a name. — Heard at the Lantern's Rest, from a lighter who asked not…"
+                "The book writes the road. Unresolved. The Quarter's lantern-book, kept in two hands at the Temple of Aurel, has begun writing entries for lanterns no lighter in Aurenhold has ever lit — down a mountain, in order. The last entry is a name. — Heard at the Lantern's Rest, from a lighter who asked not…",
+                "The far shore. Unresolved. A rumour comes up the Tidewater Coast of a shore beyond the western sea — a kingdom whose king's sigil is a tree entwined with a crown, where a grey lamp burns without heat and a lake shows fates. The Lantern Order sent a lantern-keeper west to ask whether any flame there…"
               ]
             },
             {
@@ -2427,9 +2610,10 @@
             "The Prince lights lanterns by touch. Unresolved — and therefore dangerous. The Lantern Order watches. Duke Cassian's agents, if anyone were asking, also watch. — Heard everywhere, denied in Palace Hill.",
             "A moth-count is a war-count. Unresolved. Where lantern-moths have vanished, the Order says, the Flame's reach has been cut — not blown out. Cut things have cutters. — Heard from Mother Sella's own ment collectors, who now keep ledgers of absences.",
             "The Hollow Tower has a new top floor. Unresolved. High Sorcerer Veska's entrance exam asked about a door that did not exist yet. This year's students are advised not to count floors from inside. — Heard at the Falling Star, Highspire.",
-            "The book writes the road. Unresolved. The Quarter's lantern-book, kept in two hands at the Temple of Aurel, has begun writing entries for lanterns no lighter in Aurenhold has ever lit — down a mountain, in order. The last entry is a name. — Heard at the Lantern's Rest, from a lighter who asked not…"
+            "The book writes the road. Unresolved. The Quarter's lantern-book, kept in two hands at the Temple of Aurel, has begun writing entries for lanterns no lighter in Aurenhold has ever lit — down a mountain, in order. The last entry is a name. — Heard at the Lantern's Rest, from a lighter who asked not…",
+            "The far shore. Unresolved. A rumour comes up the Tidewater Coast of a shore beyond the western sea — a kingdom whose king's sigil is a tree entwined with a crown, where a grey lamp burns without heat and a lake shows fates. The Lantern Order sent a lantern-keeper west to ask whether any flame there…"
           ],
-          "words": 397
+          "words": 494
         }
       ]
     }
@@ -2446,6 +2630,12 @@
       "document": "Tale II — What the Second Hand Writes Next",
       "path": "stories/tale-002-the-second-hand.md",
       "url": "https://github.com/Aquaslopper/Erathor/blob/main/stories/tale-002-the-second-hand.md"
+    },
+    {
+      "text": "Next in the Chronicle: what Avran found across the western sea, and whether the grey lamp is a flame, a door, or an answer.",
+      "document": "Tale III — The Grey Gull",
+      "path": "stories/tale-003-the-grey-gull.md",
+      "url": "https://github.com/Aquaslopper/Erathor/blob/main/stories/tale-003-the-grey-gull.md"
     },
     {
       "text": "Invent a tavern rumour — add it to rumors.md, marked Unresolved. The kingdom will argue about it for you.",
@@ -2497,6 +2687,12 @@
     },
     {
       "text": "The book writes the road. Unresolved. The Quarter's lantern-book, kept in two hands at the Temple of Aurel, has begun writing entries for lanterns no lighter in Aurenhold has ever lit — down a mountain, in order. The last entry is a name. — Heard at the Lantern's Rest, from a lighter who asked not…",
+      "document": "Rumours of Erathor",
+      "path": "tavern/rumors.md",
+      "url": "https://github.com/Aquaslopper/Erathor/blob/main/tavern/rumors.md"
+    },
+    {
+      "text": "The far shore. Unresolved. A rumour comes up the Tidewater Coast of a shore beyond the western sea — a kingdom whose king's sigil is a tree entwined with a crown, where a grey lamp burns without heat and a lake shows fates. The Lantern Order sent a lantern-keeper west to ask whether any flame there…",
       "document": "Rumours of Erathor",
       "path": "tavern/rumors.md",
       "url": "https://github.com/Aquaslopper/Erathor/blob/main/tavern/rumors.md"

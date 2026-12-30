@@ -130,27 +130,79 @@ function canonChips(w) {
 
 /* ---------- harvested news ---------- */
 
+// Find a scroll of a world's own mirror by its path.
+function folioDoc(worldId, path) {
+  const f = folioOf(worldId);
+  if (!f) return null;
+  for (const shelf of f.shelves || []) {
+    for (const doc of shelf.documents || []) {
+      if (doc.path === path) return doc;
+    }
+  }
+  return null;
+}
+
+// The first real sentence of a scroll — a line of the world's own voice.
+function scrollExcerpt(doc, limit = 260) {
+  if (!doc) return '';
+  const blocks = doc.blocks || [];
+  const summary = String(doc.summary || '').trim();
+  const usable = (b) => b && b.text && b.text !== '---' && b.text.trim().length > 70 && b.text.trim() !== summary;
+  const pick = blocks.find((b) => b.type === 'prose' && usable(b))
+    || blocks.find((b) => b.type === 'quote' && usable(b))
+    || blocks.find(usable);
+  if (!pick) return '';
+  const text = pick.text.replace(/\s+/g, ' ').trim();
+  return text.length > limit ? `${text.slice(0, limit).replace(/\s+\S*$/, '')}…` : text;
+}
+
+// One scroll of the news, read from the world's own mirror.
+function scrollNews(world, s, opts) {
+  const doc = folioDoc(world.id, s.path);
+  const title = s.title || (doc && doc.title) || s.path;
+  const summary = s.summary || (doc && doc.summary) || '';
+  const shelf = s.shelf || (doc && doc.shelf) || '';
+  const url = s.url || (doc && doc.url) || '';
+  const when = s.date ? fmtDate(s.date) : '';
+  const excerpt = opts && opts.excerpt ? scrollExcerpt(doc, opts.excerpt) : '';
+  return `<li class="scroll-news">
+      <div class="news-head">${badge(world.id)}${shelf ? `<span class="shelf-tag">${esc(shelf)}</span>` : ''}${when ? `<span class="news-when inline">${when}</span>` : ''}</div>
+      <h4><a href="${esc(url)}" target="_blank" rel="noopener">${esc(title)}</a></h4>
+      ${summary ? `<p class="news-summary">${esc(summary)}</p>` : ''}
+      ${excerpt ? `<p class="news-excerpt">${esc(excerpt)}</p>` : ''}
+    </li>`;
+}
+
+// The newest scrolls of a world, newest first, as the harvest read them.
+function worldScrolls(w) {
+  const n = news && news.worlds && news.worlds[w.id];
+  return (n && n.latestScrolls) || [];
+}
+
+// The scrolls a world has added since the last harvest, as far as its mirror knows them.
+function newScrollsOf(w) {
+  const n = news && news.worlds && news.worlds[w.id];
+  if (!n || !n.newScrolls) return [];
+  return n.newScrolls.filter((p) => folioDoc(w.id, p));
+}
+
 function newsCard(w) {
   const n = news && news.worlds && news.worlds[w.id];
   if (!n) return `<article class="news-card"><h3>${esc(w.name)}</h3><p class="lede">No harvest recorded yet.</p></article>`;
-  const latest = n.latestCommits && n.latestCommits[0];
-  const notices = n.openNoticesList || [];
-  const scroll = n.recentScrolls && n.recentScrolls[0];
+  const scrolls = worldScrolls(w);
+  const grown = newScrollsOf(w);
   return `<article class="news-card">
     <div class="news-head">${badge(w.id)} ${sealBadge(w.id)}</div>
     <p class="news-when">Last heard from: ${fmtDate(n.pushedAt)}</p>
-    ${n.scrollCount ? `<h3>The Archive</h3>
-      <p class="news-meta"><strong>${esc(n.scrollCount)} scrolls</strong> across ${Object.keys(n.shelves || {}).length} shelves${n.treeTruncated ? ' (partial listing)' : ''}.</p>
-      ${n.newScrolls && n.newScrolls.length ? `<p class="news-meta"><strong>New scrolls since the last harvest:</strong> ${n.newScrolls.map((f) => `<code>${esc(f)}</code>`).join(' ')}</p>` : ''}
-      <p class="news-shelves">${Object.entries(n.shelves || {}).sort((a, b) => b[1] - a[1]).map(([s, c]) => `<span>${esc(s)} <b>${esc(c)}</b></span>`).join('')}</p>` : ''}
-    ${latest ? `<h3>Latest turn</h3>
-      <p class="news-commit"><a href="${esc(latest.url)}" target="_blank" rel="noopener">${esc(latest.title)}</a></p>
-      <p class="news-meta">${esc(latest.sha)} · ${esc(latest.author || 'unknown scribe')} · ${fmtDate(latest.date)}</p>` : ''}
-    ${n.changedFiles && n.changedFiles.length ? `<p class="news-meta"><strong>Scrolls touched:</strong> ${n.changedFiles.map((f) => `<code>${esc(f)}</code>`).join(' ')}</p>` : ''}
-    ${notices.length ? `<h3>Notices on the board (${esc(n.openNotices)})</h3>
-      <ul class="feed">${notices.slice(0, 3).map((i) => `<li><a href="${esc(i.url)}" target="_blank" rel="noopener">#${esc(i.number)} ${esc(i.title)}</a></li>`).join('')}</ul>`
-      : `<p class="news-meta">No open notices on the board.</p>`}
-    ${scroll ? `<p class="news-meta"><strong>Last scroll accepted:</strong> <a href="${esc(scroll.url)}" target="_blank" rel="noopener">#${esc(scroll.number)} ${esc(scroll.title)}</a> (${esc(scroll.state)})</p>` : ''}
+    ${scrolls.length ? `<h3>The newest word from ${esc(w.name)}</h3>
+      <ul class="feed scroll-feed">${scrolls.slice(0, 2).map((s) => scrollNews(w, s, { excerpt: 260 })).join('')}</ul>`
+    : `<p class="news-meta">No scrolls have been read from this world yet.</p>`}
+    ${grown.length ? `<h3>New scrolls since the last harvest (${esc(grown.length)})</h3>
+      <ul class="feed">${grown.slice(0, 3).map((p) => scrollNews(w, { path: p })).join('')}</ul>
+      ${grown.length > 3 ? `<p class="news-meta">And ${esc(grown.length - 3)} more in The Chronicle.</p>` : ''}` : ''}
+    <h3>The Archive</h3>
+    <p class="news-meta"><strong>${esc(n.scrollCount)} scrolls</strong> across ${Object.keys(n.shelves || {}).length} shelves${n.treeTruncated ? ' (partial listing)' : ''}.</p>
+    <p class="news-shelves">${Object.entries(n.shelves || {}).sort((a, b) => b[1] - a[1]).map(([s, c]) => `<span>${esc(s)} <b>${esc(c)}</b></span>`).join('')}</p>
     <a class="gold-btn" href="${esc(w.link)}" target="_blank" rel="noopener">Visit ${esc(w.name)} &#8599;</a>
   </article>`;
 }
@@ -161,43 +213,37 @@ function newsSection(onlyId) {
   const heading = onlyId ? `Latest News from ${esc(worlds[0].name)}` : 'Latest News from the Worlds';
   const note = news.harvestedAt ? `Harvested by the Core at ${fmtDate(news.harvestedAt)}` : '';
   return `<h2>${heading}</h2>
-    <p class="lede">${note}. Read straight from each world; the Core observes and never writes there.</p>
+    <p class="lede">${note}. The newest scrolls each world has written, read straight from its own archive; the Core observes and never writes there.</p>
     <div class="news-grid">${worlds.map(newsCard).join('')}</div>
     <div class="ornament">&#10038; &#10022; &#10038;</div>`;
 }
 
-// A fuller news panel, with every commit and scroll the harvest brought back.
+// A fuller news panel: the world's newest scrolls, its new scrolls, its open doors.
 function newsPanel(w) {
   const n = news && news.worlds && news.worlds[w.id];
   if (!n) {
     return `<article class="news-panel"><div class="panel-head">${badge(w.id)} <span class="seal-unknown">No harvest yet</span></div>
       <p class="lede">The Core has not yet read this world.</p></article>`;
   }
-  const commits = n.latestCommits || [];
-  const scrolls = n.recentScrolls || [];
+  const f = folioOf(w.id);
+  const scrolls = worldScrolls(w);
+  const grown = newScrollsOf(w);
+  const threads = (f && f.threads) || [];
   return `<article class="news-panel">
     <div class="panel-head">${badge(w.id)} ${sealBadge(w.id)}</div>
     <p class="news-when">Last heard from: ${fmtDate(n.pushedAt)} · branch <code>${esc(n.defaultBranch || 'main')}</code></p>
     ${factsGrid([
       ['Scrolls', `<strong>${esc(n.scrollCount || 0)}</strong>`],
       ['Shelves', `<strong>${Object.keys(n.shelves || {}).length}</strong>`],
-      ['New since last harvest', `<strong>${esc((n.newScrolls || []).length)}</strong>`],
-      ['Open notices', `<strong>${esc(n.openNotices || 0)}</strong>`]
+      ['New since last harvest', `<strong>${esc(grown.length)}</strong>`],
+      ['Open threads', `<strong>${esc(threads.length)}</strong>`]
     ])}
-    ${n.newScrolls && n.newScrolls.length ? `<h3>New scrolls since the last harvest</h3>
-      <p class="scroll-chips">${n.newScrolls.map((f) => `<code>${esc(f)}</code>`).join('')}</p>` : ''}
-    <h3>The latest turns</h3>
-    <ul class="feed">${commits.map((c) =>
-      `<li><a href="${esc(c.url)}" target="_blank" rel="noopener">${esc(c.title)}</a>
-        <span class="feed-meta">${esc(c.sha)} · ${esc(c.author || 'unknown scribe')} · ${fmtDate(c.date)}</span></li>`
-    ).join('') || '<li class="feed-empty">No commits read.</li>'}</ul>
-    <h3>Scrolls delivered</h3>
-    <ul class="feed">${scrolls.map((s) =>
-      `<li><a href="${esc(s.url)}" target="_blank" rel="noopener">#${esc(s.number)} ${esc(s.title)}</a>
-        <span class="feed-meta">${esc(s.state)} · ${fmtDate(s.date)}</span></li>`
-    ).join('') || '<li class="feed-empty">No scrolls recorded.</li>'}</ul>
-    ${n.openNoticesList && n.openNoticesList.length ? `<h3>Notices on the board</h3>
-      <ul class="feed">${n.openNoticesList.map((i) => `<li><a href="${esc(i.url)}" target="_blank" rel="noopener">#${esc(i.number)} ${esc(i.title)}</a></li>`).join('')}</ul>` : ''}
+    <h3>The newest word from ${esc(w.name)}</h3>
+    <ul class="feed scroll-feed">${scrolls.slice(0, 6).map((s) => scrollNews(w, s, { excerpt: 280 })).join('') || '<li class="feed-empty">No scrolls read yet.</li>'}</ul>
+    ${grown.length ? `<h3>New scrolls since the last harvest</h3>
+      <ul class="feed">${grown.map((p) => scrollNews(w, { path: p })).join('')}</ul>` : ''}
+    ${threads.length ? `<h3>Doors left ajar</h3>
+      <ul class="threads">${threads.slice(0, 5).map((t) => `<li>${esc(t.text)} <span class="thread-source">— <a href="${esc(t.url)}" target="_blank" rel="noopener">${esc(t.document)}</a></span></li>`).join('')}</ul>` : ''}
     <h3>Shelf inventory</h3>
     <p class="news-shelves">${Object.entries(n.shelves || {}).sort((a, b) => b[1] - a[1]).map(([s, c]) => `<span>${esc(s)} <b>${esc(c)}</b></span>`).join('')}</p>
     <a class="gold-btn" href="${esc(w.link)}" target="_blank" rel="noopener">Read ${esc(w.name)} at the source &#8599;</a>
@@ -208,17 +254,21 @@ function latestWordFeed() {
   if (!news || !news.worlds) return '<p class="lede">No harvest recorded yet.</p>';
   const items = [];
   data.worlds.forEach((w) => {
-    const n = news.worlds[w.id];
-    if (!n) return;
-    (n.latestCommits || []).forEach((c) => items.push({ world: w.id, ...c }));
+    worldScrolls(w).forEach((s) => items.push({ world: w.id, ...s }));
   });
   items.sort((a, b) => new Date(b.date || 0) - new Date(a.date || 0));
-  if (!items.length) return '<p class="lede">No turns have been read yet.</p>';
-  return `<ul class="feed word-feed">${items.map((c) => `<li>
-      ${badge(c.world)}
-      <div><a href="${esc(c.url)}" target="_blank" rel="noopener">${esc(c.title)}</a>
-      <span class="feed-meta">${esc(c.sha)} · ${esc(c.author || 'unknown scribe')} · ${fmtDate(c.date)}</span></div>
-    </li>`).join('')}</ul>`;
+  if (!items.length) return '<p class="lede">No scrolls have been read yet.</p>';
+  return `<ul class="feed word-feed">${items.map((s) => {
+    const doc = folioDoc(s.world, s.path);
+    const title = s.title || (doc && doc.title) || s.path;
+    const summary = s.summary || (doc && doc.summary) || '';
+    return `<li>
+      ${badge(s.world)}
+      <div><a href="${esc(s.url || (doc && doc.url) || '')}" target="_blank" rel="noopener">${esc(title)}</a>
+      <span class="feed-meta">${esc(s.shelf || (doc && doc.shelf) || '')}${s.date ? ` · ${fmtDate(s.date)}` : ''}</span>
+      ${summary ? `<p class="news-summary">${esc(summary)}</p>` : ''}</div>
+    </li>`;
+  }).join('')}</ul>`;
 }
 
 /* ---------- dispatches ---------- */
@@ -278,11 +328,11 @@ function renderHall() {
   }).join('');
 
   const grown = news && news.worlds ? data.worlds.map((w) => {
-    const n = news.worlds[w.id];
-    if (!n || !n.newScrolls || !n.newScrolls.length) return '';
+    const scrolls = newScrollsOf(w);
+    if (!scrolls.length) return '';
     return `<div class="grown-row">${badge(w.id)}
-      <span class="grown-label">New since the last harvest:</span>
-      ${n.newScrolls.map((f) => `<code>${esc(f)}</code>`).join('')}</div>`;
+      <span class="grown-label">New scrolls since the last harvest:</span>
+      ${scrolls.map((p) => { const d = folioDoc(w.id, p); return `<a href="${esc(d.url)}" target="_blank" rel="noopener">${esc(d.title)}</a>`; }).join('')}</div>`;
   }).join('') : '';
 
   return `<h2>Hall of Records</h2>
@@ -549,11 +599,11 @@ function renderChronicle() {
     </section>
     <div class="ornament">&#10038; &#10022; &#10038;</div>
     <h2>The Latest Word</h2>
-    <p class="lede">Every turn read from both worlds, newest first — the fastest way to see what has just been written.</p>
+    <p class="lede">The newest scrolls written in the two worlds, newest first — the world's own words, read from its own archive.</p>
     ${latestWordFeed()}
     <div class="ornament">&#10038; &#10022; &#10038;</div>
     <h2>Word from the Worlds</h2>
-    <p class="lede">${news && news.harvestedAt ? `Harvested by the Core at ${fmtDate(news.harvestedAt)}` : 'Not yet harvested'}. Commits, scrolls, notices and shelves, read straight from each world.</p>
+    <p class="lede">${news && news.harvestedAt ? `Harvested by the Core at ${fmtDate(news.harvestedAt)}` : 'Not yet harvested'}. The newest scrolls, the open doors, and the shelves of each world, read straight from its own archive.</p>
     <div class="news-grid">${worlds.map(newsPanel).join('')}</div>
     <div class="ornament">&#10038; &#10022; &#10038;</div>
     <h2>The Shape of Each World</h2>
@@ -645,13 +695,13 @@ function renderLaw() {
       ['<code>data/worlds.json</code>', 'The curated digest: each world\'s age, crown, crisis, canon anchors, chronology, shelves, and the Core\'s hand-recorded turns.'],
       ['<code>data/erathor.json</code>', "The mirror of Erathor's own archive: every scroll's title, summary, tables, lists, maps and open threads, grouped by the world's own shelves. Rebuilt by the harvest — never edited by hand."],
       ['<code>data/alderich.json</code>', "The same mirror for Alderich, including its structured game data (towns, factions, heroes, monsters, spells, artifacts) read from its JSON. Rebuilt by the harvest."],
-      ['<code>data/news.json</code>', 'The harvest: commits, scrolls, notices, shelves, new scrolls and seal integrity, refreshed every six hours.']
+      ['<code>data/news.json</code>', "The harvest: each world's newest scrolls, new scrolls since the last harvest, shelves, notices and seal integrity, refreshed every six hours."]
     ])}
     <h3>How to Deliver the Law</h3>
     <p>Copy <code>${esc(data.core.carryFile)}</code> into each world as <code>AGENTS.md</code>, unchanged — or, with local world checkouts:</p>
     <pre class="command">tools/dispatch.sh /path/to/Erathor /path/to/Alderich</pre>
     <h3>How to Keep This Record</h3>
-    <p>On a schedule, <code>tools/harvest.py</code> reads both worlds and writes three kinds of file: <code>data/news.json</code> (commits, scrolls, notices, shelves, seal state, new scrolls), and <code>data/erathor.json</code> / <code>data/alderich.json</code> — a mirror of every scroll each world keeps, its tables and lists, and every thread it marks unresolved. The Core observes; it never writes into a world, and no part of a folio is typed by hand.</p>
+    <p>On a schedule, <code>tools/harvest.py</code> reads both worlds and writes three kinds of file: <code>data/news.json</code> (the world's newest scrolls, new scrolls since the last harvest, shelves, notices, seal state), and <code>data/erathor.json</code> / <code>data/alderich.json</code> — a mirror of every scroll each world keeps, its tables and lists, and every thread it marks unresolved. The Core observes; it never writes into a world, and no part of a folio is typed by hand.</p>
     <p>Only the Core's own record is written by hand: a dated entry in <code>turns</code> for a turn the Core itself takes, and the matching line in <code>records/</code>. Everything a world says about itself arrives through the harvest. Merging to <code>main</code> publishes it to the Hall.</p>
     <h3>The Record Grows in Stages</h3>
     <p>The plan is kept in <code>docs/ARCHIVE-PLAN.md</code>: first dispatches and harvest, then per-world indexes, later a mirror wiki. The two deep folios are the Core beginning to hold a world's full shape rather than its headlines.</p>`;
