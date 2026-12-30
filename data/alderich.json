@@ -5,7 +5,7 @@
   "repository": "Aquaslopper/Alderich",
   "source": "https://github.com/Aquaslopper/Alderich",
   "branch": "main",
-  "generatedAt": "2026-12-30T13:17:23Z",
+  "generatedAt": "2026-12-30T15:49:22Z",
   "commit": {
     "sha": "7502377",
     "title": "Merge pull request #6 from Aquaslopper/arena/15a60f89-alderich",
@@ -28,6 +28,7 @@
         {
           "path": "README.md",
           "url": "https://github.com/Aquaslopper/Alderich/blob/main/README.md",
+          "siteUrl": "https://aquaslopper.github.io/Alderich/",
           "shelf": "(root)",
           "title": "The Archive of Alderich",
           "summary": "\"Know the realm before you claim it.\" — inscription above the gates of Alderhelm Rival Kingdom: https://github.com/Aquaslopper/Erathor",
@@ -268,6 +269,7 @@
         {
           "path": "codex/artifacts.md",
           "url": "https://github.com/Aquaslopper/Alderich/blob/main/codex/artifacts.md",
+          "siteUrl": "https://aquaslopper.github.io/Alderich/",
           "shelf": "codex",
           "title": "Artifacts of Power",
           "summary": "Relics of the old ages still surface in ruin and crypt. The Circle catalogs them by tier: Lesser, Greater, and Legendary — the last of which can bend the fate of kingdoms.",
@@ -315,6 +317,7 @@
         {
           "path": "codex/bestiary.md",
           "url": "https://github.com/Aquaslopper/Alderich/blob/main/codex/bestiary.md",
+          "siteUrl": "https://aquaslopper.github.io/Alderich/",
           "shelf": "codex",
           "title": "The Bestiary of Alderich",
           "summary": "The roads and crypts of the realm teem with things that would eat a careless traveler. The Circle maintains this roster by threat, from the merely troublesome to the world-ending.",
@@ -407,6 +410,7 @@
         {
           "path": "codex/calendar.md",
           "url": "https://github.com/Aquaslopper/Alderich/blob/main/codex/calendar.md",
+          "siteUrl": "https://aquaslopper.github.io/Alderich/",
           "shelf": "codex",
           "title": "The Alderic Calendar",
           "summary": "The realm reckons time from the founding of the Crown. The current year is 412 of the Fourth Age. The year holds twelve moons, each of thirty days, with four high festivals at the turn of the seasons.",
@@ -469,6 +473,7 @@
         {
           "path": "codex/factions.md",
           "url": "https://github.com/Aquaslopper/Alderich/blob/main/codex/factions.md",
+          "siteUrl": "https://aquaslopper.github.io/Alderich/",
           "shelf": "codex",
           "title": "Factions & Houses of Alderich",
           "summary": "No realm holds by the sword alone. Alderich is bound together — and pulled apart — by its great houses and orders.",
@@ -553,6 +558,7 @@
         {
           "path": "codex/geography.md",
           "url": "https://github.com/Aquaslopper/Alderich/blob/main/codex/geography.md",
+          "siteUrl": "https://aquaslopper.github.io/Alderich/",
           "shelf": "codex",
           "title": "Geography of Alderich",
           "summary": "Alderich lies in the heart of the continent of Valmoran, bounded by sea and mountain and the slow dread of the south. The realm is divided into six great regions, each loyal to the Crown yet jealous of its own ways.",
@@ -617,6 +623,7 @@
         {
           "path": "codex/heroes.md",
           "url": "https://github.com/Aquaslopper/Alderich/blob/main/codex/heroes.md",
+          "siteUrl": "https://aquaslopper.github.io/Alderich/",
           "shelf": "codex",
           "title": "Heroes of the Realm",
           "summary": "Those who walk the roads of Alderich take up one of the old vocations. The Circle records nine, each with its sphere and its oath; the roads have added more besides.",
@@ -724,6 +731,7 @@
         {
           "path": "codex/history.md",
           "url": "https://github.com/Aquaslopper/Alderich/blob/main/codex/history.md",
+          "siteUrl": "https://aquaslopper.github.io/Alderich/",
           "shelf": "codex",
           "title": "History of the Realm",
           "summary": "The scholars of the Circle of the Spheres divide the long memory of Alderich into four Ages. The first three are written in ruin and rumor; the fourth is the age you now inhabit.",
@@ -780,6 +788,7 @@
         {
           "path": "codex/index.md",
           "url": "https://github.com/Aquaslopper/Alderich/blob/main/codex/index.md",
+          "siteUrl": "https://aquaslopper.github.io/Alderich/",
           "shelf": "codex",
           "title": "The Royal Codex of Alderich",
           "summary": "The Codex is the written memory of the realm. Each volume below may be read on its own; together they form the shape of the kingdom.",
@@ -859,6 +868,7 @@
         {
           "path": "codex/magic.md",
           "url": "https://github.com/Aquaslopper/Alderich/blob/main/codex/magic.md",
+          "siteUrl": "https://aquaslopper.github.io/Alderich/",
           "shelf": "codex",
           "title": "The Nine Spheres of Magic",
           "summary": "All sorcery in Alderich flows through nine spheres. The Circle of the Spheres teaches that to master one is to glimpse a truth of the world; to master all is to risk madness — or godhood.",
@@ -988,6 +998,7 @@
         {
           "path": "codex/pantheon.md",
           "url": "https://github.com/Aquaslopper/Alderich/blob/main/codex/pantheon.md",
+          "siteUrl": "https://aquaslopper.github.io/Alderich/",
           "shelf": "codex",
           "title": "The Pantheon of Alderich",
           "summary": "The faithful say the gods walked the world in the Age of Myth and withdrew at its ending, leaving mortals to keep the light. Two great powers stand above the rest: Solvar of the Light and Nox of the Shadow. Between them wheel the lesser gods.",
@@ -1068,6 +1079,7 @@
         {
           "path": "chronicles/decree-of-founding.md",
           "url": "https://github.com/Aquaslopper/Alderich/blob/main/chronicles/decree-of-founding.md",
+          "siteUrl": "https://aquaslopper.github.io/Alderich/",
           "shelf": "chronicles",
           "title": "The Decree of Founding",
           "summary": "Scribed in Frostmoon of the Year 1, Fourth Age, by Aldric the Unifier",
@@ -1109,6 +1121,7 @@
         {
           "path": "chronicles/quest-the-iron-crown.md",
           "url": "https://github.com/Aquaslopper/Alderich/blob/main/chronicles/quest-the-iron-crown.md",
+          "siteUrl": "https://aquaslopper.github.io/Alderich/",
           "shelf": "chronicles",
           "title": "Quest Scroll: The Iron Crown",
           "summary": "Posted at the Hall of the Sun, Year 412 — for sworn heroes only",
@@ -1154,6 +1167,7 @@
         {
           "path": "chronicles/quest-the-lantern-of-mira.md",
           "url": "https://github.com/Aquaslopper/Alderich/blob/main/chronicles/quest-the-lantern-of-mira.md",
+          "siteUrl": "https://aquaslopper.github.io/Alderich/",
           "shelf": "chronicles",
           "title": "Quest Scroll: The Lantern of Mira",
           "summary": "Posted at the Warden's Holt, Year 412 — for sworn heroes only",
@@ -1211,6 +1225,7 @@
         {
           "path": "chronicles/quest-the-snapped-bow.md",
           "url": "https://github.com/Aquaslopper/Alderich/blob/main/chronicles/quest-the-snapped-bow.md",
+          "siteUrl": "https://aquaslopper.github.io/Alderich/",
           "shelf": "chronicles",
           "title": "Quest Scroll: The Snapped Bow",
           "summary": "Posted at the Warden's Holt, Thornwatch, and at the charcoal-burners' hearth at Thornhollow, Year 412 — for sworn heroes only",
@@ -1268,6 +1283,7 @@
         {
           "path": "chronicles/the-account-of-avran.md",
           "url": "https://github.com/Aquaslopper/Alderich/blob/main/chronicles/the-account-of-avran.md",
+          "siteUrl": "https://aquaslopper.github.io/Alderich/",
           "shelf": "chronicles",
           "title": "The Account of Avran",
           "summary": "The account of Avran, master of the Grey Gull, given under seal at the Hollow Quay in the last days of Stillmoon, Year 412, and set down in Alderic by the translators of the Circle of the Spheres",
@@ -1334,6 +1350,7 @@
         {
           "path": "chronicles/the-anvil-gate-muster.md",
           "url": "https://github.com/Aquaslopper/Alderich/blob/main/chronicles/the-anvil-gate-muster.md",
+          "siteUrl": "https://aquaslopper.github.io/Alderich/",
           "shelf": "chronicles",
           "title": "The Anvil Gate Muster",
           "summary": "A ledger of the Bone-moon watch at Ironhold, Year 412 of the Fourth Age, kept by Dorn of the Deep Anvil",
@@ -1377,6 +1394,7 @@
         {
           "path": "chronicles/the-barrow-watch.md",
           "url": "https://github.com/Aquaslopper/Alderich/blob/main/chronicles/the-barrow-watch.md",
+          "siteUrl": "https://aquaslopper.github.io/Alderich/",
           "shelf": "chronicles",
           "title": "The Barrow-Watch",
           "summary": "The watch-roll of the Last Gate at Barrowgate, set down in the last days of Stillmoon, Year 412 of the Fourth Age, by Ansel, Barrow-Watcher",
@@ -1436,6 +1454,7 @@
         {
           "path": "chronicles/the-black-scale-pact.md",
           "url": "https://github.com/Aquaslopper/Alderich/blob/main/chronicles/the-black-scale-pact.md",
+          "siteUrl": "https://aquaslopper.github.io/Alderich/",
           "shelf": "chronicles",
           "title": "The Black Scale Pact",
           "summary": "A broker's notice found beneath a black scale on the counting-table of the Hollow Quay, Stormhaven, Duskmoon, Year 412",
@@ -1484,6 +1503,7 @@
         {
           "path": "chronicles/the-cartographers-oath.md",
           "url": "https://github.com/Aquaslopper/Alderich/blob/main/chronicles/the-cartographers-oath.md",
+          "siteUrl": "https://aquaslopper.github.io/Alderich/",
           "shelf": "chronicles",
           "title": "The Cartographer's Oath",
           "summary": "A guild record, set down in Alderhelm by Idris Vale, Master Surveyor of the Cartographers' Guild",
@@ -1533,6 +1553,7 @@
         {
           "path": "chronicles/the-counting-house.md",
           "url": "https://github.com/Aquaslopper/Alderich/blob/main/chronicles/the-counting-house.md",
+          "siteUrl": "https://aquaslopper.github.io/Alderich/",
           "shelf": "chronicles",
           "title": "The Counting-House",
           "summary": "A broker's second record of the far lantern, set down at the Hollow Quay, Stormhaven, on the last day of Stillmoon, Year 412 of the Fourth Age, by Kerrin of the Quays",
@@ -1594,6 +1615,7 @@
         {
           "path": "chronicles/the-embervein-price.md",
           "url": "https://github.com/Aquaslopper/Alderich/blob/main/chronicles/the-embervein-price.md",
+          "siteUrl": "https://aquaslopper.github.io/Alderich/",
           "shelf": "chronicles",
           "title": "The Embervein Price",
           "summary": "A thane's account of the deep seam, set down at Highcrag in Bone-moon of the Fourth Age, Year 412, by Borin Stonehand, Thane of the Embervein Clans",
@@ -1643,6 +1665,7 @@
         {
           "path": "chronicles/the-far-shore.md",
           "url": "https://github.com/Aquaslopper/Alderich/blob/main/chronicles/the-far-shore.md",
+          "siteUrl": "https://aquaslopper.github.io/Alderich/",
           "shelf": "chronicles",
           "title": "The Far Shore",
           "summary": "A broker's record of the ship out of the west, set down at the Hollow Quay, Stormhaven, on the last night of Stillmoon, Year 412 of the Fourth Age, by Kerrin of the Quays",
@@ -1697,6 +1720,7 @@
         {
           "path": "chronicles/the-hearthfire.md",
           "url": "https://github.com/Aquaslopper/Alderich/blob/main/chronicles/the-hearthfire.md",
+          "siteUrl": "https://aquaslopper.github.io/Alderich/",
           "shelf": "chronicles",
           "title": "The Hearthfire",
           "summary": "A hearthkeeper's record of the winter rite, set down at Ravensbridge in the cold season, by Bess, Hearthkeeper of the Crownlands",
@@ -1746,6 +1770,7 @@
         {
           "path": "chronicles/the-lamps-of-the-veil.md",
           "url": "https://github.com/Aquaslopper/Alderich/blob/main/chronicles/the-lamps-of-the-veil.md",
+          "siteUrl": "https://aquaslopper.github.io/Alderich/",
           "shelf": "chronicles",
           "title": "The Lamps of the Veil",
           "summary": "A record of the shore-rite at Mirrormere, Fademoon, Year 412 of the Fourth Age, set down by Maren the Lampwright",
@@ -1794,6 +1819,7 @@
         {
           "path": "chronicles/the-mourning.md",
           "url": "https://github.com/Aquaslopper/Alderich/blob/main/chronicles/the-mourning.md",
+          "siteUrl": "https://aquaslopper.github.io/Alderich/",
           "shelf": "chronicles",
           "title": "The Mourning",
           "summary": "A legend of the fall of Velmora, sung at the Veil",
@@ -1830,6 +1856,7 @@
         {
           "path": "chronicles/the-oath-of-stillmoon.md",
           "url": "https://github.com/Aquaslopper/Alderich/blob/main/chronicles/the-oath-of-stillmoon.md",
+          "siteUrl": "https://aquaslopper.github.io/Alderich/",
           "shelf": "chronicles",
           "title": "The Renewing of Oaths",
           "summary": "Scribed at the Hall of the Sun on Stillmoon 1, Year 412 of the Fourth Age, by the clerks of Aldur",
@@ -1873,6 +1900,7 @@
         {
           "path": "chronicles/the-seal-of-nine.md",
           "url": "https://github.com/Aquaslopper/Alderich/blob/main/chronicles/the-seal-of-nine.md",
+          "siteUrl": "https://aquaslopper.github.io/Alderich/",
           "shelf": "chronicles",
           "title": "The Seal of Nine",
           "summary": "An address to the apprentices of the Spire of the Circle, delivered by Archmage Vell in Duskmoon, Year 412 of the Fourth Age",
@@ -1916,6 +1944,7 @@
         {
           "path": "chronicles/the-sunken-bell.md",
           "url": "https://github.com/Aquaslopper/Alderich/blob/main/chronicles/the-sunken-bell.md",
+          "siteUrl": "https://aquaslopper.github.io/Alderich/",
           "shelf": "chronicles",
           "title": "The Sunken Bell",
           "summary": "A boatman's record of the bell beneath the Silverflow, set down at Ravensbridge by Marda Toll, Reeve of the Silverflow Boatmen",
@@ -1965,6 +1994,7 @@
         {
           "path": "chronicles/the-thornwood-vow.md",
           "url": "https://github.com/Aquaslopper/Alderich/blob/main/chronicles/the-thornwood-vow.md",
+          "siteUrl": "https://aquaslopper.github.io/Alderich/",
           "shelf": "chronicles",
           "title": "The Thornwood Vow",
           "summary": "A warden's account, found inset in the Holt's old bark",
@@ -2001,6 +2031,7 @@
         {
           "path": "chronicles/the-three-of-the-grey-wind.md",
           "url": "https://github.com/Aquaslopper/Alderich/blob/main/chronicles/the-three-of-the-grey-wind.md",
+          "siteUrl": "https://aquaslopper.github.io/Alderich/",
           "shelf": "chronicles",
           "title": "The Three of the Grey Wind",
           "summary": "Warden's roll cut into the inner bark of the Holt, Year 412 of the Fourth Age, by Cassa, Warden of Thornwood",
@@ -2060,6 +2091,7 @@
         {
           "path": "data/artifacts.json",
           "url": "https://github.com/Aquaslopper/Alderich/blob/main/data/artifacts.json",
+          "siteUrl": "https://aquaslopper.github.io/Alderich/",
           "shelf": "data",
           "title": "Artifacts",
           "summary": "Structured game data: 16 artifacts.",
@@ -2196,6 +2228,7 @@
         {
           "path": "data/factions.json",
           "url": "https://github.com/Aquaslopper/Alderich/blob/main/data/factions.json",
+          "siteUrl": "https://aquaslopper.github.io/Alderich/",
           "shelf": "data",
           "title": "Factions",
           "summary": "Structured game data: 12 factions.",
@@ -2304,6 +2337,7 @@
         {
           "path": "data/heroes.json",
           "url": "https://github.com/Aquaslopper/Alderich/blob/main/data/heroes.json",
+          "siteUrl": "https://aquaslopper.github.io/Alderich/",
           "shelf": "data",
           "title": "Heroes",
           "summary": "Structured game data: 13 classes.",
@@ -2405,6 +2439,7 @@
         {
           "path": "data/monsters.json",
           "url": "https://github.com/Aquaslopper/Alderich/blob/main/data/monsters.json",
+          "siteUrl": "https://aquaslopper.github.io/Alderich/",
           "shelf": "data",
           "title": "Monsters",
           "summary": "Structured game data: 33 monsters.",
@@ -2660,6 +2695,7 @@
         {
           "path": "data/spells.json",
           "url": "https://github.com/Aquaslopper/Alderich/blob/main/data/spells.json",
+          "siteUrl": "https://aquaslopper.github.io/Alderich/",
           "shelf": "data",
           "title": "Spells",
           "summary": "Structured game data: 18 spells.",
@@ -2810,6 +2846,7 @@
         {
           "path": "data/towns.json",
           "url": "https://github.com/Aquaslopper/Alderich/blob/main/data/towns.json",
+          "siteUrl": "https://aquaslopper.github.io/Alderich/",
           "shelf": "data",
           "title": "Towns",
           "summary": "Structured game data: 15 towns.",
@@ -2946,6 +2983,7 @@
         {
           "path": "Rival/README.md",
           "url": "https://github.com/Aquaslopper/Alderich/blob/main/Rival/README.md",
+          "siteUrl": "https://aquaslopper.github.io/Alderich/",
           "shelf": "Rival",
           "title": "The Erathor Dossier — Spy's Report from the Far Shore",
           "summary": "Compiled from ciphered field-ledgers delivered to Kerrin of the Quays at the Hollow Quay, Stormhaven, at the close of Stillmoon, Year 412 of the Fourth Age, by an agent of the Nightscale dispatched across the western sea after the Duskmoon ship.",
@@ -3050,6 +3088,7 @@
         {
           "path": "Rival/crown-and-factions.md",
           "url": "https://github.com/Aquaslopper/Alderich/blob/main/Rival/crown-and-factions.md",
+          "siteUrl": "https://aquaslopper.github.io/Alderich/",
           "shelf": "Rival",
           "title": "Crown, Factions & Notable Figures of Erathor",
           "summary": "Intelligence on the political order of Erathor in the 412th Year after the Founding (412 FY), gathered across Aurenhold, Gullhaven, Stonebridge, Duskmere, Highspire, Emberwatch, and the Thornwood border.",
@@ -3343,6 +3382,7 @@
         {
           "path": "Rival/geography-and-defenses.md",
           "url": "https://github.com/Aquaslopper/Alderich/blob/main/Rival/geography-and-defenses.md",
+          "siteUrl": "https://aquaslopper.github.io/Alderich/",
           "shelf": "Rival",
           "title": "Geography, Towns & Defenses of Erathor",
           "summary": "Surveyed along the Lantern Road and coastal approaches in the winter of 412 FY.",
@@ -3618,6 +3658,7 @@
         {
           "path": "Rival/magic-faith-and-relics.md",
           "url": "https://github.com/Aquaslopper/Alderich/blob/main/Rival/magic-faith-and-relics.md",
+          "siteUrl": "https://aquaslopper.github.io/Alderich/",
           "shelf": "Rival",
           "title": "Magic, Faith, Peoples, Artifacts & Bestiary of Erathor",
           "summary": "An intelligence compendium of Erathor's spiritual powers, arcane rules, non-human allies, relics, and hazards.",
@@ -3951,6 +3992,7 @@
         {
           "path": "Rival/the-dimming-and-parallels.md",
           "url": "https://github.com/Aquaslopper/Alderich/blob/main/Rival/the-dimming-and-parallels.md",
+          "siteUrl": "https://aquaslopper.github.io/Alderich/",
           "shelf": "Rival",
           "title": "The Dimming, Field Tales, Rumours & Parallels with Alderich",
           "summary": "Chronological intelligence on Erathor's present crisis (412 FY) and a comparison between the twin kingdoms across the western sea.",
@@ -4173,361 +4215,421 @@
       "text": "The Grey Lamp (Lesser, Unresolved) — one of the forty-three lamps of the Veil, marked with the name Tobin; it burned grey without heat and drifted against the current toward the southern shore. Maren the Lampwright has refused High Matron Elira's order to surrender it. See…",
       "document": "Artifacts of Power",
       "path": "codex/artifacts.md",
-      "url": "https://github.com/Aquaslopper/Alderich/blob/main/codex/artifacts.md"
+      "url": "https://github.com/Aquaslopper/Alderich/blob/main/codex/artifacts.md",
+      "siteUrl": "https://aquaslopper.github.io/Alderich/"
     },
     {
       "text": "The Far Lantern (Lesser, Unresolved) — a lantern of the Lantern Quarter of Aurenhold, brought across the western sea by the envoy Avran; its oil is long spent, yet its wick burns with a low and steady light. It now rests in the counting-house at the Hollow Quay. Its flame casts no shadow of the…",
       "document": "Artifacts of Power",
       "path": "codex/artifacts.md",
-      "url": "https://github.com/Aquaslopper/Alderich/blob/main/codex/artifacts.md"
+      "url": "https://github.com/Aquaslopper/Alderich/blob/main/codex/artifacts.md",
+      "siteUrl": "https://aquaslopper.github.io/Alderich/"
     },
     {
       "text": "The Snapped Bow of Elowen (Lesser, Unresolved) — the bow of Elowen of the Holt, found snapped against a root at the eastern treeline; it hums when the grey wind blows. See chronicles/quest-the-snapped-bow.md.",
       "document": "Artifacts of Power",
       "path": "codex/artifacts.md",
-      "url": "https://github.com/Aquaslopper/Alderich/blob/main/codex/artifacts.md"
+      "url": "https://github.com/Aquaslopper/Alderich/blob/main/codex/artifacts.md",
+      "siteUrl": "https://aquaslopper.github.io/Alderich/"
     },
     {
       "text": "Led by Archmage Vell, who taught the apprentices the tithe of the spheres in Duskmoon; the broken seal of the third Dark drawer remains Unresolved.",
       "document": "Factions & Houses of Alderich",
       "path": "codex/factions.md",
-      "url": "https://github.com/Aquaslopper/Alderich/blob/main/codex/factions.md"
+      "url": "https://github.com/Aquaslopper/Alderich/blob/main/codex/factions.md",
+      "siteUrl": "https://aquaslopper.github.io/Alderich/"
     },
     {
       "text": "Their thane is Borin Stonehand; the seal of the deep seam remains Unresolved.",
       "document": "Factions & Houses of Alderich",
       "path": "codex/factions.md",
-      "url": "https://github.com/Aquaslopper/Alderich/blob/main/codex/factions.md"
+      "url": "https://github.com/Aquaslopper/Alderich/blob/main/codex/factions.md",
+      "siteUrl": "https://aquaslopper.github.io/Alderich/"
     },
     {
       "text": "A leaf of the Tome of the First Circle lay beneath them bearing nine names, seven struck through, the last two those of Archmage Vell and High Matron Elira. The meaning of the page is Unresolved.",
       "document": "The Nine Spheres of Magic",
       "path": "codex/magic.md",
-      "url": "https://github.com/Aquaslopper/Alderich/blob/main/codex/magic.md"
+      "url": "https://github.com/Aquaslopper/Alderich/blob/main/codex/magic.md",
+      "siteUrl": "https://aquaslopper.github.io/Alderich/"
     },
     {
       "text": "Unresolved: why the lantern must go to Mirrormere rather than Alderhelm, and whether the ring-bearing wight on the King's Road is drawn to the same light.",
       "document": "Quest Scroll: The Lantern of Mira",
       "path": "chronicles/quest-the-lantern-of-mira.md",
-      "url": "https://github.com/Aquaslopper/Alderich/blob/main/chronicles/quest-the-lantern-of-mira.md"
+      "url": "https://github.com/Aquaslopper/Alderich/blob/main/chronicles/quest-the-lantern-of-mira.md",
+      "siteUrl": "https://aquaslopper.github.io/Alderich/"
     },
     {
       "text": "Unresolved: whether the bow calls the grey wind or warns of it, and whether the strip of grey cloth was bound by Elowen's hand or by the thing that took her.",
       "document": "Quest Scroll: The Snapped Bow",
       "path": "chronicles/quest-the-snapped-bow.md",
-      "url": "https://github.com/Aquaslopper/Alderich/blob/main/chronicles/quest-the-snapped-bow.md"
+      "url": "https://github.com/Aquaslopper/Alderich/blob/main/chronicles/quest-the-snapped-bow.md",
+      "siteUrl": "https://aquaslopper.github.io/Alderich/"
     },
     {
       "text": "Whether our two kingdoms are kin, echo, or one dream seen from two shores. Your Thornwood, your Wardens, your Ashen Marches, your Elira, and the reckoning of 412 are not things a traveller should find twice. Unresolved.",
       "document": "The Account of Avran",
       "path": "chronicles/the-account-of-avran.md",
-      "url": "https://github.com/Aquaslopper/Alderich/blob/main/chronicles/the-account-of-avran.md"
+      "url": "https://github.com/Aquaslopper/Alderich/blob/main/chronicles/the-account-of-avran.md",
+      "siteUrl": "https://aquaslopper.github.io/Alderich/"
     },
     {
       "text": "Whether the First Flame of Aurenhold and the grey lamp of Mirrormere are one fire, and whether the Unnamed Below and your Mournlands are one dark. Unresolved.",
       "document": "The Account of Avran",
       "path": "chronicles/the-account-of-avran.md",
-      "url": "https://github.com/Aquaslopper/Alderich/blob/main/chronicles/the-account-of-avran.md"
+      "url": "https://github.com/Aquaslopper/Alderich/blob/main/chronicles/the-account-of-avran.md",
+      "siteUrl": "https://aquaslopper.github.io/Alderich/"
     },
     {
       "text": "Whether the crewless ship that came to your Hollow Quay at Duskmoon sailed from our Gullhaven, and what the black scale means to my people. Unresolved.",
       "document": "The Account of Avran",
       "path": "chronicles/the-account-of-avran.md",
-      "url": "https://github.com/Aquaslopper/Alderich/blob/main/chronicles/the-account-of-avran.md"
+      "url": "https://github.com/Aquaslopper/Alderich/blob/main/chronicles/the-account-of-avran.md",
+      "siteUrl": "https://aquaslopper.github.io/Alderich/"
     },
     {
       "text": "Whether the boy prince Rowan, who lights lanterns by touch, is a hope or a key, and whether the Below has noticed him. Unresolved.",
       "document": "The Account of Avran",
       "path": "chronicles/the-account-of-avran.md",
-      "url": "https://github.com/Aquaslopper/Alderich/blob/main/chronicles/the-account-of-avran.md"
+      "url": "https://github.com/Aquaslopper/Alderich/blob/main/chronicles/the-account-of-avran.md",
+      "siteUrl": "https://aquaslopper.github.io/Alderich/"
     },
     {
       "text": "Who pays the hobgoblins in iron and in bone, and whether the grey crown was stolen from a dead cultist or given freely, no outrider could tell us. The Embervein's seal still holds as I write, yet the forge-fire has burned three shades greyer since Fademoon, and the dwarf-clans will not say what sleeps in the deep seam. Unresolved.",
       "document": "The Anvil Gate Muster",
       "path": "chronicles/the-anvil-gate-muster.md",
-      "url": "https://github.com/Aquaslopper/Alderich/blob/main/chronicles/the-anvil-gate-muster.md"
+      "url": "https://github.com/Aquaslopper/Alderich/blob/main/chronicles/the-anvil-gate-muster.md",
+      "siteUrl": "https://aquaslopper.github.io/Alderich/"
     },
     {
       "text": "Whether the muster at Velmora is the Crowned Lich gathering the banners of the fallen, as the oath-scroll says, and whether the Iron Crown is the price of his patience. Unresolved.",
       "document": "The Barrow-Watch",
       "path": "chronicles/the-barrow-watch.md",
-      "url": "https://github.com/Aquaslopper/Alderich/blob/main/chronicles/the-barrow-watch.md"
+      "url": "https://github.com/Aquaslopper/Alderich/blob/main/chronicles/the-barrow-watch.md",
+      "siteUrl": "https://aquaslopper.github.io/Alderich/"
     },
     {
       "text": "Why the dead turned west on the night the far ship came in, and whether they heard the far lantern or feared it. Unresolved.",
       "document": "The Barrow-Watch",
       "path": "chronicles/the-barrow-watch.md",
-      "url": "https://github.com/Aquaslopper/Alderich/blob/main/chronicles/the-barrow-watch.md"
+      "url": "https://github.com/Aquaslopper/Alderich/blob/main/chronicles/the-barrow-watch.md",
+      "siteUrl": "https://aquaslopper.github.io/Alderich/"
     },
     {
       "text": "Whether the ring-bearing wight seen on the King's Road — wearing a dead knight's ring of House Alderich — is a scout of the muster or a herald sent to Alderhelm, and what message it carries in Serrick's voice. Unresolved.",
       "document": "The Barrow-Watch",
       "path": "chronicles/the-barrow-watch.md",
-      "url": "https://github.com/Aquaslopper/Alderich/blob/main/chronicles/the-barrow-watch.md"
+      "url": "https://github.com/Aquaslopper/Alderich/blob/main/chronicles/the-barrow-watch.md",
+      "siteUrl": "https://aquaslopper.github.io/Alderich/"
     },
     {
       "text": "How a crewless ship crossed the western sea, who wrote the warning, and how its author knew the count of lamps set adrift at the Veil rite at Mirrormere when no tally was kept outside the village, are questions no broker at the Hollow Quay will answer. Nor is it clear whether the Hand means to turn heroes back from the Still Lake or to…",
       "document": "The Black Scale Pact",
       "path": "chronicles/the-black-scale-pact.md",
-      "url": "https://github.com/Aquaslopper/Alderich/blob/main/chronicles/the-black-scale-pact.md"
+      "url": "https://github.com/Aquaslopper/Alderich/blob/main/chronicles/the-black-scale-pact.md",
+      "siteUrl": "https://aquaslopper.github.io/Alderich/"
     },
     {
       "text": "Whether the Guild's oldest survey-book, the Book of the First Road, shows a far shore that no living keel has found, and whether the far kingdom of Erathor is that shore. Unresolved.",
       "document": "The Cartographer's Oath",
       "path": "chronicles/the-cartographers-oath.md",
-      "url": "https://github.com/Aquaslopper/Alderich/blob/main/chronicles/the-cartographers-oath.md"
+      "url": "https://github.com/Aquaslopper/Alderich/blob/main/chronicles/the-cartographers-oath.md",
+      "siteUrl": "https://aquaslopper.github.io/Alderich/"
     },
     {
       "text": "Whether the oath's charge — to leave a door where the road ends — is a courtesy to travellers or a warning. Unresolved.",
       "document": "The Cartographer's Oath",
       "path": "chronicles/the-cartographers-oath.md",
-      "url": "https://github.com/Aquaslopper/Alderich/blob/main/chronicles/the-cartographers-oath.md"
+      "url": "https://github.com/Aquaslopper/Alderich/blob/main/chronicles/the-cartographers-oath.md",
+      "siteUrl": "https://aquaslopper.github.io/Alderich/"
     },
     {
       "text": "Whether the Still Lake has ever been surveyed, and why no master has tried. Unresolved.",
       "document": "The Cartographer's Oath",
       "path": "chronicles/the-cartographers-oath.md",
-      "url": "https://github.com/Aquaslopper/Alderich/blob/main/chronicles/the-cartographers-oath.md"
+      "url": "https://github.com/Aquaslopper/Alderich/blob/main/chronicles/the-cartographers-oath.md",
+      "siteUrl": "https://aquaslopper.github.io/Alderich/"
     },
     {
       "text": "What the far lantern wants, and whether it wants anything at all; whether it is a plea, a gift, or a door. Unresolved.",
       "document": "The Counting-House",
       "path": "chronicles/the-counting-house.md",
-      "url": "https://github.com/Aquaslopper/Alderich/blob/main/chronicles/the-counting-house.md"
+      "url": "https://github.com/Aquaslopper/Alderich/blob/main/chronicles/the-counting-house.md",
+      "siteUrl": "https://aquaslopper.github.io/Alderich/"
     },
     {
       "text": "Whether the Hand's price will be paid, refused, or stolen, and what the guild intends to do with a question asked of a flame. Unresolved.",
       "document": "The Counting-House",
       "path": "chronicles/the-counting-house.md",
-      "url": "https://github.com/Aquaslopper/Alderich/blob/main/chronicles/the-counting-house.md"
+      "url": "https://github.com/Aquaslopper/Alderich/blob/main/chronicles/the-counting-house.md",
+      "siteUrl": "https://aquaslopper.github.io/Alderich/"
     },
     {
       "text": "Whether the grey lamp of Tobin — which drifted south from Mirrormere and which Maren the Lampwright will not surrender — is the far lantern's match, its opposite, or its kin, and what happens when the two are set side by side as Avran asked. Unresolved.",
       "document": "The Counting-House",
       "path": "chronicles/the-counting-house.md",
-      "url": "https://github.com/Aquaslopper/Alderich/blob/main/chronicles/the-counting-house.md"
+      "url": "https://github.com/Aquaslopper/Alderich/blob/main/chronicles/the-counting-house.md",
+      "siteUrl": "https://aquaslopper.github.io/Alderich/"
     },
     {
       "text": "Whether the far lantern leans south because the Mournlands call it, or because something in the south leans toward it. Unresolved.",
       "document": "The Counting-House",
       "path": "chronicles/the-counting-house.md",
-      "url": "https://github.com/Aquaslopper/Alderich/blob/main/chronicles/the-counting-house.md"
+      "url": "https://github.com/Aquaslopper/Alderich/blob/main/chronicles/the-counting-house.md",
+      "siteUrl": "https://aquaslopper.github.io/Alderich/"
     },
     {
       "text": "What sleeps in the deep seam, and whether the grey crown the hobgoblins bore at the Anvil Gate was copied from the seal's mark or given by it. Unresolved.",
       "document": "The Embervein Price",
       "path": "chronicles/the-embervein-price.md",
-      "url": "https://github.com/Aquaslopper/Alderich/blob/main/chronicles/the-embervein-price.md"
+      "url": "https://github.com/Aquaslopper/Alderich/blob/main/chronicles/the-embervein-price.md",
+      "siteUrl": "https://aquaslopper.github.io/Alderich/"
     },
     {
       "text": "Why the forge-fire at Ironhold has burned three shades greyer since Fademoon, and whether the clans' silence is prudence or a bargain. Unresolved.",
       "document": "The Embervein Price",
       "path": "chronicles/the-embervein-price.md",
-      "url": "https://github.com/Aquaslopper/Alderich/blob/main/chronicles/the-embervein-price.md"
+      "url": "https://github.com/Aquaslopper/Alderich/blob/main/chronicles/the-embervein-price.md",
+      "siteUrl": "https://aquaslopper.github.io/Alderich/"
     },
     {
       "text": "Whether the far kingdom of Erathor, whose envoy came to the Hollow Quay, keeps a seam of its own that sings. Unresolved.",
       "document": "The Embervein Price",
       "path": "chronicles/the-embervein-price.md",
-      "url": "https://github.com/Aquaslopper/Alderich/blob/main/chronicles/the-embervein-price.md"
+      "url": "https://github.com/Aquaslopper/Alderich/blob/main/chronicles/the-embervein-price.md",
+      "siteUrl": "https://aquaslopper.github.io/Alderich/"
     },
     {
       "text": "The far kingdom keeps a Thornwood, Wardens, and an Ashen Marches of its own, and an Elira, and was founded, by its own reckoning, 412 years ago — the year of our own Crown. Whether Erathor is kin, echo, or a face the Still Lake has shown us, no clerk of Aldur can say. Unresolved.",
       "document": "The Far Shore",
       "path": "chronicles/the-far-shore.md",
-      "url": "https://github.com/Aquaslopper/Alderich/blob/main/chronicles/the-far-shore.md"
+      "url": "https://github.com/Aquaslopper/Alderich/blob/main/chronicles/the-far-shore.md",
+      "siteUrl": "https://aquaslopper.github.io/Alderich/"
     },
     {
       "text": "The crewless ship that came to the Hollow Quay at Duskmoon bore a black scale and no crew. Avran knew the mark and would not speak of it. Unresolved.",
       "document": "The Far Shore",
       "path": "chronicles/the-far-shore.md",
-      "url": "https://github.com/Aquaslopper/Alderich/blob/main/chronicles/the-far-shore.md"
+      "url": "https://github.com/Aquaslopper/Alderich/blob/main/chronicles/the-far-shore.md",
+      "siteUrl": "https://aquaslopper.github.io/Alderich/"
     },
     {
       "text": "Whether the far lantern is a plea, a gift, or a bait, and whether its flame feeds on the dark it is carried through. Unresolved.",
       "document": "The Far Shore",
       "path": "chronicles/the-far-shore.md",
-      "url": "https://github.com/Aquaslopper/Alderich/blob/main/chronicles/the-far-shore.md"
+      "url": "https://github.com/Aquaslopper/Alderich/blob/main/chronicles/the-far-shore.md",
+      "siteUrl": "https://aquaslopper.github.io/Alderich/"
     },
     {
       "text": "Whether the Hearth of Hesta stands on the first hearth of the First Age, and whether the Hearthstone is a stone or a god's sleep. Unresolved.",
       "document": "The Hearthfire",
       "path": "chronicles/the-hearthfire.md",
-      "url": "https://github.com/Aquaslopper/Alderich/blob/main/chronicles/the-hearthfire.md"
+      "url": "https://github.com/Aquaslopper/Alderich/blob/main/chronicles/the-hearthfire.md",
+      "siteUrl": "https://aquaslopper.github.io/Alderich/"
     },
     {
       "text": "Why the stone took no memory in the winter now ending, and whether it is saving its price for something greater. Unresolved.",
       "document": "The Hearthfire",
       "path": "chronicles/the-hearthfire.md",
-      "url": "https://github.com/Aquaslopper/Alderich/blob/main/chronicles/the-hearthfire.md"
+      "url": "https://github.com/Aquaslopper/Alderich/blob/main/chronicles/the-hearthfire.md",
+      "siteUrl": "https://aquaslopper.github.io/Alderich/"
     },
     {
       "text": "Whether the far lantern now lodged at the Hollow Quay burns with a hearth-flame, and whether Hesta's stone would know it. Unresolved.",
       "document": "The Hearthfire",
       "path": "chronicles/the-hearthfire.md",
-      "url": "https://github.com/Aquaslopper/Alderich/blob/main/chronicles/the-hearthfire.md"
+      "url": "https://github.com/Aquaslopper/Alderich/blob/main/chronicles/the-hearthfire.md",
+      "siteUrl": "https://aquaslopper.github.io/Alderich/"
     },
     {
       "text": "Whether the grey lamp carries Tobin's soul or something that has learned to speak in his name, no cleric of Mirrormere can say. The packet of the Black Scale Pact that came ashore at Stormhaven bears a tally of forty-three lamps — our exact number, though no tally was kept outside the village. And the Nightscale warns us not to gaze upon…",
       "document": "The Lamps of the Veil",
       "path": "chronicles/the-lamps-of-the-veil.md",
-      "url": "https://github.com/Aquaslopper/Alderich/blob/main/chronicles/the-lamps-of-the-veil.md"
+      "url": "https://github.com/Aquaslopper/Alderich/blob/main/chronicles/the-lamps-of-the-veil.md",
+      "siteUrl": "https://aquaslopper.github.io/Alderich/"
     },
     {
       "text": "Who will fill the three blank lines, and whether the Crown's silence is grief, prudence, or fear of what walks the King's Road in a dead knight's ring, remains Unresolved. Meanwhile the banners of the Crowned Lich are said to be gathering at Velmora.",
       "document": "The Renewing of Oaths",
       "path": "chronicles/the-oath-of-stillmoon.md",
-      "url": "https://github.com/Aquaslopper/Alderich/blob/main/chronicles/the-oath-of-stillmoon.md"
+      "url": "https://github.com/Aquaslopper/Alderich/blob/main/chronicles/the-oath-of-stillmoon.md",
+      "siteUrl": "https://aquaslopper.github.io/Alderich/"
     },
     {
       "text": "On the morning after Fademoon, the seal upon the third drawer was found broken, though every licence lay in its place. In the empty space beneath them lay a single leaf from the Tome of the First Circle — a list of nine names, seven struck through, and the last two are my own name and High Matron Elira's, written in a hand that resembles…",
       "document": "The Seal of Nine",
       "path": "chronicles/the-seal-of-nine.md",
-      "url": "https://github.com/Aquaslopper/Alderich/blob/main/chronicles/the-seal-of-nine.md"
+      "url": "https://github.com/Aquaslopper/Alderich/blob/main/chronicles/the-seal-of-nine.md",
+      "siteUrl": "https://aquaslopper.github.io/Alderich/"
     },
     {
       "text": "Whether the bell is the Sunken Bell the Circle catalogs as a relic of the Second Age, and whether it was cast to call the dead or to warn the living. Unresolved.",
       "document": "The Sunken Bell",
       "path": "chronicles/the-sunken-bell.md",
-      "url": "https://github.com/Aquaslopper/Alderich/blob/main/chronicles/the-sunken-bell.md"
+      "url": "https://github.com/Aquaslopper/Alderich/blob/main/chronicles/the-sunken-bell.md",
+      "siteUrl": "https://aquaslopper.github.io/Alderich/"
     },
     {
       "text": "Why it rang a second time in the winter of Year 412, and why the second ring came from upstream, though no bell hangs there. Unresolved.",
       "document": "The Sunken Bell",
       "path": "chronicles/the-sunken-bell.md",
-      "url": "https://github.com/Aquaslopper/Alderich/blob/main/chronicles/the-sunken-bell.md"
+      "url": "https://github.com/Aquaslopper/Alderich/blob/main/chronicles/the-sunken-bell.md",
+      "siteUrl": "https://aquaslopper.github.io/Alderich/"
     },
     {
       "text": "Whether the Nightscale's Grey Market at Saltmere trades in the coins the drowned leave on the banks, and whether the bell's ring the night the far ship came into the Hollow Quay was one calling answered by another. Unresolved.",
       "document": "The Sunken Bell",
       "path": "chronicles/the-sunken-bell.md",
-      "url": "https://github.com/Aquaslopper/Alderich/blob/main/chronicles/the-sunken-bell.md"
+      "url": "https://github.com/Aquaslopper/Alderich/blob/main/chronicles/the-sunken-bell.md",
+      "siteUrl": "https://aquaslopper.github.io/Alderich/"
     },
     {
       "text": "A wight has since been seen walking the King's Road north of Mirrormere — the very road named in Quest Scroll: The Iron Crown — shod in Velmoran grey and wearing a ring bearing the sigil of House Alderich, a tree entwined with a crown. Those who saw it say it called out Serrick's name in Serrick's own voice. Whether this is the dead lord…",
       "document": "The Three of the Grey Wind",
       "path": "chronicles/the-three-of-the-grey-wind.md",
-      "url": "https://github.com/Aquaslopper/Alderich/blob/main/chronicles/the-three-of-the-grey-wind.md"
+      "url": "https://github.com/Aquaslopper/Alderich/blob/main/chronicles/the-three-of-the-grey-wind.md",
+      "siteUrl": "https://aquaslopper.github.io/Alderich/"
     },
     {
       "text": "Whether the crewless ship that reached Stormhaven in Duskmoon was a precursor of Avran's voyage or an independent crossing from Gullhaven's harbour—where a salvaged Vael door-handle grows heavier the further inland it is kept. Unresolved.",
       "document": "The Erathor Dossier — Spy's Report from the Far Shore",
       "path": "Rival/README.md",
-      "url": "https://github.com/Aquaslopper/Alderich/blob/main/Rival/README.md"
+      "url": "https://github.com/Aquaslopper/Alderich/blob/main/Rival/README.md",
+      "siteUrl": "https://aquaslopper.github.io/Alderich/"
     },
     {
       "text": "Whether the Nightscale spy returned untouched, or left a memory behind in Aurenhold under Erathor's Price Law. Unresolved.",
       "document": "The Erathor Dossier — Spy's Report from the Far Shore",
       "path": "Rival/README.md",
-      "url": "https://github.com/Aquaslopper/Alderich/blob/main/Rival/README.md"
+      "url": "https://github.com/Aquaslopper/Alderich/blob/main/Rival/README.md",
+      "siteUrl": "https://aquaslopper.github.io/Alderich/"
     },
     {
       "text": "Whether Queen-Regent Elira knows of Mother Sella's concealment of the two-handed book, and what Duke Cassian's agents in Aurenhold will do if they learn the book writes Prince Rowan's path before dusk. Unresolved.",
       "document": "Crown, Factions & Notable Figures of Erathor",
       "path": "Rival/crown-and-factions.md",
-      "url": "https://github.com/Aquaslopper/Alderich/blob/main/Rival/crown-and-factions.md"
+      "url": "https://github.com/Aquaslopper/Alderich/blob/main/Rival/crown-and-factions.md",
+      "siteUrl": "https://aquaslopper.github.io/Alderich/"
     },
     {
       "text": "Whether Marshal Una Corvath at Emberwatch would hold the Marcher wall for the Regency or for Duke Cassian if civil war breaks. Unresolved.",
       "document": "Crown, Factions & Notable Figures of Erathor",
       "path": "Rival/crown-and-factions.md",
-      "url": "https://github.com/Aquaslopper/Alderich/blob/main/Rival/crown-and-factions.md"
+      "url": "https://github.com/Aquaslopper/Alderich/blob/main/Rival/crown-and-factions.md",
+      "siteUrl": "https://aquaslopper.github.io/Alderich/"
     },
     {
       "text": "Where Brenna Marlow has been for three years, and whether the Return Road written in the temple book heralds her arrival—or something walking behind her. Unresolved.",
       "document": "Crown, Factions & Notable Figures of Erathor",
       "path": "Rival/crown-and-factions.md",
-      "url": "https://github.com/Aquaslopper/Alderich/blob/main/Rival/crown-and-factions.md"
+      "url": "https://github.com/Aquaslopper/Alderich/blob/main/Rival/crown-and-factions.md",
+      "siteUrl": "https://aquaslopper.github.io/Alderich/"
     },
     {
       "text": "What lies behind the shut Vael door washed onto Gullhaven's shore, and whether its inland handle draws toward it—or toward Stormhaven across the western sea. Unresolved.",
       "document": "Geography, Towns & Defenses of Erathor",
       "path": "Rival/geography-and-defenses.md",
-      "url": "https://github.com/Aquaslopper/Alderich/blob/main/Rival/geography-and-defenses.md"
+      "url": "https://github.com/Aquaslopper/Alderich/blob/main/Rival/geography-and-defenses.md",
+      "siteUrl": "https://aquaslopper.github.io/Alderich/"
     },
     {
       "text": "Whether the Ruin Golem of Kharum truly altered its patrol by one step, and what orders older than the kingdom could cause it. Unresolved.",
       "document": "Geography, Towns & Defenses of Erathor",
       "path": "Rival/geography-and-defenses.md",
-      "url": "https://github.com/Aquaslopper/Alderich/blob/main/Rival/geography-and-defenses.md"
+      "url": "https://github.com/Aquaslopper/Alderich/blob/main/Rival/geography-and-defenses.md",
+      "siteUrl": "https://aquaslopper.github.io/Alderich/"
     },
     {
       "text": "What the Hollow Tower's new single top-floor door opens onto, and why High Sorcerer Veska asked about it before it existed. Unresolved.",
       "document": "Geography, Towns & Defenses of Erathor",
       "path": "Rival/geography-and-defenses.md",
-      "url": "https://github.com/Aquaslopper/Alderich/blob/main/Rival/geography-and-defenses.md"
+      "url": "https://github.com/Aquaslopper/Alderich/blob/main/Rival/geography-and-defenses.md",
+      "siteUrl": "https://aquaslopper.github.io/Alderich/"
     },
     {
       "text": "Why The Chalice of Tides in Erathor and the Sea-Lord's Sextant in Alderich exact the exact same price (one memory of the sea, never returned), and whether Mora and Thalor remember the same drowned mariners. Unresolved.",
       "document": "Magic, Faith, Peoples, Artifacts & Bestiary of Erathor",
       "path": "Rival/magic-faith-and-relics.md",
-      "url": "https://github.com/Aquaslopper/Alderich/blob/main/Rival/magic-faith-and-relics.md"
+      "url": "https://github.com/Aquaslopper/Alderich/blob/main/Rival/magic-faith-and-relics.md",
+      "siteUrl": "https://aquaslopper.github.io/Alderich/"
     },
     {
       "text": "Where Dawnbrand and The Key of Vael currently rest, and whether anyone has tried the Key upon the sealed Vael door at Gullhaven. Unresolved.",
       "document": "Magic, Faith, Peoples, Artifacts & Bestiary of Erathor",
       "path": "Rival/magic-faith-and-relics.md",
-      "url": "https://github.com/Aquaslopper/Alderich/blob/main/Rival/magic-faith-and-relics.md"
+      "url": "https://github.com/Aquaslopper/Alderich/blob/main/Rival/magic-faith-and-relics.md",
+      "siteUrl": "https://aquaslopper.github.io/Alderich/"
     },
     {
       "text": "Whether the Emberhost's contracts bind beyond the western sea, or whether the Mournland Cults answer to another master entirely. Unresolved.",
       "document": "Magic, Faith, Peoples, Artifacts & Bestiary of Erathor",
       "path": "Rival/magic-faith-and-relics.md",
-      "url": "https://github.com/Aquaslopper/Alderich/blob/main/Rival/magic-faith-and-relics.md"
+      "url": "https://github.com/Aquaslopper/Alderich/blob/main/Rival/magic-faith-and-relics.md",
+      "siteUrl": "https://aquaslopper.github.io/Alderich/"
     },
     {
       "text": "The Feast flame that never arrived (Unresolved): Feast of First Light procession reached Stonebridge dark despite leaving Aurenhold lit.",
       "document": "The Dimming, Field Tales, Rumours & Parallels with Alderich",
       "path": "Rival/the-dimming-and-parallels.md",
-      "url": "https://github.com/Aquaslopper/Alderich/blob/main/Rival/the-dimming-and-parallels.md"
+      "url": "https://github.com/Aquaslopper/Alderich/blob/main/Rival/the-dimming-and-parallels.md",
+      "siteUrl": "https://aquaslopper.github.io/Alderich/"
     },
     {
       "text": "The child in the Thornwood (Unresolved): A human child (age 12) emerged last spring holding an undying lantern; Warden-Prime Alyss refuses to speak of it.",
       "document": "The Dimming, Field Tales, Rumours & Parallels with Alderich",
       "path": "Rival/the-dimming-and-parallels.md",
-      "url": "https://github.com/Aquaslopper/Alderich/blob/main/Rival/the-dimming-and-parallels.md"
+      "url": "https://github.com/Aquaslopper/Alderich/blob/main/Rival/the-dimming-and-parallels.md",
+      "siteUrl": "https://aquaslopper.github.io/Alderich/"
     },
     {
       "text": "Mira Quill's door-handle (Unresolved): The Vael door in Gullhaven harbour grows heavier inland every year its salvaged handle is kept away.",
       "document": "The Dimming, Field Tales, Rumours & Parallels with Alderich",
       "path": "Rival/the-dimming-and-parallels.md",
-      "url": "https://github.com/Aquaslopper/Alderich/blob/main/Rival/the-dimming-and-parallels.md"
+      "url": "https://github.com/Aquaslopper/Alderich/blob/main/Rival/the-dimming-and-parallels.md",
+      "siteUrl": "https://aquaslopper.github.io/Alderich/"
     },
     {
       "text": "The mine-cart from the Emberdeep (Unresolved): An empty cart sent down returned full with no one pushing; Marshal Corvath sealed the shaft.",
       "document": "The Dimming, Field Tales, Rumours & Parallels with Alderich",
       "path": "Rival/the-dimming-and-parallels.md",
-      "url": "https://github.com/Aquaslopper/Alderich/blob/main/Rival/the-dimming-and-parallels.md"
+      "url": "https://github.com/Aquaslopper/Alderich/blob/main/Rival/the-dimming-and-parallels.md",
+      "siteUrl": "https://aquaslopper.github.io/Alderich/"
     },
     {
       "text": "Prince Rowan lights lanterns by touch (Unresolved, corroborated by Tale II): Watched by both the Order and Duke Cassian's agents.",
       "document": "The Dimming, Field Tales, Rumours & Parallels with Alderich",
       "path": "Rival/the-dimming-and-parallels.md",
-      "url": "https://github.com/Aquaslopper/Alderich/blob/main/Rival/the-dimming-and-parallels.md"
+      "url": "https://github.com/Aquaslopper/Alderich/blob/main/Rival/the-dimming-and-parallels.md",
+      "siteUrl": "https://aquaslopper.github.io/Alderich/"
     },
     {
       "text": "A moth-count is a war-count (Unresolved): Mother Sella's collectors keep ledgers of absences; where moths vanish, the Flame's reach is cut (\"Cut things have cutters\").",
       "document": "The Dimming, Field Tales, Rumours & Parallels with Alderich",
       "path": "Rival/the-dimming-and-parallels.md",
-      "url": "https://github.com/Aquaslopper/Alderich/blob/main/Rival/the-dimming-and-parallels.md"
+      "url": "https://github.com/Aquaslopper/Alderich/blob/main/Rival/the-dimming-and-parallels.md",
+      "siteUrl": "https://aquaslopper.github.io/Alderich/"
     },
     {
       "text": "The Hollow Tower's new top floor (Unresolved): Four doors last year, one door this year; Veska's exam anticipated it.",
       "document": "The Dimming, Field Tales, Rumours & Parallels with Alderich",
       "path": "Rival/the-dimming-and-parallels.md",
-      "url": "https://github.com/Aquaslopper/Alderich/blob/main/Rival/the-dimming-and-parallels.md"
+      "url": "https://github.com/Aquaslopper/Alderich/blob/main/Rival/the-dimming-and-parallels.md",
+      "siteUrl": "https://aquaslopper.github.io/Alderich/"
     },
     {
       "text": "The book writes the road (Unresolved, corroborated by Tale II): Leaked in whispers at The Lantern's Rest.",
       "document": "The Dimming, Field Tales, Rumours & Parallels with Alderich",
       "path": "Rival/the-dimming-and-parallels.md",
-      "url": "https://github.com/Aquaslopper/Alderich/blob/main/Rival/the-dimming-and-parallels.md"
+      "url": "https://github.com/Aquaslopper/Alderich/blob/main/Rival/the-dimming-and-parallels.md",
+      "siteUrl": "https://aquaslopper.github.io/Alderich/"
     },
     {
       "text": "The far shore (Unresolved — Confirmed from our side): Gullhaven's tavern talk of Alderich and the overdue Grey Gull.",
       "document": "The Dimming, Field Tales, Rumours & Parallels with Alderich",
       "path": "Rival/the-dimming-and-parallels.md",
-      "url": "https://github.com/Aquaslopper/Alderich/blob/main/Rival/the-dimming-and-parallels.md"
+      "url": "https://github.com/Aquaslopper/Alderich/blob/main/Rival/the-dimming-and-parallels.md",
+      "siteUrl": "https://aquaslopper.github.io/Alderich/"
     }
   ]
 }

@@ -563,6 +563,12 @@ h3 {
   color: var(--ink-soft);
   padding-top: 3px;
 }
+.dispatch-meta {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  align-items: stretch;
+}
 .badge {
   display: inline-block;
   padding: 3px 8px;
@@ -1095,23 +1101,6 @@ code.wrap { word-break: break-all; }
   background: var(--wax);
   border: 1px solid #4c1014;
 }
-.door-card {
-  padding: 15px 18px 16px;
-  background: rgba(255, 251, 234, .55);
-  border: 2px solid var(--gold-dark);
-  outline: 1px solid rgba(201, 154, 68, .6);
-  outline-offset: -5px;
-}
-.door-card .filter-btn { margin-top: 4px; }
-.door-count {
-  font-size: 13px;
-  letter-spacing: .14em;
-  text-transform: uppercase;
-  color: var(--wax);
-  border: 1px solid rgba(139, 34, 43, .45);
-  padding: 2px 7px;
-}
-
 .grown-row {
   display: flex;
   flex-wrap: wrap;

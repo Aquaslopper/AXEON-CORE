@@ -5,7 +5,7 @@
   "repository": "Aquaslopper/Erathor",
   "source": "https://github.com/Aquaslopper/Erathor",
   "branch": "main",
-  "generatedAt": "2026-12-30T13:17:14Z",
+  "generatedAt": "2026-12-30T15:49:03Z",
   "commit": {
     "sha": "07a4453",
     "title": "Merge pull request #6 from Aquaslopper/arena/e5a58049-erathor",
@@ -28,6 +28,7 @@
         {
           "path": "CHANGELOG.md",
           "url": "https://github.com/Aquaslopper/Erathor/blob/main/CHANGELOG.md",
+          "siteUrl": "https://aquaslopper.github.io/Erathor/CHANGELOG.md",
           "shelf": "(root)",
           "title": "The Royal Chronicle of Edits",
           "summary": "In this kingdom, the history of the world and the history of this archive are the same document. Each entry below is a change to the world itself, dated by the year of its acceptance.",
@@ -94,6 +95,7 @@
         {
           "path": "README.md",
           "url": "https://github.com/Aquaslopper/Erathor/blob/main/README.md",
+          "siteUrl": "https://aquaslopper.github.io/Erathor/",
           "shelf": "(root)",
           "title": "ERATHOR",
           "summary": "A fantasy kingdom in the classic style — knights, clerics, sorcerers, elementals, ancient ruins, haunted dungeons, and a throne that is not yet secure. Built in the open, one scroll at a time. Rival Kingdom: https://github.com/Aquaslopper/Alderich",
@@ -323,6 +325,7 @@
         {
           "path": "hall-of-bards.md",
           "url": "https://github.com/Aquaslopper/Erathor/blob/main/hall-of-bards.md",
+          "siteUrl": "https://aquaslopper.github.io/Erathor/hall-of-bards.md",
           "shelf": "(root)",
           "title": "The Hall of Bards",
           "summary": "Every traveller who adds a true scroll to the Archive is entered here, with the deeds for which the kingdom remembers them.",
@@ -402,6 +405,7 @@
         {
           "path": "lore/canon.md",
           "url": "https://github.com/Aquaslopper/Erathor/blob/main/lore/canon.md",
+          "siteUrl": "https://aquaslopper.github.io/Erathor/lore/canon.md",
           "shelf": "lore",
           "title": "The Canon Sheet",
           "summary": "One kingdom, one spelling. Check here before you contradict yourself.",
@@ -516,6 +520,7 @@
         {
           "path": "lore/gods-and-faith.md",
           "url": "https://github.com/Aquaslopper/Erathor/blob/main/lore/gods-and-faith.md",
+          "siteUrl": "https://aquaslopper.github.io/Erathor/lore/gods-and-faith.md",
           "shelf": "lore",
           "title": "Gods and Faiths of Erathor",
           "summary": "The gods of Erathor are not distant. They are present, the way weather is present — and like weather, they are argued about.",
@@ -599,6 +604,7 @@
         {
           "path": "lore/magic.md",
           "url": "https://github.com/Aquaslopper/Erathor/blob/main/lore/magic.md",
+          "siteUrl": "https://aquaslopper.github.io/Erathor/lore/magic.md",
           "shelf": "lore",
           "title": "Magic in Erathor",
           "summary": "“Magic is a road. The gods built the roads. The Vael paved them. Fools still drive off the edge.” — High Sorcerer Veska of Highspire",
@@ -749,6 +755,7 @@
         {
           "path": "lore/races-and-peoples.md",
           "url": "https://github.com/Aquaslopper/Erathor/blob/main/lore/races-and-peoples.md",
+          "siteUrl": "https://aquaslopper.github.io/Erathor/lore/races-and-peoples.md",
           "shelf": "lore",
           "title": "Peoples of Erathor",
           "summary": "Short-lived, adaptable, and everywhere. Humans of the Crownlands farm and soldier; of Gullhaven, plead a non-existent innocence to customs officers; of the Ashen Marches, mine, herd ash-goats, and keep their doors barred against the Below. Most of Erathor's kings, clerics, and troublemakers have been human, in roughly that order of…",
@@ -795,6 +802,7 @@
         {
           "path": "lore/the-making.md",
           "url": "https://github.com/Aquaslopper/Erathor/blob/main/lore/the-making.md",
+          "siteUrl": "https://aquaslopper.github.io/Erathor/lore/the-making.md",
           "shelf": "lore",
           "title": "The Making of Erathor",
           "summary": "As told by the Lantern Order, and doubted by the Conclave.",
@@ -887,6 +895,7 @@
         {
           "path": "geography/atlas.md",
           "url": "https://github.com/Aquaslopper/Erathor/blob/main/geography/atlas.md",
+          "siteUrl": "https://aquaslopper.github.io/Erathor/#map",
           "shelf": "geography",
           "title": "The Atlas of Erathor",
           "summary": "Cartography by the Wardens of the Thornwood. Errors are theirs. The Thornwood thanks you not to say so in the Thornwood.",
@@ -983,6 +992,7 @@
         {
           "path": "geography/aurenhold.md",
           "url": "https://github.com/Aquaslopper/Erathor/blob/main/geography/aurenhold.md",
+          "siteUrl": "https://aquaslopper.github.io/Erathor/#towns",
           "shelf": "geography",
           "title": "Aurenhold — City of Lanterns",
           "summary": "The capital of Erathor, founded 412 years ago around the tower where Erathor the First relit the First Flame. White walls, grey roofs, and a hundred street-lanterns that burned without oil or smoke — until three years ago.",
@@ -1049,6 +1059,7 @@
         {
           "path": "geography/dungeons-and-ruins.md",
           "url": "https://github.com/Aquaslopper/Erathor/blob/main/geography/dungeons-and-ruins.md",
+          "siteUrl": "https://aquaslopper.github.io/Erathor/geography/dungeons-and-ruins.md",
           "shelf": "geography",
           "title": "Dungeons & Ruins of Erathor",
           "summary": "“Bring torches, rope, a cleric, a thief, and a will. Leave the will with someone who likes you.” — miners' proverb, Emberwatch",
@@ -1128,6 +1139,7 @@
         {
           "path": "geography/towns.md",
           "url": "https://github.com/Aquaslopper/Erathor/blob/main/geography/towns.md",
+          "siteUrl": "https://aquaslopper.github.io/Erathor/#towns",
           "shelf": "geography",
           "title": "Towns of Erathor",
           "summary": "Every town keeps the same five doors: an inn, a tavern, a smithy, a shop, and a temple or guildhall. The wise traveller checks all five, in that order, and the tavern twice.",
@@ -1247,6 +1259,7 @@
         {
           "path": "stories/README.md",
           "url": "https://github.com/Aquaslopper/Erathor/blob/main/stories/README.md",
+          "siteUrl": "https://aquaslopper.github.io/Erathor/stories/README.md",
           "shelf": "stories",
           "title": "The Tales of Erathor",
           "summary": "The stories of the kingdom, told in the order they occurred — not the order they were written. Follow the gold thread:",
@@ -1289,6 +1302,7 @@
         {
           "path": "stories/chronicle.md",
           "url": "https://github.com/Aquaslopper/Erathor/blob/main/stories/chronicle.md",
+          "siteUrl": "https://aquaslopper.github.io/Erathor/#chronicle",
           "shelf": "stories",
           "title": "The Chronicle of Erathor",
           "summary": "Kingdom history, in Erathorian years (FY = Years after the Founding).",
@@ -1396,6 +1410,7 @@
         {
           "path": "stories/tale-001-the-last-lantern.md",
           "url": "https://github.com/Aquaslopper/Erathor/blob/main/stories/tale-001-the-last-lantern.md",
+          "siteUrl": "https://aquaslopper.github.io/Erathor/#tale",
           "shelf": "stories",
           "title": "Tale I — The Last Lantern of Aurenhold",
           "summary": "As told in Aurenhold, in the 412th year after the Founding, the third winter of the Dimming. Recorded by the Royal Scribe from the telling of Wren Halloway, lantern-lighter's apprentice of the Temple of Aurel.",
@@ -1559,6 +1574,7 @@
         {
           "path": "stories/tale-002-the-second-hand.md",
           "url": "https://github.com/Aquaslopper/Erathor/blob/main/stories/tale-002-the-second-hand.md",
+          "siteUrl": "https://aquaslopper.github.io/Erathor/#tale",
           "shelf": "stories",
           "title": "Tale II — What the Second Hand Writes Next",
           "summary": "As told in Aurenhold, in the 412th year after the Founding, the third winter of the Dimming. Recorded by the Royal Scribe from the telling of Wren Halloway, lantern-lighter's apprentice of the Temple of Aurel.",
@@ -1767,6 +1783,7 @@
         {
           "path": "stories/tale-003-the-grey-gull.md",
           "url": "https://github.com/Aquaslopper/Erathor/blob/main/stories/tale-003-the-grey-gull.md",
+          "siteUrl": "https://aquaslopper.github.io/Erathor/#tale",
           "shelf": "stories",
           "title": "Tale III — The Grey Gull",
           "summary": "As told in Gullhaven, in the 412th year after the Founding, the third winter of the Dimming. Recorded by the Royal Scribe from the telling of Captain Sef, ferryman, who charges extra for mysteries and carries them for free.",
@@ -1890,6 +1907,7 @@
         {
           "path": "stories/tale-004-the-first-lantern-up.md",
           "url": "https://github.com/Aquaslopper/Erathor/blob/main/stories/tale-004-the-first-lantern-up.md",
+          "siteUrl": "https://aquaslopper.github.io/Erathor/#tale",
           "shelf": "stories",
           "title": "Tale IV — The First Lantern Up",
           "summary": "As told in Aurenhold, in the 412th year after the Founding, the third winter of the Dimming. Recorded by the Royal Scribe from the telling of Kael Vane, formerly of the Crown's knights, in the Temple of Aurel, over three nights. He spoke of lamps. When the telling came near the King he stopped, and began again at the next lamp.",
@@ -2175,6 +2193,7 @@
         {
           "path": "people/factions-and-guilds.md",
           "url": "https://github.com/Aquaslopper/Erathor/blob/main/people/factions-and-guilds.md",
+          "siteUrl": "https://aquaslopper.github.io/Erathor/people/factions-and-guilds.md",
           "shelf": "people",
           "title": "Factions & Guilds of Erathor",
           "summary": "Erathor has no single “good side.” It has loyalties, and they overlap, and they quarrel in every tavern in the kingdom.",
@@ -2268,6 +2287,7 @@
         {
           "path": "people/notable-figures.md",
           "url": "https://github.com/Aquaslopper/Erathor/blob/main/people/notable-figures.md",
+          "siteUrl": "https://aquaslopper.github.io/Erathor/people/notable-figures.md",
           "shelf": "people",
           "title": "Notable Figures",
           "summary": "Persons alive in 412 FY, as the Dimming deepens. A bard may borrow any of them — and must return them changed.",
@@ -2409,6 +2429,7 @@
         {
           "path": "people/royal-house.md",
           "url": "https://github.com/Aquaslopper/Erathor/blob/main/people/royal-house.md",
+          "siteUrl": "https://aquaslopper.github.io/Erathor/people/royal-house.md",
           "shelf": "people",
           "title": "The Royal House of Aurelith",
           "summary": "Descendants of Erathor the First, founder of the kingdom, sworn to the Oath of the Lantern: so long as the lights of Aurenhold burn, the Crown holds.",
@@ -2493,6 +2514,7 @@
         {
           "path": "magic/spells-and-artifacts.md",
           "url": "https://github.com/Aquaslopper/Erathor/blob/main/magic/spells-and-artifacts.md",
+          "siteUrl": "https://aquaslopper.github.io/Erathor/magic/spells-and-artifacts.md",
           "shelf": "magic",
           "title": "Spells & Artifacts of Erathor",
           "summary": "Sample workings only — the guildhalls hold the full books. Every entry states its price, per the Price Law (../lore/magic.md).",
@@ -2782,6 +2804,7 @@
         {
           "path": "bestiary/creatures.md",
           "url": "https://github.com/Aquaslopper/Erathor/blob/main/bestiary/creatures.md",
+          "siteUrl": "https://aquaslopper.github.io/Erathor/bestiary/creatures.md",
           "shelf": "bestiary",
           "title": "Bestiary of Erathor",
           "summary": "Sarried by the Wardens, corrected by anyone who lived. Threat is rated for a party of honest travellers, not heroes.",
@@ -2875,6 +2898,7 @@
         {
           "path": "tavern/quest-board.md",
           "url": "https://github.com/Aquaslopper/Erathor/blob/main/tavern/quest-board.md",
+          "siteUrl": "https://aquaslopper.github.io/Erathor/#quests",
           "shelf": "tavern",
           "title": "The Tavern Quest Board",
           "summary": "Pinned at the Lantern's Rest, Aurenhold. Also: GitHub Issues. Take a notice, earn your place in the Hall of Bards.",
@@ -2957,6 +2981,7 @@
         {
           "path": "tavern/rumors.md",
           "url": "https://github.com/Aquaslopper/Erathor/blob/main/tavern/rumors.md",
+          "siteUrl": "https://aquaslopper.github.io/Erathor/tavern/rumors.md",
           "shelf": "tavern",
           "title": "Rumours of Erathor",
           "summary": "Heard in taverns, confirmed nowhere. Status matters: a rumour marked Confirmed is canon; Unresolved is an invitation.",
@@ -3020,127 +3045,148 @@
       "text": "The far lantern — the lamp Avran carried. Where it rests, and whether the keeper standing in that doorway is Avran himself, is Unresolved.",
       "document": "The Canon Sheet",
       "path": "lore/canon.md",
-      "url": "https://github.com/Aquaslopper/Erathor/blob/main/lore/canon.md"
+      "url": "https://github.com/Aquaslopper/Erathor/blob/main/lore/canon.md",
+      "siteUrl": "https://aquaslopper.github.io/Erathor/lore/canon.md"
     },
     {
       "text": "No lighter has come back to record it. — Unresolved.",
       "document": "Magic in Erathor",
       "path": "lore/magic.md",
-      "url": "https://github.com/Aquaslopper/Erathor/blob/main/lore/magic.md"
+      "url": "https://github.com/Aquaslopper/Erathor/blob/main/lore/magic.md",
+      "siteUrl": "https://aquaslopper.github.io/Erathor/lore/magic.md"
     },
     {
       "text": "Next in the Chronicle: what the second hand writes next.",
       "document": "Tale I — The Last Lantern of Aurenhold",
       "path": "stories/tale-001-the-last-lantern.md",
-      "url": "https://github.com/Aquaslopper/Erathor/blob/main/stories/tale-001-the-last-lantern.md"
+      "url": "https://github.com/Aquaslopper/Erathor/blob/main/stories/tale-001-the-last-lantern.md",
+      "siteUrl": "https://aquaslopper.github.io/Erathor/#tale"
     },
     {
       "text": "Next in the Chronicle: who Brenna Marlow is, where she has been for three years, and what the second hand writes when it reaches the end of the road.",
       "document": "Tale II — What the Second Hand Writes Next",
       "path": "stories/tale-002-the-second-hand.md",
-      "url": "https://github.com/Aquaslopper/Erathor/blob/main/stories/tale-002-the-second-hand.md"
+      "url": "https://github.com/Aquaslopper/Erathor/blob/main/stories/tale-002-the-second-hand.md",
+      "siteUrl": "https://aquaslopper.github.io/Erathor/#tale"
     },
     {
       "text": "Next in the Chronicle: what Avran found across the western sea, and whether the grey lamp is a flame, a door, or an answer.",
       "document": "Tale III — The Grey Gull",
       "path": "stories/tale-003-the-grey-gull.md",
-      "url": "https://github.com/Aquaslopper/Erathor/blob/main/stories/tale-003-the-grey-gull.md"
+      "url": "https://github.com/Aquaslopper/Erathor/blob/main/stories/tale-003-the-grey-gull.md",
+      "siteUrl": "https://aquaslopper.github.io/Erathor/#tale"
     },
     {
       "text": "Next in the Chronicle: what is written at the bottom of the stair, and what the temple will spend when the King's name is spent.",
       "document": "Tale IV — The First Lantern Up",
       "path": "stories/tale-004-the-first-lantern-up.md",
-      "url": "https://github.com/Aquaslopper/Erathor/blob/main/stories/tale-004-the-first-lantern-up.md"
+      "url": "https://github.com/Aquaslopper/Erathor/blob/main/stories/tale-004-the-first-lantern-up.md",
+      "siteUrl": "https://aquaslopper.github.io/Erathor/#tale"
     },
     {
       "text": "Invent a tavern rumour — add it to rumors.md, marked Unresolved. The kingdom will argue about it for you.",
       "document": "The Tavern Quest Board",
       "path": "tavern/quest-board.md",
-      "url": "https://github.com/Aquaslopper/Erathor/blob/main/tavern/quest-board.md"
+      "url": "https://github.com/Aquaslopper/Erathor/blob/main/tavern/quest-board.md",
+      "siteUrl": "https://aquaslopper.github.io/Erathor/#quests"
     },
     {
       "text": "The Feast flame that never arrived. Unresolved. This year's Feast of First Light procession reached Stonebridge with an unlit lantern, though the carrier swears he lit it at Aurenhold and guarded it all the way. — Heard at the Keystone.",
       "document": "Rumours of Erathor",
       "path": "tavern/rumors.md",
-      "url": "https://github.com/Aquaslopper/Erathor/blob/main/tavern/rumors.md"
+      "url": "https://github.com/Aquaslopper/Erathor/blob/main/tavern/rumors.md",
+      "siteUrl": "https://aquaslopper.github.io/Erathor/tavern/rumors.md"
     },
     {
       "text": "The child in the Thornwood. Unresolved. A human child walked out of the wood last spring holding a lantern that has not gone out since. Warden-Prime Alyss found her, and has said nothing since. — Heard at Thornrest's longhouse.",
       "document": "Rumours of Erathor",
       "path": "tavern/rumors.md",
-      "url": "https://github.com/Aquaslopper/Erathor/blob/main/tavern/rumors.md"
+      "url": "https://github.com/Aquaslopper/Erathor/blob/main/tavern/rumors.md",
+      "siteUrl": "https://aquaslopper.github.io/Erathor/tavern/rumors.md"
     },
     {
       "text": "Mira Quill's door-handle. Unresolved. The Vael door in Gullhaven harbour gets heavier every year its salvaged handle is kept inland. Captain Sef charges extra when passengers ask. — Heard at the Gull & Anchor.",
       "document": "Rumours of Erathor",
       "path": "tavern/rumors.md",
-      "url": "https://github.com/Aquaslopper/Erathor/blob/main/tavern/rumors.md"
+      "url": "https://github.com/Aquaslopper/Erathor/blob/main/tavern/rumors.md",
+      "siteUrl": "https://aquaslopper.github.io/Erathor/tavern/rumors.md"
     },
     {
       "text": "The mine-cart from the Emberdeep. Unresolved. A full cart arrived at the surface with nobody pushing; the manifest says it left empty. Marshal Corvath has sealed the shaft and, unusually, declined to explain. — Heard at the Last Wall.",
       "document": "Rumours of Erathor",
       "path": "tavern/rumors.md",
-      "url": "https://github.com/Aquaslopper/Erathor/blob/main/tavern/rumors.md"
+      "url": "https://github.com/Aquaslopper/Erathor/blob/main/tavern/rumors.md",
+      "siteUrl": "https://aquaslopper.github.io/Erathor/tavern/rumors.md"
     },
     {
       "text": "The Prince lights lanterns by touch. Unresolved — and therefore dangerous. The Lantern Order watches. Duke Cassian's agents, if anyone were asking, also watch. — Heard everywhere, denied in Palace Hill.",
       "document": "Rumours of Erathor",
       "path": "tavern/rumors.md",
-      "url": "https://github.com/Aquaslopper/Erathor/blob/main/tavern/rumors.md"
+      "url": "https://github.com/Aquaslopper/Erathor/blob/main/tavern/rumors.md",
+      "siteUrl": "https://aquaslopper.github.io/Erathor/tavern/rumors.md"
     },
     {
       "text": "A moth-count is a war-count. Unresolved. Where lantern-moths have vanished, the Order says, the Flame's reach has been cut — not blown out. Cut things have cutters. — Heard from Mother Sella's own ment collectors, who now keep ledgers of absences.",
       "document": "Rumours of Erathor",
       "path": "tavern/rumors.md",
-      "url": "https://github.com/Aquaslopper/Erathor/blob/main/tavern/rumors.md"
+      "url": "https://github.com/Aquaslopper/Erathor/blob/main/tavern/rumors.md",
+      "siteUrl": "https://aquaslopper.github.io/Erathor/tavern/rumors.md"
     },
     {
       "text": "The Hollow Tower has a new top floor. Unresolved. High Sorcerer Veska's entrance exam asked about a door that did not exist yet. This year's students are advised not to count floors from inside. — Heard at the Falling Star, Highspire.",
       "document": "Rumours of Erathor",
       "path": "tavern/rumors.md",
-      "url": "https://github.com/Aquaslopper/Erathor/blob/main/tavern/rumors.md"
+      "url": "https://github.com/Aquaslopper/Erathor/blob/main/tavern/rumors.md",
+      "siteUrl": "https://aquaslopper.github.io/Erathor/tavern/rumors.md"
     },
     {
       "text": "The far shore. Unresolved. A rumour comes up the Tidewater Coast of a shore beyond the western sea — a kingdom whose king's sigil is a tree entwined with a crown, where a grey lamp burns without heat and a lake shows fates. The Lantern Order sent a lantern-keeper west to ask whether any flame there…",
       "document": "Rumours of Erathor",
       "path": "tavern/rumors.md",
-      "url": "https://github.com/Aquaslopper/Erathor/blob/main/tavern/rumors.md"
+      "url": "https://github.com/Aquaslopper/Erathor/blob/main/tavern/rumors.md",
+      "siteUrl": "https://aquaslopper.github.io/Erathor/tavern/rumors.md"
     },
     {
       "text": "The man who counted the lamps. Unresolved. A stranger spent the turn of the month at the Gull & Anchor, papered as a freight consultant, with an accent flat as a table. He bought a harbour clerk's copy of the moth-ledgers for more than a season's wages, asked one question over and over — how long…",
       "document": "Rumours of Erathor",
       "path": "tavern/rumors.md",
-      "url": "https://github.com/Aquaslopper/Erathor/blob/main/tavern/rumors.md"
+      "url": "https://github.com/Aquaslopper/Erathor/blob/main/tavern/rumors.md",
+      "siteUrl": "https://aquaslopper.github.io/Erathor/tavern/rumors.md"
     },
     {
       "text": "The road keeps itself. Unresolved. Oil has been taken out of Road-keeper Perrin Ash's storm-store below Highspire each summer for three years — a keg at a time, never more — with old Ironkin coin left under the stone in payment. Perrin has never reported it. He says he was glad somebody was going…",
       "document": "Rumours of Erathor",
       "path": "tavern/rumors.md",
-      "url": "https://github.com/Aquaslopper/Erathor/blob/main/tavern/rumors.md"
+      "url": "https://github.com/Aquaslopper/Erathor/blob/main/tavern/rumors.md",
+      "siteUrl": "https://aquaslopper.github.io/Erathor/tavern/rumors.md"
     },
     {
       "text": "The name is the oil. Unresolved — and the Order will not say it aloud. The lamps on the mountain road burn with dry reservoirs and black wicks; the keeper's own book says a lamp takes one speaking of the King's name, that she has spoken it eleven hundred times, and that it is thinner every time.…",
       "document": "Rumours of Erathor",
       "path": "tavern/rumors.md",
-      "url": "https://github.com/Aquaslopper/Erathor/blob/main/tavern/rumors.md"
+      "url": "https://github.com/Aquaslopper/Erathor/blob/main/tavern/rumors.md",
+      "siteUrl": "https://aquaslopper.github.io/Erathor/tavern/rumors.md"
     },
     {
       "text": "The sixty-second lamp. Unresolved. The temple book has written a lamp that does not exist: the sixty-second, past the mouth of the Barrow, at the head of a stair that goes down and west. Beneath it, in the second hand, one line: light it. No one has built that lamp. Someone has been asked to. —…",
       "document": "Rumours of Erathor",
       "path": "tavern/rumors.md",
-      "url": "https://github.com/Aquaslopper/Erathor/blob/main/tavern/rumors.md"
+      "url": "https://github.com/Aquaslopper/Erathor/blob/main/tavern/rumors.md",
+      "siteUrl": "https://aquaslopper.github.io/Erathor/tavern/rumors.md"
     },
     {
       "text": "A lamp in a counting-house. Unresolved. The far-shore entries copied out of the mountain book describe a lamp that burns with no oil, set beside a grey lamp that gives no heat, in a counting-house at a quay they call the Hollow — with a black scale nailed above the beam, and a room of men who will…",
       "document": "Rumours of Erathor",
       "path": "tavern/rumors.md",
-      "url": "https://github.com/Aquaslopper/Erathor/blob/main/tavern/rumors.md"
+      "url": "https://github.com/Aquaslopper/Erathor/blob/main/tavern/rumors.md",
+      "siteUrl": "https://aquaslopper.github.io/Erathor/tavern/rumors.md"
     },
     {
       "text": "A door that pays. Unresolved. A lighter's apprentice reports that the door in Gullhaven harbour has begun making sounds at slack water — and that somebody has already offered to pay for it, quietly, in Ashen Marches coin. No one will say whether the coin came up the coast or down it. — Rolled at…",
       "document": "Rumours of Erathor",
       "path": "tavern/rumors.md",
-      "url": "https://github.com/Aquaslopper/Erathor/blob/main/tavern/rumors.md"
+      "url": "https://github.com/Aquaslopper/Erathor/blob/main/tavern/rumors.md",
+      "siteUrl": "https://aquaslopper.github.io/Erathor/tavern/rumors.md"
     }
   ]
 }

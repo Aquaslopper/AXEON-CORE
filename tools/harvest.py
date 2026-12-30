@@ -460,7 +460,39 @@ def shelf_holds(readme_text, key):
     return ""
 
 
-def gather_world_documents(slug, branch, tree_paths, sizes):
+def kingdom_site_url(world, path):
+    """The world's own webpage for a scroll — never its repository page.
+
+    Every link out of the Hall leads to the kingdom's self-made site first.
+    A world whose Pages build publishes its whole archive from the site root
+    (``websiteServesRepo`` in data/worlds.json) can be deep-linked by path,
+    and its tales, chronicle, quest board and atlas open on named sections of
+    its front page. Any other world is opened at its front door: its site
+    publishes only its own pages, so a scroll path would not resolve there.
+    """
+    website = (world.get("website") or "").rstrip("/")
+    if not website:
+        return world.get("link") or ""
+    if not world.get("websiteServesRepo"):
+        return website + "/"
+    if path.lower() == "readme.md":
+        return website + "/"
+    if re.match(r"stories/tale-\d+", path, re.I):
+        return website + "/#tale"
+    anchors = {
+        "stories/chronicle.md": "#chronicle",
+        "tavern/quest-board.md": "#quests",
+        "geography/atlas.md": "#map",
+        "geography/towns.md": "#towns",
+        "geography/aurenhold.md": "#towns",
+    }
+    anchor = anchors.get(path.lower())
+    if anchor:
+        return website + "/" + anchor
+    return f"{website}/{path}"
+
+
+def gather_world_documents(world, slug, branch, tree_paths, sizes):
     """Fetch and parse every readable scroll in a world."""
     candidates = []
     for path in tree_paths:
@@ -497,7 +529,8 @@ def gather_world_documents(slug, branch, tree_paths, sizes):
         if not raw:
             continue
         url = f"https://github.com/{slug}/blob/{branch}/{path}"
-        doc = {"path": path, "url": url, "shelf": shelf_of(path)}
+        doc = {"path": path, "url": url, "siteUrl": kingdom_site_url(world, path),
+               "shelf": shelf_of(path)}
         if kind == "markdown":
             parsed = parse_markdown(raw)
             doc["title"] = parsed["title"] or prettify_stem(path)
@@ -525,7 +558,7 @@ def gather_world_documents(slug, branch, tree_paths, sizes):
 def build_mirror(world, repo, branch, commits, tree_paths, sizes):
     slug = world["link"].rstrip("/").split("github.com/")[-1]
     print(f"Mirroring {slug} ...")
-    documents = gather_world_documents(slug, branch, tree_paths, sizes)
+    documents = gather_world_documents(world, slug, branch, tree_paths, sizes)
     if not documents:
         return None
 
@@ -558,7 +591,8 @@ def build_mirror(world, repo, branch, commits, tree_paths, sizes):
             if key in seen:
                 continue
             seen.add(key)
-            threads.append({"text": text, "document": doc["title"], "path": doc["path"], "url": doc["url"]})
+            threads.append({"text": text, "document": doc["title"], "path": doc["path"],
+                            "url": doc["url"], "siteUrl": doc.get("siteUrl") or kingdom_site_url(world, doc["path"])})
 
     tables = sum(1 for d in documents for b in d["blocks"] if b["type"] == "table")
     latest = commits[0] if commits else {}
@@ -723,6 +757,7 @@ def harvest_world(world, core_sha, previous_files):
             "summary": doc.get("summary") or "",
             "shelf": doc.get("shelf") or "",
             "url": doc.get("url") or f"https://github.com/{slug}/blob/{branch}/{path}",
+            "siteUrl": doc.get("siteUrl") or kingdom_site_url(world, path),
             "date": item["date"],
             "sha": item["sha"],
             "status": item["status"],

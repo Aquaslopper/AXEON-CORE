@@ -2,7 +2,7 @@
 
 *Core record — kept here only, never carried into the world.*
 
-- **World:** [Aquaslopper/Erathor](https://github.com/Aquaslopper/Erathor) — *"Just a fantasy world"*
+- **World:** [Erathor](https://aquaslopper.github.io/Erathor/) — *"Just a fantasy world"* (repository: Aquaslopper/Erathor)
 - **Present age:** 412 FY (Years after the Founding)
 - **Capital:** Aurenhold, "the Hold of Aurel"
 - **Ruling house:** House Aurelith — Queen-Regent Elira ruling for Prince Rowan (aged 9); King Therion II missing since 409 FY; Duke Cassian of the Ashen Marches is the rival claimant
@@ -41,3 +41,4 @@
 | 412 FY · winter | Tale II, *What the Second Hand Writes Next*: Mother Sella sets the lantern-book in two hands; a second hand writes ahead of Wren Halloway's walk, taking small memories as its price, and writes like Brenna Marlow, unseen since the Dragonspire expedition. Unresolved: who Brenna Marlow is, and what the second hand writes at the end of the return road. |
 | 412 FY | The far shore enters the Canon Sheet (foreign, rumoured), the Atlas, notable figures, great artifacts, tavern rumours and quest board: Alderich, the Grey Gull, Avran of Aurenhold, Mirrormere and the Far Lantern. The Interactive Atlas & Codex is presented live. |
 | 412 FY · winter | Tale III, *The Grey Gull*: the Lantern Order sends Avran of Aurenhold west from Gullhaven with a lantern of the Lantern Quarter to ask whether any flame beyond the western sea will not die; the breakwater lamps light themselves as she sails, and the cog is overdue. Unresolved: what Avran found, and whether the grey lamp is a flame, a door, or an answer. |
+| 412 FY · third winter | Tale IV, *The First Lantern Up*: the temple book stops counting the mountain road and starts walking it; Wren and Kael go up past the snow-line cairn, paying a small memory for every lamp read ahead, and find the road kept and the sixty-first lamp burning on the King's name in Brenna Marlow's expedition book. Below the last dragon is a stair going down and west, and the book has written a sixty-second lamp. Unresolved: what is written at the bottom of the stair, and what the temple will spend when the King's name is spent. |
