@@ -29,8 +29,15 @@
       "ruler": "Queen-Regent Elira, ruling for Prince Rowan (aged 9)",
       "claimant": "Duke Cassian of the Ashen Marches",
       "missing": "King Therion II, since 409 FY",
+      "powers": [
+        "The Regency Council — chaired by Queen-Regent Elira for Prince Rowan",
+        "The Lantern Order — Mother Sella, keepers of Aurenhold's street-lanterns",
+        "The Conclave of Spires — High Sorcerer Veska, ley-lines and Price Law",
+        "The Council of Charters — Guildspeaker Mabs Till, market consent and tolls",
+        "The Ironkin Ledger Houses — Ledger-Assessor Karga Ironvein, credit and audit"
+      ],
       "crisis": "The Dimming",
-      "crisisDetail": "Three years ago King Therion II rode to the Dragonspire Barrow and never returned. In Aurenhold, the sacred street-lanterns lit from the First Flame have begun to die, one by one, though no wind can reach them. Sorcerers blame the ley-lines; clerics say the Flame is abandoning the city. No one agrees on the cure. That disagreement is the story. In the third winter of the Dimming a rumour of a far shore has carried the Grey Gull west from Gullhaven, with Avran of Aurenhold bearing a lantern of the Lantern Quarter to ask whether any flame there will not die; the cog is overdue.",
+      "crisisDetail": "Three years ago King Therion II rode to the Dragonspire Barrow and never returned. In Aurenhold, the sacred street-lanterns lit from the First Flame have begun to die, one by one, though no wind can reach them. In the third winter of the Dimming, the temple book walked the sixty-one lamps of the mountain road upward: Brenna Marlow keeps the road on the King's spoken name (a name spent, not borrowed), and below the last dragon lies a stair going down and west. At the Council of the Ledger, Petra Vale laid the realm's tight arithmetic before Queen-Regent Elira: the lantern tax was refused, the Ironkin Toll Loan was signed with its audit, and the Emberwatch grain convoy was doubled, while Duke Cassian advances the garrison's pay and petitions the High Assize to declare the throne vacant. Meanwhile Captain Sef delivered a forty-one-page cipher from Stormhaven: the Nightscale keeps the Far Lantern beside a heatless grey lamp at the Hollow Quay, both leaning south, and the temple book now enters the far lamp alongside its own while the moth-ledgers are kept in two copies.",
       "voice": "Classic high fantasy; clear prose, a little archaism, magic always with a price, every tale leaves a door ajar.",
       "canon": {
         "gods": [
@@ -74,11 +81,17 @@
           "Body",
           "Spirit (levels 1–5)"
         ],
-        "beyond the western sea (rumoured)": [
-          "Alderich — the far kingdom across the western sea, capital Alderhelm, sigil a tree entwined with a crown",
-          "The Grey Gull — the cog that carried Avran of Aurenhold west from Gullhaven; overdue",
-          "Mirrormere — a still lake of the far kingdom, said to show not faces but fates",
-          "The Far Lantern — a lantern of the Lantern Quarter, oil spent, wick still burning"
+        "crown & coin": [
+          "1 flame (gold) = 20 lanterns (silver) = 200 bits (copper)",
+          "The Crown Ledger — Petra Vale (Keeper), 197,500 lanterns received vs 190,500 spent in 412 FY",
+          "The Host — 1,920 paid core (900 in Marshal Una Corvath's Emberwatch Legion)",
+          "Brenna Marlow — keeper of the 61-lamp mountain road on the King's name"
+        ],
+        "beyond the western sea": [
+          "Alderich — far kingdom across the western sea, capital Alderhelm, Year 412 of the Fourth Age",
+          "Stormhaven & the Hollow Quay — port where Kerrin of the Quays and the Nightscale keep the Far Lantern beside the Grey Lamp of Tobin (corroborated twice)",
+          "Mirrormere — a still lake said to show not faces but fates (unresolved)",
+          "High Matron Elira — named on a broken Sanctum leaf with eight other names (unresolved)"
         ]
       },
       "canonRule": "Contradicting a rumour is storytelling. Contradicting a fact is an error — unless you mark it legend.",
@@ -93,40 +106,63 @@
         },
         {
           "when": "0 FY",
-          "what": "Erathor the First unites the valleys; Aurenhold founded; the First Flame lit"
+          "what": "Erathor the First unites the valleys; Aurenhold founded; the First Flame lit; the Lantern Oath sworn"
+        },
+        {
+          "when": "87 FY",
+          "what": "The Ashen War — the Marches hold against the Emberhost; Emberwatch founded"
+        },
+        {
+          "when": "190 FY",
+          "what": "The Storm Peaks war under Therion I; the Ruins of Kharum are sealed"
         },
         {
           "when": "325 FY",
-          "what": "The Ashen War — the Marches hold against the Emberhost"
+          "what": "A second Emberhost rising, ended at the Emberdeep; Emberwatch gains its second wall"
         },
         {
           "when": "409 FY",
           "what": "King Therion II rides to the Dragonspire Barrow and does not return"
         },
         {
-          "when": "412 FY",
-          "what": "Word comes up the Tidewater Coast of a far shore; the Lantern Order sends the Grey Gull west from Gullhaven with a lantern of the Lantern Quarter"
-        },
-        {
           "when": "409–412 FY",
           "what": "The Dimming — Aurenhold's lanterns begin to die"
+        },
+        {
+          "when": "412 FY, winter",
+          "what": "Word comes up the Tidewater Coast of a far shore; the Lantern Order sends the Grey Gull west from Gullhaven with Avran of Aurenhold and a lantern of the Lantern Quarter"
+        },
+        {
+          "when": "412 FY, third winter",
+          "what": "The temple book walks the sixty-one lamps of the mountain road upward; Brenna Marlow is found keeping the road on the King's name, and a stair is found below the Barrow going down and west"
+        },
+        {
+          "when": "412 FY, third winter",
+          "what": "The Council of the Ledger sits: the lantern tax is refused, the Ironkin Toll Loan is signed, and the Emberwatch grain convoy is doubled as Duke Cassian presses a vacancy petition"
+        },
+        {
+          "when": "412 FY, late winter",
+          "what": "Captain Sef delivers the Stormhaven cipher; Erathor compiles The Far-Shore Dossier, keeps the moth-ledgers in two copies, and enters the far counting-house lamp in the temple book"
         }
       ],
       "shelves": [
         "lore/",
         "geography/",
         "people/",
+        "crown/",
         "magic/",
         "bestiary/",
         "stories/",
         "tavern/",
+        "data/",
         "tools/",
+        "assets/",
         "index.html",
         "CONTRIBUTING.md",
         "CHANGELOG.md",
         "hall-of-bards.md"
       ],
-      "sealStatus": "Sealed AGENTS.md delivered and verified (blob b829d556…)"
+      "sealStatus": "Sealed AGENTS.md (carry-copy worldagents.md) verified (blob 492d917c…)"
     },
     {
       "id": "alderich",
@@ -137,22 +173,24 @@
       "link": "https://github.com/Aquaslopper/Alderich",
       "website": "https://aquaslopper.github.io/Alderich/",
       "banner": "../assets/alderich-alderhelm.jpg",
-      "age": "Year 412 · Fourth Age",
+      "age": "Frostmoon, Year 413 · Fourth Age",
       "capital": "Alderhelm, on the continent of Valmoran",
-      "ruler": "House Alderich, founded by Aldric the Unifier; bearer of the Iron Crown",
+      "ruler": "King Aldric IV of House Alderich (wearing the plain circlet while the Iron Crown lies lost in the Mournlands), with the Council of Free Houses",
       "powers": [
+        "Council of Free Houses — consent of the realm's houses, reeves and chartered orders",
         "Circle of the Spheres — keeper of the nine spheres of magic",
-        "Sanctum of Light — care of the soul"
+        "Sanctum of Light — care of the soul",
+        "Clerks of Aldur & Justiciar of the Rune — Keepers of the Tally and bound oath-debts"
       ],
       "crisis": "The Stirring South",
-      "crisisDetail": "The Mournlands, left behind by the Mourning and the Lich Wars, stir once more. Travelers speak of a crowned lich gathering the banners of the dead. Peace has held since Aldric's crowning four hundred and twelve years ago, but the grey wind blows from the south and the Veil draws near. In the last days of Stillmoon, Year 412, the ash-fires of the Mournlands stood in ranks, a grey crown of fire burned on Velmora's tower, and the dead turned west together as the Grey Gull came into the Hollow Quay.",
+      "crisisDetail": "The Mournlands stir once more: at Barrowgate, Ansel's watch-roll records ash-fires standing in ranks, a grey crown of fire burned on Velmora's tower, and the dead turned west together as the Grey Gull came into the Hollow Quay. At the Stillmoon tally read on Frostmoon 1, Year 413, Tola Renwick reported 83,500 Crowns valued in against 73,300 spent — a paper surplus in grain and iron while the coin chest stands at zero, balanced by rolling 8,000 Crowns on the doubly-sealed Embervein bond and borrowing 5,300 Crowns from Kerrin's counting-house at the Hollow Quay, while 1,800 Crowns for three fallen Thornwood Wardens stand bound in the Rune of Aldur. The Council of Free Houses left the Thornwood lines blank and the Embervein seam sealed, sent a fourteen-wagon convoy in kind south to Barrowgate and Ironhold — where Captain Dreya's Iron Brothers hold the Anvil Gate and grey-cloth hobgoblins muster with a bone crown — while the returning Nightscale ink-hand delivered The Second Dossier, the Far Lantern's flame turned white and leaned south then west, and Maren opened the weekly lamp tally at Mirrormere.",
       "voice": "Classic fantasy role-playing; nine spheres, dragons in the high peaks, the slow creep of an undead south.",
       "canon": {
         "ages": [
           "First Age — Age of Myth (the Old Ones)",
           "Second Age — Age of Empires (Alderich, Stormreach, Velmora)",
           "Third Age — Age of Sorrows (the Mourning, the Lich Wars)",
-          "Fourth Age — Age of the Crown (412 years ago)"
+          "Fourth Age — Age of the Crown (412–413)"
         ],
         "calendar": [
           "Twelve moons of thirty days",
@@ -165,6 +203,12 @@
           "Gods of Light and Shadow",
           "the Old Ones",
           "primal spirits of Air, Earth, Fire, and Water"
+        ],
+        "crown & ledgers": [
+          "King Aldric IV — wears the plain circlet; Iron Crown lost in the Mournlands",
+          "Three ledgers — coin (Crown, Shilling, Penny), kind (grain, iron, salt), and the name-price",
+          "Tola Renwick (Keeper of the Tally) · Justiciar Ysolde Mark (Rune of Aldur) · Marshal Osric Brant",
+          "Thane Borin Stonehand (Embervein Clans) · Warden Cassa (Thornwood) · Kerrin of the Quays · Maren of the Lamp Shore"
         ]
       },
       "canonRule": "Know the realm before you claim it. — inscription above the gates of Alderhelm",
@@ -200,19 +244,95 @@
         {
           "when": "Stillmoon, Year 412",
           "what": "The Grey Gull brings Avran of Aurenhold and the far lantern to Stormhaven; the Faceless Hand names its price and the dead of the Mournlands turn west"
+        },
+        {
+          "when": "Stillmoon 30 / Frostmoon 1, Year 412–413",
+          "what": "Tola Renwick reads the Stillmoon Tally at the Day of Crowning: 83,500 Crowns valued in, 73,300 spent, coin chest at zero; 8,000 Crowns rolled on the doubly-sealed Embervein bond, 5,300 borrowed from the Hollow Quay, and 1,800 Crowns for three Thornwood lives bound in the Rune of Aldur"
+        },
+        {
+          "when": "Frostmoon, Year 413",
+          "what": "The Council of Free Houses leaves the Thornwood lines blank and the Embervein seam sealed, and dispatches the fourteen-wagon convoy in kind south to Barrowgate and Ironhold as grey-cloth hobgoblins stir below the Anvil Gate"
+        },
+        {
+          "when": "Frostmoon, Year 413",
+          "what": "The returning Nightscale ink-hand delivers The Second Dossier on Erathor; the Far Lantern turns white and leans south then west, and Maren begins the weekly clay lamp tally at Mirrormere"
         }
       ],
       "shelves": [
         "codex/",
-        "data/ (JSON game data)",
-        "assets/",
         "chronicles/",
+        "Rival/",
+        "data/ (JSON game data)",
+        "tools/",
+        "assets/",
         "site/"
       ],
-      "sealStatus": "Sealed AGENTS.md delivered and verified (blob b829d556…)"
+      "sealStatus": "Sealed AGENTS.md (carry-copy worldagents.md) verified (blob 492d917c…)"
     }
   ],
   "turns": [
+    {
+      "date": "Frostmoon, Year 413",
+      "world": "alderich",
+      "path": "chronicles/the-lamp-ledgers.md",
+      "title": "The Lamp Ledgers at Stormhaven and Mirrormere",
+      "text": "Kerrin of the Quays sets down what the returning Nightscale ink-hand brought across the winter tide — confirming sixty-one mountain lamps kept on the far king's name, a stair going down and west, and a lamp entered as owed — while Maren of the Lamp Shore opens a weekly clay lamp tally at Mirrormere to count every grey, heatless, or contrary flame and learn which kingdom is losing its light faster. Unresolved: what the Far Lantern wants, and who is spending the light."
+    },
+    {
+      "date": "412 FY · late winter",
+      "world": "erathor",
+      "path": "stories/tale-006-the-cipher-of-the-grey-gull.md",
+      "title": "Tale VI — The Cipher of the Grey Gull",
+      "text": "Captain Sef carries a forty-one-page cipher up the Lantern Road from Gullhaven, naming Stormhaven's Hollow Quay, Kerrin of the Quays, and a heatless grey lamp beside which Erathor's Far Lantern leans south. That night the temple book writes the far counting-house lamp alongside its own sixty-one mountain lamps; Mother Sella enters the far lamp as Unresolved and orders the moth-ledgers kept henceforth in two copies."
+    },
+    {
+      "date": "Frostmoon, Year 413",
+      "world": "alderich",
+      "path": "Rival/the-second-dossier.md",
+      "title": "The Second Dossier on Erathor",
+      "text": "The Nightscale ink-hand who walked Aurenhold's dark streets delivers ciphered additions to the Hollow Quay: Erathor's Tales IV and V, the sixty-one lamps kept by Brenna Marlow on the King's name, the stair down-and-west beneath Dragonspire Barrow, the Toll Loan signed, and a lamp entered as owed. On the night of delivery, the Far Lantern's flame turns white and leans first south, then briefly west; the Hand names its renewed fee for when the Crown next questions the lantern."
+    },
+    {
+      "date": "412 FY · late winter",
+      "world": "erathor",
+      "path": "lore/the-far-shore-dossier.md",
+      "title": "The Far-Shore Dossier",
+      "text": "In the Temple of Aurel, Erathor compiles what the Stormhaven cipher and the mountain book reveal of Alderich: Alderhelm, Year 412 of the Fourth Age, the Nightscale and Kerrin of the Quays, the Grey Lamp of Tobin, Mirrormere, the Mournlands, the Nine Spheres, and a broken leaf naming High Matron Elira of the Sanctum of Light among eight other names — while noting that the far shore's count of Erathor is already stale. Unresolved: who is holding the two kingdoms up like mirrors to each other."
+    },
+    {
+      "date": "412 FY · third winter",
+      "world": "erathor",
+      "path": "stories/tale-005-the-ledger-of-lamps.md",
+      "title": "Tale V — The Ledger of Lamps, and the Crown Drawer",
+      "text": "The Council of the Ledger sits on Palace Hill: Keeper Petra Vale sets out 9,875 flames received against 9,525 spent — solvent on the year, starved in winter. Guildspeaker Mabs Till kills the proposed lantern tax, Queen-Regent Elira signs the Ironkin Toll Loan with Karga Ironvein's audit and doubles the Emberwatch convoy, while Duke Cassian's factor advances the garrison's pay and demands a spring High Assize on the vacancy petition. Four new Crown scrolls (economy, treasury, military, politics) and tools/crown_ledger.py now underpin the realm."
+    },
+    {
+      "date": "Frostmoon, Year 413",
+      "world": "alderich",
+      "path": "chronicles/the-council-of-free-houses.md",
+      "title": "The Council of Free Houses",
+      "text": "Called at the Hall of the Sun after the Renewing of Oaths, the free houses leave the three Thornwood debt lines blank and Thane Borin Stonehand's lower Embervein seam sealed, leave the Far Lantern in joint custody at the Hollow Quay as the Nightscale's boy claims a seat at the first question, and vote the Treasury's grain surplus to feed Barrowgate and Ironhold before winter closes the roads."
+    },
+    {
+      "date": "Stillmoon 30 / Frostmoon 1, Year 412–413",
+      "world": "alderich",
+      "path": "chronicles/the-tally-of-stillmoon.md",
+      "title": "The Tally of Stillmoon, and the Kingdom Inside",
+      "text": "Keeper of the Tally Tola Renwick reads the Year 412 account: 83,500 Crowns valued in against 73,300 spent, leaving a paper surplus in grain and iron while the coin chest stands at zero — balanced by rolling 8,000 Crowns on the doubly-sealed Embervein bond and borrowing 5,300 Crowns from Kerrin's counting-house at the Hollow Quay, while 1,800 Crowns for three fallen Thornwood Wardens are bound in the Rune of Aldur. New codex volumes (economy, finance, military, politics, peoples, ruins, Roll of Keepers) and tools/tally_ledger.py fill in the kingdom inside."
+    },
+    {
+      "date": "Frostmoon, Year 413",
+      "world": "alderich",
+      "path": "chronicles/the-southern-muster.md",
+      "title": "The Southern Convoy and the Muster at the Anvil Gate",
+      "text": "Dorn of the Deep Anvil escorts the fourteen-wagon convoy of barley, salt pork, oil, and doubly-weighed Embervein iron south past Barrowgate — where Ansel's eighty-five watchers bar the gate at dusk against ranked ash-fires — to Ironhold, where Captain Dreya's forty Iron Brothers hold the Anvil Gate on an unsigned contract half in iron, half in names, while grey-cloth hobgoblins muster with a bone crown below the ridge and the Sunken Bell rings a second time from upstream."
+    },
+    {
+      "date": "2026-12-30",
+      "world": "core",
+      "title": "The Core harvests the kingdoms inside and updates the record",
+      "text": "The harvest is widened to mirror every scroll and shelf of both kingdoms (including Erathor's crown/ drawer, Alderich's Rival/ dossiers, and all generated JSON codex data) and verifies the sealed carry-copy worldagents.md intact across both worlds. The Core's curated record and growth logs are brought up to date with Erathor's Tales V–VI, Crown Ledger, and Far-Shore Dossier, and Alderich's Frostmoon Year 413 Tally, Council of Free Houses, Southern Convoy, Lamp Ledgers, and Second Dossier."
+    },
     {
       "date": "Close of Stillmoon, Year 412",
       "world": "alderich",

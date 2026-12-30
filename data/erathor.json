@@ -5,19 +5,19 @@
   "repository": "Aquaslopper/Erathor",
   "source": "https://github.com/Aquaslopper/Erathor",
   "branch": "main",
-  "generatedAt": "2026-12-30T15:49:03Z",
+  "generatedAt": "2026-12-30T17:42:09Z",
   "commit": {
-    "sha": "07a4453",
-    "title": "Merge pull request #6 from Aquaslopper/arena/e5a58049-erathor",
-    "date": "2026-12-30T06:54:26Z"
+    "sha": "f78a57f",
+    "title": "Merge pull request #9 from Aquaslopper/arena/74cbf9ec-erathor",
+    "date": "2026-12-30T17:26:24Z"
   },
   "intro": "A fantasy kingdom in the classic style — knights, clerics, sorcerers, elementals, ancient ruins, haunted dungeons, and a throne that is not yet secure. Built in the open, one scroll at a time. Rival Kingdom: https://github.com/Aquaslopper/Alderich",
   "stats": {
-    "documents": 25,
-    "shelves": 8,
-    "tables": 25,
-    "threads": 21,
-    "words": 17578
+    "documents": 43,
+    "shelves": 10,
+    "tables": 55,
+    "threads": 27,
+    "words": 36888
   },
   "shelves": [
     {
@@ -58,7 +58,13 @@
                 "People — Perrin Ash, Sister Ivett, and Cleric Oren Tallow take their rows in the rolls; Brenna Marlow is named keeper of the road.",
                 "The watch on the far shore — a stranger was paid for the moth-ledgers' figures and counted every dark street of Aurenhold before sailing on the winter tide. Three new rumours are pinned to the board, and one old one — the book writes the road — is at last marked Confirmed.",
                 "Tidying — the Canon Sheet's dates are reconciled with the Chronicle (the Ashen War of 87 FY and the second Emberhost rising of 325 FY had been written as one).",
-                "The Atlas is raised to the web. The Interactive Atlas & Codex is served from this repo by GitHub Pages at aquaslopper.github.io/Erathor, and the README now presents the live kingdom."
+                "The codex learns to count itself — a machine-readable layer is raised in data/: towns, economy, military, people, spells, creatures, factions, quests and rumours, generated from the Ledger tool and the scrolls by tools/build_codex_data.py (the rival kingdom keeps such figures by hand; Erathor…",
+                "Intelligence — the freight consultant's cipher is decoded in part (lore/the-far-shore-dossier.md): Stormhaven, the Hollow Quay counting-house, Kerrin of the Quays, the Nightscale, the Grey Lamp of Tobin — and the news that the far shore's count of our dark streets predates the road up, the Crown…",
+                "The Atlas is repainted as a kingdom — the Interactive Atlas & Codex is rebuilt: a generated plate of Aurenhold under the First Flame for the hero, a crest of sun and lantern, a state-of-the- kingdom strip (strongbox, Host, the sixty-one lamps, the overdue Grey Gull), a compass rose and living…",
+                "The Atlas is raised to the web. The Interactive Atlas & Codex is served from this repo by GitHub Pages at aquaslopper.github.io/Erathor, and the README now presents the live kingdom.",
+                "The kingdom is filled in — the Crown drawer is raised (crown/): Economy & Trade (coin, prices, guilds, the three great flows), Treasury & Finance (the Crown Ledger for 412 FY: 197,500 lanterns received, 190,500 spent, a 24,000-lantern strongbox and a winter deficit), the Military of Erathor (the…",
+                "Stories — Tale V, The Ledger of Lamps, is told: the Council of the Ledger sits on Palace Hill, refuses the lantern tax, signs the Ironkin Toll Loan, doubles the Emberwatch convoy, and the temple book enters a lamp as owed. See stories/tale-005-the-ledger-of-lamps.md.",
+                "People — Petra Vale (Keeper of the Crown Ledger), Ser Corwin Hale (Muster-Master), Mabs Till (Guildspeaker) and Ledger-Assessor Karga Ironvein take their rows; the garrisons, tolls and exports of every town are entered in geography/towns.md; six new Crown quests are pinned to the board and three…"
               ]
             },
             {
@@ -90,7 +96,7 @@
             }
           ],
           "threads": [],
-          "words": 614
+          "words": 1068
         },
         {
           "path": "README.md",
@@ -155,6 +161,10 @@
                   "The troubled Royal House, guilds & factions, notable figures"
                 ],
                 [
+                  "crown/",
+                  "How the kingdom runs — economy & trade, the Treasury Ledger, the Host, politics, law & succession. With a working model in tools/crown_ledger.py"
+                ],
+                [
                   "magic/",
                   "Spell schools, spells, and cursed artifacts"
                 ],
@@ -173,6 +183,10 @@
                 [
                   "tools/",
                   "A tavern-rumour & quest generator for bards and game masters"
+                ],
+                [
+                  "data/",
+                  "The machine-readable codex — towns, economy, people, spells, quests & rumours as JSON, generated from the scrolls and the Ledger (never hand-edited)"
                 ]
               ]
             },
@@ -190,6 +204,7 @@
                 "Read stories/tale-003-the-grey-gull.md — the lantern-keeper who sailed west.",
                 "Read stories/tale-004-the-first-lantern-up.md — the road up the mountain, the lamps that burn on a name, and the stair below the last dragon.",
                 "Open the Atlas (or index.html) and click the towns on the map.",
+                "Read crown/README.md — how the kingdom is fed, paid, defended and argued over — and run python3 tools/crown_ledger.py.",
                 "Glance at the Quest Board and pick a hook of your own."
               ]
             },
@@ -298,7 +313,7 @@
                 "Interactive fiction — a playable text adventure / visual novel set in Aurenhold during the Dimming, built from these files",
                 "A full Atlas site — the index.html Codex grows into a browsable kingdom map with every town, dungeon, and tale",
                 "A classic-style RPG ruleset — classes, spell guilds, and dungeon crawling in the spirit of the old west-coast computer epics",
-                "Generators — more tools like the rumour generator: tavern names, dungeon rooms, dragon hoards, cursed artifacts",
+                "Generators — more tools like the rumour generator: tavern names, dungeon rooms, dragon hoards, cursed artifacts (the Crown Ledger — budget, markets, musters and seasons — is built: tools/crown_ledger.py)",
                 "An anthology — many voices, one kingdom: every contributor a traveller with a tale to tell by lantern-light",
                 "The far shore — the kingdom of Alderich across the western sea, and the road between; the Grey Gull is overdue, a counting-house lamp waits under a black scale, and our cipher-man's report is being read in a hall we have never seen"
               ]
@@ -320,7 +335,7 @@
             }
           ],
           "threads": [],
-          "words": 975
+          "words": 1062
         },
         {
           "path": "hall-of-bards.md",
@@ -382,7 +397,7 @@
                 [
                   "The Keeper",
                   "Chronicler, Cartographer",
-                  "Told Tale II, What the Second Hand Writes Next, Tale III, The Grey Gull, and Tale IV, The First Lantern Up; counted the mountain road's sixty-one lamps and mapped the Barrow's mouth; set down The name in the wick; left the stair below the dragon, the far lantern, and the western road all half-written"
+                  "Told Tale II, What the Second Hand Writes Next, Tale III, The Grey Gull, Tale IV, The First Lantern Up, and Tale V, The Ledger of Lamps; counted the mountain road's sixty-one lamps and mapped the Barrow's mouth; set down The name in the wick; raised the Crown institutions — economy, treasury, Host, council & law — and the working Crown Ledger; repainted the Atlas & Codex as a royal kingdom, with four commissioned plates; taught the codex to count itself — a generated data layer, site search, market explorer and tavern roller — and decoded the freight consultant's cipher in part (the Far-Shore Dossier, Tale VI); left the stair below the dragon, the far lantern, the western road and the spring Assize all half-written"
                 ]
               ]
             },
@@ -393,7 +408,7 @@
             }
           ],
           "threads": [],
-          "words": 203
+          "words": 274
         }
       ]
     },
@@ -492,13 +507,24 @@
             },
             {
               "type": "list",
+              "caption": "Crown institutions & coin (412 FY)",
+              "items": [
+                "Coin: flame (gold) = 20 lanterns (silver) = 200 bits (copper). Struck at Stonebridge under Ironkin assay. All Ledger, price and payroll figures use these.",
+                "The Crown Ledger — revenue received 197,500 lanterns, spent 190,500, strongbox 24,000 in winter 412 FY. Keeper: Petra Vale. See ../crown/treasury-and-finance.md.",
+                "The Host — paid core 1,920 (Lantern Watch 300, household knights 120, bridge garrison 180, harbour watch 220, channel wardens 140, signal watch 60, Emberwatch Legion 900). Muster-Master: Ser Corwin Hale. See ../crown/military-of-erathor.md.",
+                "The Regency Council sits with the Guildspeaker (Mabs Till, for the Council of Charters) and the Ironkin Ledger-Assessor (Karga Ironvein). The High Assize of Aurel is competent to hear a vacancy petition; none has yet been brought to judgement. See ../crown/politics-law-and-succession.md."
+              ]
+            },
+            {
+              "type": "list",
               "caption": "Beyond the western sea (foreign, rumoured)",
               "items": [
                 "Alderich — the far kingdom across the western sea, as its own people name it. Capital Alderhelm; the royal sigil is a tree entwined with a crown. Its lamps are not the Lantern Order's, and a grey lamp is said to burn there without heat. (Rumour; the Order does not confirm it.)",
                 "The Grey Gull — the cog that carried Avran of Aurenhold west in the third winter of the Dimming. Overdue.",
                 "Mirrormere — a still lake of the far kingdom, said to show not faces but fates. (Rumour.)",
                 "The Hollow Quay — a harbour named in the far-shore entries copied out of the mountain book, where a counting-house is said to hold a lamp that burns with no oil under a black scale. (Rumour; no chart of ours shows it.)",
-                "The far lantern — the lamp Avran carried. Where it rests, and whether the keeper standing in that doorway is Avran himself, is Unresolved."
+                "The far lantern — the lamp Avran carried. Where it rests, and whether the keeper standing in that doorway is Avran himself, is Unresolved.",
+                "The Far-Shore Dossier — the Order's compiled intelligence on Alderich (Stormhaven, the Hollow Quay counting-house, Kerrin of the Quays, the Nightscale, the Grey Lamp of Tobin, Mirrormere), from the decoded freight-consultant cipher. See the-far-shore-dossier.md; their count of our dark streets is…"
               ]
             },
             {
@@ -515,7 +541,7 @@
           "threads": [
             "The far lantern — the lamp Avran carried. Where it rests, and whether the keeper standing in that doorway is Avran himself, is Unresolved."
           ],
-          "words": 648
+          "words": 830
         },
         {
           "path": "lore/gods-and-faith.md",
@@ -800,6 +826,125 @@
           "words": 425
         },
         {
+          "path": "lore/the-far-shore-dossier.md",
+          "url": "https://github.com/Aquaslopper/Erathor/blob/main/lore/the-far-shore-dossier.md",
+          "siteUrl": "https://aquaslopper.github.io/Erathor/lore/the-far-shore-dossier.md",
+          "shelf": "lore",
+          "title": "The Far-Shore Dossier — what Erathor now knows of Alderich",
+          "summary": "Compiled in the Temple of Aurel, Aurenhold, third winter of the Dimming, from the cipher of the freight consultant, the testimony of Captain Sef, and pages carried back over the western sea by hands that ask not to be named. Status of every claim is marked. A rumour contradicted is storytelling; a fact contradicted is an error — unless…",
+          "blocks": [
+            {
+              "type": "prose",
+              "caption": "",
+              "text": "Compiled in the Temple of Aurel, Aurenhold, third winter of the Dimming, from the cipher of the freight consultant, the testimony of Captain Sef, and pages carried back over the western sea by hands that ask not to be named. Status of every claim is marked. A rumour contradicted is storytelling; a fact contradicted is an error — unless marked legend. Intelligence is a rumour with a price on it."
+            },
+            {
+              "type": "prose",
+              "caption": "What the cipher said (decoded in part — see Tale VI)",
+              "text": "The stranger who bought Sister Ivett's moth-ledger figures and counted our dark streets did not write for a merchant. The pages recovered from his packet name his masters, his route, and — in the flat accent his cipher kept even in ink — the question he was sent to answer: how long does a lamp take to die?"
+            },
+            {
+              "type": "prose",
+              "caption": "What the cipher said (decoded in part — see Tale VI)",
+              "text": "His masters are a guild of the far shore calling themselves the Nightscale, the hired silence of a power they call the Faceless Hand. Their tally-keeper at the Hollow Quay is named Kerrin of the Quays. The counting-house where our Far Lantern is said to rest — under a black scale, beside a grey lamp that gives no heat — stands in their port of Stormhaven, and its lamps, the cipher says, lean south at dusk, as flames lean toward a draught no one admits to opening a door for."
+            },
+            {
+              "type": "table",
+              "caption": "The far shore, item by item",
+              "head": [
+                "Claim",
+                "Source",
+                "Status"
+              ],
+              "rows": [
+                [
+                  "Alderhelm is the far capital; the royal sigil is a tree entwined with a crown; the reigning house is Alderich, and their year is 412 of their Fourth Age",
+                  "cipher; Gullhaven talk",
+                  "Unresolved — but the year is too exact to invent"
+                ],
+                [
+                  "A grey lamp burns without heat there; one scroll their other shore names it the Grey Lamp of Tobin, kept by a lampwright named Maren",
+                  "cipher; the mountain book's far entries",
+                  "Unresolved"
+                ],
+                [
+                  "Our Far Lantern (oil long spent, wick burning) rests in the counting-house at Stormhaven's Hollow Quay, under a black scale, and the room's men will not say what it wants",
+                  "the mountain book, independently",
+                  "Corroborated twice — treat as near-fact"
+                ],
+                [
+                  "A crewless ship bearing a black scale drifted into Stormhaven before the Grey Gull ever sailed",
+                  "cipher",
+                  "Unresolved"
+                ],
+                [
+                  "Mirrormere, a still lake that shows not faces but fates",
+                  "both shores' rumours",
+                  "Unresolved"
+                ],
+                [
+                  "Their wood is the Thornwood, their wardens answer to a Warden Cassa; their volcanic marches are the Ashen Peaks, held by Embervein clans under a Borin Stonehand",
+                  "cipher",
+                  "Unresolved — the parallels are noted below"
+                ],
+                [
+                  "Their ruin was an Empire of Velmora; their unliving king is a Crowned Lich; their grief-country is the Mournlands",
+                  "cipher",
+                  "Unresolved"
+                ],
+                [
+                  "Their magic runs in Nine Spheres and takes a tithe of flesh and memory; their sea-god is Thalor, whose sextant takes one memory of the sea",
+                  "cipher",
+                  "Unresolved"
+                ],
+                [
+                  "A High Matron Elira sits in their Sanctum of Light, named on a broken leaf with eight other names",
+                  "cipher, one line only",
+                  "Unresolved — and the Order has gone quiet about this page"
+                ]
+              ]
+            },
+            {
+              "type": "prose",
+              "caption": "The parallels (the Order's working list, argued nightly)",
+              "text": "Two kingdoms, one sea between them, and the same shapes at both ends: founding years that rhyme (412 FY; their 412), a Thornwood and its Wardens, ash-country clans holding a fiery frontier, a vanished empire whose works still walk, lamps that burn without oil, lakes that remember the dead, sea-gods who charge one memory per passage. Mother Sella's position is on record: \"Mirrors do not arrange themselves. Something is holding us up to them, or holding them up to us, and I intend to find out which hand it is.\""
+            },
+            {
+              "type": "prose",
+              "caption": "What they know of us — and where their count is stale",
+              "text": "The cipher was written before the road up was walked and before the Council of the Ledger sat. Their masters believe, or believed:"
+            },
+            {
+              "type": "list",
+              "caption": "What they know of us — and where their count is stale",
+              "items": [
+                "that the temple book writes the return road in Brenna Marlow's hand — true, as far as it goes; it does not go to what the road is kept on;",
+                "that the lanterns die without wind and nobody has an account of them — they had not yet heard of the sixty-one lamps, or the name spent at every one;",
+                "that the Crown's winter is a treasury problem — they had not yet seen the Toll Loan signed, the lantern tax refused, or the convoy doubled;",
+                "that Prince Rowan lights lamps by touch — true, and watched, by them as well as by us."
+              ]
+            },
+            {
+              "type": "prose",
+              "caption": "What they know of us — and where their count is stale",
+              "text": "In short: their picture of Erathor is a good likeness of the kingdom in early winter, taken from the street. It has no idea what the kingdom did about it in the third winter's end. The Order's conclusion, minuted in Sister Ivett's hand: \"We are being counted. Let the count be wrong. Let it stay wrong.\""
+            },
+            {
+              "type": "list",
+              "caption": "Open questions (threads for the next bard)",
+              "items": [
+                "Who is High Matron Elira of the Sanctum of Light, and why does a far-shore leaf carry our Regent's name among nine?",
+                "What does the counting-house lamp want — and what is Kerrin of the Quays keeping tally for?",
+                "Why do both shores' far lamps lean south?",
+                "Was the black-scale ship a precursor of the Grey Gull, or an independent crossing — and whose was it?",
+                "When the Grey Lamp of Tobin and our Far Lantern stand side by side, what do the moths of Gullhaven do?"
+              ]
+            }
+          ],
+          "threads": [],
+          "words": 970
+        },
+        {
           "path": "lore/the-making.md",
           "url": "https://github.com/Aquaslopper/Erathor/blob/main/lore/the-making.md",
           "siteUrl": "https://aquaslopper.github.io/Erathor/lore/the-making.md",
@@ -977,6 +1122,11 @@
             },
             {
               "type": "prose",
+              "caption": "Roads that carry the kingdom",
+              "text": "An atlas that shows only where places are, and not what moves between them, is a portrait of a kingdom asleep. In Erathor three flows keep it awake: grain south (Crownlands to Aurenhold, and by the eight-day convoy through Stonebridge to Emberwatch — two months of stores at the wall), oil to the light (fen lamp-oil from Duskmere to every street, road and signal lantern the Order keeps, now bought by the barrel since the Dimming), and steel everywhere (Ironvein iron to Stonebridge tools, Aurenhold swords, and Marcher ash-steel coming back north). The Lantern Road carries the tolls; Stonebridge carries the mint, the toll book and the granary; Gullhaven carries the customs. Signal lanterns chain Aurenhold to Stonebridge to Emberwatch and up the mountain road — a nervous system the Dimming is unbuilding lamp by lamp. Full tables, prices and garrisons: ../crown/economy-and-trade.md."
+            },
+            {
+              "type": "prose",
               "caption": "The far shore",
               "text": "Beyond the western sea lie shores no Erathorian keel has charted. In the third winter of the Dimming a rumour came up the Tidewater Coast of one of them: a kingdom that calls itself Alderich, whose king's sigil is a tree entwined with a crown, where a grey lamp burns without heat and a lake shows fates. The Lantern Order sent the cog Grey Gull west from Gullhaven with a lantern of the Lantern Quarter, to ask whether any flame there will not go out. She is overdue. Whether Alderich is a true shore, an echo, or a face the western sea has shown us, the Wardens' maps do not say."
             },
@@ -987,7 +1137,7 @@
             }
           ],
           "threads": [],
-          "words": 574
+          "words": 722
         },
         {
           "path": "geography/aurenhold.md",
@@ -1044,8 +1194,17 @@
                 [
                   "Royal Stables & Carters",
                   "Horses, mules, and a carter named Imogen who has driven the Lantern Road in every weather including the supernatural kind"
+                ],
+                [
+                  "The Crown Counting-House",
+                  "The strongroom of the Crown Ledger, under Palace Hill; Petra Vale, Keeper, holds the key. Winter cash, harvest grain, and the Ironkin paper all pass through here"
                 ]
               ]
+            },
+            {
+              "type": "prose",
+              "caption": "What a party can find here",
+              "text": "Below the Counting-House, in the Old Market, the guild halls keep their own books — and since the Dimming, their lamp bills. A city that once burned without oil now buys fen lamp-oil by the barrel, pays lighters double watches, and counts its dark streets twice: once in Sister Ivett's moth-ledgers, once in the Ledger. The two counts disagree about exactly one thing, and everyone avoids saying which. See ../crown/treasury-and-finance.md and ../stories/tale-005-the-ledger-of-lamps.md."
             },
             {
               "type": "prose",
@@ -1054,7 +1213,7 @@
             }
           ],
           "threads": [],
-          "words": 382
+          "words": 487
         },
         {
           "path": "geography/dungeons-and-ruins.md",
@@ -1162,7 +1321,8 @@
                 "Tavern rumour: “The tide brought in a Vael door last Tuesday. It was shut. It is shut still. Nobody's opening it.”",
                 "Shops: sail-chandlers, a tanner, and Packrat Priya's general store (“if it fits in a pack, I've sold it twice”)",
                 "Temple/Guild: Shrine of Mora; Guildhall of Tide (Lv. 2) and Gale (Lv. 1)",
-                "Notable: Captain Sef, ferryman, who charges extra for mysteries and carries them for free — he carried the Grey Gull's master out past the breakwater, and waits for him"
+                "Notable: Captain Sef, ferryman, who charges extra for mysteries and carries them for free — he carried the Grey Gull's master out past the breakwater, and waits for him",
+                "Trade & levies: salt, smoked fish, leather and west goods out; grain and timber in. Customs yield 36,000 lanterns a year; harbour watch and marines, 220; the chain across the harbour mouth. See ../crown/economy-and-trade.md."
               ]
             },
             {
@@ -1178,7 +1338,8 @@
                 "Tavern rumour: “The Feast flame never arrived this year. The carrier still swears he lit it. Carriers don't lie about fire.”",
                 "Shops: Ironkin steelworks, ropewalk, outfitters for the mountains",
                 "Temple/Guild: Shrine of Kharr; Guildhall of Stone (Lv. 3)",
-                "Notable: Master Tolka Ironvein, bridge-warden, who can name every stone in the bridge and one in the Ruins of Kharum she will not discuss after dark"
+                "Notable: Master Tolka Ironvein, bridge-warden, who can name every stone in the bridge and one in the Ruins of Kharum she will not discuss after dark",
+                "Trade & levies: Ironvein steel, tools, mint coin and ropework out; Crownlands grain southbound in. Tolls 19,500 lanterns a year; bridge garrison 180, Ironkin bridge guard 80 (Council-paid)."
               ]
             },
             {
@@ -1194,7 +1355,8 @@
                 "Tavern rumour: “Something has been rearranging the channels. The Fenlings blame the Sunken Temple. The Temple, presumably, blames us.”",
                 "Shops: boat-wrights, reed-and-leather goods, poultice-sellers",
                 "Temple/Guild: Temple of Mora (marsh rite); Body (Lv. 2), Tide (Lv. 2)",
-                "Notable: Widow Fen, boat-guide, who has rowed more parties to the Sunken Temple than any two guides living — “guides plural, love. The other one's a ghost now.”"
+                "Notable: Widow Fen, boat-guide, who has rowed more parties to the Sunken Temple than any two guides living — “guides plural, love. The other one's a ghost now.”",
+                "Trade & levies: fen lamp-oil — the kingdom's lanterns burn it — reeds, boats and poultices out; grain, iron and salt in. Channel dues 6,500 lanterns; Fenling channel wardens, 140."
               ]
             },
             {
@@ -1210,7 +1372,8 @@
                 "Tavern rumour: “The Tower's top floor has a door this year. Last year there were four. The year before, students.”",
                 "Shops: the best spell-component seller in the kingdom; boots, constantly",
                 "Temple/Guild: Shrine of Aurel; the Conclave Academy — all schools to Lv. 5, if you can pass the entrance humiliation",
-                "Notable: High Sorcerer Veska, head of the Conclave, who grades entrance essays and omens; and Perrin Ash, road-keeper of the storm-lamps, whose storm-store below the town has been robbed a keg at a time for three summers — paid for, always, in very old coin"
+                "Notable: High Sorcerer Veska, head of the Conclave, who grades entrance essays and omens; and Perrin Ash, road-keeper of the storm-lamps, whose storm-store below the town has been robbed a keg at a time for three summers — paid for, always, in very old coin",
+                "Trade & levies: trained sorcerers, spell components and books out; grain and boots in. Small Crown contribution; storm-lamp signal watch, 60. The Tower wardens are Conclave-paid."
               ]
             },
             {
@@ -1226,7 +1389,8 @@
                 "Tavern rumour: “The Emberdeep sent up a mine-cart last week, full, with nobody pushing. Manifest says it was empty going down.”",
                 "Shops: ash-steel smiths, miners' outfitters, a temple shop of warding charms (they sell out weekly)",
                 "Temple/Guild: Garrison shrine of Aurel & Kharr; Spirit (Lv. 2), Flame (Lv. 2)",
-                "Notable: Marshal Una Corvath, garrison commander, who holds the wall and the town's patience in one hand"
+                "Notable: Marshal Una Corvath, garrison commander, who holds the wall and the town's patience in one hand",
+                "Trade & levies: ash-steel, brimstone and cheese out; grain above all in — two months in store, and the eight-day convoy is the town's lifeline. Legion core 900; clan levies up to 1,800 more, paid — by whom is the argument."
               ]
             },
             {
@@ -1242,12 +1406,13 @@
                 "Tavern rumour: “A human child was found walking out of the wood last spring, age twelve, holding a lantern that has not gone out since. The Sylvari will not say whose it is.”",
                 "Shops: woodcraft beyond price, poison beyond purchase",
                 "Temple/Guild: the Syl-shrines; no guildhall — druidic teaching only, and only for Wardens",
-                "Notable: Warden-Prime Alyss, who decides who leaves the wood"
+                "Notable: Warden-Prime Alyss, who decides who leaves the wood",
+                "Trade & levies: woodcraft, dyes and treaty escort out; Ironvein iron and salt in. No Crown tax, no Crown garrison: the treaty is valued at 3,000 lanterns in kind, and the Wardens keep their own wood."
               ]
             }
           ],
           "threads": [],
-          "words": 780
+          "words": 981
         }
       ]
     },
@@ -1277,6 +1442,8 @@
                 "Tale II — What the Second Hand Writes Next",
                 "Tale III — The Grey Gull",
                 "Tale IV — The First Lantern Up",
+                "Tale V — The Ledger of Lamps",
+                "Tale VI — The Cipher of the Grey Gull",
                 "Your tale here."
               ]
             },
@@ -1297,7 +1464,7 @@
             }
           ],
           "threads": [],
-          "words": 166
+          "words": 184
         },
         {
           "path": "stories/chronicle.md",
@@ -1357,6 +1524,14 @@
                   "The road up — the temple book walks the sixty-one lamps of the Dragonspire road upward, an hour ahead of the lighters. The road is found kept by a hand unseen for three years, paid for with the King's name; and the King's name is found to be what the lamps burn"
                 ],
                 [
+                  "412 FY, late winter",
+                  "The cipher decoded in part — Captain Sef delivers the freight consultant's packet; the temple book enters the far counting-house lamp as leaning south, and the moth-ledgers are henceforth kept in two copies. See Tale VI and the Far-Shore Dossier"
+                ],
+                [
+                  "412 FY, third winter",
+                  "The Council of the Ledger — the Regency Council sits on money for the first time: the lantern tax is refused, the Ironkin Toll Loan is signed with its audit clause, the Emberwatch grain convoy is doubled, and the temple book enters a lamp as owed. See Tale V"
+                ],
+                [
                   "409–412 FY",
                   "The Dimming — Aurenhold's lanterns begin to die, street by street"
                 ]
@@ -1395,6 +1570,18 @@
                   "The First Lantern Up",
                   "412 FY, winter",
                   "Aurenhold, Highspire & the mountain road"
+                ],
+                [
+                  "Tale V",
+                  "The Ledger of Lamps",
+                  "412 FY, third winter",
+                  "Palace Hill, Aurenhold"
+                ],
+                [
+                  "Tale VI",
+                  "The Cipher of the Grey Gull",
+                  "412 FY, late winter",
+                  "Temple of Aurel & the road from Gullhaven"
                 ]
               ]
             },
@@ -1405,7 +1592,7 @@
             }
           ],
           "threads": [],
-          "words": 390
+          "words": 536
         },
         {
           "path": "stories/tale-001-the-last-lantern.md",
@@ -2182,6 +2369,240 @@
             "Next in the Chronicle: what is written at the bottom of the stair, and what the temple will spend when the King's name is spent."
           ],
           "words": 2049
+        },
+        {
+          "path": "stories/tale-005-the-ledger-of-lamps.md",
+          "url": "https://github.com/Aquaslopper/Erathor/blob/main/stories/tale-005-the-ledger-of-lamps.md",
+          "siteUrl": "https://aquaslopper.github.io/Erathor/#tale",
+          "shelf": "stories",
+          "title": "Tale V — The Ledger of Lamps",
+          "summary": "As told in Aurenhold, in the 412th year after the Founding, the third winter of the Dimming. Recorded by the Royal Scribe from the telling of Petra Vale, Keeper of the Crown Ledger, who was in the room — a fact she mentions the way other people mention weather.",
+          "blocks": [
+            {
+              "type": "prose",
+              "caption": "",
+              "text": "As told in Aurenhold, in the 412th year after the Founding, the third winter of the Dimming. Recorded by the Royal Scribe from the telling of Petra Vale, Keeper of the Crown Ledger, who was in the room — a fact she mentions the way other people mention weather."
+            },
+            {
+              "type": "prose",
+              "caption": "",
+              "text": "---"
+            },
+            {
+              "type": "prose",
+              "caption": "",
+              "text": "The Council of the Ledger met in the room on Palace Hill where the maps are kept, because the maps are warm and the Queen-Regent's council chamber is not, and because Petra Vale had asked for the maps. \"I intend to lay money over geography,\" she said, \"and I prefer my geography where I can see it.\""
+            },
+            {
+              "type": "prose",
+              "caption": "",
+              "text": "She laid it out in columns, the way the Ironkin taught her, and the columns were not kind."
+            },
+            {
+              "type": "prose",
+              "caption": "",
+              "text": "\"Nine thousand eight hundred and seventy-five flames received this year,\" she said. \"Nine thousand five hundred and twenty-five spent. A surplus, my lady Regent. Seven thousand lanterns, which is three hundred and fifty flames, which is —\""
+            },
+            {
+              "type": "prose",
+              "caption": "",
+              "text": "\"Which is nothing,\" said Ser Corwin Hale, Muster-Master of the Host, who had ridden the Lantern Road in the morning and brought the winter in on his cloak. \"Pay it out monthly, Keeper, and watch it evaporate by February. The Emberwatch Legion is nine hundred men who are paid in full or not at all — the Marshal writes it in every letter, in an increasingly large hand — and the clans notice everything. Especially whose coin mustered them.\""
+            },
+            {
+              "type": "prose",
+              "caption": "",
+              "text": "\"The Duke has been advancing their pay,\" said Mother Sella, from the Lamp-Keeper's chair, which was nearest the hearth and treated by everyone as appropriate. \"A gift, his factor calls it. Gifts in the Marches are read aloud in halls.\""
+            },
+            {
+              "type": "prose",
+              "caption": "",
+              "text": "\"Then let us be a kingdom that is not out-given by its own duke,\" said Queen-Regent Elira, and Petra Vale — who had forbidden herself, on the way up the hill, three sentences, and had used all three — opened the second column."
+            },
+            {
+              "type": "prose",
+              "caption": "",
+              "text": "The lanterns of Aurenhold had cost seventeen thousand lanterns a year before the Dimming. They cost twenty-eight thousand now: fen oil by the barrel from Duskmere, lighters on double watches, relighting crews who climb to lamps that have gone out in ordered silence and come down quieter than they went up. The Feast collections, which once topped the difference up, had fallen from nine thousand to five."
+            },
+            {
+              "type": "prose",
+              "caption": "",
+              "text": "\"There is a remedy in the arithmetic,\" said the Ledger-Assessor, Karga Ironvein, who had been invited and had arrived, as the Ironkin arrive anywhere money is discussed, precisely on time and with her own abacus. \"There is always a remedy in the arithmetic. It is usually refused in the politics. My Council offers the kingdom a Toll Loan — money now, against the bridge toll and the Gullhaven customs, at interest we call modest and you will call precise. With an audit.\""
+            },
+            {
+              "type": "prose",
+              "caption": "",
+              "text": "\"An Ironkin in my strongbox,\" said Petra Vale."
+            },
+            {
+              "type": "prose",
+              "caption": "",
+              "text": "\"An Ironkin beside your strongbox,\" said Karga, \"counting lamps with Sister Ivett. She counts moths that are not there. We find this reassuring. It means the count is honest.\""
+            },
+            {
+              "type": "prose",
+              "caption": "",
+              "text": "Before the Regent could answer, Guildspeaker Mabs Till set down the proposal she had been sent to kill, and killed it herself, in order that it would be done properly. A lantern tax. A lamp-penny on every hearth, to pay for the light the hearth was losing. \"My guilds will fight it in every market from here to the marsh,\" she said, \"and they will win, because you cannot tax people for a failure and call it a service. Coin for oil, yes. Tolls honestly farmed, yes. A penny for the dark — no.\""
+            },
+            {
+              "type": "prose",
+              "caption": "",
+              "text": "\"The Order will not take the other remedy either,\" said Mother Sella, and for the first time the room was entirely still, because everyone in it had been thinking about the mountain road since Tale IV, and about what the lamps up there burned on. \"No living royal name is spoken to a wick. That is the rule, it is older than this kingdom, and I have read it aloud in the temple so that the Queen would hear it read. She has heard it.\""
+            },
+            {
+              "type": "prose",
+              "caption": "",
+              "text": "Elira was silent a moment. \"I heard it,\" she said."
+            },
+            {
+              "type": "prose",
+              "caption": "",
+              "text": "Then the Duke's factor was shown in — he had been waiting, with the patience of a man whose master owns the road home, in the antechamber — and he laid his master's gift on the table beside Petra's columns: clan pay advanced through the winter, the withheld Marches tax released, three thousand lanterns, in silver, now — if the Regent would set a day for the High Assize to hear the vacancy petition. Spring, he suggested. The Flame permitting."
+            },
+            {
+              "type": "prose",
+              "caption": "",
+              "text": "\"The throne stands empty,\" the factor said, pleasantly, \"and my lord would see it filled lawfully, before it is filled otherwise.\""
+            },
+            {
+              "type": "prose",
+              "caption": "",
+              "text": "\"The King is delayed,\" said Elira, pleasantly, which in that room was the sound of a door being locked from inside. \"The Assize will sit when I summon it, and it will hear petitioners in order. Your master's silver will be returned if it musters his cousin's army. It will be counted, factor — which is more courtesy than a gift usually gets — and spent on the wall it was sent to buy.\""
+            },
+            {
+              "type": "prose",
+              "caption": "",
+              "text": "She signed the Toll Loan. She refused the lantern tax. She ordered the grain convoy south doubled, with Corwin's knights riding it, and the fen-oil bought forward at Duskmere prices before winter made them Emberwatch prices. And she set no day for the Assize, which was, Petra Vale wrote in the Ledger that night, the most expensive decision of the winter, and the only one that cost nothing in coin."
+            },
+            {
+              "type": "prose",
+              "caption": "",
+              "text": "That night a runner came from the Temple of Aurel with a page copied fair, Sister Ivett's hand shaking over her own steadiness. The lantern-book, which keeps the streets the way the Crown Ledger keeps the coin, had written the evening's entries an hour ahead of the lighters, as it now does. Street by street the dark one, two, three. And at the foot of the page, under the count of lamps that are not there, in the second hand, a new line:"
+            },
+            {
+              "type": "prose",
+              "caption": "",
+              "text": "Seventy-one lamps lit. Nine paid for in old coin. One entered as owed."
+            },
+            {
+              "type": "prose",
+              "caption": "",
+              "text": "Petra Vale read it twice, and then did a thing the Keeper of the Crown Ledger had not done in three winters. She laughed, once, like a woman being handed a bill by the dark itself."
+            },
+            {
+              "type": "prose",
+              "caption": "",
+              "text": "\"Then we are owed a lamp,\" she said, \"and somewhere on a mountain road somebody is keeping our accounts better than we keep them. Enter it. Owed. Kharr willing, it is the first asset this kingdom has acquired all year.\""
+            },
+            {
+              "type": "prose",
+              "caption": "",
+              "text": "---"
+            },
+            {
+              "type": "prose",
+              "caption": "",
+              "text": "End of Tale V. The Council of the Ledger has sat, the lantern tax is refused, the Toll Loan is signed with its audit clause, the grain convoy rides doubled, and the Assize waits on a day no one has named. The temple book has begun to enter lamps as paid — and one as owed."
+            },
+            {
+              "type": "prose",
+              "caption": "",
+              "text": "Next in the Chronicle: the spring Assize, the stair below the last dragon, and whatever has been keeping the mountain road on old coin for three years."
+            }
+          ],
+          "threads": [
+            "Next in the Chronicle: the spring Assize, the stair below the last dragon, and whatever has been keeping the mountain road on old coin for three years."
+          ],
+          "words": 1208
+        },
+        {
+          "path": "stories/tale-006-the-cipher-of-the-grey-gull.md",
+          "url": "https://github.com/Aquaslopper/Erathor/blob/main/stories/tale-006-the-cipher-of-the-grey-gull.md",
+          "siteUrl": "https://aquaslopper.github.io/Erathor/#tale",
+          "shelf": "stories",
+          "title": "Tale VI — The Cipher of the Grey Gull",
+          "summary": "As told in Aurenhold, in the 412th year after the Founding, the third winter of the Dimming. Recorded by the Royal Scribe from the telling of Captain Sef of Gullhaven, who carried the packet, charged extra for the mystery, and delivered it anyway — which, for Captain Sef, is a form of confession.",
+          "blocks": [
+            {
+              "type": "prose",
+              "caption": "",
+              "text": "As told in Aurenhold, in the 412th year after the Founding, the third winter of the Dimming. Recorded by the Royal Scribe from the telling of Captain Sef of Gullhaven, who carried the packet, charged extra for the mystery, and delivered it anyway — which, for Captain Sef, is a form of confession."
+            },
+            {
+              "type": "prose",
+              "caption": "",
+              "text": "---"
+            },
+            {
+              "type": "prose",
+              "caption": "",
+              "text": "Captain Sef came up the Lantern Road in the last week of winter with a packet wrapped in oilcloth against a sea that had been, he said, \"thoughtful\" all the way across. Inside it were forty-one pages in a cipher with an accent flat as a table, a harbour clerk's copy of Sister Ivett's moth-ledgers with the sums re-done in a steadier hand, and a Ferryman's tariff, written fair, for carrying one lantern west and — the hand had added, in the margin, as an afterthought that was not an afterthought — bringing back whatever it was set down beside."
+            },
+            {
+              "type": "prose",
+              "caption": "",
+              "text": "\"Read it to Mother Sella first,\" Sef said. \"Then burn your copy. Then, if there's a third copying to be done, there's a fourth man in Gullhaven I have not met who will pay for it in old coin, and I should like to meet him and charge him extra for the suspense.\""
+            },
+            {
+              "type": "prose",
+              "caption": "",
+              "text": "Wren Halloway read the cipher aloud, because the book in its two hands had begun, that week, to write street-names in the same flat steadiness, and because reading aloud is how the temple proves a page is only a page. It was not only a page."
+            },
+            {
+              "type": "prose",
+              "caption": "",
+              "text": "The freight consultant had not been measuring lamp-oil. He had been measuring us, the way a spy measures a siege: streets dark, watches doubled, a flame burning lower, a king eleven hundred spending-plural of his name away. His masters kept their count in a counting-house at a quay they called the Hollow, in a port he named Stormhaven, and their tally-keeper was a woman named Kerrin of the Quays, who held the keys and the silence both. Twice the cipher broke its own discipline. Once, to write: the far lamp leans south at dusk, toward whatever is eating their flame. And once, on the last page, in a hand the Order's readers argued about for one whole night and then did not argue about again:"
+            },
+            {
+              "type": "prose",
+              "caption": "",
+              "text": "Grey lamp burns here without heat. Ours burns without oil. The moths faced west when she came about. Recommend they be asked what they are waiting for."
+            },
+            {
+              "type": "prose",
+              "caption": "",
+              "text": "\"He counted our dark streets,\" Sister Ivett said, \"and wrote down where the light had been. Mother, that is not a merchant's errand. That is a siege-map with the street names filed off.\""
+            },
+            {
+              "type": "prose",
+              "caption": "",
+              "text": "That night the temple book wrote the evening's entries an hour ahead of the lighters, as it had learned to do, and under Sister Ivett's honest count of seventy-one lamps it wrote a line in the steadier hand that no one in the temple admitted to, and that Mother Sella read standing up, with her hand flat on the page the way you hold a door against weather:"
+            },
+            {
+              "type": "prose",
+              "caption": "",
+              "text": "Sixty-one lamps lit on the road up. One lamp owed, entered. One lamp burning in a counting-house across the water, entered as leaning south."
+            },
+            {
+              "type": "prose",
+              "caption": "",
+              "text": "Wren looked at the entry a long time. \"It's keeping their lamp in our book,\" she said at last. \"The way theirs keeps ours. Two ledgers. Two shores. The same evening — except theirs is behind, Mother. Whose hand weighs more, when the count is wrong on purpose?\""
+            },
+            {
+              "type": "prose",
+              "caption": "",
+              "text": "\"Then we shall keep it wrong on purpose,\" said Mother Sella, and blew out the nearest candle, and stood a moment in the subtraction of light, listening to a temple that had made its decision the way temples do: quietly, and completely. \"Enter the far lamp as Unresolved. Enter the cipher as delivered. And Sister — from tonight, the moth-ledgers are kept in two copies, and the true one does not leave this room.\""
+            },
+            {
+              "type": "prose",
+              "caption": "",
+              "text": "---"
+            },
+            {
+              "type": "prose",
+              "caption": "",
+              "text": "End of Tale VI. The cipher is decoded in part: the far shore keeps a counting-house at Stormhaven, a tally-keeper named Kerrin of the Quays, and a grey lamp without heat; our Far Lantern leans south beside it. The full dossier is set down in the-far-shore-dossier.md."
+            },
+            {
+              "type": "prose",
+              "caption": "",
+              "text": "Next in the Chronicle: the spring Assize, the stair below the last dragon, and whatever answers when two lamps are set side by side."
+            }
+          ],
+          "threads": [
+            "Then we shall keep it wrong on purpose,\" said Mother Sella, and blew out the nearest candle, and stood a moment in the subtraction of light, listening to a temple that had made its decision the way temples do: quietly, and completely. \"Enter the far lamp as Unresolved.",
+            "Next in the Chronicle: the spring Assize, the stair below the last dragon, and whatever answers when two lamps are set side by side."
+          ],
+          "words": 733
         }
       ]
     },
@@ -2260,8 +2681,71 @@
                   "A throne filled, by promising the Marches rule it",
                   "The regency's legitimacy",
                   "The Marches; not officially a faction, obviously"
+                ],
+                [
+                  "The Ironkin Ledger Houses",
+                  "The Crown's paper honoured; the tolls and customs as security",
+                  "Default, debasement, and uncounted lamps",
+                  "Stonebridge mint; Ledger-Assessor Karga Ironvein in Council"
+                ],
+                [
+                  "The Council of Charters",
+                  "Old tolls unraised, new taxes refused, harvests unmustered",
+                  "The Regency's convenience",
+                  "Guildspeaker Mabs Till; Gullhaven, Stonebridge, Duskmere charters"
                 ]
               ]
+            },
+            {
+              "type": "table",
+              "caption": "Who holds what lever (the Crown's material base, 412 FY)",
+              "head": [
+                "Lever",
+                "Holder",
+                "Crown can / cannot"
+              ],
+              "rows": [
+                [
+                  "The strongbox & the budget",
+                  "Petra Vale, Keeper of the Ledger",
+                  "spends ordinary revenue; cannot survive winter without the bridge loan"
+                ],
+                [
+                  "The Host's payroll",
+                  "Ser Corwin Hale, Muster-Master",
+                  "musters the paid core; levies are capped at 30 harvest-safe days"
+                ],
+                [
+                  "The Emberwatch wall & levies",
+                  "Marshal Una Corvath — paid by the Crown, advanced by Duke Cassian",
+                  "the frontier holds; whose army the clans think they are in is open"
+                ],
+                [
+                  "Fen lamp-oil",
+                  "Duskmere's pressers and boat-companies",
+                  "the Order's grant buys it; winter prices double it"
+                ],
+                [
+                  "The bridge toll & the mint",
+                  "Ironkin Council at Stonebridge",
+                  "farmed, assayed and lent against — older than the kingdom's embarrassment"
+                ],
+                [
+                  "The Flame & the Oath",
+                  "Mother Sella and the Lantern Order",
+                  "no coronation, and no royal name to a wick, while the Flame burns low"
+                ],
+                [
+                  "Consent to new taxes",
+                  "The Council of Charters (Mabs Till)",
+                  "a lantern tax refused is a lantern tax that fails"
+                ]
+              ]
+            },
+            {
+              "type": "prose",
+              "caption": "Who holds what lever (the Crown's material base, 412 FY)",
+              "text": "The workings behind this table are set down in ../crown/: economy, treasury, military, politics & law — and run in ../tools/crown_ledger.py."
             },
             {
               "type": "prose",
@@ -2282,7 +2766,7 @@
             }
           ],
           "threads": [],
-          "words": 334
+          "words": 613
         },
         {
           "path": "people/notable-figures.md",
@@ -2414,6 +2898,30 @@
                   "Stranger out of Gullhaven, winter 412 FY; a cipher-writer with a flat accent",
                   "To know how long a lamp takes to die — and to be paid for knowing it",
                   "He bought the moth-ledgers' figures, walked and counted every dark street, and sailed on the winter tide. Someone across the sea is reading what he wrote"
+                ],
+                [
+                  "Petra Vale",
+                  "Keeper of the Crown Ledger (Lord Treasurer) in the Regency Council; carries the strongbox key",
+                  "A kingdom solvent in winter as well as on the year; the audit survived",
+                  "She has run the strongbox on a bridge loan against the harvest for three winters and told no one outside the Council how thin it is — 1,200 flames"
+                ],
+                [
+                  "Ser Corwin Hale",
+                  "Muster-Master of the Host; commands the household knights and the Lantern Road",
+                  "The Legion paid in full, the convoy doubled, the fyrd kept harvest-safe",
+                  "He calls the mountain road's keeping “outsourcing,” in private, and has begun paying one of Perrin Ash's lamp-men out of his own purse to go up and count"
+                ],
+                [
+                  "Mabs Till",
+                  "Guildspeaker of the Old Market, Aurenhold; speaks for the charters in Council",
+                  "Charters intact, tolls honestly farmed, no tax on the dark",
+                  "She killed the lantern tax in Council and owns the only refusal the guilds unanimously applauded — including the ones who wanted it"
+                ],
+                [
+                  "Ledger-Assessor Karga Ironvein",
+                  "Sits in the Regency Council for the Ironkin Council; counters the Toll Loan's audit",
+                  "The Crown's paper honoured, the bridge toll unfarmed by strangers, Kharr's law kept",
+                  "She has had every loan re-engrossed in both reigns' names — Rowan's and Cassian's — and keeps the drafts in a drawer she has never opened in company"
                 ]
               ]
             },
@@ -2424,7 +2932,7 @@
             }
           ],
           "threads": [],
-          "words": 866
+          "words": 1106
         },
         {
           "path": "people/royal-house.md",
@@ -2499,10 +3007,1084 @@
               "type": "prose",
               "caption": "The present crisis of succession",
               "text": "The kingdom waits, lights its streets at dusk, and pretends not to count the dark ones."
+            },
+            {
+              "type": "prose",
+              "caption": "How the Regency may lawfully spend",
+              "text": "A regency is a budget with a crown on it. Elira may spend the ordinary revenue (9,875 flames received in 412 FY), borrow seasonally against the harvest from the Ironkin Ledger Houses, muster the fyrd for thirty harvest-safe days, and keep the lanterns lit by honest purchase. She may not alienate Crown lands, debase the coin, raise a new tax without the Council of Charters, or spend a living royal name to a wick — the Order has read that rule aloud, and she has heard it read. The figures, the Host they pay for, and the argument over all of it are kept in ../crown/. Duke Cassian's counter-case — three years missing is vacant; come, let the High Assize say so — is set down there too, fairly, in ../crown/politics-law-and-succession.md."
             }
           ],
           "threads": [],
-          "words": 329
+          "words": 467
+        }
+      ]
+    },
+    {
+      "key": "crown",
+      "title": "Crown & Governance",
+      "holds": "How the kingdom runs — economy & trade, the Treasury Ledger, the Host, politics, law & succession. With a working model in tools/crown_ledger.py",
+      "documents": [
+        {
+          "path": "crown/README.md",
+          "url": "https://github.com/Aquaslopper/Erathor/blob/main/crown/README.md",
+          "siteUrl": "https://aquaslopper.github.io/Erathor/crown/README.md",
+          "shelf": "crown",
+          "title": "The Crown of Erathor — how the kingdom actually runs",
+          "summary": "For three years the kingdom has been all lanterns and no ledger: rumours on the street, tales by lamplight, and a throne everyone agrees is empty and no one agrees how to fill. This drawer is the other half of the kingdom — the part that feeds it, pays for it, defends it, and argues about who may lawfully do any of those things. A…",
+          "blocks": [
+            {
+              "type": "prose",
+              "caption": "",
+              "text": "For three years the kingdom has been all lanterns and no ledger: rumours on the street, tales by lamplight, and a throne everyone agrees is empty and no one agrees how to fill. This drawer is the other half of the kingdom — the part that feeds it, pays for it, defends it, and argues about who may lawfully do any of those things. A kingdom that shines from outside but is empty inside will never grow. Erathor is being filled in."
+            },
+            {
+              "type": "table",
+              "caption": "The four systems",
+              "head": [
+                "System",
+                "Scroll",
+                "What it settles"
+              ],
+              "rows": [
+                [
+                  "Economy & Trade",
+                  "economy-and-trade.md",
+                  "Coin, prices, wages, what each town makes and needs, the roads and convoys that carry it, guild charters, smuggling, Emberhost credit"
+                ],
+                [
+                  "Treasury & Finance",
+                  "treasury-and-finance.md",
+                  "The Crown Ledger for 412 FY, every tax and toll, the Ironkin loan, the seasonal cash crunch, the Dimming's surcharge"
+                ],
+                [
+                  "Military",
+                  "military-of-erathor.md",
+                  "The Host: garrisons, the Lantern Watch, the Emberwatch Legion, levies, the harbour cogs, signal lanterns — and who actually pays each soldier"
+                ],
+                [
+                  "Politics, Law & Succession",
+                  "politics-law-and-succession.md",
+                  "The Regency Council, the Council of Charters, five kinds of law, Duke Cassian's legal case, and the Assize that could end the Regency"
+                ]
+              ]
+            },
+            {
+              "type": "prose",
+              "caption": "The four systems",
+              "text": "A working model of all four lives in ../tools/crown_ledger.py — the same figures, runnable:"
+            },
+            {
+              "type": "pre",
+              "caption": "The four systems",
+              "lang": "",
+              "text": "python3 tools/crown_ledger.py                  # the winter 412 FY dashboard\npython3 tools/crown_ledger.py budget --season Spring\npython3 tools/crown_ledger.py prices emberwatch\npython3 tools/crown_ledger.py trade stonebridge\npython3 tools/crown_ledger.py muster\npython3 tools/crown_ledger.py simulate 8 --seed 412"
+            },
+            {
+              "type": "prose",
+              "caption": "The four systems",
+              "text": "Change a number in the tool, change it in the scrolls, and sign the Chronicle. Kharr's law: debts written, work finished."
+            },
+            {
+              "type": "table",
+              "caption": "The kingdom at a glance — winter, 412 FY",
+              "head": [
+                "Measure",
+                "Figure",
+                "Meaning"
+              ],
+              "rows": [
+                [
+                  "Crown revenue received",
+                  "197,500 lanterns (9,875 flames)",
+                  "Against 204,500 assessed — the Marches withhold 3,000, Feast collections have fallen 4,000 short"
+                ],
+                [
+                  "Crown spending",
+                  "190,500 lanterns (9,525 flames)",
+                  "A surplus of 7,000 lanterns a year — on paper"
+                ],
+                [
+                  "Strongbox reserve",
+                  "24,000 lanterns (1,200 flames)",
+                  "Under two months of spending. Winter alone runs 13,840 lanterns short"
+                ],
+                [
+                  "Paid soldiers of the Crown",
+                  "1,920, at 386 flames a month in cash",
+                  "Rations and quarters come in kind; see the Muster"
+                ],
+                [
+                  "Emberwatch grain",
+                  "2 months in store",
+                  "The eight-day convoy from the Crownlands is the frontier's lifeline"
+                ],
+                [
+                  "Fen lamp-oil reserve",
+                  "One winter, at double watches — just",
+                  "The Dimming burns money as well as light"
+                ],
+                [
+                  "Ironkin debt service",
+                  "23,000 lanterns a year",
+                  "The largest single creditor's bill after the army"
+                ]
+              ]
+            },
+            {
+              "type": "prose",
+              "caption": "The kingdom at a glance — winter, 412 FY",
+              "text": "In short: solvent on the year, starved in the winter. The Crown takes seasonal bridge loans against the harvest tax from the Ironkin Ledger Houses, pays the Emberwatch Legion in full because the clans notice everything, and cannot raise a new tax without consent it does not have. That is not a flaw in the design. That is the plot."
+            },
+            {
+              "type": "prose",
+              "caption": "New offices sworn in the third winter",
+              "text": "These offices stand behind the figures; their holders take rows in ../people/notable-figures.md:"
+            },
+            {
+              "type": "list",
+              "caption": "New offices sworn in the third winter",
+              "items": [
+                "Petra Vale, Keeper of the Crown Ledger (Lord Treasurer) — carries the strongbox key and the Council's bad news.",
+                "Ser Corwin Hale, Muster-Master of the Host — counts soldiers the way Petra counts coin, and quarrels with her about both.",
+                "Mabs Till, Guildspeaker of the Old Market — speaks for the charters in Council; a tax she refuses is a tax that fails.",
+                "Ledger-Assessor Karga Ironvein — sits in Council for the Ironkin Council, because the Crown's largest creditor does not lend to strangers. It lends to its own paperwork."
+              ]
+            },
+            {
+              "type": "list",
+              "caption": "Decisions still open (the threads bards are invited to pull)",
+              "items": [
+                "The Assize question — Duke Cassian petitions the High Assize of Aurel to declare the throne vacant. Seven judges, no body recovered, a nine-year-old who lights lamps by touching them.",
+                "The lantern tax — proposed, resented in advance, and refused for now in Tale V. Someone will propose it again.",
+                "Who pays the clan levies — if the Duke's silver musters the Marches and the Crown's does not, the soldiers know whose army they are in.",
+                "The Toll Loan — the Ironkin offer of winter 412 FY, secured on the Stonebridge toll and Gullhaven customs, with an audit clause. Signed in Tale V. Audited is another matter.",
+                "What a name is worth — the mountain lamps burn on the King's name, spent a speaking at a time. The Ledger cannot enter a name as income. Until now it has had to."
+              ]
+            }
+          ],
+          "threads": [],
+          "words": 801
+        },
+        {
+          "path": "crown/economy-and-trade.md",
+          "url": "https://github.com/Aquaslopper/Erathor/blob/main/crown/economy-and-trade.md",
+          "siteUrl": "https://aquaslopper.github.io/Erathor/crown/economy-and-trade.md",
+          "shelf": "crown",
+          "title": "Economy & Trade of Erathor",
+          "summary": "“An army marches on its stomach. A kingdom marches on its roads. A lantern, it turns out, marches on lamp-oil.” — Guildspeaker Mabs Till, first Council of the Ledger",
+          "blocks": [
+            {
+              "type": "prose",
+              "caption": "",
+              "text": "“An army marches on its stomach. A kingdom marches on its roads. A lantern, it turns out, marches on lamp-oil.” — Guildspeaker Mabs Till, first Council of the Ledger"
+            },
+            {
+              "type": "prose",
+              "caption": "",
+              "text": "Erathor is 412 years into an experiment its founder never wrote down: what holds a kingdom together when the miracle stops working? For four centuries the lanterns burned without oil, the roads were lit the whole way, and trade followed the light. Now the light is going out street by street, the oil must be bought in barrels, and every price in the kingdom has acquired a second price underneath it — what you pay in coin, and what you pay because the road is dark."
+            },
+            {
+              "type": "prose",
+              "caption": "",
+              "text": "This scroll sets down how money moves. The figures are the Crown Ledger's, and they run: python3 tools/crown_ledger.py prices ."
+            },
+            {
+              "type": "table",
+              "caption": "The coin",
+              "head": [
+                "Coin",
+                "Worth",
+                "Face",
+                "Struck at"
+              ],
+              "rows": [
+                [
+                  "Flame",
+                  "20 lanterns (200 bits)",
+                  "gold; a lantern over a rising sun",
+                  "Stonebridge mint, under Ironkin assay"
+                ],
+                [
+                  "Lantern",
+                  "10 bits",
+                  "silver; a lit lantern",
+                  "the same"
+                ],
+                [
+                  "Bit",
+                  "—",
+                  "copper; a thorn through a leaf (Syl's mark, on the Crown's smallest coin, by old custom)",
+                  "the same"
+                ]
+              ]
+            },
+            {
+              "type": "prose",
+              "caption": "The coin",
+              "text": "The mint is the kingdom's quietest battlefield. The Crown owns the right to coin; the Ironkin Council owns the assay, the dies and most of the bullion, and has done since Maud the Bridge-Builder “paid the Ironkin on time” in 99 FY (see the Royal House). A debased coin would be detected at Stonebridge within the week and remembered for a century. The Regency therefore cannot silently pay its way out of trouble — which is precisely why the Ironkin loan in treasury-and-finance.md carries an audit clause like a blade in a sleeve."
+            },
+            {
+              "type": "prose",
+              "caption": "The coin",
+              "text": "Old Ironkin coin still surfaces where it should not: under the stone at Perrin Ash's storm-store, a keg of oil taken each summer for three years and paid for in coin older than the kingdom's roads. Nobody at the Stonebridge mint will say whose striking it is. The Ledger lists it, correctly, as unexplained income, greatly appreciated."
+            },
+            {
+              "type": "table",
+              "caption": "What the kingdom makes, and what it begs",
+              "head": [
+                "Town",
+                "Export",
+                "Import",
+                "The catch"
+              ],
+              "rows": [
+                [
+                  "Aurenhold",
+                  "Government, guild teaching, horses, wards",
+                  "Nearly everything else",
+                  "The capital eats a province's grain and pays in prestige"
+                ],
+                [
+                  "Gullhaven",
+                  "Salt, smoked fish, leather, pilots, west goods",
+                  "Grain, timber, declared (and undeclared) luxuries",
+                  "Customs officers who can be reasoned with are a line item, not a joke"
+                ],
+                [
+                  "Stonebridge",
+                  "Ironvein steel, tools, mint coin, ropework",
+                  "Grain for the southern convoys; fen oil",
+                  "It sits on everyone else's road and charges accordingly"
+                ],
+                [
+                  "Duskmere",
+                  "Fen lamp-oil, reeds, leather, boats, poultices",
+                  "Grain, iron, salt",
+                  "The channels rearrange; so does the price of light"
+                ],
+                [
+                  "Highspire",
+                  "Trained sorcerers, spell components, books",
+                  "Grain, boots, more books",
+                  "Tuition is the largest invisible export in the kingdom"
+                ],
+                [
+                  "Thornrest",
+                  "Woodcraft, dyes, poison (beyond purchase)",
+                  "Iron, salt, grain in lean years",
+                  "Paid by treaty and courtesy, never by tax — Sable tried once"
+                ],
+                [
+                  "Emberwatch",
+                  "Ash-steel, brimstone, ash-glass, cheese, wool",
+                  "Grain above all; oil, timber, letters",
+                  "Two months of stores between it and hunger"
+                ]
+              ]
+            },
+            {
+              "type": "list",
+              "caption": "The three flows that matter",
+              "items": [
+                "Grain flows south. The Crownlands feed Aurenhold and, by the eight-day convoy through Stonebridge, Emberwatch. A late convoy is not a commercial mishap at the frontier; it is a siege the Below does not have to arrange. The Ledger's simulate rolls for exactly this.",
+                "Oil flows to the light. Duskmere presses fen lamp-oil from reed-seed and marsh fish. Since the Dimming, the Lantern Order buys it by the barrel at double watches, and its price rises every winter — at Emberwatch, a barrel costs half again what it costs at Duskmere, and no one blames the carter.",
+                "Steel flows everywhere. Ironvein iron becomes Stonebridge tools, Aurenhold swords, Emberwatch ash-steel (ash-steel itself is Marcher work, quenched in volcanic ash — the Marches export the blades and import the bread to eat beside them with)."
+              ]
+            },
+            {
+              "type": "prose",
+              "caption": "Prices a traveller can rely on",
+              "text": "Base prices, in lanterns; every town adjusts them, winter adjusts them again. The full tables, town by town and season by season, are produced by ../tools/crown_ledger.py."
+            },
+            {
+              "type": "table",
+              "caption": "Prices a traveller can rely on",
+              "head": [
+                "Good",
+                "Price",
+                "Where it is cheap / dear"
+              ],
+              "rows": [
+                [
+                  "Rye loaf · pint of ale",
+                  "2 bits",
+                  "dearest in winter, at Emberwatch"
+                ],
+                [
+                  "Inn bed · bowl of stew",
+                  "2 lanterns · 4 bits",
+                  "Highspire charges for the star-view"
+                ],
+                [
+                  "Sack of grain",
+                  "14 lanterns",
+                  "near 12 at harvest in the Crownlands; 40+ at Emberwatch in winter"
+                ],
+                [
+                  "Barrel of fen lamp-oil",
+                  "26 lanterns",
+                  "half again at Emberwatch; unsellable where no Order keeps lamps"
+                ],
+                [
+                  "Steel longsword",
+                  "6 flames",
+                  "Stonebridge 4½ flames; Thornrest will not sell fear at any price"
+                ],
+                [
+                  "Ash-steel dagger",
+                  "3 flames",
+                  "Emberwatch makes them; Stonebridge imports them dear"
+                ],
+                [
+                  "Healing draught (Body Lv. 2)",
+                  "1 flame 15 lanterns",
+                  "Duskmere poultices, 5 lanterns, are the poor kingdom's pharmacy"
+                ],
+                [
+                  "Spell-component pouch (Lv. 1)",
+                  "1 flame 10 lanterns",
+                  "Highspire sells at a student's discount, and knows it"
+                ],
+                [
+                  "Riding horse · mule",
+                  "45 flames · 20 flames",
+                  "Aurenhold's stables and Imogen the carter set the standard"
+                ],
+                [
+                  "Ferryman's crossing (Gullhaven)",
+                  "1 lantern",
+                  "Captain Sef charges extra for mysteries, and 2 for a mystery's luggage"
+                ]
+              ]
+            },
+            {
+              "type": "prose",
+              "caption": "Prices a traveller can rely on",
+              "text": "Wages, for calibration: a farm labourer earns a lantern a day in season plus food; a journeyman smith, three to five; a soldier of the Emberwatch Legion, three and a half a month in cash plus rations and quarters — see the Muster. A party that hires a boat in Duskmere for a day (6 lanterns, guide included) has spent a soldier's month of cash pay, which is why Widow Fen's boats are never empty of the desperate and the well-funded."
+            },
+            {
+              "type": "prose",
+              "caption": "Guilds: the kingdom's second government",
+              "text": "A guild charter in Erathor is not a licence to trade; it is a small piece of sovereignty — the right to set a quality floor, examine apprentices, muster its trained men in an emergency, and refuse a tax it calls unchartered. The charters of Stonebridge and Gullhaven predate the kingdom; the Crown senses, correctly, that raising their tolls is renegotiation, not administration."
+            },
+            {
+              "type": "list",
+              "caption": "Guilds: the kingdom's second government",
+              "items": [
+                "Craft guilds (smiths, boat-wrights, ropewalks) hold prices by holding quality, and hold quality by holding grudges. Master Tolka Ironvein at the bridge is the type: she can name every stone, and the toll book besides.",
+                "The magisters' guilds are the Conclave's local halls. Their real export is certified competence: a Body Lv. 2 draught at Duskmere is worth what it is because someone examined the maker.",
+                "The Ironkin Ledger Houses are banks in all but the word the Ironkin refuse to use for themselves. They hold the Crown's debt, farm the bridge toll, assay the coin and lend against harvests not yet cut. Their god's law — debts written, work finished — is enforceable in every court in the kingdom…"
+              ]
+            },
+            {
+              "type": "prose",
+              "caption": "Credit, debt, and the devil's terms",
+              "text": "Erathor runs on three kinds of credit:"
+            },
+            {
+              "type": "list",
+              "caption": "Credit, debt, and the devil's terms",
+              "items": [
+                "Ironkin credit — written, witnessed, at interest the Council calls modest and everyone else calls precise. Default is not forgiven; it is carried, with the carrying itemised.",
+                "Town credit — a carter's tab at the Keystone, a boat taken on Widow Fen's word. Small, fast, and socially enforced.",
+                "Emberhost credit — the Below does not invade; it contracts. An Emberhost lord's signature is the most reliable thing in the kingdom, which is precisely the problem. In the Marches, where the Below leaks, a devil's loan can be held up in a law court — and has been, twice, with results the songs…"
+              ]
+            },
+            {
+              "type": "list",
+              "caption": "Shadow trade",
+              "items": [
+                "Smuggling at Gullhaven pays a private tariff to customs officers “who can be reasoned with.” The Crown's honest customs yield (36,000 lanterns) and the smugglers' honest take are both larger than either admits.",
+                "West goods — glass beads and stranger wares arriving by hulls that filed no manifest — have appeared since the Grey Gull sailed. The Ledger records customs on the declared half.",
+                "Old coin for oil on the mountain road (Perrin Ash's storm-store) is shadow trade raised to sacrament: someone is provisioning a road the Crown has stopped paying to keep, and paying in coin from before the Regency, possibly from before Therion II. See Tale IV."
+              ]
+            },
+            {
+              "type": "prose",
+              "caption": "The Dimming as an economic event",
+              "text": "Strip the wonder away and the Dimming is a supply shock with a theology attached:"
+            },
+            {
+              "type": "list",
+              "caption": "The Dimming as an economic event",
+              "items": [
+                "Lantern Order costs have risen from 17,000 to 28,000 lanterns a year (oil, fen-pressing, double watches, relighting crews).",
+                "Feast of First Light collections have fallen from 9,000 to 5,000 — people give less to a flame they watch dying.",
+                "Winter prices for grain and lamp-oil spike at exactly the frontier towns least able to pay them.",
+                "Signal lanterns — military infrastructure — fail in the dark they were built to master. See the Muster."
+              ]
+            },
+            {
+              "type": "prose",
+              "caption": "The Dimming as an economic event",
+              "text": "And underneath it all, the mountain road states the kingdom's new economics in one line: lamps there burn on a name, a name is spent not borrowed, and the keeper has spoken the King's eleven hundred times. No ledger yet devised can enter a king's name under income. The Council of the Ledger, meeting in the third winter, was the first to try. See Tale V."
+            }
+          ],
+          "threads": [],
+          "words": 1680
+        },
+        {
+          "path": "crown/military-of-erathor.md",
+          "url": "https://github.com/Aquaslopper/Erathor/blob/main/crown/military-of-erathor.md",
+          "siteUrl": "https://aquaslopper.github.io/Erathor/crown/military-of-erathor.md",
+          "shelf": "crown",
+          "title": "The Military of Erathor — the Host, the Watch, and who pays them",
+          "summary": "“The Marches hold the only wall that has ever stopped the Below. They would like it noted that walls are not free.” — Marshal Una Corvath, Emberwatch, in every letter she has ever sent",
+          "blocks": [
+            {
+              "type": "prose",
+              "caption": "",
+              "text": "“The Marches hold the only wall that has ever stopped the Below. They would like it noted that walls are not free.” — Marshal Una Corvath, Emberwatch, in every letter she has ever sent"
+            },
+            {
+              "type": "prose",
+              "caption": "",
+              "text": "Erathor has no great standing army, and in 412 FY it cannot afford one. What it has is something older and more tangled: a paid core of 1,920 soldiers, a harvest-safe levy behind them, clan warriors who take their orders (and their pay) from their own halls, Fenling boat-soldiers who are a fleet and a constabulary at once, Sylvari Wardens who defend their wood and visit the kingdom's wars, and Free Companies who sell by the season to whoever's coin is cleanest. The figures below are the Muster's, and they run: python3 tools/crown_ledger.py muster."
+            },
+            {
+              "type": "prose",
+              "caption": "The paid core of the Crown",
+              "text": "Cash pay only — rations, quarters and horse-keep come in kind from granaries, towns, clans and guilds, and still cost the kingdom roughly half as much again as the coin."
+            },
+            {
+              "type": "table",
+              "caption": "The paid core of the Crown",
+              "head": [
+                "Unit",
+                "Station",
+                "Strength",
+                "Cash / month each",
+                "Commander"
+              ],
+              "rows": [
+                [
+                  "Lantern Watch",
+                  "Aurenhold",
+                  "300",
+                  "4 lanterns",
+                  "Captain Ysolde Mark"
+                ],
+                [
+                  "Household knights & lances",
+                  "Aurenhold / the Lantern Road",
+                  "120",
+                  "12 lanterns",
+                  "Ser Corwin Hale, Muster-Master"
+                ],
+                [
+                  "Bridge garrison",
+                  "Stonebridge",
+                  "180",
+                  "3½ lanterns",
+                  "Master Tolka Ironvein, bridge-warden"
+                ],
+                [
+                  "Harbour watch & marines",
+                  "Gullhaven",
+                  "220",
+                  "3½ lanterns",
+                  "Harbour-Master Ilsa Rook"
+                ],
+                [
+                  "Channel wardens",
+                  "Duskmere",
+                  "140",
+                  "2½ lanterns",
+                  "Widow Fen's boat-companies, by charter"
+                ],
+                [
+                  "Storm-lamp signal watch",
+                  "Highspire",
+                  "60",
+                  "3 lanterns",
+                  "Road-keeper Perrin Ash's lamp-men"
+                ],
+                [
+                  "Emberwatch Legion (core)",
+                  "Emberwatch",
+                  "900",
+                  "3½ lanterns",
+                  "Marshal Una Corvath"
+                ],
+                [
+                  "Total paid core",
+                  "",
+                  "1,920",
+                  "",
+                  "386 flames a month in cash"
+                ]
+              ]
+            },
+            {
+              "type": "prose",
+              "caption": "The paid core of the Crown",
+              "text": "That is 92,640 lanterns a year of pure cash payroll, inside the Treasury's military lines (road and town watches 46,000; Emberwatch subsidy 41,000; harbour and cogs 13,000; Free Company retainers 9,500). The arithmetic is tight enough to read by, which at Emberwatch is not a metaphor the garrison enjoys."
+            },
+            {
+              "type": "prose",
+              "caption": "The Emberwatch Legion — the wall that faces down",
+              "text": "The kingdom's one real army, garrisoning the only frontier where the enemy is underneath. Nine hundred core soldiers — legionaries, clan kin and miners under arms — hold the double wall built after the second Emberhost rising of 325 FY, patrol the Emberdeep shafts, and answer a Below-leak with sealed shafts, warded doors and Marshal Corvath's celebrated refusal to explain. Behind the core stand the Ashen Clan levies: 1,200–1,800 warriors mustered by the clan halls when the volcano stirs or the mine-carts arrive full. Here is the wound in the kingdom's side: the Crown subsidises the wall, but the Duke of the Marches advances the levies' pay — and soldiers, in every age, know whose coin mustered them. See politics-law-and-succession.md."
+            },
+            {
+              "type": "prose",
+              "caption": "The Lantern Watch & household knights",
+              "text": "Aurenhold's watch is a police force, a fire brigade and a royal guard in one blue coat, and since the Dimming it has acquired a fourth duty: standing at dark lanterns with a ladder and keeping the peace around frightened streets. The 120 household knights — the Crown's heavy cavalry and the escort of last resort — ride the Lantern Road under Ser Corwin Hale. It was a household escort that rode with Therion II to the Dragonspire Barrow in 409 FY. Kael Vane, who rode it and came back alone, now sells his sword to the Free Companies, which tells the Muster-Master everything about morale that a report would."
+            },
+            {
+              "type": "prose",
+              "caption": "Stonebridge — the garrison that guards a bridge and a bank",
+              "text": "The bridge garrison does not mainly guard against armies. It guards the toll, the mint road, the granary and the crossing — which is to say, it guards the kingdom's money in its most concentrated form. Beside it stand 80 Ironkin bridge guard, paid by the Ironkin Council, not the Crown: Kharr's law made legion. Master Tolka, bridge-warden, can name every stone in the bridge and one in the Ruins of Kharum she will not discuss after dark."
+            },
+            {
+              "type": "prose",
+              "caption": "Gullhaven — chain, cogs, and plausible deniability",
+              "text": "The harbour watch mans the chain across the harbour mouth, the signal lanterns along the breakwater, and the two Crown cogs that are the whole of Erathor's navy — patrol, tax escort and excuse for a harbour-master. (The Grey Gull was the Lantern Order's cog, not the Crown's; her loss is the Order's grief and the harbour's embarrassment.) Captain Sef's ferry is civilian. It is also, informally, the best intelligence service on the coast, and the Muster pays him in the only coin he accepts: questions, answered."
+            },
+            {
+              "type": "prose",
+              "caption": "Duskmere channel wardens",
+              "text": "Fenling boat-companies under charter: part navy, part coastguard, part rescue service for travellers whose guides have become ghosts. They are paid least in cash (2½ lanterns) and most in channel rights, which in Duskmere is the better half of the bargain. When the channels rearrange — as rumour insists they do — the wardens are the kingdom's first and sometimes only soldiers on the water."
+            },
+            {
+              "type": "prose",
+              "caption": "Highspire signal watch",
+              "text": "Sixty men keep the storm-lamps and the signal chain from Aurenhold to the mountain road: the kingdom's nervous system, lamp by lamp. Perrin Ash, road-keeper, has kept them thirty years; the oil goes out of his store each summer and old coin comes back under the stone, and he has never reported it. The Muster-Master calls this a supply irregularity. Everyone else has begun, quietly, to call it something else. See Tale IV."
+            },
+            {
+              "type": "prose",
+              "caption": "The Wardens (not the Crown's to command)",
+              "text": "Thornwood Wardens under Warden-Prime Alyss keep the wood's borders, escort treaty traffic, and — by the old treaty the Ledger values at 3,000 lanterns in kind — will turn out in force if the Thornwood itself is threatened or the kingdom's need is spoken politely, in daylight, by someone invited. They are not a Crown unit, cannot be mustered by proclamation, and have saved the kingdom twice while refusing, both times, to be thanked in writing."
+            },
+            {
+              "type": "table",
+              "caption": "Levies and hired swords",
+              "head": [
+                "Force",
+                "Strength",
+                "Terms — and the catch"
+              ],
+              "rows": [
+                [
+                  "Crownlands fyrd",
+                  "up to 3,000 for 30 days",
+                  "fed, not paid; harvest-safe only. A summer muster is a famine arranged by proclamation"
+                ],
+                [
+                  "Ashen Clan levies",
+                  "1,200–1,800",
+                  "mustered by the halls; paid — by whom is the whole argument"
+                ],
+                [
+                  "Ironkin bridge guard",
+                  "80",
+                  "Council-paid; owed to Kharr's law, stationed by treaty"
+                ],
+                [
+                  "Thornwood Wardens",
+                  "unnumbed, untalkative",
+                  "treaty service, invoked not ordered"
+                ],
+                [
+                  "Free Companies",
+                  "by the season",
+                  "retained only when sworn; clean exits guaranteed by contract, neutrality by temperament"
+                ]
+              ]
+            },
+            {
+              "type": "list",
+              "caption": "Logistics: where wars are actually lost",
+              "items": [
+                "Grain. Aurenhold holds four months of bread grain; Stonebridge three (it is the southern convoys' halfway house); Emberwatch two. The eight-day convoy from the Crownlands through Stonebridge to Emberwatch is the single most important military movement in the kingdom, and it is made of carts.",
+                "Oil. The Dimming is a logistics failure wearing a miracle's clothes. Signal chains, street lanterns and frontier lamps all burn fen oil now, and the kingdom's reserve is one winter at double watches — just.",
+                "The road up. The sixty-one lamps of the mountain road are kept, at present, by one unseen keeper spending a dead-or-missing king's name. No supply chain the Muster controls reaches lamp sixty-one. The Muster-Master has begun, in private, to call this “outsourcing.”"
+              ]
+            },
+            {
+              "type": "list",
+              "caption": "Threats, honestly ranked by the Muster-Master",
+              "items": [
+                "The Below, from underneath — Emberhost leaks at Emberwatch and the Emberdeep. The wall holds; the wall is not the danger. The danger is a contract signed in a lean winter.",
+                "A war the kingdom starts with itself — the Duke's new wall at Emberwatch faces the volcano, say his engineers. Marshal Corvath, who has read all his letters, is not reassured, and neither is the Muster-Master.",
+                "The dark itself — every fortress in Erathor assumes signal lanterns. The Dimming is unbuilding the assumption.",
+                "The sea — two cogs, one chain, one overdue Order cog, and rumours of a far shore whose counting-house lamp burns without oil. Whatever Alderich is, it has begun paying for counts of our dark streets. See the freight consultant in ../tavern/rumors.md.",
+                "Thornwolves. Always thornwolves, in proportion."
+              ]
+            }
+          ],
+          "threads": [],
+          "words": 1452
+        },
+        {
+          "path": "crown/politics-law-and-succession.md",
+          "url": "https://github.com/Aquaslopper/Erathor/blob/main/crown/politics-law-and-succession.md",
+          "siteUrl": "https://aquaslopper.github.io/Erathor/crown/politics-law-and-succession.md",
+          "shelf": "crown",
+          "title": "Politics, Law & Succession of Erathor",
+          "summary": "“A throne three years empty is empty.” — Duke Cassian of the Ashen Marches, who has not raised a banner. He has raised, pointedly, a new garrison wall.",
+          "blocks": [
+            {
+              "type": "prose",
+              "caption": "",
+              "text": "“A throne three years empty is empty.” — Duke Cassian of the Ashen Marches, who has not raised a banner. He has raised, pointedly, a new garrison wall."
+            },
+            {
+              "type": "prose",
+              "caption": "",
+              "text": "The Dimming is a mystery. The succession is an argument — and arguments, unlike mysteries, have procedures, precedents, money behind them, and losers. This scroll sets down who may lawfully do what, who is trying to change that, and what each faction stands to gain in coin, tolls and soldiers if it wins."
+            },
+            {
+              "type": "prose",
+              "caption": "The crown is a contract, not a chair",
+              "text": "The Lantern Oath (0 FY): so long as the lights of Aurenhold burn, the Crown holds. Erathor the First swore it before all four Elemental Courts at once; the First Flame is the coronation. By the Oath's own terms, no coronation may be held while the Flame burns low — and the Flame has burned lower every month for three years. The kingdom therefore has a legal problem wearing a sacred costume: it cannot crown the heir, it cannot declare the king dead (the Flame, which would know, does not say), and it cannot lawfully stop being governed. So it is governed by a Regency, which is to say by the argument below, held monthly, in a room with better chairs than the history books admit."
+            },
+            {
+              "type": "prose",
+              "caption": "The Regency Council — who sits, and what they can actually do",
+              "text": "Queen-Regent Elira chairs. She succeeded on Therion II's departure in 409 FY with a regency commission that has never been attacked in court, because attacking it in court is the Duke's chosen weapon and he prefers to choose the moment."
+            },
+            {
+              "type": "table",
+              "caption": "The Regency Council — who sits, and what they can actually do",
+              "head": [
+                "Seat",
+                "Holder",
+                "Lever they hold"
+              ],
+              "rows": [
+                [
+                  "Queen-Regent",
+                  "Elira, for Prince Rowan (9)",
+                  "ordinary revenue, appointments, the household, the seal"
+                ],
+                [
+                  "Keeper of the Crown Ledger",
+                  "Petra Vale",
+                  "the budget; refuses, with figures, what the Council cannot afford"
+                ],
+                [
+                  "Muster-Master",
+                  "Ser Corwin Hale",
+                  "the Host's readiness; cannot raise levies beyond the old limits without consent"
+                ],
+                [
+                  "Lantern-Keeper (ex officio)",
+                  "Mother Sella",
+                  "the Flame, the Order's word, and the reading of the Oath"
+                ],
+                [
+                  "Guildspeaker",
+                  "Mabs Till",
+                  "the charters' consent — a new tax she refuses is a tax that fails"
+                ],
+                [
+                  "Ledger-Assessor",
+                  "Karga Ironvein",
+                  "the Ironkin Council's credit, and its audit of the Crown"
+                ],
+                [
+                  "Ashen Marches",
+                  "Duke Cassian — by proxy, when it suits him",
+                  "the withheld tax, the clan levies' pay, the new wall"
+                ],
+                [
+                  "Conclave observer",
+                  "High Sorcerer Veska — when she attends",
+                  "the ley-lines' opinion, delivered as fact"
+                ]
+              ]
+            },
+            {
+              "type": "prose",
+              "caption": "What the Regent may and may not do",
+              "text": "May: spend ordinary revenue (taxes, tolls, customs as assessed); appoint officers; muster the fyrd for thirty harvest-safe days; contract the seasonal bridge loan; keep the lanterns lit by any honest purchase of fen oil."
+            },
+            {
+              "type": "prose",
+              "caption": "What the Regent may and may not do",
+              "text": "May not: alienate Crown lands; debase the coin; raise a new tax or toll beyond a three-year term without the Council of Charters; keep a levied army past its term; or — the clause everyone pretends is theology — spend a living royal name to a wick. The Order read that rule aloud in the temple this winter. The Queen has heard it read. She has not asked why."
+            },
+            {
+              "type": "prose",
+              "caption": "The Council of Charters",
+              "text": "Gullhaven, Stonebridge and Duskmere hold charters older than the kingdom; the craft guilds hold charters the kingdom granted and cannot now conveniently forget. Together they form the consent that stands between the Regency and most of its worse ideas. Its powers are dull and total: it can refuse a toll, a tax, a loan secured on a town's customs, and a muster that eats its harvest. Mabs Till speaks for it in Council, which is why the Guildspeaker's “no” in Tale V ended the lantern tax before the ink dried."
+            },
+            {
+              "type": "prose",
+              "caption": "Duke Cassian's case — make the man right about something",
+              "text": "His position, stated fairly:"
+            },
+            {
+              "type": "list",
+              "caption": "Duke Cassian's case — make the man right about something",
+              "items": [
+                "The King rode into the Dragonspire Barrow in 409 FY. No body, no return, no word for three years. In any Marcher hall, a man missing three winters is mourned, and his kin settle his debts.",
+                "The Flame burns low; by the Oath's own logic the Crown's light is failing. A throne that cannot be lit is, functionally, vacant — and a vacant throne invites worse claimants than cousins with engineering budgets.",
+                "The Marches pay their wall, their levies and their dead, and remit a tax to a court that cannot keep its own capital's streets lit. The withheld 3,000 lanterns are, in his telling, retained against a defence the Regency is not providing."
+              ]
+            },
+            {
+              "type": "prose",
+              "caption": "Duke Cassian's case — make the man right about something",
+              "text": "What he has done about it, also fairly: advanced clan pay (see the Muster), raised a new garrison wall — facing, his engineers insist, the volcano; Marshal Corvath, who reads his letters, notes the orientation anyway — and prepared a petition to the High Assize of Aurel asking it to declare the throne vacant and the succession open. He has not raised a banner. Banners are for men who intend to lose in the first month."
+            },
+            {
+              "type": "prose",
+              "caption": "The High Assize — seven judges, one missing king",
+              "text": "The Assize is Erathor's highest court: seven judges sworn before the First Flame, competent in Crown law, Ironkin debt law, and — by the Oath's strange residuum — in questions of the Flame itself. A vacancy petition is within its competence. That is the whole danger. If the Assize declares Therion II dead and the throne vacant, the Flame must somehow be satisfied (it is burning low), a successor must somehow be recognised (Prince Rowan is nine and lights lamps by touching them; Duke Cassian is forty-ish, victorious in the Marches, and next in the male line), and every contract, toll and loan in the kingdom must be re-read in the new reign's name — including the Ironkin paper, which Karga Ironvein has already had re-engrossed both ways, just in case."
+            },
+            {
+              "type": "prose",
+              "caption": "The High Assize — seven judges, one missing king",
+              "text": "Elira's counter-position is procedural, which in court is the strongest position there is: the King is delayed. No body, no vacancy. The Assize has not been petitioned to judgement yet, because the Duke wants the judgement to be unanswerable when it comes. Both sides are, in their way, waiting for a lamp to go out or come back. See Tale V for the winter the argument acquired a budget."
+            },
+            {
+              "type": "prose",
+              "caption": "Five laws, one kingdom",
+              "text": "Erathor is legally plural, and a traveller can commit three offences before breakfast by crossing a river:"
+            },
+            {
+              "type": "table",
+              "caption": "Five laws, one kingdom",
+              "head": [
+                "Law",
+                "Where",
+                "Signature rule"
+              ],
+              "rows": [
+                [
+                  "Crown law",
+                  "Crownlands, Aurenhold",
+                  "the Oath, the assize, the Regent's peace"
+                ],
+                [
+                  "Kharr's law",
+                  "Ironvein, and all written debt everywhere",
+                  "debts written are debts enforceable; unfinished work is sin"
+                ],
+                [
+                  "Marcher custom",
+                  "Ashen Marches, Emberwatch",
+                  "clan law, hall law; a borrowed sword is a borrowed obligation"
+                ],
+                [
+                  "Marsh law",
+                  "Duskmere channels",
+                  "channel rights, boat law; the water remembers, and so does the court"
+                ],
+                [
+                  "Wood law",
+                  "Thornwood",
+                  "a Sylvari's namesake tree harmed after death is murder in Sylvari law, and in Thornwood practice"
+                ]
+              ]
+            },
+            {
+              "type": "prose",
+              "caption": "Five laws, one kingdom",
+              "text": "Add the Lantern Order's sealing law (wards on barrows and Spires — break a seal and answer to Mother Sella) and the mysteries' many unwritten customs, and the Assize's docket explains itself."
+            },
+            {
+              "type": "table",
+              "caption": "Who gains what — the material stakes",
+              "head": [
+                "Faction",
+                "If the Regency holds",
+                "If Cassian is recognised"
+              ],
+              "rows": [
+                [
+                  "Ironkin Ledger Houses",
+                  "repaid on schedule; audit clause deepens their seat",
+                  "repaid by a Marcher crown that needs credit more, and pays for it"
+                ],
+                [
+                  "Ashen clans",
+                  "Crown subsidy to the wall, clan obligations to the halls",
+                  "their own Duke, their own paymaster, fewer letters from Aurenhold"
+                ],
+                [
+                  "Guilds & free towns",
+                  "charters intact, tolls negotiable",
+                  "charters renegotiated by a grateful sovereign — or examined by a needy one"
+                ],
+                [
+                  "Lantern Order",
+                  "a Regent who keeps the Flame politely",
+                  "a king who may ask the Flame questions louder"
+                ],
+                [
+                  "Conclave",
+                  "fees, students, non-interference",
+                  "the same, probably; Veska is backing the ley-lines"
+                ],
+                [
+                  "The far shore",
+                  "—",
+                  "— (see below)"
+                ]
+              ]
+            },
+            {
+              "type": "prose",
+              "caption": "The far shore, politically",
+              "text": "Someone across the western sea paid a cipher-writer a season's wages for Sister Ivett's moth-ledger figures, a count of every dark street in Aurenhold, and a written answer to how long does a lamp take to die? Whatever Alderich concludes, it concludes from domestic data: a kingdom whose army is underpaid in winter, whose frontier tax is withheld by its duke, whose lamps are going out in order. Erathor's politics are now being read, in cipher, in a hall across the water — which makes the Assize, the loan, and the lantern tax matters of foreign policy whether the Council likes it or not."
+            },
+            {
+              "type": "prose",
+              "caption": "The far shore, politically",
+              "text": "The Order's compiled answer — what the far shore knows of us, and where its count is stale — is kept in ../lore/the-far-shore-dossier.md."
+            }
+          ],
+          "threads": [],
+          "words": 1527
+        },
+        {
+          "path": "crown/treasury-and-finance.md",
+          "url": "https://github.com/Aquaslopper/Erathor/blob/main/crown/treasury-and-finance.md",
+          "siteUrl": "https://aquaslopper.github.io/Erathor/crown/treasury-and-finance.md",
+          "shelf": "crown",
+          "title": "Treasury & Finance of Erathor — the Crown Ledger, 412 FY",
+          "summary": "“The kingdom is solvent on the year and starved in the winter. If any member of this Council finds that comforting, he may have my strongbox key with my compliments.” — Petra Vale, Keeper of the Crown Ledger, first Council of the Ledger",
+          "blocks": [
+            {
+              "type": "prose",
+              "caption": "",
+              "text": "“The kingdom is solvent on the year and starved in the winter. If any member of this Council finds that comforting, he may have my strongbox key with my compliments.” — Petra Vale, Keeper of the Crown Ledger, first Council of the Ledger"
+            },
+            {
+              "type": "prose",
+              "caption": "",
+              "text": "The Treasury of Erathor is one strongbox, one mint account, one mountain of Ironkin paper, and a Keeper who counts lamps the way Sister Ivett counts moths — because since the Dimming, the two counts have become the same ledger. These are its figures for the third winter of the Dimming. They are computed, not invented: run ../tools/crown_ledger.py."
+            },
+            {
+              "type": "table",
+              "caption": "What the Crown receives (412 FY)",
+              "head": [
+                "Source",
+                "Assessed",
+                "Received",
+                "Note"
+              ],
+              "rows": [
+                [
+                  "Hearth-and-land tax, Crownlands direct",
+                  "84,000",
+                  "84,000",
+                  "paid largely in grain and kind at harvest"
+                ],
+                [
+                  "Gullhaven customs and port dues",
+                  "36,000",
+                  "36,000",
+                  "one-twelfth on imports; officers can be reasoned with"
+                ],
+                [
+                  "Mint seigniorage and Ironvein mining royalty",
+                  "21,000",
+                  "21,000",
+                  "struck at Stonebridge under Ironkin assay"
+                ],
+                [
+                  "Lantern Road tolls and Stonebridge bridge toll",
+                  "19,500",
+                  "19,500",
+                  "the bridge toll is farmed by the Ironkin Council"
+                ],
+                [
+                  "Guild charters, market tolls and assize fines",
+                  "13,500",
+                  "13,500",
+                  "old charters are hard to raise"
+                ],
+                [
+                  "Marches land tax and ash-steel royalty",
+                  "12,000",
+                  "9,000",
+                  "3,000 withheld — the Duke holds it against a vacant throne"
+                ],
+                [
+                  "Duskmere channel, reed-bed and boat dues",
+                  "6,500",
+                  "6,500",
+                  "Fenlings pay gladly in coin; the channels take some back"
+                ],
+                [
+                  "Feast of First Light collections",
+                  "9,000",
+                  "5,000",
+                  "falling since the Dimming began"
+                ],
+                [
+                  "Thornwood treaty (valued in kind)",
+                  "3,000",
+                  "3,000",
+                  "timber rights and wardens' service, not coin"
+                ],
+                [
+                  "Total",
+                  "204,500",
+                  "197,500",
+                  "9,875 flames received"
+                ]
+              ]
+            },
+            {
+              "type": "table",
+              "caption": "What the Crown spends (412 FY)",
+              "head": [
+                "Purpose",
+                "Lanterns",
+                "Note"
+              ],
+              "rows": [
+                [
+                  "Road garrisons, town watches and the Lantern Watch",
+                  "46,000",
+                  "cash payroll; rations from granaries and town stores"
+                ],
+                [
+                  "Emberwatch subsidy — the wall, and the Legion's core",
+                  "41,000",
+                  "Marshal Corvath is paid in full, or the clans notice"
+                ],
+                [
+                  "Lantern Order grant — oil, lighters, double watches",
+                  "28,000",
+                  "was 17,000 before the Dimming"
+                ],
+                [
+                  "Ironkin debt service",
+                  "23,000",
+                  "Therion I and II loans; Kharr forbids default"
+                ],
+                [
+                  "Granaries, roads, bridge and lantern-post upkeep",
+                  "15,000",
+                  "an unkept lantern-post is a dark mile"
+                ],
+                [
+                  "Harbour watch and the two Crown cogs",
+                  "13,000",
+                  "chain, signal lanterns, hulls"
+                ],
+                [
+                  "Court, Council, High Assize and messengers",
+                  "11,500",
+                  "ink, horses and patience"
+                ],
+                [
+                  "Muster retainers and the Free Companies",
+                  "9,500",
+                  "paid only when actually sworn"
+                ],
+                [
+                  "Diplomacy, Thornwood gifts, far-shore inquiry",
+                  "3,500",
+                  "small gifts, large meanings"
+                ],
+                [
+                  "Total",
+                  "190,500",
+                  "9,525 flames"
+                ]
+              ]
+            },
+            {
+              "type": "prose",
+              "caption": "What the Crown spends (412 FY)",
+              "text": "Surplus on the year: 7,000 lanterns. A healthy kingdom. A sick one, in winter:"
+            },
+            {
+              "type": "table",
+              "caption": "What the Crown spends (412 FY)",
+              "head": [
+                "Season",
+                "Received",
+                "Spent",
+                "Balance",
+                "Strongbox after"
+              ],
+              "rows": [
+                [
+                  "Winter 412",
+                  "39,500",
+                  "53,340",
+                  "−13,840",
+                  "10,160 (508 flames)"
+                ],
+                [
+                  "Spring 413",
+                  "39,500",
+                  "45,720",
+                  "−6,220",
+                  "3,940"
+                ],
+                [
+                  "Summer 413",
+                  "47,400",
+                  "45,720",
+                  "+1,680",
+                  "5,620"
+                ],
+                [
+                  "Autumn 413",
+                  "71,100",
+                  "45,720",
+                  "+25,380",
+                  "31,000"
+                ]
+              ]
+            },
+            {
+              "type": "prose",
+              "caption": "What the Crown spends (412 FY)",
+              "text": "(Season shares follow the Ledger tool; the Lantern Order's bill is the one line that grows each year the Dimming lasts.)"
+            },
+            {
+              "type": "prose",
+              "caption": "The winter problem",
+              "text": "Taxes are paid when things are harvested. Soldiers are paid every month. Lantern-oil burns fastest in the longest nights. So the Crown, rich in October and poor in February, does what every farmer in the Crownlands does: it borrows against the harvest from the Ironkin Ledger Houses at Stonebridge, and repays at the harvest. The loan is respectable, written, witnessed — and it is the reason an Ironkin Ledger-Assessor sits in the Regency Council. Credit has a seat at the table because credit has a claim on the table: the tolls, the customs, and, if the paper is read coldly, the bridge."
+            },
+            {
+              "type": "prose",
+              "caption": "The winter problem",
+              "text": "The strongbox opened winter 412 FY with 24,000 lanterns (1,200 flames) — less than two months of the kingdom's spending — after three years of paying for an expedition whose king did not return, a Dimming whose relighting crews work double watches, and a Marcher tax that arrives three-quarters written."
+            },
+            {
+              "type": "list",
+              "caption": "The debt",
+              "items": [
+                "Ironkin Ledger Houses: the Crown's working creditor. Debt service runs 23,000 lanterns a year against the Therion I Storm Peaks loans and Therion II's expedition borrowing. The interest is precise; the patience is real but itemised. In the third winter the Houses offered a Toll Loan: new money…",
+                "The Duke's rival paper. Duke Cassian does not lend to the Crown; he advances pay to Ashen clan levies in the Marches and calls it a gift. In the Ledger tool's forecast this recurs like a tolling bell — because politically it is one. A clan that takes the Duke's silver in February musters for the…",
+                "Emberhost paper. Not the Crown's — yet. Marcher contracts with the Below circulate in Emberwatch at a discount nobody in Aurenhold will quote aloud.",
+                "Debts owed to the Crown are mostly grain, owed by villages after a bad year, and collected at a rate Petra Vale calls “aspirational.”"
+              ]
+            },
+            {
+              "type": "list",
+              "caption": "Taxes the kingdom refuses",
+              "items": [
+                "A lantern tax (a hearth-and-lamp levy to fund relighting) was proposed in the third winter and refused within the hour — not on arithmetic but on legitimacy: taxing people for light that is dying taxes them for the Crown's failure. Mabs Till's guilds would have fought it in every market in the…",
+                "Thornwood tax. Tried by Sable the Quiet in 62 FY. Once. The treaty value carried in the Ledger (3,000, in kind) is what the wood permits a grateful kingdom to record.",
+                "Debasement. Ruled out by assay, custom and Kharr's law besides. The Ironkin would know in a week.",
+                "Selling the bridge toll outright to the Ironkin Council: offered, debated, refused — the bridge is older than the kingdom and the Crown's name on its toll book is older than the Regency's embarrassment."
+              ]
+            },
+            {
+              "type": "pre",
+              "caption": "How money actually reaches a soldier, a road, a lamp",
+              "lang": "",
+              "text": "Harvest tax (grain) ──► granaries at Aurenhold, Stonebridge\nCustoms & tolls (coin) ──► strongbox ──► payroll (cash, monthly)\nIronkin bridge loans ──► strongbox (winter) ──► repaid at harvest\nFeast collections ──► Lantern Order grant ──► fen oil, lighters\nFen oil (Duskmere) ──► Order stores ──► streets, roads, signals\nGrain convoy (Stonebridge ──► Emberwatch, 8 days) ──► the wall"
+            },
+            {
+              "type": "prose",
+              "caption": "How money actually reaches a soldier, a road, a lamp",
+              "text": "Every arrow on that diagram is a place where the Dimming, the weather, the Duke, or a late convoy can put a hand. The Treasury's whole craft, in 412 FY, is keeping all six arrows flying at once with 1,200 flames of slack."
+            }
+          ],
+          "threads": [],
+          "words": 1231
         }
       ]
     },
@@ -2963,6 +4545,19 @@
               ]
             },
             {
+              "type": "list",
+              "caption": "The Crown's work (economy, treasury, host & council)",
+              "items": [
+                "Ride the grain convoy south — Emberwatch holds two months of stores, Stonebridge three, and the eight-day convoy is the frontier's lifeline. The Council has doubled it. A story, or a road with bad weather in it. See ../crown/military-of-erathor.md.",
+                "Audit the audit — the Toll Loan puts an Ironkin assessor beside Petra Vale's strongbox, counting lamps with Sister Ivett. Count with them, or against them. A story.",
+                "Whose silver musters the clans? — Duke Cassian advances clan pay and calls it a gift. In a hall in the Marches, watch who the levies cheer. A story.",
+                "The spring Assize — seven judges, a vacancy petition no one has yet dared bring to judgement, and a nine-year-old who lights lamps by touch. Sit in the court, or outside it. A story, and a ruling the kingdom cannot unwrite.",
+                "A lamp entered as owed — the temple book has begun entering lamps paid, and one as owed. Find the lamp, or the debtor. A story. See Tale V.",
+                "Price the dark — run ../tools/crown_ledger.py prices for a town in winter, and write the scene where that price is paid by someone who cannot. A story, with figures.",
+                "Decode the rest of the cipher — Captain Sef delivered the freight consultant's packet; forty-one pages decoded in part name Kerrin of the Quays and the Nightscale. The rest is flat, patient, and waiting. A story, with a cipher. See Tale VI."
+              ]
+            },
+            {
               "type": "prose",
               "caption": "Completed",
               "text": "~~1. What does the second hand write next? — Done: Tale II, What the Second Hand Writes Next.~~"
@@ -2976,7 +4571,7 @@
           "threads": [
             "Invent a tavern rumour — add it to rumors.md, marked Unresolved. The kingdom will argue about it for you."
           ],
-          "words": 762
+          "words": 1016
         },
         {
           "path": "tavern/rumors.md",
@@ -3010,7 +4605,10 @@
                 "The name is the oil. Unresolved — and the Order will not say it aloud. The lamps on the mountain road burn with dry reservoirs and black wicks; the keeper's own book says a lamp takes one speaking of the King's name, that she has spoken it eleven hundred times, and that it is thinner every time.…",
                 "The sixty-second lamp. Unresolved. The temple book has written a lamp that does not exist: the sixty-second, past the mouth of the Barrow, at the head of a stair that goes down and west. Beneath it, in the second hand, one line: light it. No one has built that lamp. Someone has been asked to. —…",
                 "A lamp in a counting-house. Unresolved. The far-shore entries copied out of the mountain book describe a lamp that burns with no oil, set beside a grey lamp that gives no heat, in a counting-house at a quay they call the Hollow — with a black scale nailed above the beam, and a room of men who will…",
-                "A door that pays. Unresolved. A lighter's apprentice reports that the door in Gullhaven harbour has begun making sounds at slack water — and that somebody has already offered to pay for it, quietly, in Ashen Marches coin. No one will say whether the coin came up the coast or down it. — Rolled at…"
+                "A door that pays. Unresolved. A lighter's apprentice reports that the door in Gullhaven harbour has begun making sounds at slack water — and that somebody has already offered to pay for it, quietly, in Ashen Marches coin. No one will say whether the coin came up the coast or down it. — Rolled at…",
+                "The lamp-penny that died in Council. Unresolved. A tax of one bit a hearth to pay for relighting was proposed in the third winter and refused within the hour — the guildspeaker killed it herself so it would be done properly. Half the Old Market still argues the arithmetic. — Heard at the Lantern's…",
+                "The Duke's silver. Unresolved. Ashen clan levies at Emberwatch were paid through the winter in Marches silver — a gift, his factor calls it — and Marshal Corvath has begun keeping two columns in her letters: who paid, and who was cheered. — Heard at the Last Wall.",
+                "A lamp entered as owed. Unresolved. The temple book, which now writes the Lantern Quarter an hour ahead of the lighters, entered seventy-one lamps lit, nine paid for in old coin — and one as owed. The Keeper of the Crown Ledger laughed and called it the year's first asset. — Heard at the Temple of…"
               ]
             },
             {
@@ -3033,9 +4631,1001 @@
             "The name is the oil. Unresolved — and the Order will not say it aloud. The lamps on the mountain road burn with dry reservoirs and black wicks; the keeper's own book says a lamp takes one speaking of the King's name, that she has spoken it eleven hundred times, and that it is thinner every time.…",
             "The sixty-second lamp. Unresolved. The temple book has written a lamp that does not exist: the sixty-second, past the mouth of the Barrow, at the head of a stair that goes down and west. Beneath it, in the second hand, one line: light it. No one has built that lamp. Someone has been asked to. —…",
             "A lamp in a counting-house. Unresolved. The far-shore entries copied out of the mountain book describe a lamp that burns with no oil, set beside a grey lamp that gives no heat, in a counting-house at a quay they call the Hollow — with a black scale nailed above the beam, and a room of men who will…",
-            "A door that pays. Unresolved. A lighter's apprentice reports that the door in Gullhaven harbour has begun making sounds at slack water — and that somebody has already offered to pay for it, quietly, in Ashen Marches coin. No one will say whether the coin came up the coast or down it. — Rolled at…"
+            "A door that pays. Unresolved. A lighter's apprentice reports that the door in Gullhaven harbour has begun making sounds at slack water — and that somebody has already offered to pay for it, quietly, in Ashen Marches coin. No one will say whether the coin came up the coast or down it. — Rolled at…",
+            "The lamp-penny that died in Council. Unresolved. A tax of one bit a hearth to pay for relighting was proposed in the third winter and refused within the hour — the guildspeaker killed it herself so it would be done properly. Half the Old Market still argues the arithmetic. — Heard at the Lantern's…",
+            "The Duke's silver. Unresolved. Ashen clan levies at Emberwatch were paid through the winter in Marches silver — a gift, his factor calls it — and Marshal Corvath has begun keeping two columns in her letters: who paid, and who was cheered. — Heard at the Last Wall.",
+            "A lamp entered as owed. Unresolved. The temple book, which now writes the Lantern Quarter an hour ahead of the lighters, entered seventy-one lamps lit, nine paid for in old coin — and one as owed. The Keeper of the Crown Ledger laughed and called it the year's first asset. — Heard at the Temple of…"
           ],
-          "words": 967
+          "words": 1150
+        }
+      ]
+    },
+    {
+      "key": "data",
+      "title": "Structured Data",
+      "holds": "The machine-readable codex — towns, economy, people, spells, quests & rumours as JSON, generated from the scrolls and the Ledger (never hand-edited)",
+      "documents": [
+        {
+          "path": "data/README.md",
+          "url": "https://github.com/Aquaslopper/Erathor/blob/main/data/README.md",
+          "siteUrl": "https://aquaslopper.github.io/Erathor/data/README.md",
+          "shelf": "data",
+          "title": "The Machine-Readable Codex — data/",
+          "summary": "The same kingdom, in sums a machine can count. The rival kingdom keeps its figures by hand, in its own JSON, copied from its scrolls and drifting from them the moment a bard edits either. Erathor does it the Ironkin way: debts written once, in one place, then read wherever they are needed.",
+          "blocks": [
+            {
+              "type": "prose",
+              "caption": "",
+              "text": "The same kingdom, in sums a machine can count. The rival kingdom keeps its figures by hand, in its own JSON, copied from its scrolls and drifting from them the moment a bard edits either. Erathor does it the Ironkin way: debts written once, in one place, then read wherever they are needed."
+            },
+            {
+              "type": "prose",
+              "caption": "How it is made",
+              "text": "Every file here is generated by ../tools/build_codex_data.py:"
+            },
+            {
+              "type": "list",
+              "caption": "How it is made",
+              "items": [
+                "Money (economy.json, the price tables in towns.json, military.json) is computed from ../tools/crown_ledger.py — the single source of monetary truth.",
+                "People, spells, artifacts, creatures, factions, quests and rumours are parsed out of the markdown scrolls themselves (people/notable-figures.md, magic/spells-and-artifacts.md, bestiary/creatures.md, people/factions-and-guilds.md, tavern/quest-board.md, tavern/rumors.md)."
+              ]
+            },
+            {
+              "type": "prose",
+              "caption": "How it is made",
+              "text": "Never hand-edit a file in this drawer. Change the scroll or the Ledger tool, then run:"
+            },
+            {
+              "type": "pre",
+              "caption": "How it is made",
+              "lang": "",
+              "text": "python3 tools/build_codex_data.py           # rebuild data/*.json\npython3 tools/build_codex_data.py --check   # exit 1 if data/ is stale"
+            },
+            {
+              "type": "list",
+              "caption": "What reads it",
+              "items": [
+                "The Atlas & Codex website: global search across the kingdom, the market-price explorer in the Crown section, and the tavern rumour-roller all fetch these files at runtime.",
+                "Any bard's tool, now or unborn. The keeper only asks that new readings be computed, not copied — Kharr's law applies to data: written once, finished, and kept true."
+              ]
+            },
+            {
+              "type": "table",
+              "caption": "What reads it",
+              "head": [
+                "File",
+                "Contents",
+                "Source of truth"
+              ],
+              "rows": [
+                [
+                  "economy.json",
+                  "currency, the 412 FY treasury, goods, seasonal price modifiers, wages",
+                  "tools/crown_ledger.py"
+                ],
+                [
+                  "towns.json",
+                  "the seven towns: trade, garrisons, price modifiers",
+                  "tools/crown_ledger.py"
+                ],
+                [
+                  "military.json",
+                  "units, levies, stores, payroll totals",
+                  "tools/crown_ledger.py"
+                ],
+                [
+                  "people.json",
+                  "22 notable figures with wants & secrets",
+                  "people/notable-figures.md"
+                ],
+                [
+                  "spells.json",
+                  "21 workings across the Seven Schools, each with its price; 7 great artifacts",
+                  "magic/spells-and-artifacts.md"
+                ],
+                [
+                  "creatures.json",
+                  "the bestiary, threat-rated",
+                  "bestiary/creatures.md"
+                ],
+                [
+                  "factions.json",
+                  "10 factions & the Crown's 7 levers",
+                  "people/factions-and-guilds.md"
+                ],
+                [
+                  "quests.json",
+                  "the quest board, numbered",
+                  "tavern/quest-board.md"
+                ],
+                [
+                  "rumours.json",
+                  "the tavern rumours with status & source",
+                  "tavern/rumors.md"
+                ]
+              ]
+            }
+          ],
+          "threads": [],
+          "words": 337
+        },
+        {
+          "path": "data/creatures.json",
+          "url": "https://github.com/Aquaslopper/Erathor/blob/main/data/creatures.json",
+          "siteUrl": "https://aquaslopper.github.io/Erathor/data/creatures.json",
+          "shelf": "data",
+          "title": "Creatures",
+          "summary": "Structured game data: 8 creatures.",
+          "blocks": [
+            {
+              "type": "table",
+              "caption": "Creatures",
+              "head": [
+                "Creature",
+                "Habitat",
+                "Threat",
+                "Notes"
+              ],
+              "rows": [
+                [
+                  "Lantern Moth",
+                  "Around lit lanterns, kingdom-wide",
+                  "🌱 Harmless",
+                  "Drinks light. A street with moths is a street still connected to the Flame — their absence is news"
+                ],
+                [
+                  "Thornwolf",
+                  "Thornwood & the west",
+                  "☠☠",
+                  "Pack hunter with bark-dark hide. Never hunts in lamplight, even a candle's — one of the wood's old bargains"
+                ],
+                [
+                  "Stoneback",
+                  "Crownlands farmland",
+                  "🌱–☠",
+                  "A boar the size of a cart, hide like schist. Farmers' archenemy; spring Roast Day's hero"
+                ],
+                [
+                  "Mire Lurker",
+                  "Duskmere channels",
+                  "☠☠☠",
+                  "Long-armed, patient, excellent at waiting. The Fenlings leave it offerings and call this diplomacy"
+                ],
+                [
+                  "Ember Imp",
+                  "Where the Below leaks",
+                  "☠☠",
+                  "Small devil of the Emberhost. Grants small wishes at large prices; collectible debts are its whole hobby"
+                ],
+                [
+                  "Ash-Goat",
+                  "Ashen Marches",
+                  "🌱",
+                  "Horned, unbothered, and the Marches' economy. Milk like smoked honey. Do not insult it"
+                ],
+                [
+                  "Ruin Golem",
+                  "Vael ruins & Spires",
+                  "☠☠☠☠",
+                  "Stone servant still on patrol. Cannot be bargained with, only rerouted — its orders are older than the kingdom"
+                ],
+                [
+                  "Tide Serpent",
+                  "The western sea, rarely",
+                  "☠☠☠",
+                  "Seen once a generation, usually as a storm asking a question. Mora's priests say pay it respect and pass the story on"
+                ]
+              ]
+            }
+          ],
+          "threads": [],
+          "words": 287
+        },
+        {
+          "path": "data/economy.json",
+          "url": "https://github.com/Aquaslopper/Erathor/blob/main/data/economy.json",
+          "siteUrl": "https://aquaslopper.github.io/Erathor/data/economy.json",
+          "shelf": "data",
+          "title": "Economy",
+          "summary": "Structured game data: 3 currency, 20 goods, 4 wages.",
+          "blocks": [
+            {
+              "type": "table",
+              "caption": "Currency",
+              "head": [
+                "Name"
+              ],
+              "rows": [
+                [
+                  "flame"
+                ],
+                [
+                  "lantern"
+                ],
+                [
+                  "bit"
+                ]
+              ]
+            },
+            {
+              "type": "table",
+              "caption": "Goods",
+              "head": [
+                "Name"
+              ],
+              "rows": [
+                [
+                  "Rye loaf"
+                ],
+                [
+                  "Pint of ale"
+                ],
+                [
+                  "Inn bed for the night"
+                ],
+                [
+                  "Bowl of stew and bread"
+                ],
+                [
+                  "Sack of grain"
+                ],
+                [
+                  "Barrel of lamp-oil (fen-pressed)"
+                ],
+                [
+                  "Keg of smithing nails"
+                ],
+                [
+                  "Steel longsword, plain"
+                ],
+                [
+                  "Healing poultice, Duskmere-made"
+                ],
+                [
+                  "Healing draught (Body guild, Lv. 2)"
+                ],
+                [
+                  "Level-1 spell-component pouch"
+                ],
+                [
+                  "Spellbook, first-year (used)"
+                ],
+                [
+                  "Boat hire with Fenling guide"
+                ],
+                [
+                  "Ferry crossing, Gullhaven pilot"
+                ],
+                [
+                  "Riding horse, sound"
+                ],
+                [
+                  "Mule with pack-saddle"
+                ],
+                [
+                  "Ash-steel dagger"
+                ],
+                [
+                  "Thornwood woodcraft cup (bring your own iron to trade)"
+                ],
+                [
+                  "Smoked fish, Tidewater"
+                ],
+                [
+                  "West goods — glass bead, far-shore make (rumoured origin)"
+                ]
+              ]
+            },
+            {
+              "type": "table",
+              "caption": "Wages",
+              "head": [
+                "Work",
+                "Lanterns Per Day",
+                "Note",
+                "Lanterns Per Month",
+                "Lanterns"
+              ],
+              "rows": [
+                [
+                  "farm labourer, in season",
+                  "1",
+                  "plus food",
+                  "",
+                  ""
+                ],
+                [
+                  "journeyman smith",
+                  "3–5",
+                  "",
+                  "",
+                  ""
+                ],
+                [
+                  "soldier of the Host (cash only)",
+                  "",
+                  "rations and quarters in kind; see data/military.json",
+                  "2.5–12 by arm",
+                  ""
+                ],
+                [
+                  "boat hire with Fenling guide, per day",
+                  "",
+                  "",
+                  "",
+                  "6"
+                ]
+              ]
+            }
+          ],
+          "threads": [],
+          "words": 864
+        },
+        {
+          "path": "data/factions.json",
+          "url": "https://github.com/Aquaslopper/Erathor/blob/main/data/factions.json",
+          "siteUrl": "https://aquaslopper.github.io/Erathor/data/factions.json",
+          "shelf": "data",
+          "title": "Factions",
+          "summary": "Structured game data: 10 factions, 7 levers.",
+          "blocks": [
+            {
+              "type": "table",
+              "caption": "Factions",
+              "head": [
+                "Faction",
+                "Stands For",
+                "Against",
+                "Entry Point"
+              ],
+              "rows": [
+                [
+                  "The Crown (Regency)",
+                  "Order, the Lantern Road, the Oath",
+                  "Duke Cassian's impatience; an empty treasury of certainty",
+                  "Aurenhold, Palace Hill"
+                ],
+                [
+                  "The Lantern Order",
+                  "Keeping the Flame and the wards",
+                  "The Below; everyone who cuts corners on a sealing",
+                  "Any Aurel temple; Mother Sella"
+                ],
+                [
+                  "The Conclave of Spires",
+                  "Study, the ley-lines, Highspire",
+                  "The Order's theology; students' life expectancy",
+                  "Highspire & Aurenhold guildhalls"
+                ],
+                [
+                  "The Thornwood Wardens",
+                  "The forest and the border-paths",
+                  "Loggers, poachers, travellers with many questions",
+                  "Thornrest, if invited"
+                ],
+                [
+                  "The Ironkin Council",
+                  "Kharr's law: debts written, work finished",
+                  "Whoever is late paying this season",
+                  "Stonebridge, the mines"
+                ],
+                [
+                  "The Ashen Clans",
+                  "The Marches, their own halls, quiet",
+                  "Being governed from four hundred miles away",
+                  "Emberwatch & the clan-halls"
+                ],
+                [
+                  "The Free Companies",
+                  "Coin, comradeship, clean exits",
+                  "Staying bought",
+                  "Every tavern. Bring money and discretion"
+                ],
+                [
+                  "Duke Cassian's Party",
+                  "A throne filled, by promising the Marches rule it",
+                  "The regency's legitimacy",
+                  "The Marches; not officially a faction, obviously"
+                ],
+                [
+                  "The Ironkin Ledger Houses",
+                  "The Crown's paper honoured; the tolls and customs as security",
+                  "Default, debasement, and uncounted lamps",
+                  "Stonebridge mint; Ledger-Assessor Karga Ironvein in Council"
+                ],
+                [
+                  "The Council of Charters",
+                  "Old tolls unraised, new taxes refused, harvests unmustered",
+                  "The Regency's convenience",
+                  "Guildspeaker Mabs Till; Gullhaven, Stonebridge, Duskmere charters"
+                ]
+              ]
+            },
+            {
+              "type": "table",
+              "caption": "Levers",
+              "head": [
+                "Lever",
+                "Holder",
+                "Crown"
+              ],
+              "rows": [
+                [
+                  "The strongbox & the budget",
+                  "Petra Vale, Keeper of the Ledger",
+                  "spends ordinary revenue; cannot survive winter without the bridge loan"
+                ],
+                [
+                  "The Host's payroll",
+                  "Ser Corwin Hale, Muster-Master",
+                  "musters the paid core; levies are capped at 30 harvest-safe days"
+                ],
+                [
+                  "The Emberwatch wall & levies",
+                  "Marshal Una Corvath — paid by the Crown, advanced by Duke Cassian",
+                  "the frontier holds; whose army the clans think they are in is open"
+                ],
+                [
+                  "Fen lamp-oil",
+                  "Duskmere's pressers and boat-companies",
+                  "the Order's grant buys it; winter prices double it"
+                ],
+                [
+                  "The bridge toll & the mint",
+                  "Ironkin Council at Stonebridge",
+                  "farmed, assayed and lent against — older than the kingdom's embarrassment"
+                ],
+                [
+                  "The Flame & the Oath",
+                  "Mother Sella and the Lantern Order",
+                  "no coronation, and no royal name to a wick, while the Flame burns low"
+                ],
+                [
+                  "Consent to new taxes",
+                  "The Council of Charters (Mabs Till)",
+                  "a lantern tax refused is a lantern tax that fails"
+                ]
+              ]
+            }
+          ],
+          "threads": [],
+          "words": 479
+        },
+        {
+          "path": "data/military.json",
+          "url": "https://github.com/Aquaslopper/Erathor/blob/main/data/military.json",
+          "siteUrl": "https://aquaslopper.github.io/Erathor/data/military.json",
+          "shelf": "data",
+          "title": "Military",
+          "summary": "Structured game data: 7 units, 5 levies, 5 supply.",
+          "blocks": [
+            {
+              "type": "table",
+              "caption": "Units",
+              "head": [
+                "Unit",
+                "Station",
+                "Strength",
+                "Cash Pay Per Month",
+                "Commander"
+              ],
+              "rows": [
+                [
+                  "Lantern Watch",
+                  "Aurenhold",
+                  "300",
+                  "4.0",
+                  "Captain Ysolde Mark"
+                ],
+                [
+                  "Household knights and lances",
+                  "Aurenhold / Stonebridge road",
+                  "120",
+                  "12.0",
+                  "Ser Corwin Hale, Muster-Master"
+                ],
+                [
+                  "Bridge garrison",
+                  "Stonebridge",
+                  "180",
+                  "3.5",
+                  "Bridge-warden Master Tolka Ironvein"
+                ],
+                [
+                  "Harbour watch and marines",
+                  "Gullhaven",
+                  "220",
+                  "3.5",
+                  "Harbour-Master Ilsa Rook"
+                ],
+                [
+                  "Channel wardens",
+                  "Duskmere",
+                  "140",
+                  "2.5",
+                  "Widow Fen's boat-companies, by charter"
+                ],
+                [
+                  "Storm-lamp signal watch",
+                  "Highspire",
+                  "60",
+                  "3.0",
+                  "Road-keeper Perrin Ash's lamp-men"
+                ],
+                [
+                  "Emberwatch Legion (core)",
+                  "Emberwatch",
+                  "900",
+                  "3.5",
+                  "Marshal Una Corvath"
+                ]
+              ]
+            },
+            {
+              "type": "table",
+              "caption": "Levies",
+              "head": [
+                "Force",
+                "Strength",
+                "Terms"
+              ],
+              "rows": [
+                [
+                  "Crownlands fyrd",
+                  "up to 3,000 for 30 days",
+                  "fed, not paid; harvest-safe muster only"
+                ],
+                [
+                  "Ashen Clan levies",
+                  "1,200–1,800 when the halls muster",
+                  "paid — by whom is the whole argument"
+                ],
+                [
+                  "Ironkin bridge guard",
+                  "80 at Stonebridge",
+                  "paid by the Ironkin Council, not the Crown"
+                ],
+                [
+                  "Thornwood Wardens",
+                  "unnumbed, and not talkative about it",
+                  "treaty service — the wood defended, the kingdom visited"
+                ],
+                [
+                  "Free Companies",
+                  "by the season, by the sword",
+                  "retained only when sworn; Kael Vane commands his own"
+                ]
+              ]
+            },
+            {
+              "type": "table",
+              "caption": "Supply",
+              "head": [
+                "Place",
+                "Stores"
+              ],
+              "rows": [
+                [
+                  "Aurenhold granary",
+                  "4 months of bread grain"
+                ],
+                [
+                  "Stonebridge granary",
+                  "3 months — the Emberwatch convoy's halfway house"
+                ],
+                [
+                  "Emberwatch stores",
+                  "2 months; the eight-day convoy from the Crownlands is its lifeline"
+                ],
+                [
+                  "Gullhaven salt stores",
+                  "salt for a season's fish; customs in kind"
+                ],
+                [
+                  "Fen lamp-oil, kingdom reserve",
+                  "one winter at double watches — just"
+                ]
+              ]
+            }
+          ],
+          "threads": [],
+          "words": 335
+        },
+        {
+          "path": "data/people.json",
+          "url": "https://github.com/Aquaslopper/Erathor/blob/main/data/people.json",
+          "siteUrl": "https://aquaslopper.github.io/Erathor/data/people.json",
+          "shelf": "data",
+          "title": "People",
+          "summary": "Structured game data: 22 people.",
+          "blocks": [
+            {
+              "type": "table",
+              "caption": "People",
+              "head": [
+                "Name"
+              ],
+              "rows": [
+                [
+                  "Queen-Regent Elira"
+                ],
+                [
+                  "Prince Rowan (9)"
+                ],
+                [
+                  "Duke Cassian"
+                ],
+                [
+                  "Mother Sella"
+                ],
+                [
+                  "Wren Halloway (17)"
+                ],
+                [
+                  "Kael Vane (26)"
+                ],
+                [
+                  "Brenna Marlow"
+                ],
+                [
+                  "Avran of Aurenhold"
+                ],
+                [
+                  "Perrin Ash"
+                ],
+                [
+                  "Mira Quill (22)"
+                ],
+                [
+                  "Brother Tomas"
+                ],
+                [
+                  "High Sorcerer Veska"
+                ],
+                [
+                  "Master Tolka Ironvein"
+                ],
+                [
+                  "Marshal Una Corvath"
+                ],
+                [
+                  "Warden-Prime Alyss"
+                ],
+                [
+                  "Sister Ivett"
+                ],
+                [
+                  "Cleric Oren Tallow"
+                ],
+                [
+                  "The freight consultant (name unrecorded)"
+                ],
+                [
+                  "Petra Vale"
+                ],
+                [
+                  "Ser Corwin Hale"
+                ],
+                [
+                  "Mabs Till"
+                ],
+                [
+                  "Ledger-Assessor Karga Ironvein"
+                ]
+              ]
+            }
+          ],
+          "threads": [],
+          "words": 1099
+        },
+        {
+          "path": "data/quests.json",
+          "url": "https://github.com/Aquaslopper/Erathor/blob/main/data/quests.json",
+          "siteUrl": "https://aquaslopper.github.io/Erathor/data/quests.json",
+          "shelf": "data",
+          "title": "Quests",
+          "summary": "Structured game data: 26 quests.",
+          "blocks": [
+            {
+              "type": "table",
+              "caption": "Quests",
+              "head": [
+                "Title",
+                "Text"
+              ],
+              "rows": [
+                [
+                  "The King's return road",
+                  "— Kael Vane rode it. Write the expedition, or the standard-bearer's descent, or the cleric who never came back. A story, from any one voice."
+                ],
+                [
+                  "A lantern that must not go out",
+                  "— Prince Rowan's gift is becoming public. Who offers to teach him? Who offers to use him? A story."
+                ],
+                [
+                  "The return road, half-written",
+                  "— The temple book wrote the Dragonspire return road, lamp by lamp, ending in one name: Brenna Marlow. It has now begun walking the road upward, and the road is found kept by a hand no one has seen for three years. Find…"
+                ],
+                [
+                  "The sixty-second lamp",
+                  "— The book has written a lamp that does not exist: past the Barrow's mouth, at the head of a stair that goes down and west. Beneath it: light it. Somebody must build it. A story, and a climb."
+                ],
+                [
+                  "What the temple spends when the name is spent",
+                  "— Lamps on the mountain burn on the King's name, one speaking to a wick, and the name is thinner each year. The Order will not say it aloud. A story, or a Council scene in the Palace."
+                ],
+                [
+                  "The name is the oil — resolve it",
+                  "— Can a lamp be lit on another name? A dead king's? A living boy's? Prince Rowan's? A story, and a terrible question."
+                ],
+                [
+                  "Below the last dragon",
+                  "— the Barrow's mouth has been described, and the stair past it goes down and west. Map the stair. (Danger ☠☠☠☠. It will not stay unmapped.)"
+                ],
+                [
+                  "A town of your own",
+                  "— follow the five doors in ../geography/towns.md. Inn, tavern, smithy, shop, temple. A place."
+                ],
+                [
+                  "A dungeon never described",
+                  "— give it a guardian with a want, a price, and a way out. A place."
+                ],
+                [
+                  "Vael door, Gullhaven harbour",
+                  "— Mira Quill stole its handle. Somebody has to open the door. A story."
+                ],
+                [
+                  "Widow Fen has a priest",
+                  "— Brother Tomas has been inside the Sunken Temple. Write the descent. A story."
+                ],
+                [
+                  "Duke Cassian, in his own words",
+                  "— make him right about something. A portrait."
+                ],
+                [
+                  "Road-keeper Perrin Ash",
+                  "— thirty years of storm-lamps, and oil taken from his store for three summers. Who did he see, and why will he not say? A story."
+                ],
+                [
+                  "Invent a tavern rumour",
+                  "— add it to rumors.md, marked Unresolved. The kingdom will argue about it for you."
+                ],
+                [
+                  "Name a shop, a spell, a dish, a ferry",
+                  "— and say what it costs. One line in the right drawer."
+                ],
+                [
+                  "Roll the rumour generator",
+                  "— run ../tools/tavern_rumor.py, take the rumour it gives you, and pin the better version to the board."
+                ],
+                [
+                  "The Grey Gull's answer",
+                  "— Avran of Aurenhold sailed west from Gullhaven with a lantern of the Lantern Quarter and has not returned. The mountain book writes of a keeper from the west standing in a counting-house door. Write the crossing, the…"
+                ],
+                [
+                  "What the far shore says of us",
+                  "— Rumours over there speak of Erathor's dying lanterns, a king in a barrow, a boy who lights lamps by touch. Resolve one from this side of the water. A rumour."
+                ],
+                [
+                  "The freight consultant",
+                  "— a stranger bought the moth-ledgers' figures, counted every dark street in Aurenhold, and wrote it in cipher for someone across the sea. Find out who paid him, or write what his masters now believe of us. A story — and…"
+                ],
+                [
+                  "Ride the grain convoy south",
+                  "— Emberwatch holds two months of stores, Stonebridge three, and the eight-day convoy is the frontier's lifeline. The Council has doubled it. A story, or a road with bad weather in it. See ../crown/military-of-erathor.md."
+                ],
+                [
+                  "Audit the audit",
+                  "— the Toll Loan puts an Ironkin assessor beside Petra Vale's strongbox, counting lamps with Sister Ivett. Count with them, or against them. A story."
+                ],
+                [
+                  "Whose silver musters the clans?",
+                  "— Duke Cassian advances clan pay and calls it a gift. In a hall in the Marches, watch who the levies cheer. A story."
+                ],
+                [
+                  "The spring Assize",
+                  "— seven judges, a vacancy petition no one has yet dared bring to judgement, and a nine-year-old who lights lamps by touch. Sit in the court, or outside it. A story, and a ruling the kingdom cannot unwrite."
+                ],
+                [
+                  "A lamp entered as owed",
+                  "— the temple book has begun entering lamps paid, and one as owed. Find the lamp, or the debtor. A story. See Tale V."
+                ],
+                [
+                  "Price the dark",
+                  "— run ../tools/crown_ledger.py prices for a town in winter, and write the scene where that price is paid by someone who cannot. A story, with figures."
+                ],
+                [
+                  "Decode the rest of the cipher",
+                  "— Captain Sef delivered the freight consultant's packet; forty-one pages decoded in part name Kerrin of the Quays and the Nightscale. The rest is flat, patient, and waiting. A story, with a cipher. See Tale VI."
+                ]
+              ]
+            }
+          ],
+          "threads": [],
+          "words": 1014
+        },
+        {
+          "path": "data/rumours.json",
+          "url": "https://github.com/Aquaslopper/Erathor/blob/main/data/rumours.json",
+          "siteUrl": "https://aquaslopper.github.io/Erathor/data/rumours.json",
+          "shelf": "data",
+          "title": "Rumours",
+          "summary": "Structured game data: 19 rumours.",
+          "blocks": [
+            {
+              "type": "table",
+              "caption": "Rumours",
+              "head": [
+                "Title",
+                "Text"
+              ],
+              "rows": [
+                [
+                  "The Feast flame that never arrived.",
+                  "Unresolved. This year's Feast of First Light procession reached Stonebridge with an unlit lantern, though the carrier swears he lit it at Aurenhold and guarded it all the way. — Heard at the Keystone."
+                ],
+                [
+                  "The child in the Thornwood.",
+                  "Unresolved. A human child walked out of the wood last spring holding a lantern that has not gone out since. Warden-Prime Alyss found her, and has said nothing since. — Heard at Thornrest's longhouse."
+                ],
+                [
+                  "Mira Quill's door-handle.",
+                  "Unresolved. The Vael door in Gullhaven harbour gets heavier every year its salvaged handle is kept inland. Captain Sef charges extra when passengers ask. — Heard at the Gull & Anchor."
+                ],
+                [
+                  "The mine-cart from the Emberdeep.",
+                  "Unresolved. A full cart arrived at the surface with nobody pushing; the manifest says it left empty. Marshal Corvath has sealed the shaft and, unusually, declined to explain. — Heard at the Last Wall."
+                ],
+                [
+                  "Lanterns relight when the King's name is spoken.",
+                  "Confirmed — see Tale I. Wren Halloway said it, at the market cross, and the Quarter relit."
+                ],
+                [
+                  "The Prince lights lanterns by touch.",
+                  "Unresolved — and therefore dangerous. The Lantern Order watches. Duke Cassian's agents, if anyone were asking, also watch. — Heard everywhere, denied in Palace Hill."
+                ],
+                [
+                  "A moth-count is a war-count.",
+                  "Unresolved. Where lantern-moths have vanished, the Order says, the Flame's reach has been cut — not blown out. Cut things have cutters. — Heard from Mother Sella's own ment collectors, who now keep ledgers of absences."
+                ],
+                [
+                  "The Hollow Tower has a new top floor.",
+                  "Unresolved. High Sorcerer Veska's entrance exam asked about a door that did not exist yet. This year's students are advised not to count floors from inside. — Heard at the Falling Star, Highspire."
+                ],
+                [
+                  "The book writes the road.",
+                  "Confirmed — see Tale II and Tale IV. The Quarter's lantern-book, kept in two hands at the Temple of Aurel, wrote the Dragonspire road lamp by lamp, and then began to walk it upward, an hour ahead of the lighters."
+                ],
+                [
+                  "The far shore.",
+                  "Unresolved. A rumour comes up the Tidewater Coast of a shore beyond the western sea — a kingdom whose king's sigil is a tree entwined with a crown, where a grey lamp burns without heat and a lake shows fates. The…"
+                ],
+                [
+                  "The man who counted the lamps.",
+                  "Unresolved. A stranger spent the turn of the month at the Gull & Anchor, papered as a freight consultant, with an accent flat as a table. He bought a harbour clerk's copy of the moth-ledgers for more than a season's…"
+                ],
+                [
+                  "The road keeps itself.",
+                  "Unresolved. Oil has been taken out of Road-keeper Perrin Ash's storm-store below Highspire each summer for three years — a keg at a time, never more — with old Ironkin coin left under the stone in payment. Perrin has…"
+                ],
+                [
+                  "The name is the oil.",
+                  "Unresolved — and the Order will not say it aloud. The lamps on the mountain road burn with dry reservoirs and black wicks; the keeper's own book says a lamp takes one speaking of the King's name, that she has spoken it…"
+                ],
+                [
+                  "The sixty-second lamp.",
+                  "Unresolved. The temple book has written a lamp that does not exist: the sixty-second, past the mouth of the Barrow, at the head of a stair that goes down and west. Beneath it, in the second hand, one line: light it. No…"
+                ],
+                [
+                  "A lamp in a counting-house.",
+                  "Unresolved. The far-shore entries copied out of the mountain book describe a lamp that burns with no oil, set beside a grey lamp that gives no heat, in a counting-house at a quay they call the Hollow — with a black…"
+                ],
+                [
+                  "A door that pays.",
+                  "Unresolved. A lighter's apprentice reports that the door in Gullhaven harbour has begun making sounds at slack water — and that somebody has already offered to pay for it, quietly, in Ashen Marches coin. No one will say…"
+                ],
+                [
+                  "The lamp-penny that died in Council.",
+                  "Unresolved. A tax of one bit a hearth to pay for relighting was proposed in the third winter and refused within the hour — the guildspeaker killed it herself so it would be done properly. Half the Old Market still…"
+                ],
+                [
+                  "The Duke's silver.",
+                  "Unresolved. Ashen clan levies at Emberwatch were paid through the winter in Marches silver — a gift, his factor calls it — and Marshal Corvath has begun keeping two columns in her letters: who paid, and who was cheered.…"
+                ],
+                [
+                  "A lamp entered as owed.",
+                  "Unresolved. The temple book, which now writes the Lantern Quarter an hour ahead of the lighters, entered seventy-one lamps lit, nine paid for in old coin — and one as owed. The Keeper of the Crown Ledger laughed and…"
+                ]
+              ]
+            }
+          ],
+          "threads": [],
+          "words": 1400
+        },
+        {
+          "path": "data/spells.json",
+          "url": "https://github.com/Aquaslopper/Erathor/blob/main/data/spells.json",
+          "siteUrl": "https://aquaslopper.github.io/Erathor/data/spells.json",
+          "shelf": "data",
+          "title": "Spells",
+          "summary": "Structured game data: 7 artifacts.",
+          "blocks": [
+            {
+              "type": "table",
+              "caption": "Artifacts",
+              "head": [
+                "Name"
+              ],
+              "rows": [
+                [
+                  "The First Lantern"
+                ],
+                [
+                  "Dawnbrand"
+                ],
+                [
+                  "The Chalice of Tides"
+                ],
+                [
+                  "The Key of Vael"
+                ],
+                [
+                  "Crown of Thorns"
+                ],
+                [
+                  "The Far Lantern"
+                ],
+                [
+                  "The Expedition Book"
+                ]
+              ]
+            }
+          ],
+          "threads": [],
+          "words": 864
+        },
+        {
+          "path": "data/towns.json",
+          "url": "https://github.com/Aquaslopper/Erathor/blob/main/data/towns.json",
+          "siteUrl": "https://aquaslopper.github.io/Erathor/data/towns.json",
+          "shelf": "data",
+          "title": "Towns",
+          "summary": "Structured game data: 7 towns.",
+          "blocks": [
+            {
+              "type": "table",
+              "caption": "Towns",
+              "head": [
+                "Name"
+              ],
+              "rows": [
+                [
+                  "Aurenhold"
+                ],
+                [
+                  "Gullhaven"
+                ],
+                [
+                  "Stonebridge"
+                ],
+                [
+                  "Duskmere"
+                ],
+                [
+                  "Highspire (Spirefall)"
+                ],
+                [
+                  "Thornrest"
+                ],
+                [
+                  "Emberwatch"
+                ]
+              ]
+            }
+          ],
+          "threads": [],
+          "words": 523
         }
       ]
     }
@@ -3081,6 +5671,27 @@
       "document": "Tale IV — The First Lantern Up",
       "path": "stories/tale-004-the-first-lantern-up.md",
       "url": "https://github.com/Aquaslopper/Erathor/blob/main/stories/tale-004-the-first-lantern-up.md",
+      "siteUrl": "https://aquaslopper.github.io/Erathor/#tale"
+    },
+    {
+      "text": "Next in the Chronicle: the spring Assize, the stair below the last dragon, and whatever has been keeping the mountain road on old coin for three years.",
+      "document": "Tale V — The Ledger of Lamps",
+      "path": "stories/tale-005-the-ledger-of-lamps.md",
+      "url": "https://github.com/Aquaslopper/Erathor/blob/main/stories/tale-005-the-ledger-of-lamps.md",
+      "siteUrl": "https://aquaslopper.github.io/Erathor/#tale"
+    },
+    {
+      "text": "Then we shall keep it wrong on purpose,\" said Mother Sella, and blew out the nearest candle, and stood a moment in the subtraction of light, listening to a temple that had made its decision the way temples do: quietly, and completely. \"Enter the far lamp as Unresolved.",
+      "document": "Tale VI — The Cipher of the Grey Gull",
+      "path": "stories/tale-006-the-cipher-of-the-grey-gull.md",
+      "url": "https://github.com/Aquaslopper/Erathor/blob/main/stories/tale-006-the-cipher-of-the-grey-gull.md",
+      "siteUrl": "https://aquaslopper.github.io/Erathor/#tale"
+    },
+    {
+      "text": "Next in the Chronicle: the spring Assize, the stair below the last dragon, and whatever answers when two lamps are set side by side.",
+      "document": "Tale VI — The Cipher of the Grey Gull",
+      "path": "stories/tale-006-the-cipher-of-the-grey-gull.md",
+      "url": "https://github.com/Aquaslopper/Erathor/blob/main/stories/tale-006-the-cipher-of-the-grey-gull.md",
       "siteUrl": "https://aquaslopper.github.io/Erathor/#tale"
     },
     {
@@ -3183,6 +5794,27 @@
     },
     {
       "text": "A door that pays. Unresolved. A lighter's apprentice reports that the door in Gullhaven harbour has begun making sounds at slack water — and that somebody has already offered to pay for it, quietly, in Ashen Marches coin. No one will say whether the coin came up the coast or down it. — Rolled at…",
+      "document": "Rumours of Erathor",
+      "path": "tavern/rumors.md",
+      "url": "https://github.com/Aquaslopper/Erathor/blob/main/tavern/rumors.md",
+      "siteUrl": "https://aquaslopper.github.io/Erathor/tavern/rumors.md"
+    },
+    {
+      "text": "The lamp-penny that died in Council. Unresolved. A tax of one bit a hearth to pay for relighting was proposed in the third winter and refused within the hour — the guildspeaker killed it herself so it would be done properly. Half the Old Market still argues the arithmetic. — Heard at the Lantern's…",
+      "document": "Rumours of Erathor",
+      "path": "tavern/rumors.md",
+      "url": "https://github.com/Aquaslopper/Erathor/blob/main/tavern/rumors.md",
+      "siteUrl": "https://aquaslopper.github.io/Erathor/tavern/rumors.md"
+    },
+    {
+      "text": "The Duke's silver. Unresolved. Ashen clan levies at Emberwatch were paid through the winter in Marches silver — a gift, his factor calls it — and Marshal Corvath has begun keeping two columns in her letters: who paid, and who was cheered. — Heard at the Last Wall.",
+      "document": "Rumours of Erathor",
+      "path": "tavern/rumors.md",
+      "url": "https://github.com/Aquaslopper/Erathor/blob/main/tavern/rumors.md",
+      "siteUrl": "https://aquaslopper.github.io/Erathor/tavern/rumors.md"
+    },
+    {
+      "text": "A lamp entered as owed. Unresolved. The temple book, which now writes the Lantern Quarter an hour ahead of the lighters, entered seventy-one lamps lit, nine paid for in old coin — and one as owed. The Keeper of the Crown Ledger laughed and called it the year's first asset. — Heard at the Temple of…",
       "document": "Rumours of Erathor",
       "path": "tavern/rumors.md",
       "url": "https://github.com/Aquaslopper/Erathor/blob/main/tavern/rumors.md",
