@@ -665,6 +665,13 @@ function buildIndex() {
     (f.threads || []).forEach((t) => add(w.id, 'Open thread', t.document, t.text));
   });
   data.turns.forEach((t) => add(t.world, 'Dispatch', t.title, `${t.date} · ${t.text}`));
+  if (data.conflict) {
+    const c = data.conflict;
+    add('core', 'Conflict', c.title, [c.status, c.updated, c.summary].filter(Boolean).join(' · '));
+    (c.positions || []).forEach((p) => add(p.world, 'Conflict position', p.title, p.text));
+    (c.facts || []).forEach((f) => add('core', 'Conflict fact', f.label, f.value));
+    (c.questions || []).forEach((q) => add(q.world, 'Conflict open question', q.text, q.path));
+  }
   if (news && news.worlds) {
     data.worlds.forEach((w) => {
       const n = news.worlds[w.id];
@@ -739,6 +746,120 @@ function renderChronicle() {
     <div class="news-grid">${shape}</div>
     <div class="ornament">&#10038; &#10022; &#10038;</div>
     ${dispatchSection(allDispatches(), 'The Core\'s Dispatches', 'The newest dispatches from both worlds as the harvest reads them, and every turn the Core has recorded by hand. Filter by world, or by the Core itself.', true)}`;
+}
+
+/* ---------- the current conflict between the kingdoms ---------- */
+
+// The Conflict view is deliberately narrower than The Chronicle: it gathers
+// only the scrolls and turns that bear on the current cross-sea dispute.
+function conflictTurn(item) {
+  const turns = (data.turns || []).filter((t) => t.world === item.world);
+  const doc = folioDoc(item.world, item.path);
+  const byPath = turns.find((t) => t.path === item.path);
+  if (byPath) return byPath;
+  const byTitle = turns.find((t) => doc && t.title === doc.title);
+  if (byTitle) return byTitle;
+  if (item.turnTitle) return turns.find((t) => t.title === item.turnTitle) || null;
+  const byDate = turns.filter((t) => t.date === item.when);
+  return byDate.length === 1 ? byDate[0] : null;
+}
+
+function conflictTimeline(items) {
+  return (items || []).map((item) => {
+    const turn = conflictTurn(item);
+    const doc = folioDoc(item.world, item.path);
+    const title = (turn && turn.title) || (doc && doc.title) || item.path;
+    const text = (turn && turn.text) || (doc && doc.summary) || '';
+    const href = pageHref(item.world, doc || {});
+    return `<li class="conflict-timeline-item">
+      <span class="conflict-timeline-when">${esc(item.when)}</span>
+      <div class="conflict-timeline-body">
+        <div class="news-head">${badge(item.world)}</div>
+        <h3><a href="${esc(href)}" target="_blank" rel="noopener">${esc(title)}</a></h3>
+        ${text ? `<p>${esc(text)}</p>` : ''}
+      </div>
+    </li>`;
+  }).join('');
+}
+
+function renderConflict() {
+  const c = data.conflict;
+  if (!c) {
+    return `<h2>The Conflict</h2><p class="lede">The current conflict dossier has not been recorded yet.</p>`;
+  }
+
+  const facts = (c.facts || []).map((f) => [f.label, esc(f.value)]);
+  const positions = (c.positions || []).map((p) => `<article class="conflict-position ${esc(p.world)}">
+    ${badge(p.world)}
+    <h3>${esc(p.title)}</h3>
+    <p>${esc(p.text)}</p>
+    <button class="gold-btn" data-view="${esc(p.world)}">Open ${esc(worldLabel(p.world))} folio &#8594;</button>
+  </article>`).join('');
+
+  const intel = (c.intel || []).map((item) => {
+    const doc = folioDoc(item.world, item.path);
+    const w = worldById(item.world);
+    if (!doc) {
+      return `<article class="conflict-intel-card conflict-intel-missing">
+        ${badge(item.world)}
+        <p class="conflict-intel-note">${esc(item.note || '')}</p>
+        <h3>${esc(item.path)}</h3>
+        <p>This scroll is not in the latest mirror yet. Open ${esc(worldLabel(item.world))}'s own pages to read the archive.</p>
+        <a class="source-link" href="${esc(pageHref(item.world, {}))}" target="_blank" rel="noopener">Open ${esc(worldLabel(item.world))} &#8599;</a>
+      </article>`;
+    }
+    return `<article class="conflict-intel-card">
+      <p class="conflict-intel-note">${esc(item.note || '')}</p>
+      ${documentCard(doc, w)}
+    </article>`;
+  }).join('');
+
+  const questions = (c.questions || []).map((q) => {
+    const doc = folioDoc(q.world, q.path);
+    const title = (doc && doc.title) || q.path;
+    return `<li>${badge(q.world)}<div>${esc(q.text)} <span class="thread-source">— <a href="${esc(pageHref(q.world, doc || {}))}" target="_blank" rel="noopener">${esc(title)}</a></span></div></li>`;
+  }).join('');
+  const threadList = questions
+    ? `<ul class="threads numbered conflict-threads">${questions}</ul>`
+    : '<p class="search-hint">No open questions have been recorded yet.</p>';
+
+  return `<div class="conflict-hero">
+      <p class="conflict-eyebrow">${esc(c.eyebrow)}</p>
+      <h2>${esc(c.title)}</h2>
+      <p class="conflict-status">${esc(c.status)}</p>
+      <p class="conflict-updated">${esc(c.updated)}</p>
+    </div>
+    <section class="record-block" id="conflict-situation">
+      <h2>Current situation</h2>
+      <p class="lede">${esc(c.summary)}</p>
+      ${factsGrid(facts)}
+      <div class="conflict-positions">${positions}</div>
+    </section>
+    <div class="ornament">&#10038; &#10022; &#10038;</div>
+    <section class="record-block" id="conflict-timeline">
+      <h2>The turning of the dispute</h2>
+      <p class="lede">The selected turns that brought the two kingdoms to this hour — from the first cipher to the open letter and its answer.</p>
+      <ol class="conflict-timeline">${conflictTimeline(c.timeline)}</ol>
+    </section>
+    <div class="ornament">&#10038; &#10022; &#10038;</div>
+    <section class="record-block" id="conflict-intelligence">
+      <h2>Intelligence from both shores</h2>
+      <p class="lede">Expand a scroll to read its mirrored contents. Every card links onward to the kingdom's own pages; the full archives remain in their respective folios.</p>
+      <div class="conflict-intel-grid">${intel}</div>
+    </section>
+    <div class="ornament">&#10038; &#10022; &#10038;</div>
+    <section class="record-block" id="conflict-threads">
+      <h2>Doors left ajar</h2>
+      <p class="lede">The live questions gathered from the latest intelligence, checked against the later scrolls above. An old thread is not treated as current merely because an earlier dossier marked it unresolved.</p>
+      ${threadList}
+    </section>
+    <div class="conflict-actions">
+      <button class="gold-btn" data-view="twins">Compare the Twin Crowns &#8594;</button>
+      <button class="gold-btn" data-view="erathor">Open Erathor's folio &#8594;</button>
+      <button class="gold-btn" data-view="alderich">Open Alderich's folio &#8594;</button>
+      <button class="gold-btn" data-view="atlas">Open the World Atlas &#8594;</button>
+    </div>
+    <p class="conflict-source-note">Source links open each kingdom's own webpage first. The repository address remains provenance in the harvested data.</p>`;
 }
 
 /* ---------- the twin crowns (comparison) ---------- */
@@ -872,7 +993,7 @@ function renderLaw() {
     </div>
     <h3>What the Hall Holds</h3>
     ${table(['File', 'What it keeps'], [
-      ['<code>data/worlds.json</code>', 'The curated digest: each world\'s age, crown, crisis, canon anchors, chronology, shelves, and the Core\'s hand-recorded turns.'],
+      ['<code>data/worlds.json</code>', 'The curated digest: each world\'s age, crown, crisis, canon anchors, chronology, shelves, the Core\'s hand-recorded turns, and the current Conflict dossier.'],
       ['<code>data/erathor.json</code>', "The mirror of Erathor's own archive: every scroll's title, summary, tables, lists, maps and open threads, grouped by the world's own shelves. Rebuilt by the harvest — never edited by hand."],
       ['<code>data/alderich.json</code>', "The same mirror for Alderich, including its structured game data (towns, factions, heroes, monsters, spells, artifacts) read from its JSON. Rebuilt by the harvest."],
       ['<code>data/news.json</code>', "The harvest: each world's newest scrolls, new scrolls since the last harvest, shelves, notices and seal integrity, refreshed every six hours."]
@@ -897,7 +1018,7 @@ function renderLaw() {
 
 /* ---------- routing ---------- */
 
-const VIEWS = () => ['hall', 'chronicle', 'twins', 'atlas', 'law', ...data.worlds.map((w) => w.id)];
+const VIEWS = () => ['hall', 'chronicle', 'twins', 'conflict', 'atlas', 'law', ...data.worlds.map((w) => w.id)];
 
 function render(keepScroll) {
   if (!data) return;
@@ -908,6 +1029,7 @@ function render(keepScroll) {
   const title = active === 'hall' ? 'Hall of Records'
     : active === 'chronicle' ? 'The Chronicle'
     : active === 'twins' ? 'The Twin Crowns'
+    : active === 'conflict' ? 'The Conflict'
     : active === 'atlas' ? 'World Hex Atlas'
     : active === 'law' ? 'The Law'
     : (worldById(active) || {}).name;
@@ -915,6 +1037,7 @@ function render(keepScroll) {
   if (active === 'hall') content.innerHTML = renderHall();
   else if (active === 'chronicle') content.innerHTML = renderChronicle();
   else if (active === 'twins') content.innerHTML = renderTwins();
+  else if (active === 'conflict') content.innerHTML = renderConflict();
   else if (active === 'atlas') content.innerHTML = renderAtlas();
   else if (active === 'law') content.innerHTML = renderLaw();
   else content.innerHTML = renderWorld(worldById(active));
