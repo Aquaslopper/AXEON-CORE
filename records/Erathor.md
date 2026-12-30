@@ -37,5 +37,4 @@
 | 2026-12-30 | `worldagents.md` set down as the exact carry-copy of the sealed Core for both worlds. |
 | 2026-12-30 | Sealed `AGENTS.md` delivered to the world and verified against the Core seal. Scheduled harvest begun. |
 | 2026-12-30 | Seed I prepared (`tasks/seed.md`) — one shared, world-agnostic prompt that leaves a thread for the next keeper. |
-| 2026-12-30 | The world's peoples, regions, towns, ruins, gods, orders, schools, spells, artifacts and beasts are mirrored in `data/erathor.json` for the Hall of Records. |
-| 2026-12-30 | The Core reads Tale II, *What the Second Hand Writes Next*, and sets its summary, its open thread, and the kingdom's deep folio into the Hall. |
+| 2026-12-30 | The harvest is widened: the Core now mirrors this world's own scrolls — titles, summaries, tables, lists and open threads — into `data/erathor.json` on every run. Nothing in the folio is written by hand. |

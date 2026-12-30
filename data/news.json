@@ -1,5 +1,5 @@
 {
-  "harvestedAt": "2026-12-30T04:26:40Z",
+  "harvestedAt": "2026-12-30T04:37:30Z",
   "coreSeal": {
     "blobSha": "b829d55693238fff6da630c7a458ca07df902e0a",
     "intactEverywhere": true
@@ -56,9 +56,7 @@
         "tavern/rumors.md",
         "tools/tavern_rumor.py"
       ],
-      "newScrolls": [
-        "stories/tale-002-the-second-hand.md"
-      ],
+      "newScrolls": [],
       "treeTruncated": false,
       "latestCommits": [
         {
@@ -186,15 +184,7 @@
         "site/index.html",
         "site/styles.css"
       ],
-      "newScrolls": [
-        "chronicles/quest-the-lantern-of-mira.md",
-        "chronicles/the-anvil-gate-muster.md",
-        "chronicles/the-black-scale-pact.md",
-        "chronicles/the-lamps-of-the-veil.md",
-        "chronicles/the-oath-of-stillmoon.md",
-        "chronicles/the-seal-of-nine.md",
-        "chronicles/the-three-of-the-grey-wind.md"
-      ],
+      "newScrolls": [],
       "treeTruncated": false,
       "latestCommits": [
         {

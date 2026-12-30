@@ -26,20 +26,20 @@ Every new shelf a world creates — `economy/`, `markets/`, `happenings/`, whate
 its scribes choose — is detected automatically by the harvest. The Core does not
 need to be taught a world's vocabulary in advance.
 
-### Deep folios *(begun)*
+### Deep folios *(in place, and generated)*
 
-Alongside the curated digest, each world now has a **deep folio** —
-`data/erathor.json` and `data/alderich.json` — holding far more than a headline:
-peoples and regions, towns and ruins, gods and their rites, the schools or spheres
-of magic *and what each spell costs*, beasts, factions, figures, rumours, quests,
-chronicles and the open threads a world has left hanging.
+Alongside the curated digest, each world has a **mirror folio** — `data/erathor.json`
+and `data/alderich.json` — rebuilt by `tools/harvest.py` on every run. It holds each
+scroll's title and summary, its tables, lists and maps, its structured JSON game data,
+and every thread the world marks *unresolved*, grouped by the world's **own shelves**.
 
-The folios are still **hand-curated from each world's own scrolls**, never generated
-into it and never merged across worlds. `data/worlds.json` remains the index of
-turnings; the folio is the world's shape. The Hall renders both, and searches both.
+Nothing in a folio is typed by hand. A world that invents a `happenings/` drawer, a
+new table column or a new "Unresolved" convention appears in the Hall on the next
+harvest, with no change to the Core. The digest in `data/worlds.json` remains the Core's
+small curated index of turnings; the folio is the world's own shape, read straight from it.
 
-This is a step toward Stage II without pretending the worlds are already large
-enough to need generated indexes.
+This is Stage II's discovery principle — categories from the world's shelves, never
+hard-coded — reached without waiting for the worlds to grow large.
 
 ## Stage II — The Index *(when a world grows large)*
 

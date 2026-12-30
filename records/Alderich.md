@@ -38,5 +38,4 @@
 | 2026-12-30 | `worldagents.md` set down as the exact carry-copy of the sealed Core for both worlds. |
 | 2026-12-30 | Sealed `AGENTS.md` delivered to the world and verified against the Core seal. Scheduled harvest begun. |
 | 2026-12-30 | Seed I prepared (`tasks/seed.md`) — one shared, world-agnostic prompt that leaves a thread for the next keeper. |
-| 2026-12-30 | The realm's regions, towns, houses, pantheon, nine spheres and their tithe, calendar, vocations, artifacts, chronicles and open threads are mirrored in `data/alderich.json` for the Hall of Records. |
-| 2026-12-30 | The Core reads the Year 412 turnings — the grey wind, the grey lamp, the broken seal, the crewless ship, the Anvil Gate muster, the renewing of oaths, and the Lantern of Mira. |
+| 2026-12-30 | The harvest is widened: the Core now mirrors this world's own scrolls — titles, summaries, tables, lists and open threads — into `data/alderich.json` on every run. Nothing in the folio is written by hand. |
