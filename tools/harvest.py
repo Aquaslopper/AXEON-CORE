@@ -27,8 +27,12 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 WORLDS = ROOT / "data" / "worlds.json"
 NEWS = ROOT / "data" / "news.json"
-# The carry-copy dispatched to both worlds as their AGENTS.md.
+# The sealed law, kept here as worldagents.md and dispatched to both worlds
+# as their AGENTS.md. The seal check is always a kingdom's AGENTS.md against
+# this file — never against this repo's own AGENTS.md, which is neither
+# sealed nor dispatched.
 CORE_LAW = ROOT / "worldagents.md"
+SEAL_FILE = ROOT / "AGENTS.sha256"
 API = "https://api.github.com"
 TOKEN = os.environ.get("GITHUB_TOKEN")
 
@@ -127,6 +131,32 @@ def git_blob_sha(path):
     """Git's blob object id: sha1('blob <size>\\0' + bytes)."""
     body = path.read_bytes()
     return hashlib.sha1(f"blob {len(body)}\0".encode() + body).hexdigest()
+
+
+def verify_seal_file():
+    """Check AGENTS.sha256 seals worldagents.md — and nothing else.
+
+    Returns worldagents.md's sha256 hex digest. Raises ValueError if the
+    seal names any other file (this repo's own AGENTS.md included) or does
+    not match worldagents.md, so the seal can never drift back onto the
+    Core repo's AGENTS.md unnoticed.
+    """
+    lines = [ln.strip() for ln in SEAL_FILE.read_text(encoding="utf-8").splitlines() if ln.strip()]
+    if len(lines) != 1:
+        raise ValueError(f"{SEAL_FILE.name} must contain exactly one seal line, found {len(lines)}")
+    recorded_sha, _, recorded_name = lines[0].partition(" ")
+    recorded_name = recorded_name.strip().lstrip("*")
+    if recorded_name != CORE_LAW.name:
+        raise ValueError(
+            f"{SEAL_FILE.name} seals {recorded_name or '(nothing)'}; it must seal {CORE_LAW.name} only"
+        )
+    actual_sha = hashlib.sha256(CORE_LAW.read_bytes()).hexdigest()
+    if recorded_sha != actual_sha:
+        raise ValueError(
+            f"{SEAL_FILE.name} does not match {CORE_LAW.name}: "
+            f"seal says {recorded_sha}, file hashes to {actual_sha}"
+        )
+    return actual_sha
 
 
 def _request(path, accept):
@@ -652,6 +682,9 @@ def harvest_world(world, core_sha, previous_files):
     commits = get(f"/repos/{slug}/commits?sha={branch}&per_page=10") or []
     pulls = get(f"/repos/{slug}/pulls?state=all&per_page=6&sort=updated&direction=desc") or []
     issues = get(f"/repos/{slug}/issues?state=open&per_page=6&sort=updated&direction=desc") or []
+    # The kingdom's sealed law is its AGENTS.md; intact means byte-identical
+    # (same git blob) to the Core's worldagents.md — core_sha. This repo's own
+    # AGENTS.md plays no part in the check.
     law = get(f"/repos/{slug}/contents/AGENTS.md?ref={branch}")
     law_sha = law.get("sha") if isinstance(law, dict) else None
     tree = get(f"/repos/{slug}/git/trees/{branch}?recursive=1")
@@ -801,6 +834,14 @@ def main():
         except json.JSONDecodeError:
             pass
 
+    # The seal must name worldagents.md (only) and match it; refuse to
+    # harvest against an unsealed or mis-pointed law.
+    try:
+        core_seal_sha256 = verify_seal_file()
+    except (OSError, ValueError) as exc:
+        print(f"Refusing to harvest: {exc}", file=sys.stderr)
+        return 1
+
     core_sha = git_blob_sha(CORE_LAW)
     worlds = {}
     for world in config["worlds"]:
@@ -833,7 +874,13 @@ def main():
 
     output = {
         "harvestedAt": datetime.now(timezone.utc).replace(microsecond=0).isoformat().replace("+00:00", "Z"),
-        "coreSeal": {"blobSha": core_sha, "intactEverywhere": all(w.get("sealIntact") for w in worlds.values())},
+        "coreSeal": {
+            "blobSha": core_sha,
+            "sha256": core_seal_sha256,
+            "sealedFile": CORE_LAW.name,
+            "worldFile": "AGENTS.md",
+            "intactEverywhere": all(w.get("sealIntact") for w in worlds.values()),
+        },
         "worlds": worlds,
     }
     NEWS.write_text(json.dumps(output, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")

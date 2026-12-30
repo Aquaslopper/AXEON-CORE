@@ -610,7 +610,7 @@ function renderWorld(w) {
       factsGrid([
         ['Voice', esc(w.voice)],
         ['Seal status', esc(w.sealStatus)],
-        ['Carry-copy', `<code>${esc(data.core.carryFile)}</code> &rarr; <code>AGENTS.md</code>`],
+        ['Sealed file', `<code>${esc(data.core.sealedFile || 'worldagents.md')}</code> &rarr; <code>${esc(data.core.worldFile || 'AGENTS.md')}</code> in this world`],
         ['Seal', `<code class="wrap">${esc(data.core.seal)}</code>`],
         ['Canon rule', `<em>${esc(w.canonRule)}</em>`]
       ]) +
@@ -769,7 +769,7 @@ function renderTwins() {
     ['Open threads', `${stats(ef, 'threads')} marked unresolved`, `${stats(af, 'threads')} marked unresolved`],
     ['Words kept', esc(ef ? Number(ef.stats.words).toLocaleString('en-GB') : '—'), esc(af ? Number(af.stats.words).toLocaleString('en-GB') : '—')],
     ['The archive harvest', en ? `${esc(en.scrollCount)} files on ${Object.keys(en.shelves || {}).length} shelves` : 'not yet read', an ? `${esc(an.scrollCount)} files on ${Object.keys(an.shelves || {}).length} shelves` : 'not yet read'],
-    ['The seal', en && en.sealIntact ? 'Sealed law held, verified by the Core' : 'Seal unverified', an && an.sealIntact ? 'Sealed law held, verified by the Core' : 'Seal unverified'],
+    ['The seal', en && en.sealIntact ? '<code>AGENTS.md</code> matches sealed <code>worldagents.md</code>' : 'Seal unverified', an && an.sealIntact ? '<code>AGENTS.md</code> matches sealed <code>worldagents.md</code>' : 'Seal unverified'],
     ['Mirrored at', ef ? fmtDate(ef.generatedAt) : '—', af ? fmtDate(af.generatedAt) : '—']
   ];
 
@@ -864,9 +864,10 @@ function renderLaw() {
     <ol class="rule-list">${data.core.rules.map((r) => `<li>${esc(r)}</li>`).join('')}</ol>
     <div class="seal-box">
       <h3>The Seal</h3>
-      <p>The sealed <code>${esc(data.core.coreFile)}</code> is the one law carried into both worlds.
-      <code>${esc(data.core.carryFile)}</code> is its exact copy for hand-delivery under the name <code>AGENTS.md</code>.
-      Neither may ever be altered within a world.</p>
+      <p>The sealed <code>${esc(data.core.sealedFile || 'worldagents.md')}</code> kept at the Core is the one law carried into both worlds,
+      where each kingdom holds it under the name <code>${esc(data.core.worldFile || 'AGENTS.md')}</code>.
+      The seal checks each kingdom's <code>AGENTS.md</code> against <code>worldagents.md</code> only — never against this repo's own
+      <code>AGENTS.md</code>, which is neither sealed nor dispatched. It may never be altered within a world.</p>
       <code>${esc(data.core.seal)}</code>
     </div>
     <h3>What the Hall Holds</h3>
@@ -877,7 +878,7 @@ function renderLaw() {
       ['<code>data/news.json</code>', "The harvest: each world's newest scrolls, new scrolls since the last harvest, shelves, notices and seal integrity, refreshed every six hours."]
     ])}
     <h3>How to Deliver the Law</h3>
-    <p>Copy <code>${esc(data.core.carryFile)}</code> into each world as <code>AGENTS.md</code>, unchanged — or, with local world checkouts:</p>
+    <p>Copy <code>${esc(data.core.sealedFile || 'worldagents.md')}</code> into each world as <code>AGENTS.md</code>, unchanged — or, with local world checkouts:</p>
     <pre class="command">tools/dispatch.sh /path/to/Erathor /path/to/Alderich</pre>
     <h3>How to Keep This Record</h3>
     <p>On a schedule, <code>tools/harvest.py</code> reads both worlds and writes three kinds of file: <code>data/news.json</code> (the world's newest scrolls, new scrolls since the last harvest, shelves, notices, seal state), and <code>data/erathor.json</code> / <code>data/alderich.json</code> — a mirror of every scroll each world keeps, its tables and lists, and every thread it marks unresolved. The Core observes; it never writes into a world, and no part of a folio is typed by hand.</p>

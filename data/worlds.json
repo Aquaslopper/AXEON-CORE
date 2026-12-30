@@ -3,12 +3,12 @@
     "name": "THE AXEON CORE",
     "subtitle": "Chronicle of the Two Kingdoms",
     "motto": "The axe rests here. The worlds go on.",
-    "seal": "7296cccf40f2ef29dbf374cd3568fcc5ee8c7ed41439ee7f3bddbbac27713378",
-    "coreFile": "AGENTS.md",
-    "carryFile": "worldagents.md",
+    "seal": "fd8acc14cb46a708014303ac920de6901063f7655d2efa933078f33e2c9fe783",
+    "sealedFile": "worldagents.md",
+    "worldFile": "AGENTS.md",
     "rules": [
-      "One core, never edited in the worlds — AGENTS.md is written only in AXEON CORE, and both worlds receive the exact same file.",
-      "The worlds know none of this — to them the Axeon Core is only the fairytale told in AGENTS.md.",
+      "One core, never edited in the worlds — worldagents.md is written only in AXEON CORE, and both worlds receive it unchanged as their AGENTS.md. The seal checks each world's AGENTS.md against worldagents.md only; this repo's own AGENTS.md is not sealed and not dispatched.",
+      "The worlds know none of this — to them the Axeon Core is only the fairytale told in their AGENTS.md.",
       "Each world lives its own life — its people, gods, maps, and chronicles are maintained inside its own world, by its own agents, in its own voice.",
       "Here we keep the record — we watch both worlds, note their growth, and guide their agents through the sealed core."
     ]
@@ -162,7 +162,7 @@
         "CHANGELOG.md",
         "hall-of-bards.md"
       ],
-      "sealStatus": "Sealed AGENTS.md (carry-copy worldagents.md) verified (blob 492d917c…)"
+      "sealStatus": "AGENTS.md verified against sealed worldagents.md (blob e3c9b1b7…)"
     },
     {
       "id": "alderich",
@@ -267,7 +267,7 @@
         "assets/",
         "site/"
       ],
-      "sealStatus": "Sealed AGENTS.md (carry-copy worldagents.md) verified (blob 492d917c…)"
+      "sealStatus": "AGENTS.md verified against sealed worldagents.md (blob e3c9b1b7…)"
     }
   ],
   "turns": [
@@ -456,6 +456,12 @@
       "world": "alderich",
       "title": "The chronicles are being written even now",
       "text": "The Royal Codex stands complete in nine volumes, with structured game data, chronicles, artwork, and a build-free viewer."
+    },
+    {
+      "date": "2026-12-30",
+      "world": "core",
+      "title": "The seal is re-pointed to worldagents.md",
+      "text": "The seal (AGENTS.sha256) named this repo's own AGENTS.md; it now names worldagents.md only. Each kingdom's AGENTS.md is checked against worldagents.md — Erathor and Alderich both verified byte-identical (blob e3c9b1b7…) — and the Core repo's own AGENTS.md is neither sealed nor dispatched. Sealed worldagents.md sha256: fd8acc14…"
     }
   ]
 }

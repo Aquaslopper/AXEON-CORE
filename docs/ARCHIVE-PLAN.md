@@ -7,8 +7,8 @@ The Core must be able to follow all of it without being rebuilt each season.
 
 **First principle:** each world remains the sole author of itself. The Core only
 reads, mirrors, indexes, and remembers. It never writes into a world, never merges
-the lore of one world with another, and never changes the sealed `AGENTS.md`
-outside the Core.
+the lore of one world with another, and never changes the sealed
+`worldagents.md` outside the Core (each world holds it as its `AGENTS.md`).
 
 ---
 
@@ -26,7 +26,8 @@ outside the Core.
   scrolls per world are carried into the news.
 - The Hall of Records opens with **Happenings from the Two Worlds** — one
   chronological feed of both worlds' new scrolls, filterable by kingdom — and
-  flags any world whose `AGENTS.md` no longer matches the sealed Core.
+  flags any world whose `AGENTS.md` no longer matches the sealed
+  `worldagents.md`. (This repo's own `AGENTS.md` is outside the seal.)
 
 Every new shelf a world creates — `economy/`, `markets/`, `happenings/`, whatever
 its scribes choose — is detected automatically by the harvest. The Core does not
@@ -76,7 +77,7 @@ is a mirror kept fresh by the harvest, never a competing canon.
 
 ## What never changes
 
-- The sealed `AGENTS.md` is written only here, and carried unchanged into both worlds.
+- The sealed `worldagents.md` is written only here, and carried unchanged into both worlds as their `AGENTS.md`. The seal checks each world's `AGENTS.md` against `worldagents.md` only — never this repo's own `AGENTS.md`.
 - The worlds know only the fairytale of the Axeon — never this repo, never each other.
 - Each world is maintained inside its own world, by its own agents, in its own voice.
 - Here in the Core we keep the record: simple first, deeper only as the worlds demand it.
