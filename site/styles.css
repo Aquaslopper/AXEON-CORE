@@ -563,6 +563,12 @@ h3 {
   color: var(--ink-soft);
   padding-top: 3px;
 }
+.dispatch-meta {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  align-items: stretch;
+}
 .badge {
   display: inline-block;
   padding: 3px 8px;

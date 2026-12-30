@@ -366,7 +366,7 @@ function turnRow(t) {
     : esc(t.title);
   return `<li class="dispatch">
     <span class="dispatch-date">${esc(t.handDate || t.date)}</span>
-    ${badge(t.world)}${t.shelf ? `<span class="shelf-tag">${esc(t.shelf)}</span>` : ''}${t.status === 'added' ? '<span class="shelf-tag">new scroll</span>' : ''}
+    <span class="dispatch-meta">${badge(t.world)}${t.shelf ? `<span class="shelf-tag">${esc(t.shelf)}</span>` : ''}${t.status === 'added' ? '<span class="shelf-tag">new scroll</span>' : ''}</span>
     <div><h4>${title}</h4><p>${esc(t.text)}</p></div>
   </li>`;
 }
