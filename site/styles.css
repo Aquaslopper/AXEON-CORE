@@ -199,6 +199,45 @@ body {
 .parchment::before { top: 8px; left: 14px; }
 .parchment::after { bottom: 8px; right: 14px; }
 
+.parchment a { color: #4a2f12; text-decoration: underline; text-decoration-color: rgba(124, 33, 40, .55); }
+.parchment a:hover { color: var(--wax); }
+.parchment code {
+  font-family: "Courier New", monospace;
+  font-size: .88em;
+  padding: 1px 4px;
+  background: rgba(43, 30, 18, .08);
+  border: 1px solid rgba(107, 74, 23, .3);
+}
+
+/* Harvested news */
+.news-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 18px;
+}
+.news-card {
+  padding: 15px 18px 16px;
+  border: 2px solid var(--gold-dark);
+  background: rgba(255, 250, 232, .5);
+  box-shadow: inset 0 0 0 3px rgba(255, 250, 232, .45), 0 2px 8px rgba(60, 40, 15, .15);
+}
+.news-head { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; margin-bottom: 6px; }
+.news-when { margin: 0 0 10px !important; font-size: 11px !important; letter-spacing: .08em; text-transform: uppercase; color: var(--ink-soft) !important; }
+.seal-ok, .seal-warn, .seal-unknown {
+  display: inline-block;
+  padding: 3px 8px;
+  font-size: 10px;
+  letter-spacing: .12em;
+  text-transform: uppercase;
+  border: 1px solid;
+}
+.seal-ok { color: #234a2b; background: #dcebd4; border-color: #6c9663; }
+.seal-warn { color: #631417; background: #f2d4d3; border-color: var(--wax); font-weight: 700; }
+.seal-unknown { color: var(--ink-soft); background: rgba(107, 74, 23, .1); border-color: rgba(107, 74, 23, .4); }
+.news-commit { margin: 0 0 3px !important; font-size: 15px !important; font-weight: 700; line-height: 1.4 !important; }
+.news-meta { margin: 0 0 9px !important; font-size: 12.5px !important; line-height: 1.5 !important; color: var(--ink-soft) !important; }
+.news-card .gold-btn { margin-top: 6px; }
+
 h2 {
   margin: 0 0 4px;
   font-size: 26px;
@@ -544,7 +583,7 @@ pre.command {
   .masthead { grid-template-columns: 64px 1fr; }
   .crest svg { width: 56px; }
   .seal-plaque { grid-column: 1 / -1; }
-  .folio-grid, .columns { grid-template-columns: 1fr; }
+  .folio-grid, .columns, .news-grid { grid-template-columns: 1fr; }
   .dispatch { grid-template-columns: 1fr; gap: 5px; }
   .badge { justify-self: start; }
 }
