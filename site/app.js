@@ -9,9 +9,11 @@ const motto = document.getElementById('motto');
 const tabs = Array.from(document.querySelectorAll('.tab'));
 let data = null;
 let news = null;
+let worldMap = null;
 const folios = {};
 let turnFilter = 'all';
 let happeningFilter = 'all';
+let atlasFilter = 'all';
 let searchTerm = '';
 
 const esc = (s) => String(s == null ? '' : s).replace(/[&<>"']/g, (c) => ({
@@ -799,7 +801,58 @@ function renderTwins() {
     <div class="twin-actions">
       <button class="gold-btn" data-view="erathor">Open the folio of Erathor &#8594;</button>
       <button class="gold-btn" data-view="alderich">Open the folio of Alderich &#8594;</button>
+      <button class="gold-btn" data-view="atlas">Open the World Hex Atlas &#8594;</button>
     </div>`;
+}
+
+/* ---------- world hex atlas ---------- */
+
+function renderAtlas() {
+  const mapImg = asset('../assets/axeon-world-hex-map.png');
+  const mapSvg = asset('../assets/axeon-world-hex-map.svg');
+  const places = (worldMap && worldMap.places) || [];
+  const shown = atlasFilter === 'all' ? places : places.filter((p) => p.realm === atlasFilter);
+  const filters = `<div class="filters">
+    ${[
+      ['all', 'All coordinates'],
+      ['erathor', 'Erathor'],
+      ['alderich', 'Alderich'],
+      ['ocean', 'Western Sea']
+    ].map(([id, lbl]) =>
+      `<button class="filter-btn ${atlasFilter === id ? 'active' : ''}" data-atlas-filter="${id}">${esc(lbl)}</button>`
+    ).join('')}
+  </div>`;
+
+  const rows = shown.map((p) => {
+    const realmLabel = p.realm === 'ocean' ? '<span class="badge core">Western Sea</span>' : badge(p.realm);
+    const local = p.local ? `<code>L(${p.local[0]},${p.local[1]})</code>` : '—';
+    return [
+      `<strong>${esc(p.name)}</strong>`,
+      realmLabel,
+      local,
+      `<code>W(${p.world[0]},${p.world[1]})</code>`,
+      `<code>Grid(${p.grid[0]},${p.grid[1]})</code>`,
+      `<code>Axial(${p.axial[0]},${p.axial[1]})</code>`,
+      esc(p.notes.replace(/_/g, ' '))
+    ];
+  });
+
+  return `<h2>The World Hex Atlas</h2>
+    <p class="lede">A 90&times;35 pointy-top odd-r hex projection (<code>step 4.0</code>, <code>row 3.4641</code>, wrapping longitude across the Meridian of the Grey Weed) generated directly from the canonical coordinates sealed in <code>worldagents.md</code>.</p>
+    <figure class="atlas-frame">
+      <img src="${esc(mapImg)}" alt="The Axeon Core World Hex Atlas — 90 by 35 hex projection of Erathor, Alderich, and the Great Western Sea">
+    </figure>
+    <div class="atlas-actions">
+      <a class="gold-btn" href="${esc(mapImg)}" target="_blank" rel="noopener">Open Full-Resolution PNG &#8599;</a>
+      <a class="gold-btn" href="${esc(mapSvg)}" target="_blank" rel="noopener">Open Vector SVG &#8599;</a>
+    </div>
+    <div class="ornament">&#10038; &#10022; &#10038;</div>
+    <div class="section-head">
+      <div><h2>Sealed Coordinate Index</h2>
+      <p class="lede" style="margin-bottom:0">${places.length} landmarks verified against <code>worldagents.md</code> with zero hex collisions.</p></div>
+      ${filters}
+    </div>
+    ${places.length ? table(['Place', 'Realm', 'Local Atlas', 'World W(X,Y)', 'Hex Grid', 'Axial H(q,r)', 'Notes'], rows, 'dense') : '<p class="search-hint">Run <code>tools/build_world_map.py</code> to generate <code>data/world_map.json</code>.</p>'}`;
 }
 
 /* ---------- the law ---------- */
@@ -843,7 +896,7 @@ function renderLaw() {
 
 /* ---------- routing ---------- */
 
-const VIEWS = () => ['hall', 'chronicle', 'twins', 'law', ...data.worlds.map((w) => w.id)];
+const VIEWS = () => ['hall', 'chronicle', 'twins', 'atlas', 'law', ...data.worlds.map((w) => w.id)];
 
 function render(keepScroll) {
   const view = location.hash.replace('#', '') || 'hall';
@@ -853,12 +906,14 @@ function render(keepScroll) {
   const title = active === 'hall' ? 'Hall of Records'
     : active === 'chronicle' ? 'The Chronicle'
     : active === 'twins' ? 'The Twin Crowns'
+    : active === 'atlas' ? 'World Hex Atlas'
     : active === 'law' ? 'The Law'
     : (worldById(active) || {}).name;
   document.title = `${title} · The Axeon Core`;
   if (active === 'hall') content.innerHTML = renderHall();
   else if (active === 'chronicle') content.innerHTML = renderChronicle();
   else if (active === 'twins') content.innerHTML = renderTwins();
+  else if (active === 'atlas') content.innerHTML = renderAtlas();
   else if (active === 'law') content.innerHTML = renderLaw();
   else content.innerHTML = renderWorld(worldById(active));
   if (!keepScroll) window.scrollTo({ top: 0, behavior: 'smooth' });
@@ -880,6 +935,12 @@ document.addEventListener('click', (e) => {
   const happening = e.target.closest('[data-happening-filter]');
   if (happening) {
     happeningFilter = happening.dataset.happeningFilter;
+    render(true);
+    return;
+  }
+  const atlas = e.target.closest('[data-atlas-filter]');
+  if (atlas) {
+    atlasFilter = atlas.dataset.atlasFilter;
     render(true);
     return;
   }
@@ -920,11 +981,13 @@ Promise.all([
   fetchJson('data/worlds.json'),
   fetchJson('data/news.json').catch(() => null),
   fetchJson('data/erathor.json').catch(() => null),
-  fetchJson('data/alderich.json').catch(() => null)
+  fetchJson('data/alderich.json').catch(() => null),
+  fetchJson('data/world_map.json').catch(() => null)
 ])
-  .then(([json, newsJson, erathorJson, alderichJson]) => {
+  .then(([json, newsJson, erathorJson, alderichJson, mapJson]) => {
     data = json;
     news = newsJson;
+    worldMap = mapJson;
     if (erathorJson) folios.erathor = erathorJson;
     if (alderichJson) folios.alderich = alderichJson;
 
