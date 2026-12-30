@@ -25,12 +25,13 @@
 
 ## Core seal
 
-- `AGENTS.md` — sealed at the Core; identical to the copy prepared for Alderich
+- `AGENTS.md` — sealed at the Core; `worldagents.md` is its carry-copy for this world's `AGENTS.md`
 - Seal: `7296cccf40f2ef29dbf374cd3568fcc5ee8c7ed41439ee7f3bddbbac27713378`
-- Dispatch status: **prepared, not yet delivered**
+- Dispatch status: **carry-copy prepared for hand-copy by the Keeper**
 
 ## Growth log
 
 | Date | Turn |
 |---|---|
 | 2026-12-30 | Core founded. World record opened from its founding scrolls; sealed `AGENTS.md` prepared for delivery. |
+| 2026-12-30 | `worldagents.md` set down as the exact carry-copy of the sealed Core for both worlds. |

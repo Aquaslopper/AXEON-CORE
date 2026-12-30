@@ -1,14 +1,15 @@
 #!/usr/bin/env bash
-# Carry the sealed AGENTS.md into world checkouts, byte-for-byte.
+# Carry worldagents.md into world checkouts as AGENTS.md, byte-for-byte.
 # Usage: tools/dispatch.sh /path/to/world-checkout [/path/to/another ...]
 set -euo pipefail
 
 core="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
 seal="$core/AGENTS.sha256"
+source="$core/worldagents.md"
 
-# Never disperse a Core whose own seal is broken.
+# Never disperse a Core whose own seal is broken or whose copy has drifted.
 (cd "$core" && sha256sum -c "$seal" >/dev/null) || {
-  echo "Refusing to dispatch: AGENTS.md does not match the seal." >&2
+  echo "Refusing to dispatch: the Core seal does not match." >&2
   exit 1
 }
 
@@ -23,10 +24,10 @@ for world in "$@"; do
     exit 1
   fi
   target="$world/AGENTS.md"
-  if [ -f "$target" ] && ! cmp -s "$core/AGENTS.md" "$target"; then
+  if [ -f "$target" ] && ! cmp -s "$source" "$target"; then
     echo "Restoring altered core at $target" >&2
   fi
-  cp "$core/AGENTS.md" "$target"
-  cmp -s "$core/AGENTS.md" "$target"
+  cp "$source" "$target"
+  cmp -s "$source" "$target"
   echo "Sealed core delivered: $target"
 done
