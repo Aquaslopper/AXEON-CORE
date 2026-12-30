@@ -1,5 +1,5 @@
 /* The Axeon Core — Hall of Records
-   Reads ../data/worlds.json and renders the chronicle. No build step, no dependencies. */
+   Reads data/worlds.json and renders the chronicle. No build step, no dependencies. */
 
 const content = document.getElementById('content');
 const plaque = document.getElementById('seal-plaque');
@@ -11,6 +11,10 @@ let turnFilter = 'all';
 const esc = (s) => String(s).replace(/[&<>"']/g, (c) => ({
   '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;'
 }[c]));
+
+// Works both at the GitHub Pages site root (/AXEON-CORE/) and locally at /site/.
+const basePrefix = location.pathname.replace(/\/[^/]*$/, '').endsWith('/site') ? '../' : '';
+const asset = (path) => basePrefix + path.replace(/^\.\.\//, '');
 
 const worldById = (id) => data.worlds.find((w) => w.id === id);
 
@@ -48,7 +52,7 @@ function dispatchSection(turns, title, lede, showFilters) {
 function renderHall() {
   const folios = data.worlds.map((w) => `<article class="folio">
     <div class="banner-wrap">
-      <img src="${esc(w.banner)}" alt="${esc(w.name)} — ${esc(w.capital)}">
+      <img src="${esc(asset(w.banner))}" alt="${esc(w.name)} — ${esc(w.capital)}">
       <div class="banner-caption">
         <span class="realm">${esc(w.name)}</span>
         <span class="epithet">${esc(w.epithet)}</span>
@@ -93,7 +97,7 @@ function renderWorld(w) {
   const turns = data.turns.filter((t) => t.world === w.id);
 
   return `<div class="world-banner">
-      <img src="${esc(w.banner)}" alt="${esc(w.name)} — ${esc(w.capital)}">
+      <img src="${esc(asset(w.banner))}" alt="${esc(w.name)} — ${esc(w.capital)}">
       <div class="world-title"><h2>${esc(w.name)}</h2><p>${esc(w.epithet)}</p></div>
     </div>
     <p class="lede">${esc(w.description)}</p>
@@ -185,7 +189,7 @@ document.addEventListener('click', (e) => {
 
 window.addEventListener('hashchange', render);
 
-fetch('../data/worlds.json')
+fetch(basePrefix + 'data/worlds.json')
   .then((r) => { if (!r.ok) throw new Error(`HTTP ${r.status}`); return r.json(); })
   .then((json) => {
     data = json;
