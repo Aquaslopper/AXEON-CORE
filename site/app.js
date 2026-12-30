@@ -48,6 +48,29 @@ function resourceIcon(kind) {
 const worldById = (id) => data.worlds.find((w) => w.id === id);
 const folioOf = (id) => folios[id] || null;
 
+// Links out of the Hall open a kingdom's own webpage first — never its
+// repository. The harvest records that page per scroll as siteUrl; where an
+// older mirror has none, the kingdom's front door is the destination and the
+// repository address (url/link) is kept only as provenance.
+function kingdomHome(w) {
+  return (w && w.website) || '';
+}
+
+function pageHref(worldId, item) {
+  if (item && item.siteUrl) return item.siteUrl;
+  const w = worldById(worldId);
+  if (w && w.website) return w.website;
+  return (item && item.url) || (w && w.link) || '';
+}
+
+function scrollHref(world, s, doc) {
+  return pageHref(world.id, {
+    siteUrl: (s && s.siteUrl) || (doc && doc.siteUrl) || '',
+    url: (s && s.url) || (doc && doc.url) || '',
+    path: (s && s.path) || (doc && doc.path) || ''
+  });
+}
+
 function worldLabel(id) {
   if (id === 'core') return 'The Core';
   const w = worldById(id);
@@ -163,7 +186,7 @@ function scrollNews(world, s, opts) {
   const title = s.title || (doc && doc.title) || s.path;
   const summary = s.summary || (doc && doc.summary) || '';
   const shelf = s.shelf || (doc && doc.shelf) || '';
-  const url = s.url || (doc && doc.url) || '';
+  const url = scrollHref(world, s, doc);
   const when = s.date ? fmtDate(s.date) : '';
   const excerpt = opts && opts.excerpt ? scrollExcerpt(doc, opts.excerpt) : '';
   return `<li class="scroll-news">
@@ -214,7 +237,7 @@ function newsCard(w) {
     <h3>The Archive</h3>
     <p class="news-meta"><strong>${esc(n.scrollCount)} scrolls</strong> across ${Object.keys(n.shelves || {}).length} shelves${n.treeTruncated ? ' (partial listing)' : ''}.</p>
     <p class="news-shelves">${Object.entries(n.shelves || {}).sort((a, b) => b[1] - a[1]).map(([s, c]) => `<span>${esc(s)} <b>${esc(c)}</b></span>`).join('')}</p>
-    <a class="gold-btn" href="${esc(w.website || w.link)}" target="_blank" rel="noopener">Visit ${esc(w.name)} &#8599;</a>
+    <a class="gold-btn" href="${esc(kingdomHome(w) || w.link)}" target="_blank" rel="noopener">Visit ${esc(w.name)} &#8599;</a>
   </article>`;
 }
 
@@ -254,10 +277,10 @@ function newsPanel(w) {
     ${grown.length ? `<h3>New scrolls since the last harvest</h3>
       <ul class="feed">${grown.map((p) => scrollNews(w, { path: p })).join('')}</ul>` : ''}
     ${threads.length ? `<h3>Doors left ajar</h3>
-      <ul class="threads">${threads.slice(0, 5).map((t) => `<li>${esc(t.text)} <span class="thread-source">— <a href="${esc(t.url)}" target="_blank" rel="noopener">${esc(t.document)}</a></span></li>`).join('')}</ul>` : ''}
+      <ul class="threads">${threads.slice(0, 5).map((t) => `<li>${esc(t.text)} <span class="thread-source">— <a href="${esc(pageHref(w.id, t))}" target="_blank" rel="noopener">${esc(t.document)}</a></span></li>`).join('')}</ul>` : ''}
     <h3>Shelf inventory</h3>
     <p class="news-shelves">${Object.entries(n.shelves || {}).sort((a, b) => b[1] - a[1]).map(([s, c]) => `<span>${esc(s)} <b>${esc(c)}</b></span>`).join('')}</p>
-    <a class="gold-btn" href="${esc(w.website || w.link)}" target="_blank" rel="noopener">Read ${esc(w.name)} at the source &#8599;</a>
+    <a class="gold-btn" href="${esc(kingdomHome(w) || w.link)}" target="_blank" rel="noopener">Open ${esc(w.name)}&#8217;s own pages &#8599;</a>
   </article>`;
 }
 
@@ -288,7 +311,8 @@ function happeningItems() {
       items.push({
         world: w.id, path: p, title: (doc && doc.title) || p,
         summary: (doc && doc.summary) || '', shelf: (doc && doc.shelf) || '',
-        url: (doc && doc.url) || '', date: n && n.pushedAt, status: 'added'
+        url: (doc && doc.url) || '', siteUrl: (doc && doc.siteUrl) || '',
+        date: n && n.pushedAt, status: 'added'
       });
     });
   });
@@ -317,7 +341,7 @@ function happeningsSection(limit) {
         ${s.shelf ? `<span class="shelf-tag">${esc(s.shelf)}</span>` : ''}
         ${s.date ? `<span class="news-when inline">${fmtDate(s.date)}</span>` : ''}
       </div>
-      <h4><a href="${esc(s.url || (doc && doc.url) || '')}" target="_blank" rel="noopener">${esc(s.title || (doc && doc.title) || s.path)}</a></h4>
+      <h4><a href="${esc(scrollHref(worldById(s.world), s, doc))}" target="_blank" rel="noopener">${esc(s.title || (doc && doc.title) || s.path)}</a></h4>
       ${s.summary ? `<p class="news-summary">${esc(s.summary)}</p>` : ''}
       ${excerpt ? `<p class="news-excerpt">${esc(excerpt)}</p>` : ''}
     </li>`;
@@ -336,11 +360,64 @@ function happeningsSection(limit) {
 /* ---------- dispatches ---------- */
 
 function turnRow(t) {
+  const href = t.world === 'core' ? '' : pageHref(t.world, t);
+  const title = href
+    ? `<a href="${esc(href)}" target="_blank" rel="noopener">${esc(t.title)}</a>`
+    : esc(t.title);
   return `<li class="dispatch">
-    <span class="dispatch-date">${esc(t.date)}</span>
-    ${badge(t.world)}
-    <div><h4>${esc(t.title)}</h4><p>${esc(t.text)}</p></div>
+    <span class="dispatch-date">${esc(t.handDate || t.date)}</span>
+    ${badge(t.world)}${t.shelf ? `<span class="shelf-tag">${esc(t.shelf)}</span>` : ''}${t.status === 'added' ? '<span class="shelf-tag">new scroll</span>' : ''}
+    <div><h4>${title}</h4><p>${esc(t.text)}</p></div>
   </li>`;
+}
+
+const normTitle = (s) => String(s || '').toLowerCase().replace(/[^a-z0-9]+/g, ' ').trim();
+
+// Dispatches read straight from the harvest: every newest scroll of both
+// worlds, newest first. These take their place on their own — no hand need
+// write them into the record for the Latest Dispatches to stay current.
+function harvestedDispatches() {
+  if (!news || !news.worlds) return [];
+  const items = happeningItems().map((s) => {
+    const doc = folioDoc(s.world, s.path);
+    return {
+      world: s.world, path: s.path,
+      shelf: s.shelf || (doc && doc.shelf) || '',
+      status: s.status || '', harvested: true,
+      title: s.title || (doc && doc.title) || s.path,
+      text: s.summary || scrollExcerpt(doc, 320) || '',
+      date: s.date ? fmtDate(s.date) : '',
+      rawDate: s.date || '',
+      siteUrl: s.siteUrl || (doc && doc.siteUrl) || '',
+      url: s.url || (doc && doc.url) || ''
+    };
+  });
+  return items.sort((a, b) => new Date(b.rawDate || 0) - new Date(a.rawDate || 0));
+}
+
+// The dispatch list as the Hall shows it: the harvest's newest scrolls first,
+// so it follows both worlds as they grow; where the Core has recorded its own
+// turn for the same scroll, that turn supplies the words (and its in-world
+// date). Handwritten turns with no harvested scroll of their own — the Core's
+// own turns among them — are kept after, in the order they were set down.
+function allDispatches() {
+  const harvested = harvestedDispatches().slice(0, 30);
+  const hand = (data && data.turns) || [];
+  const used = new Set();
+  const merged = harvested.map((h) => {
+    const nh = normTitle(h.title);
+    const idx = hand.findIndex((t, i) => {
+      if (used.has(i) || t.world !== h.world) return false;
+      if (t.path && h.path && t.path === h.path) return true;
+      const nt = normTitle(t.title);
+      return Boolean(nt && nh && (nt.includes(nh) || nh.includes(nt)));
+    });
+    if (idx < 0) return h;
+    used.add(idx);
+    return { ...h, title: hand[idx].title, text: hand[idx].text, handDate: hand[idx].date };
+  });
+  hand.forEach((t, i) => { if (!used.has(i)) merged.push({ ...t, harvested: false }); });
+  return merged;
 }
 
 function dispatchSection(turns, title, lede, showFilters) {
@@ -376,25 +453,14 @@ function renderHall() {
     </div>
   </article>`).join('');
 
-  const newest = data.turns.slice(0, 4).map(turnRow).join('');
-
-  const doors = data.worlds.map((w) => {
-    const f = folioOf(w.id);
-    if (!f || !(f.threads || []).length) return '';
-    const open = f.threads.slice(0, 3);
-    return `<article class="door-card">
-      <div class="news-head">${badge(w.id)} <span class="door-count">${f.threads.length} open</span></div>
-      <ul class="threads">${open.map((t) => `<li>${esc(t.text)} <span class="thread-source">— <em>${esc(t.document)}</em></span></li>`).join('')}</ul>
-      <button class="filter-btn" data-view="${esc(w.id)}">All of ${esc(w.name)}'s open threads &#8594;</button>
-    </article>`;
-  }).join('');
+  const newest = allDispatches().slice(0, 4).map(turnRow).join('');
 
   const grown = news && news.worlds ? data.worlds.map((w) => {
     const scrolls = newScrollsOf(w);
     if (!scrolls.length) return '';
     return `<div class="grown-row">${badge(w.id)}
       <span class="grown-label">New scrolls since the last harvest:</span>
-      ${scrolls.map((p) => { const d = folioDoc(w.id, p); return `<a href="${esc(d.url)}" target="_blank" rel="noopener">${esc(d.title)}</a>`; }).join('')}</div>`;
+      ${scrolls.map((p) => { const d = folioDoc(w.id, p); return `<a href="${esc(pageHref(w.id, d))}" target="_blank" rel="noopener">${esc(d.title)}</a>`; }).join('')}</div>`;
   }).join('') : '';
 
   return `<h2>Hall of Records</h2>
@@ -414,11 +480,7 @@ function renderHall() {
       <p class="lede">Scrolls the last harvest had not seen before.</p>
       ${grown}` : ''}
     <div class="ornament">&#10038; &#10022; &#10038;</div>
-    <h2>Doors Left Ajar</h2>
-    <p class="lede">Every turn must leave the next keeper somewhere to begin. These are the doors standing open in both worlds.</p>
-    <div class="news-grid">${doors}</div>
-    <div class="ornament">&#10038; &#10022; &#10038;</div>
-    ${dispatchSection(data.turns, 'Latest Dispatches', 'Every recorded turn, in the order it was set down.', true)}`;
+    ${dispatchSection(allDispatches(), 'Latest Dispatches', 'The newest word from both worlds, read from the latest harvest as it arrives — with the Core&#8217;s own recorded turns kept beneath. Filter by world, or by the Core itself.', true)}`;
 }
 
 /* ---------- the world folios (mirrored from each world's own scrolls) ---------- */
@@ -450,7 +512,7 @@ function blockHtml(b) {
   return `<div class="scroll-block">${caption}<p>${esc(b.text)}</p></div>`;
 }
 
-function documentCard(doc) {
+function documentCard(doc, w) {
   return `<details class="scroll-card">
     <summary>
       <span class="scroll-head"><span class="scroll-title">${esc(doc.title)}</span><span class="scroll-path">${esc(doc.path)}</span></span>
@@ -458,7 +520,7 @@ function documentCard(doc) {
     </summary>
     <div class="scroll-body">
       ${(doc.blocks || []).map(blockHtml).join('')}
-      <a class="source-link" href="${esc(doc.url)}" target="_blank" rel="noopener">Read this scroll in the world itself &#8599;</a>
+      <a class="source-link" href="${esc(pageHref(w.id, doc))}" target="_blank" rel="noopener">Read this scroll in ${esc(w.name)}&#8217;s own pages &#8599;</a>
     </div>
   </details>`;
 }
@@ -505,7 +567,7 @@ function renderWorld(w) {
     ...(w.missing ? [['Missing', w.missing]] : []),
     ...(w.powers ? [['Powers of the realm', w.powers.join(' · ')]] : [])
   ];
-  const turns = data.turns.filter((t) => t.world === w.id);
+  const turns = allDispatches().filter((t) => t.world === w.id);
   const parts = [];
 
   if (f) {
@@ -515,7 +577,7 @@ function renderWorld(w) {
         label: shelf.title,
         html: sectionBlock(`${w.id}-${slug(shelf.key)}`, shelf.title,
           `${esc(shelf.holds)} <span class="shelf-count">${shelf.documents.length} ${shelf.documents.length === 1 ? 'scroll' : 'scrolls'}</span>`,
-          shelf.documents.map(documentCard).join(''))
+          shelf.documents.map((doc) => documentCard(doc, w)).join(''))
       });
     });
 
@@ -526,7 +588,7 @@ function renderWorld(w) {
         html: sectionBlock(`${w.id}-threads`, 'Doors Left Ajar',
           'Everything this world has marked unresolved, gathered from its own scrolls — the hooks its next keeper is meant to pick up.',
           `<ul class="threads numbered">${f.threads.map((t) =>
-            `<li>${esc(t.text)} <span class="thread-source">— <a href="${esc(t.url)}" target="_blank" rel="noopener">${esc(t.document)}</a></span></li>`
+            `<li>${esc(t.text)} <span class="thread-source">— <a href="${esc(pageHref(w.id, t))}" target="_blank" rel="noopener">${esc(t.document)}</a></span></li>`
           ).join('')}</ul>`)
       });
     }
@@ -551,7 +613,7 @@ function renderWorld(w) {
         ['Canon rule', `<em>${esc(w.canonRule)}</em>`]
       ]) +
       `<h3>Canon anchors kept at the Core</h3>${canonChips(w)}
-       <a class="gold-btn" href="${esc(w.website || w.link)}" target="_blank" rel="noopener">Visit ${esc(w.name)} &#8599;</a>`)
+       <a class="gold-btn" href="${esc(kingdomHome(w) || w.link)}" target="_blank" rel="noopener">Visit ${esc(w.name)} &#8599;</a>`)
   });
 
   return `<div class="world-banner">
@@ -674,7 +736,7 @@ function renderChronicle() {
     <p class="lede">What the mirror holds this hour, and the ages each world keeps its own account by.</p>
     <div class="news-grid">${shape}</div>
     <div class="ornament">&#10038; &#10022; &#10038;</div>
-    ${dispatchSection(data.turns, 'The Core\'s Dispatches', 'Every turn recorded at the Core, newest first. Filter by world or by the Core itself.', true)}`;
+    ${dispatchSection(allDispatches(), 'The Core\'s Dispatches', 'The newest dispatches from both worlds as the harvest reads them, and every turn the Core has recorded by hand. Filter by world, or by the Core itself.', true)}`;
 }
 
 /* ---------- the twin crowns (comparison) ---------- */
@@ -767,6 +829,7 @@ function renderLaw() {
     <h3>How to Keep This Record</h3>
     <p>On a schedule, <code>tools/harvest.py</code> reads both worlds and writes three kinds of file: <code>data/news.json</code> (the world's newest scrolls, new scrolls since the last harvest, shelves, notices, seal state), and <code>data/erathor.json</code> / <code>data/alderich.json</code> — a mirror of every scroll each world keeps, its tables and lists, and every thread it marks unresolved. The Core observes; it never writes into a world, and no part of a folio is typed by hand.</p>
     <p>Only the Core's own record is written by hand: a dated entry in <code>turns</code> for a turn the Core itself takes, and the matching line in <code>records/</code>. Everything a world says about itself arrives through the harvest. Merging to <code>main</code> publishes it to the Hall.</p>
+    <p>The Hall's <strong>Latest Dispatches</strong> follow that harvest on their own: each new scroll takes its place there newest-first, so the dispatches stay current between one keeper's visit and the next. Where the Core has recorded its own turn for the same scroll, that turn supplies the words. And every link out of the Hall opens the kingdom's <strong>own webpage</strong> first — its Atlas, its Codex — never the repository; the repository address is kept in the data as provenance only.</p>
     <h3>When to Update the Webpage</h3>
     <p>Keeping the Hall of Records current requires <strong>two separate steps</strong> — running the harvest alone is not enough.</p>
     <ol class="rule-list">
@@ -845,7 +908,9 @@ document.addEventListener('keydown', (e) => {
 window.addEventListener('hashchange', () => render());
 
 function fetchJson(path) {
-  return fetch(basePrefix + path).then((r) => {
+  // Revalidate against the deployed files, so a fresh harvest is never held
+  // back by a cached copy of yesterday's record.
+  return fetch(basePrefix + path, { cache: 'no-cache' }).then((r) => {
     if (!r.ok) throw new Error(`HTTP ${r.status}`);
     return r.json();
   });

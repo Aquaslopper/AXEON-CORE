@@ -2,7 +2,7 @@
 
 *Core record — kept here only, never carried into the world.*
 
-- **World:** [Aquaslopper/Alderich](https://github.com/Aquaslopper/Alderich) — *"Just another fantasy world"*
+- **World:** [Alderich](https://aquaslopper.github.io/Alderich/) — *"Just another fantasy world"* (repository: Aquaslopper/Alderich)
 - **Present age:** Year 412 of the Fourth Age
 - **Continent:** Valmoran
 - **Capital:** Alderhelm
@@ -42,3 +42,4 @@
 | Year 412, Fourth Age | Six new chronicles and a quest scroll: *The Far Shore*, *The Account of Avran*, *The Cartographer's Oath*, *The Embervein Price*, *The Hearthfire*, *The Sunken Bell* and *Quest Scroll: The Snapped Bow*, with the forty-three lamps of the Veil adrift from Mirrormere and a crewless ship bearing a black scale. |
 | Stillmoon, Year 412 | The Grey Gull comes into the Hollow Quay, Stormhaven: Avran of Aurenhold brings a lantern of the Lantern Quarter and asks that it be set beside the grey lamp of Tobin at Mirrormere; the Spire, the Sanctum and the Faceless Hand each claim a stake, and Alderhelm has not yet answered. Unresolved: whether the far kingdom is kin, echo, or a face shown by the Still Lake. |
 | Stillmoon, Year 412 | *The Counting-House* and *The Barrow-Watch*: the far lantern leans south at dusk and the Faceless Hand names the first question as its price; at Barrowgate the ash-fires stand in ranks, a grey crown of fire burns on Velmora's tower, and the dead turn west on the night the ship comes in. Unresolved: what the lantern wants, and whether the muster at Velmora is the Crowned Lich gathering the banners of the fallen. |
+| Close of Stillmoon, Year 412 | The Nightscale dossier on Erathor: ciphered field-ledgers from an agent landed at Gullhaven under a freight-consultant's papers, delivered to Kerrin of the Quays — the far kingdom's crown and factions, geography and defences, magic, faith and relics, and its parallels with Alderich, kept in `Rival/`. Unresolved: whether the spy left a memory behind in Aurenhold under Erathor's Price Law. |

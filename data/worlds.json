@@ -22,6 +22,7 @@
       "description": "A fantasy kingdom in the classic style — knights, clerics, sorcerers, elementals, ancient ruins, haunted dungeons, and a throne that is not yet secure.",
       "link": "https://github.com/Aquaslopper/Erathor",
       "website": "https://aquaslopper.github.io/Erathor/",
+      "websiteServesRepo": true,
       "banner": "../assets/erathor-aurenhold.jpg",
       "age": "412 FY · Year after the Founding",
       "capital": "Aurenhold, 'the Hold of Aurel'",
@@ -213,6 +214,13 @@
   ],
   "turns": [
     {
+      "date": "Close of Stillmoon, Year 412",
+      "world": "alderich",
+      "path": "Rival/README.md",
+      "title": "The Nightscale dossier on the far kingdom",
+      "text": "Ciphered field-ledgers from an agent of the Nightscale, dispatched west after the Duskmoon ship and landed at Gullhaven under a freight-consultant's papers, are delivered to Kerrin of the Quays at the Hollow Quay: Erathor is real, divided at the head since King Therion II vanished into the Dragonspire Barrow, its lanterns dying in the Dimming while a spare hand writes the return road in Brenna Marlow's writing. The dossier sets down its crown and factions, its geography and defences, its magic, faith and relics, and parallels with Alderich — and whether the spy left a memory behind in Aurenhold under Erathor's Price Law remains Unresolved."
+    },
+    {
       "date": "Stillmoon, Year 412",
       "world": "alderich",
       "title": "The far lantern's price, and the watch at Barrowgate",
@@ -231,8 +239,16 @@
       "text": "The Cartographer's Oath, The Embervein Price, The Hearthfire, The Sunken Bell, The Account of Avran and Quest Scroll: The Snapped Bow are added to the chronicles, alongside the forty-three lamps of the Veil set adrift at Mirrormere and a crewless ship bearing a black scale. Each leaves a door ajar: the Book of the First Road, what sleeps in the deep seam, the Hearthstone's withheld memory, a bell that rang from upstream, and the grey cloth bound about Elowen's bow."
     },
     {
+      "date": "412 FY · third winter",
+      "world": "erathor",
+      "path": "stories/tale-004-the-first-lantern-up.md",
+      "title": "Tale IV — The First Lantern Up",
+      "text": "The temple book stops counting the mountain road and starts walking it: a lamp above the snow-line cairn, out three years, is entered as lit, moths present. Wren Halloway and Kael Vane go up, paying a small memory for every lamp read ahead, and find the road kept — patched irons, warm keg-rings in the snow, coin left under a stone — and at the Barrow's mouth the sixty-first lamp burning on a dry reservoir, kept by Brenna Marlow's expedition book: the lamps burn on the King's name, and the name is running out. Below the last dragon there is no chamber, only a stair going down and west, and the book has written a sixty-second lamp nobody has built. Unresolved: what is written at the bottom of the stair, and what the temple will spend when the King's name is spent."
+    },
+    {
       "date": "412 FY · winter",
       "world": "erathor",
+      "path": "stories/tale-003-the-grey-gull.md",
       "title": "Tale III — The Grey Gull sails west",
       "text": "Word comes up the Tidewater Coast of a kingdom beyond the western sea whose king's sigil is a tree entwined with a crown, where a grey lamp burns without heat and a lake shows fates. The Lantern Order sends Avran of Aurenhold, keeper of the River Steps lanterns, out of Gullhaven aboard the Grey Gull with a lantern of the Lantern Quarter, to ask whether any flame there will not die. As she came about, every lamp on the west breakwater lit itself and the lantern-moths faced west. The cog is overdue; what Avran found is Unresolved."
     },
@@ -245,6 +261,7 @@
     {
       "date": "412 FY · winter",
       "world": "erathor",
+      "path": "stories/tale-002-the-second-hand.md",
       "title": "Tale II — What the Second Hand Writes Next",
       "text": "Mother Sella rules that the lantern-book of the Temple of Aurel be kept in two hands, and never alone. Its second hand writes an hour before dusk, street by street, ahead of Wren Halloway's walk, taking a small memory for every page read early. Kael Vane says it writes like Brenna Marlow, the standard-bearer unseen since the Dragonspire expedition. Who Brenna Marlow is, where she has been these three years, and what the second hand writes at the end of the return road remain Unresolved."
     },
