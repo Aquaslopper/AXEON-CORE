@@ -6,6 +6,7 @@ const plaque = document.getElementById('seal-plaque');
 const motto = document.getElementById('motto');
 const tabs = Array.from(document.querySelectorAll('.tab'));
 let data = null;
+let news = null;
 let turnFilter = 'all';
 
 const esc = (s) => String(s).replace(/[&<>"']/g, (c) => ({
@@ -26,6 +27,53 @@ function worldLabel(id) {
 
 function badge(id) {
   return `<span class="badge ${esc(id)}">${esc(worldLabel(id))}</span>`;
+}
+
+function fmtDate(iso) {
+  if (!iso) return 'not yet recorded';
+  const d = new Date(iso);
+  if (Number.isNaN(d.getTime())) return esc(iso);
+  return esc(d.toISOString().replace('T', ' · ').slice(0, 16).replace(/-/g, '/') + ' UTC');
+}
+
+function sealBadge(id) {
+  const n = news && news.worlds && news.worlds[id];
+  if (!n) return '<span class="seal-unknown">Seal not yet checked</span>';
+  return n.sealIntact
+    ? '<span class="seal-ok">&#10022; Seal intact</span>'
+    : '<span class="seal-warn">&#9888; Seal drifted</span>';
+}
+
+function newsCard(w) {
+  const n = news && news.worlds && news.worlds[w.id];
+  if (!n) return `<article class="news-card"><h3>${esc(w.name)}</h3><p class="lede">No harvest recorded yet.</p></article>`;
+  const latest = n.latestCommits && n.latestCommits[0];
+  const notices = n.openNoticesList || [];
+  const scroll = n.recentScrolls && n.recentScrolls[0];
+  return `<article class="news-card">
+    <div class="news-head">${badge(w.id)} ${sealBadge(w.id)}</div>
+    <p class="news-when">Last heard from: ${fmtDate(n.pushedAt)}</p>
+    ${latest ? `<h3>Latest turn</h3>
+      <p class="news-commit"><a href="${esc(latest.url)}" target="_blank" rel="noopener">${esc(latest.title)}</a></p>
+      <p class="news-meta">${esc(latest.sha)} · ${esc(latest.author || 'unknown scribe')} · ${fmtDate(latest.date)}</p>` : ''}
+    ${n.changedFiles && n.changedFiles.length ? `<p class="news-meta"><strong>Scrolls touched:</strong> ${n.changedFiles.map((f) => `<code>${esc(f)}</code>`).join(' ')}</p>` : ''}
+    ${notices.length ? `<h3>Notices on the board (${esc(n.openNotices)})</h3>
+      <ul class="anchors">${notices.slice(0, 3).map((i) => `<li><a href="${esc(i.url)}" target="_blank" rel="noopener">#${esc(i.number)} ${esc(i.title)}</a></li>`).join('')}</ul>`
+      : `<p class="news-meta">No open notices on the board.</p>`}
+    ${scroll ? `<p class="news-meta"><strong>Last scroll accepted:</strong> <a href="${esc(scroll.url)}" target="_blank" rel="noopener">#${esc(scroll.number)} ${esc(scroll.title)}</a> (${esc(scroll.state)})</p>` : ''}
+    <a class="gold-btn" href="${esc(w.link)}" target="_blank" rel="noopener">Visit ${esc(w.name)} &#8599;</a>
+  </article>`;
+}
+
+function newsSection(onlyId) {
+  if (!news || !news.worlds) return '';
+  const worlds = onlyId ? data.worlds.filter((w) => w.id === onlyId) : data.worlds;
+  const heading = onlyId ? `Latest News from ${esc(worlds[0].name)}` : 'Latest News from the Worlds';
+  const note = news.harvestedAt ? `Harvested by the Core at ${fmtDate(news.harvestedAt)}` : '';
+  return `<h2>${heading}</h2>
+    <p class="lede">${note}. Read straight from each world; the Core observes and never writes there.</p>
+    <div class="news-grid">${worlds.map(newsCard).join('')}</div>
+    <div class="ornament">&#10038; &#10022; &#10038;</div>`;
 }
 
 function turnRow(t) {
@@ -69,6 +117,7 @@ function renderHall() {
 
   return `<h2>Hall of Records</h2>
     <p class="lede">The gathered memory of the two kingdoms, kept at the Core. Newest turns appear first.</p>
+    ${newsSection()}
     ${dispatchSection(data.turns, 'Latest Dispatches', 'Every recorded turn, in the order it was set down.', true)}
     <div class="ornament">&#10038; &#10022; &#10038;</div>
     <h2>The Two Kingdoms</h2>
@@ -109,6 +158,7 @@ function renderWorld(w) {
       <h3>Now unfolding &mdash; ${esc(w.crisis)}</h3>
       <p>${esc(w.crisisDetail)}</p>
     </div>
+    ${newsSection(w.id)}
     <div class="columns">
       <div>
         <h2 style="font-size:20px">Canon Anchors</h2>
@@ -157,8 +207,8 @@ function renderLaw() {
     <p>Copy <code>${esc(data.core.carryFile)}</code> into each world as <code>AGENTS.md</code>, unchanged — or, with local world checkouts:</p>
     <pre class="command">tools/dispatch.sh /path/to/Erathor /path/to/Alderich</pre>
     <h3>How to Keep This Record</h3>
-    <p>When a world grows, add a dated entry to <code>turns</code> in <code>data/worlds.json</code>,
-    update the world's state in its record, and keep the seal intact. The newest turns rise to the top of the Hall automatically.</p>`;
+    <p>On a schedule, <code>tools/harvest.py</code> reads both worlds — their latest commits, scrolls, notices, and whether their copy of the law still matches the seal — and writes <code>data/news.json</code>. The Core observes; it never writes into a world.</p>
+    <p>For a hand-recorded turn, add a dated entry to <code>turns</code> in <code>data/worlds.json</code> and update the matching world record in <code>records/</code>. Merging to <code>main</code> publishes it to the Hall.</p>`;
 }
 
 function render() {
@@ -189,11 +239,18 @@ document.addEventListener('click', (e) => {
 
 window.addEventListener('hashchange', render);
 
-fetch(basePrefix + 'data/worlds.json')
-  .then((r) => { if (!r.ok) throw new Error(`HTTP ${r.status}`); return r.json(); })
-  .then((json) => {
+Promise.all([
+  fetch(basePrefix + 'data/worlds.json').then((r) => {
+    if (!r.ok) throw new Error(`HTTP ${r.status}`);
+    return r.json();
+  }),
+  fetch(basePrefix + 'data/news.json').then((r) => r.ok ? r.json() : null).catch(() => null)
+])
+  .then(([json, newsJson]) => {
     data = json;
-    plaque.innerHTML = `<strong>Seal Intact</strong>&#10038; Two Kingdoms<code>${esc(data.core.seal.slice(0, 16))}&hellip;${esc(data.core.seal.slice(-6))}</code>`;
+    news = newsJson;
+    const live = news && news.coreSeal && news.coreSeal.intactEverywhere;
+    plaque.innerHTML = `<strong>Seal Intact</strong>${live ? '&#10022; Both worlds' : '&#10038; Two Kingdoms'}<code>${esc(data.core.seal.slice(0, 16))}&hellip;${esc(data.core.seal.slice(-6))}</code>`;
     motto.textContent = data.core.motto;
     render();
   })

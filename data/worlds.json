@@ -31,23 +31,90 @@
       "crisisDetail": "Three years ago King Therion II rode to the Dragonspire Barrow and never returned. In Aurenhold, the sacred street-lanterns lit from the First Flame have begun to die, one by one, though no wind can reach them. Sorcerers blame the ley-lines; clerics say the Flame is abandoning the city. No one agrees on the cure. That disagreement is the story.",
       "voice": "Classic high fantasy; clear prose, a little archaism, magic always with a price, every tale leaves a door ajar.",
       "canon": {
-        "gods": ["Aurel", "Mora", "Kharr", "Syl", "the Unnamed Below"],
-        "peoples": ["Sylvari", "Ironkin", "Fenlings", "Ashen Clans", "the Vael (vanished)", "the Emberhost"],
-        "places": ["Aurenhold", "Gullhaven", "Stonebridge", "Duskmere", "Highspire", "Emberwatch", "Thornrest"],
-        "ruins": ["Dragonspire Barrow", "Sunken Temple of Vael", "Emberdeep Mines", "Ruins of Kharum", "the Hollow Tower", "Barrow of the Lantern Knights"],
-        "magic": ["Flame", "Tide", "Stone", "Gale", "Mind", "Body", "Spirit (levels 1–5)"]
+        "gods": [
+          "Aurel",
+          "Mora",
+          "Kharr",
+          "Syl",
+          "the Unnamed Below"
+        ],
+        "peoples": [
+          "Sylvari",
+          "Ironkin",
+          "Fenlings",
+          "Ashen Clans",
+          "the Vael (vanished)",
+          "the Emberhost"
+        ],
+        "places": [
+          "Aurenhold",
+          "Gullhaven",
+          "Stonebridge",
+          "Duskmere",
+          "Highspire",
+          "Emberwatch",
+          "Thornrest"
+        ],
+        "ruins": [
+          "Dragonspire Barrow",
+          "Sunken Temple of Vael",
+          "Emberdeep Mines",
+          "Ruins of Kharum",
+          "the Hollow Tower",
+          "Barrow of the Lantern Knights"
+        ],
+        "magic": [
+          "Flame",
+          "Tide",
+          "Stone",
+          "Gale",
+          "Mind",
+          "Body",
+          "Spirit (levels 1–5)"
+        ]
       },
       "canonRule": "Contradicting a rumour is storytelling. Contradicting a fact is an error — unless you mark it legend.",
       "timeline": [
-        { "when": "~3000 years ago", "what": "The Vael Imperium rises; the Spires are built" },
-        { "when": "~2800 years ago", "what": "The Sundering — the Vael vanish; the Spires break" },
-        { "when": "0 FY", "what": "Erathor the First unites the valleys; Aurenhold founded; the First Flame lit" },
-        { "when": "325 FY", "what": "The Ashen War — the Marches hold against the Emberhost" },
-        { "when": "409 FY", "what": "King Therion II rides to the Dragonspire Barrow and does not return" },
-        { "when": "409–412 FY", "what": "The Dimming — Aurenhold's lanterns begin to die" }
+        {
+          "when": "~3000 years ago",
+          "what": "The Vael Imperium rises; the Spires are built"
+        },
+        {
+          "when": "~2800 years ago",
+          "what": "The Sundering — the Vael vanish; the Spires break"
+        },
+        {
+          "when": "0 FY",
+          "what": "Erathor the First unites the valleys; Aurenhold founded; the First Flame lit"
+        },
+        {
+          "when": "325 FY",
+          "what": "The Ashen War — the Marches hold against the Emberhost"
+        },
+        {
+          "when": "409 FY",
+          "what": "King Therion II rides to the Dragonspire Barrow and does not return"
+        },
+        {
+          "when": "409–412 FY",
+          "what": "The Dimming — Aurenhold's lanterns begin to die"
+        }
       ],
-      "shelves": ["lore/", "geography/", "people/", "magic/", "bestiary/", "stories/", "tavern/", "tools/", "index.html", "CONTRIBUTING.md", "CHANGELOG.md", "hall-of-bards.md"],
-      "sealStatus": "Carry-copy prepared for hand-copy by the Keeper"
+      "shelves": [
+        "lore/",
+        "geography/",
+        "people/",
+        "magic/",
+        "bestiary/",
+        "stories/",
+        "tavern/",
+        "tools/",
+        "index.html",
+        "CONTRIBUTING.md",
+        "CHANGELOG.md",
+        "hall-of-bards.md"
+      ],
+      "sealStatus": "Sealed AGENTS.md delivered and verified (blob b829d556…)"
     },
     {
       "id": "alderich",
@@ -60,29 +127,85 @@
       "age": "Year 412 · Fourth Age",
       "capital": "Alderhelm, on the continent of Valmoran",
       "ruler": "House Alderich, founded by Aldric the Unifier; bearer of the Iron Crown",
-      "powers": ["Circle of the Spheres — keeper of the nine spheres of magic", "Sanctum of Light — care of the soul"],
+      "powers": [
+        "Circle of the Spheres — keeper of the nine spheres of magic",
+        "Sanctum of Light — care of the soul"
+      ],
       "crisis": "The Stirring South",
       "crisisDetail": "The Mournlands, left behind by the Mourning and the Lich Wars, stir once more. Travelers speak of a crowned lich gathering the banners of the dead. Peace has held since Aldric's crowning four hundred and twelve years ago, but the grey wind blows from the south and the Veil draws near.",
       "voice": "Classic fantasy role-playing; nine spheres, dragons in the high peaks, the slow creep of an undead south.",
       "canon": {
-        "ages": ["First Age — Age of Myth (the Old Ones)", "Second Age — Age of Empires (Alderich, Stormreach, Velmora)", "Third Age — Age of Sorrows (the Mourning, the Lich Wars)", "Fourth Age — Age of the Crown (412 years ago)"],
-        "calendar": ["Twelve moons of thirty days", "Frostmoon · Thawmoon · Seedmoon · Bloommoon · Greenmoon · Haymoon · Goldmoon · Fruitmoon · Fademoon · Duskmoon · Bone-moon · Stillmoon"],
-        "magic": ["Nine spheres, including Spirit, Mind, Body, Dark, and Light"],
-        "pantheon": ["Gods of Light and Shadow", "the Old Ones", "primal spirits of Air, Earth, Fire, and Water"]
+        "ages": [
+          "First Age — Age of Myth (the Old Ones)",
+          "Second Age — Age of Empires (Alderich, Stormreach, Velmora)",
+          "Third Age — Age of Sorrows (the Mourning, the Lich Wars)",
+          "Fourth Age — Age of the Crown (412 years ago)"
+        ],
+        "calendar": [
+          "Twelve moons of thirty days",
+          "Frostmoon · Thawmoon · Seedmoon · Bloommoon · Greenmoon · Haymoon · Goldmoon · Fruitmoon · Fademoon · Duskmoon · Bone-moon · Stillmoon"
+        ],
+        "magic": [
+          "Nine spheres, including Spirit, Mind, Body, Dark, and Light"
+        ],
+        "pantheon": [
+          "Gods of Light and Shadow",
+          "the Old Ones",
+          "primal spirits of Air, Earth, Fire, and Water"
+        ]
       },
       "canonRule": "Know the realm before you claim it. — inscription above the gates of Alderhelm",
       "timeline": [
-        { "when": "First Age", "what": "The Old Ones stir the void into shape; the gods of Light and Shadow arise" },
-        { "when": "Second Age", "what": "The Sun-Kings of Alderich, Sea-Lords of Stormreach, and Empire of Velmora rise" },
-        { "when": "Third Age", "what": "Velmora cracks the veil; the Mourning and the Lich Wars leave the Mournlands" },
-        { "when": "Year 1, Fourth Age", "what": "Aldric the Unifier signs the Decree of Founding in Frostmoon" },
-        { "when": "Year 412, Fourth Age", "what": "The Crown holds; the Mournlands stir again" }
+        {
+          "when": "First Age",
+          "what": "The Old Ones stir the void into shape; the gods of Light and Shadow arise"
+        },
+        {
+          "when": "Second Age",
+          "what": "The Sun-Kings of Alderich, Sea-Lords of Stormreach, and Empire of Velmora rise"
+        },
+        {
+          "when": "Third Age",
+          "what": "Velmora cracks the veil; the Mourning and the Lich Wars leave the Mournlands"
+        },
+        {
+          "when": "Year 1, Fourth Age",
+          "what": "Aldric the Unifier signs the Decree of Founding in Frostmoon"
+        },
+        {
+          "when": "Year 412, Fourth Age",
+          "what": "The Crown holds; the Mournlands stir again"
+        }
       ],
-      "shelves": ["codex/", "data/ (JSON game data)", "assets/", "chronicles/", "site/"],
-      "sealStatus": "Carry-copy prepared for hand-copy by the Keeper"
+      "shelves": [
+        "codex/",
+        "data/ (JSON game data)",
+        "assets/",
+        "chronicles/",
+        "site/"
+      ],
+      "sealStatus": "Sealed AGENTS.md delivered and verified (blob b829d556…)"
     }
   ],
   "turns": [
+    {
+      "date": "2026-12-30",
+      "world": "core",
+      "title": "The harvest begins",
+      "text": "The Core now reads both worlds on a schedule, bringing their latest news into the Hall of Records and checking that the sealed law remains unchanged."
+    },
+    {
+      "date": "2026-12-30",
+      "world": "erathor",
+      "title": "The sealed law arrives in Aurenhold",
+      "text": "AGENTS.md is set down in the Royal Archives. The Core verifies the copy matches the seal exactly (b829d556…)."
+    },
+    {
+      "date": "2026-12-30",
+      "world": "alderich",
+      "title": "The sealed law arrives in Alderhelm",
+      "text": "AGENTS.md is set down among the Codex scrolls. The Core verifies the copy matches the seal exactly (b829d556…)."
+    },
     {
       "date": "2026-12-30",
       "world": "core",

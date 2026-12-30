@@ -1,0 +1,109 @@
+{
+  "harvestedAt": "2026-12-30T03:29:30Z",
+  "coreSeal": {
+    "blobSha": "b829d55693238fff6da630c7a458ca07df902e0a",
+    "intactEverywhere": true
+  },
+  "worlds": {
+    "erathor": {
+      "pushedAt": "2026-12-30T03:13:16Z",
+      "defaultBranch": "main",
+      "sealIntact": true,
+      "sealBlob": "b829d55693238fff6da630c7a458ca07df902e0a",
+      "openNotices": 0,
+      "latestCommits": [
+        {
+          "sha": "8a79abd",
+          "date": "2026-12-30T03:13:16Z",
+          "title": "Create AGENTS.md with core rules and guidelines",
+          "author": "Aquaslopper",
+          "url": "https://github.com/Aquaslopper/Erathor/commit/8a79abdd71cf04967d11acf03535eb506970c433"
+        },
+        {
+          "sha": "8ca7941",
+          "date": "2026-12-30T02:42:04Z",
+          "title": "Merge pull request #1 from Aquaslopper/arena/ee2fbb60-erathor",
+          "author": "Aquaslopper",
+          "url": "https://github.com/Aquaslopper/Erathor/commit/8ca7941d542b8f3470c19822b4b747a02562fccc"
+        },
+        {
+          "sha": "d5063a2",
+          "date": "2026-12-30T02:40:18Z",
+          "title": "Found the kingdom of Erathor: lore, atlas, towns, tale I, tavern & codex site",
+          "author": "Aquaslopper",
+          "url": "https://github.com/Aquaslopper/Erathor/commit/d5063a233cd69c8bc334c2e48c606b3329f336a5"
+        },
+        {
+          "sha": "d479b39",
+          "date": "2026-12-30T02:38:01Z",
+          "title": "Initial commit",
+          "author": "arena-ai-coding-agent[bot]",
+          "url": "https://github.com/Aquaslopper/Erathor/commit/d479b39338de126505838ebc9a5da88a23b89323"
+        }
+      ],
+      "changedFiles": [
+        "AGENTS.md"
+      ],
+      "recentScrolls": [
+        {
+          "number": 1,
+          "title": "⚔️ Found the kingdom of Erathor: lore, atlas, towns, Tale I, tavern & interactive Codex",
+          "state": "merged",
+          "date": "2026-12-30T02:42:05Z",
+          "url": "https://github.com/Aquaslopper/Erathor/pull/1"
+        }
+      ],
+      "openNoticesList": []
+    },
+    "alderich": {
+      "pushedAt": "2026-12-30T03:12:53Z",
+      "defaultBranch": "main",
+      "sealIntact": true,
+      "sealBlob": "b829d55693238fff6da630c7a458ca07df902e0a",
+      "openNotices": 0,
+      "latestCommits": [
+        {
+          "sha": "dd56c2f",
+          "date": "2026-12-30T03:12:52Z",
+          "title": "Add foundational document for Axeon Core",
+          "author": "Aquaslopper",
+          "url": "https://github.com/Aquaslopper/Alderich/commit/dd56c2fa53cad7bc20a45cccbd1b672553acb78a"
+        },
+        {
+          "sha": "e946a08",
+          "date": "2026-12-30T02:53:10Z",
+          "title": "Merge pull request #1 from Aquaslopper/arena/22ef8cfd-alderich",
+          "author": "Aquaslopper",
+          "url": "https://github.com/Aquaslopper/Alderich/commit/e946a08572549510ed75c1334b33347b24b49c26"
+        },
+        {
+          "sha": "cf8051f",
+          "date": "2026-12-30T02:52:26Z",
+          "title": "Build the realm of Alderich: codex, game data, viewer, art, and chronicles",
+          "author": "Aquaslopper",
+          "url": "https://github.com/Aquaslopper/Alderich/commit/cf8051fad13ac704bebe09a76ea5c56b84838356"
+        },
+        {
+          "sha": "8d0b1da",
+          "date": "2026-12-30T02:44:34Z",
+          "title": "Initial commit",
+          "author": "arena-ai-coding-agent[bot]",
+          "url": "https://github.com/Aquaslopper/Alderich/commit/8d0b1dad578b82d607f4e2452274621493149158"
+        }
+      ],
+      "changedFiles": [
+        "AGENTS.md"
+      ],
+      "recentScrolls": [
+        {
+          "number": 1,
+          "title": "Build the realm of Alderich",
+          "state": "merged",
+          "date": "2026-12-30T02:53:10Z",
+          "url": "https://github.com/Aquaslopper/Alderich/pull/1"
+        }
+      ],
+      "openNoticesList": []
+    }
+  }
+}

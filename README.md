@@ -17,6 +17,8 @@ The sealed heart of two fantasy worlds. It gives both worlds their law, and keep
 - [`records/`](records/) — the record of both worlds: their canon, their present state, and every turn of their growth.
 - [`site/`](site/) — the **Hall of Records**: a fantasy-style chronicle website reading [`data/worlds.json`](data/worlds.json), with the newest turns first.
 - [`assets/`](assets/) — painted banners of both capitals for the Hall of Records.
+- [`data/news.json`](data/news.json) — the latest news harvested from both worlds, updated automatically.
+- [`tools/harvest.py`](tools/harvest.py) — reads both worlds (latest commits, scrolls, notices, and seal integrity) without ever writing to them.
 - [`tools/dispatch.sh`](tools/dispatch.sh) — carries `worldagents.md` into a world checkout as `AGENTS.md` and checks the seal.
 
 ## The rules
@@ -28,15 +30,21 @@ The sealed heart of two fantasy worlds. It gives both worlds their law, and keep
 
 ## Open the Hall of Records
 
-Live at **https://aquaslopper.github.io/AXEON-CORE/** — deployed from `main` by [`.github/workflows/pages.yml`](.github/workflows/pages.yml) whenever the Core changes.
+Live at **https://aquaslopper.github.io/AXEON-CORE/** — deployed from `main` by [`.github/workflows/pages.yml`](.github/workflows/pages.yml), which also harvests news from both worlds every six hours (and on every manual run).
 
-Locally, from the repository root:
+To harvest by hand:
+
+```bash
+GITHUB_TOKEN="$GH_TOKEN" python3 tools/harvest.py
+```
+
+To preview locally, from the repository root:
 
 ```bash
 python3 -m http.server 8000
 ```
 
-Then open `/site/`. To add a new turn, append a dated entry to `turns` in [`data/worlds.json`](data/worlds.json) and update the matching world record in `records/`; merging to `main` publishes it.
+Then open `/site/`. To add a hand-recorded turn, append a dated entry to `turns` in [`data/worlds.json`](data/worlds.json) and update the matching world record in `records/`; merging to `main` publishes it.
 
 ## Deliver the sealed core
 
