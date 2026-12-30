@@ -11,10 +11,11 @@ The sealed heart of two fantasy worlds. It gives both worlds their law, and keep
 
 ## What lives here
 
-- [`AGENTS.md`](AGENTS.md) — the one core file. It tells each world how reality works, what it is, and how it grows. Written, sealed, and changed **only here**; placed into both worlds unchanged.
-- [`AGENTS.sha256`](AGENTS.sha256) — the seal. Proof the core has not been altered.
+- [`AGENTS.md`](AGENTS.md) — the sealed core file. It tells each world how reality works, what it is, and how it grows. Written and changed **only here**.
+- [`worldagents.md`](worldagents.md) — the exact copy of `AGENTS.md` meant for both worlds. Copy this file into Erathor and Alderich under the name `AGENTS.md`, unchanged.
+- [`AGENTS.sha256`](AGENTS.sha256) — the seal. Proof both files are identical and unaltered.
 - [`records/`](records/) — the record of both worlds: their canon, their present state, and every turn of their growth.
-- [`tools/dispatch.sh`](tools/dispatch.sh) — carries the sealed `AGENTS.md` into a world checkout and checks the seal.
+- [`tools/dispatch.sh`](tools/dispatch.sh) — carries `worldagents.md` into a world checkout as `AGENTS.md` and checks the seal.
 
 ## The rules
 
@@ -23,7 +24,7 @@ The sealed heart of two fantasy worlds. It gives both worlds their law, and keep
 3. **Each world lives its own life.** Its people, gods, maps, and chronicles are maintained inside its own world, by its own agents, in its own voice.
 4. **Here we keep the record.** We watch both worlds, note their growth, and guide their agents through the sealed core.
 
-To deliver the sealed core into local world checkouts:
+To deliver the sealed core, copy `worldagents.md` into each world as `AGENTS.md`, or use:
 
 ```bash
 tools/dispatch.sh /path/to/Erathor /path/to/Alderich
