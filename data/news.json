@@ -1,5 +1,5 @@
 {
-  "harvestedAt": "2026-12-31T12:03:11Z",
+  "harvestedAt": "2026-12-31T13:36:44Z",
   "coreSeal": {
     "blobSha": "e3c9b1b781cfea09fa32aa7c65f19cc44a11674e",
     "sha256": "fd8acc14cb46a708014303ac920de6901063f7655d2efa933078f33e2c9fe783",
@@ -102,10 +102,7 @@
         "tools/second_hand_roll.py",
         "tools/tavern_rumor.py"
       ],
-      "newScrolls": [
-        "stories/tale-009-the-road-below.md",
-        "stories/tale-fs-004-the-account-of-the-road.md"
-      ],
+      "newScrolls": [],
       "treeTruncated": false,
       "latestCommits": [
         {
@@ -653,12 +650,7 @@
         "tools/ward_of_links.py",
         "tools/winterfire_rumour.py"
       ],
-      "newScrolls": [
-        "Rival/the-fourth-dossier.md",
-        "chronicles/quest-the-foot-of-the-stair.md",
-        "chronicles/the-assay-of-the-two-tables.md",
-        "chronicles/the-figures-from-aurenhold.md"
-      ],
+      "newScrolls": [],
       "treeTruncated": false,
       "latestCommits": [
         {
