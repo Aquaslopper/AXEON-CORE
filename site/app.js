@@ -435,6 +435,120 @@ function dispatchSection(turns, title, lede, showFilters) {
     <ul class="dispatch-list">${filtered.map(turnRow).join('')}</ul>`;
 }
 
+/* ---------- the lantern herald (two-page PDF broadsheet) ---------- */
+
+// The broadsheet lives in assets/ so the Pages workflow (site/ + data/ + assets/
+// copied into _site/) deploys it alongside the Hall, and asset() resolves it
+// both locally at /site/ and at the deployed root.
+const HERALD_PDF = () => asset('../assets/The-Lantern-Herald.pdf');
+
+function heraldActions() {
+  const pdf = HERALD_PDF();
+  return `<div class="herald-actions">
+      <a class="gold-btn" href="${esc(pdf)}" target="_blank" rel="noopener">Open the PDF &#8599;</a>
+      <a class="gold-btn herald-btn-blue" href="${esc(pdf)}" download>Download PDF</a>
+    </div>`;
+}
+
+function heraldTeaser() {
+  const pdf = HERALD_PDF();
+  return `<section class="herald-teaser" aria-label="The Lantern Herald, special edition">
+    <p class="herald-eyebrow">Extra! Extra! &middot; Breaking news &middot; Special two-page edition</p>
+    <h3>The King&rsquo;s Name Is Burning Out!</h3>
+    <p>Sixty-one lanterns. One missing king. A secret stair below Dragonspire Barrow &mdash; and, across the
+    Western Sea, a white flame that asked for one word: <em>&ldquo;A name.&rdquo;</em> The Lantern Herald tells
+    the whole astonishing story in plain words, over two A4 pages: black-and-white engravings under a
+    royal-blue header, in the manner of the old chronicles.</p>
+    <div class="herald-actions">
+      <button type="button" class="gold-btn" data-view="herald">Read The Lantern Herald &#8594;</button>
+      <a class="gold-btn herald-btn-blue" href="${esc(pdf)}" target="_blank" rel="noopener">Open the PDF &#8599;</a>
+      <a class="gold-btn herald-btn-blue" href="${esc(pdf)}" download>Download PDF</a>
+    </div>
+  </section>`;
+}
+
+function renderHerald() {
+  const pdf = HERALD_PDF();
+  const page1 = asset('../assets/herald-page-1.jpg');
+  const page2 = asset('../assets/herald-page-2.jpg');
+  return `<div class="herald-hero">
+      <p class="herald-eyebrow">Extra! Extra! &middot; Breaking news from both sides of the Western Sea</p>
+      <h2>The Lantern Herald</h2>
+      <p class="herald-hero-sub">The King&rsquo;s Name Is Burning Out! &middot; The White Flame Asked for &ldquo;A Name&rdquo;!</p>
+      <p class="herald-hero-meta">Bloommoon 412 FY &middot; Erathor &nbsp;&#8226;&nbsp; Seedmoon, Year 413 &middot; Alderich &nbsp;&#8226;&nbsp; Price: one measure of fen oil</p>
+    </div>
+    <p class="lede">A two-page broadsheet written fresh for readers who know nothing of either kingdom &mdash;
+    no scroll need be read first. The most astonishing happenings from both worlds, told plainly, with the
+    feeling of the chronicles intact. Read it below, or take the PDF away with you.</p>
+    ${heraldActions()}
+    <div class="herald-pages">
+      <figure>
+        <a href="${esc(pdf)}" target="_blank" rel="noopener" aria-label="Open The Lantern Herald PDF, page one">
+          <img src="${esc(page1)}" alt="The Lantern Herald, page one: THE KING'S NAME IS BURNING OUT! &mdash; 61 lanterns, one missing king, and the 108-step stair below Dragonspire Barrow">
+        </a>
+        <figcaption><strong>Page one &mdash; Erathor.</strong> The holy lamps are going out, the throne has stood
+        empty three years, and three walkers have counted 108 steps down to a landing where a sixty-second
+        mark has been begun by no hand anyone will claim.</figcaption>
+      </figure>
+      <figure>
+        <a href="${esc(pdf)}" target="_blank" rel="noopener" aria-label="Open The Lantern Herald PDF, page two">
+          <img src="${esc(page2)}" alt="The Lantern Herald, page two: THE WHITE FLAME ASKED FOR A NAME! &mdash; King Aldric IV said no, and sealed scrolls came back glossed">
+        </a>
+        <figcaption><strong>Page two &mdash; Alderich.</strong> A magic lantern asked for one word and the king
+        refused it. Then three wax-sealed scrolls came home with secret writing inside, the dead turned west,
+        and a quest was posted to walk the stair across the sea.</figcaption>
+      </figure>
+    </div>
+    <section class="record-block" id="herald-inside">
+      <h2>What&rsquo;s Inside</h2>
+      <p class="lede">Everything a first-time reader needs, and nothing they don&rsquo;t.</p>
+      <div class="news-grid">
+        <article class="news-card">
+          <h3>Page One &mdash; The Dimming</h3>
+          <ul class="anchors">
+            <li><strong>King Therion II</strong> rode to Dragonspire Barrow three years ago and never came home; his nine-year-old son&rsquo;s regency holds the throne.</li>
+            <li>In Erathor a <strong>name is fuel</strong>: the temple lights the road by speaking the King&rsquo;s name &mdash; and that name is nearly spent.</li>
+            <li>The <strong>108-step stair</strong>: 61 cut marks complete, a 62nd begun, a clay tree-and-crown lifted from the water, and a shadow that did not move when the lamp moved.</li>
+          </ul>
+        </article>
+        <article class="news-card">
+          <h3>Page Two &mdash; The War of Words</h3>
+          <ul class="anchors">
+            <li>The <strong>Far Lantern</strong> leaned south, then west, then burned white &mdash; and a boy beside it answered one word: <em>A name.</em></li>
+            <li>King Aldric IV <strong>said no</strong>: in Alderich names are bound by sacred law, never spent. Three sealed scrolls came back <strong>glossed</strong> behind unbroken wax.</li>
+            <li>Meanwhile the <strong>Mournlands</strong> stir &mdash; ash-fires in ranks, a bone crown carried below the Anvil Gate, the dead turned west &mdash; and a crew has been hired to sail for the stair.</li>
+          </ul>
+        </article>
+      </div>
+      ${factsGrid([
+        ['Format', 'A4 &middot; exactly 2 pages'],
+        ['Colour', 'Black &amp; white, royal-blue header'],
+        ['Style', 'Engraved chronicle plates, HoMM3 in spirit'],
+        ['Written for', 'Readers meeting both kingdoms for the first time']
+      ])}
+    </section>
+    <div class="ornament">&#10038; &#10022; &#10038;</div>
+    <section class="record-block" id="herald-read">
+      <h2>Read the Broadsheet</h2>
+      <p class="lede">The full edition, embedded below. Prefer to read it in your own PDF viewer &mdash; or keep it? Download it instead; it is one file, two pages, and nothing to install.</p>
+      <div class="herald-viewer">
+        <object data="${esc(pdf)}" type="application/pdf" aria-label="The Lantern Herald, complete two-page PDF">
+          <iframe src="${esc(pdf)}" title="The Lantern Herald &mdash; complete two-page PDF" loading="lazy"></iframe>
+          <p class="herald-fallback">Your browser would not show the embedded edition.
+          <a href="${esc(pdf)}" target="_blank" rel="noopener">Open the PDF &#8599;</a> or
+          <a href="${esc(pdf)}" download>download it</a> instead.</p>
+        </object>
+      </div>
+      ${heraldActions()}
+    </section>
+    <p class="conflict-source-note">The broadsheet is the Core&rsquo;s own telling, written from the records of both
+    worlds in plain words. The folios below hold the worlds&rsquo; own scrolls, exactly as each kingdom wrote them.</p>
+    <div class="conflict-actions">
+      <button class="gold-btn" data-view="conflict">Open The Conflict dossier &#8594;</button>
+      <button class="gold-btn" data-view="erathor">Open Erathor&rsquo;s folio &#8594;</button>
+      <button class="gold-btn" data-view="alderich">Open Alderich&rsquo;s folio &#8594;</button>
+    </div>`;}
+
 /* ---------- hall of records ---------- */
 
 function renderHall() {
@@ -467,6 +581,7 @@ function renderHall() {
 
   return `<h2>Hall of Records</h2>
     <p class="lede">The gathered memory of the two kingdoms, kept at the Core. Newest happenings appear first.</p>
+    ${heraldTeaser()}
     ${newsSection()}
     <div class="ornament">&#10038; &#10022; &#10038;</div>
     <h2>The Two Kingdoms</h2>
@@ -672,6 +787,7 @@ function buildIndex() {
     (c.facts || []).forEach((f) => add('core', 'Conflict fact', f.label, f.value));
     (c.questions || []).forEach((q) => add(q.world, 'Conflict open question', q.text, q.path));
   }
+  add('core', 'Broadsheet', 'The Lantern Herald', 'EXTRA EXTRA breaking news special edition PDF A4 two pages Erathor Alderich King Therion missing Prince Rowan Elira Cassian Dimming lanterns going out name is fuel 108 steps stair Dragonspire Barrow sixty-first mark clay tree and crown shadow King Aldric white flame Far Lantern A name said no Rune sealed scrolls glossed unbroken wax Mournlands ash-fires bone crown dead turned west Grey Gull quest Fenling Nightscale silver black and white royal blue header');
   if (news && news.worlds) {
     data.worlds.forEach((w) => {
       const n = news.worlds[w.id];
@@ -1018,7 +1134,7 @@ function renderLaw() {
 
 /* ---------- routing ---------- */
 
-const VIEWS = () => ['hall', 'chronicle', 'twins', 'conflict', 'atlas', 'law', ...data.worlds.map((w) => w.id)];
+const VIEWS = () => ['hall', 'chronicle', 'herald', 'twins', 'conflict', 'atlas', 'law', ...data.worlds.map((w) => w.id)];
 
 function render(keepScroll) {
   if (!data) return;
@@ -1028,6 +1144,7 @@ function render(keepScroll) {
   tabs.forEach((t) => t.classList.toggle('active', t.dataset.view === active));
   const title = active === 'hall' ? 'Hall of Records'
     : active === 'chronicle' ? 'The Chronicle'
+    : active === 'herald' ? 'The Lantern Herald'
     : active === 'twins' ? 'The Twin Crowns'
     : active === 'conflict' ? 'The Conflict'
     : active === 'atlas' ? 'World Hex Atlas'
@@ -1036,6 +1153,7 @@ function render(keepScroll) {
   document.title = `${title} · The Axeon Core`;
   if (active === 'hall') content.innerHTML = renderHall();
   else if (active === 'chronicle') content.innerHTML = renderChronicle();
+  else if (active === 'herald') content.innerHTML = renderHerald();
   else if (active === 'twins') content.innerHTML = renderTwins();
   else if (active === 'conflict') content.innerHTML = renderConflict();
   else if (active === 'atlas') content.innerHTML = renderAtlas();
