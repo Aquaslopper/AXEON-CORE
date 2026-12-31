@@ -1507,3 +1507,121 @@ code.wrap { word-break: break-all; }
   .panorama-nameplate { font-size: 12px; letter-spacing: .14em; padding: 4px 10px; }
   .hero-card { min-width: 0; }
 }
+
+/* ---------- The Lantern Herald (PDF broadsheet) ---------- */
+.tab-herald:not(.active) {
+  color: #fff;
+  border-color: var(--gold-bright);
+  background: linear-gradient(180deg, #2b5bd7, #153A8C 55%, #0d2560);
+}
+.tab-herald:not(.active):hover { background: linear-gradient(180deg, #3a6fe0, #1d47a8 55%, #153A8C); }
+.herald-teaser {
+  margin: 0 0 24px;
+  padding: 20px 22px 6px;
+  color: #eef3ff;
+  background: linear-gradient(180deg, #1d47a8, #153A8C 60%, #102a66);
+  border: 3px double var(--gold-bright);
+  box-shadow: inset 0 0 0 2px rgba(247, 220, 147, .25), 0 4px 14px rgba(0, 0, 0, .4);
+}
+.herald-eyebrow {
+  margin: 0 0 8px;
+  color: var(--gold-bright);
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: .22em;
+  text-transform: uppercase;
+}
+.herald-teaser h3 {
+  color: #fff;
+  border-bottom-color: var(--gold-bright);
+  font-size: 22px;
+  letter-spacing: .1em;
+}
+.herald-teaser p { color: #e3ebff; font-size: 15px; line-height: 1.65; }
+.herald-teaser .herald-actions { margin-bottom: 14px; }
+.herald-actions { display: flex; flex-wrap: wrap; gap: 10px; margin: 0 0 22px; }
+.herald-actions .gold-btn { margin-top: 0; }
+.herald-btn-blue {
+  background: linear-gradient(180deg, #3a4e83, #223564 52%, #16254b);
+  color: var(--gold-bright);
+  border-color: var(--gold);
+  text-shadow: 0 1px 2px #000;
+}
+.herald-btn-blue:hover { background: linear-gradient(180deg, #4d639e, #2c4379 52%, #1c2d58); }
+.herald-hero {
+  margin: -8px -12px 20px;
+  padding: 26px;
+  text-align: center;
+  color: #fff;
+  background: linear-gradient(180deg, #2050b8, #153A8C 58%, #0d2560);
+  border: 3px double var(--gold-bright);
+  box-shadow: inset 0 0 0 2px rgba(247, 220, 147, .25), 0 4px 14px rgba(0, 0, 0, .35);
+}
+.herald-hero h2 {
+  margin: 0 0 10px;
+  padding: 0;
+  border: 0;
+  color: #fff;
+  font-size: clamp(28px, 4.5vw, 42px);
+  letter-spacing: .12em;
+  text-shadow: 0 2px 6px #000;
+}
+.herald-hero-sub {
+  margin: 0 0 8px !important;
+  color: #fff !important;
+  font-size: 15px;
+  font-weight: 700;
+  letter-spacing: .14em;
+  line-height: 1.5;
+  text-transform: uppercase;
+}
+.herald-hero-meta {
+  margin: 0 !important;
+  color: #c9d8ff !important;
+  font-size: 13px;
+  letter-spacing: .1em;
+  text-transform: uppercase;
+}
+.herald-pages {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 18px;
+  margin: 0 0 26px;
+}
+.herald-pages figure {
+  margin: 0;
+  padding: 10px;
+  background: rgba(255, 251, 234, .55);
+  border: 2px solid var(--gold-dark);
+  outline: 1px solid rgba(201, 154, 68, .6);
+  outline-offset: -5px;
+  box-shadow: 0 3px 10px rgba(60, 40, 15, .18);
+}
+.herald-pages a { display: block; }
+.herald-pages a:hover img, .herald-pages a:focus-visible img { filter: brightness(1.04); }
+.herald-pages a:focus-visible { outline: 2px solid var(--gold); outline-offset: 3px; }
+.herald-pages img { display: block; width: 100%; height: auto; border: 1px solid #111; background: #fff; }
+.herald-pages figcaption { margin-top: 10px; font-size: 14px; line-height: 1.55; color: var(--ink-soft); }
+.herald-pages figcaption strong { color: #3f2810; }
+.herald-viewer {
+  padding: 6px;
+  background: #fff;
+  border: 3px double var(--gold-dark);
+  box-shadow: 0 0 0 2px rgba(201, 154, 68, .6), 0 8px 24px rgba(0, 0, 0, .35);
+}
+.herald-viewer object { display: block; width: 100%; height: min(1180px, 155vh); background: #fff; }
+.herald-viewer iframe { display: block; width: 100%; height: 100%; border: 0; background: #fff; }
+.herald-fallback { margin: 12px 6px; font-size: 14px; font-style: italic; color: var(--ink-soft); }
+
+@media (max-width: 860px) {
+  .herald-pages { grid-template-columns: 1fr; }
+  .herald-viewer object { height: 78vh; min-height: 540px; }
+  .herald-hero { padding: 22px 16px; }
+}
+@media (max-width: 580px) {
+  .herald-hero { margin-left: -6px; margin-right: -6px; }
+  .herald-hero h2 { font-size: 27px; }
+  .herald-teaser { padding: 18px 14px 4px; }
+  .herald-teaser h3 { font-size: 18px; }
+  .herald-actions .gold-btn { width: 100%; text-align: center; }
+}
