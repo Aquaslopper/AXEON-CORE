@@ -1,5 +1,5 @@
 {
-  "harvestedAt": "2027-01-01T17:18:09Z",
+  "harvestedAt": "2027-01-01T22:58:39Z",
   "worlds": {
     "erathor": {
       "pushedAt": "2027-01-01T17:15:12Z",
@@ -100,12 +100,7 @@
         "tools/second_hand_roll.py",
         "tools/tavern_rumor.py"
       ],
-      "newScrolls": [
-        "people/the-axeonwardens.md",
-        "stories/tale-010-the-axeonwardens.md",
-        "stories/tale-011-the-sixty-second-lamp.md",
-        "stories/tale-fs-005-the-reply-box.md"
-      ],
+      "newScrolls": [],
       "treeTruncated": false,
       "latestCommits": [
         {
@@ -746,26 +741,7 @@
         "tools/ward_of_links.py",
         "tools/winterfire_rumour.py"
       ],
-      "newScrolls": [
-        "Rival/the-fifth-dossier.md",
-        "chronicles/quest-the-criers-road.md",
-        "chronicles/quest-the-drawer-watch.md",
-        "chronicles/quest-the-hearth-roll.md",
-        "chronicles/quest-the-hearthcross-fair.md",
-        "chronicles/quest-the-keepers-seal.md",
-        "chronicles/the-brotherhood-renewed.md",
-        "chronicles/the-drawer-watch.md",
-        "chronicles/the-first-broadsheet.md",
-        "chronicles/the-greenmoon-compact.md",
-        "chronicles/the-greenmoon-hearth.md",
-        "chronicles/the-hearthcross-charter.md",
-        "chronicles/the-press-charter.md",
-        "chronicles/the-true-word-press.md",
-        "codex/hearth-roll.md",
-        "codex/the-true-word-press.md",
-        "data/hearth.json",
-        "data/press.json"
-      ],
+      "newScrolls": [],
       "treeTruncated": false,
       "latestCommits": [
         {
