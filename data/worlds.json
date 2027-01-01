@@ -14,8 +14,8 @@
     "title": "The Conflict Across the Western Sea",
     "eyebrow": "Current intelligence dossier",
     "status": "A contest over light, names, and intelligence — not a declared war",
-    "updated": "Seedmoon, Year 413 · Erathor: Bloommoon, 412 FY, first summer term of the High Assize",
-    "summary": "In Thawmoon 413 King Aldric IV asked the Far Lantern its first question and heard “A name”; Alderich sealed the Ward of the True Word and Erathor answered in figures and attributed doctrine. In Seedmoon 413 that answer was read aloud at the Hollow Quay inside the Ward, and Alderich replied in kind — the Assay of the Two Tables weighing every far count twice, a copy-ward over sealed copies (three of which came home glossed behind unbroken seals), a weekly Hollow Quay Register, the lamp owed west entered on both shores disputed and unpaid, and a quest to walk the stair beneath Erathor's Barrow. In Bloommoon the High Assize judged its three inquiries, counted the stair's head on an oil lamp with no name spent, and sent its answer west one moon late with the reason entered: the road will be paid for in oil and counting, not in names — and what Alderich makes of that answer is still to be entered in its own scrolls.",
+    "updated": "Haymoon, Year 413 · Erathor: Haymoon, 412 FY (Alderich's Greenmoon and Haymoon 413 turn answered in the same moon)",
+    "summary": "In Thawmoon 413 King Aldric IV asked the Far Lantern its first question and heard “A name”; Alderich sealed the Ward of the True Word and Erathor answered in figures and attributed doctrine. In Seedmoon 413 that answer was read inside the Ward, and Alderich replied in kind — the Assay of the Two Tables weighing every far count twice, a copy-ward over sealed copies (three of which came home glossed behind unbroken seals), a weekly Hollow Quay Register, the lamp owed west entered on both shores disputed and unpaid, and a quest to walk the stair beneath Erathor's Barrow. In Bloommoon the High Assize judged its three inquiries, counted the stair's head on an oil lamp with no name spent, and sent its answer west one moon late with the reason entered. Alderich then renewed the Brotherhood of the Sealed Core in the open at the Festival of Solvar, chartered the Greenmoon Compact — the Hearth Roll of the Lost, the Drawer Watch and the new hearth-town of Hearthcross — and in Haymoon chartered the True Word Press, whose First Broadsheet was sent west written for a hostile reader. Erathor, finding Alderich's sealed scripture amended in Greenmoon, chartered the Axeonwardens sworn to no god, opened the Axeon Roll on both shores' claims and set the Seal Watch; and in Haymoon it set the sixty-second lamp at the sixty-second step, lit by flint on fen oil with no name to its wick, pinned the Press's sheet whole at Gullhaven, and answered it in nine lines in the same moon, charter east whole and both shores' debts in the same ink. The contest is now over light, names, intelligence — who keeps the Core and its memory, and who tells the news first.",
     "facts": [
       {
         "label": "The question",
@@ -31,19 +31,31 @@
       },
       {
         "label": "The road below",
-        "value": "Bloommoon 412 FY: the stair's head was counted once in daylight on fen oil with no name — 108 steps to the first landing, the air changing at the sixty-first step, sixty-one marks complete and a sixty-second begun; the sixty-second lamp stands built in the Lantern Quarter awaiting the next counted walk, and Erathor's answer went west one moon late, the reason entered."
+        "value": "Haymoon 412 FY: the sixty-second lamp was set in a niche at the sixty-second step of the stair — one step past the line where the air changes — and lit by flint on fen oil honestly purchased, with no name to its wick; it burns at twice the Quarter's rate (some 445 lanterns a year), the sixty-first entry moved from an hour behind to three-quarters of an hour behind its lighter, the sixty-second page has fuel entered under it, the landing count stands complete at sixty-two in two hands, and the shadow stands one step lower, on the first step of the second flight."
+      },
+      {
+        "label": "The keeping of the Core",
+        "value": "Greenmoon 412 FY / Bloommoon–Greenmoon 413: Alderich set a brotherhood oath inside its sealed scripture — “we keep Alderich to the true gods alone” — and struck its own law that keepers do not edit the sealed Core; Erathor entered both shores' claims on the Axeon Roll (with its own flag beside theirs), chartered the Axeonwardens sworn to no god in the Axeon Room, and set the Seal Watch on both seals. Alderich answered the talk of a guarding guild by renewing the Brotherhood of the Sealed Core in the open at the Festival of Solvar — Ysolde Mark First Keeper, a roll of fifteen named brothers, Captain Dreya witness — whose Article Two holds that a guild sworn to other gods cannot keep the Core."
+      },
+      {
+        "label": "The press and the reply",
+        "value": "Haymoon 413: Alderich chartered the True Word Press (Kerrin of the Quays, Keeper of the Press) and sent its First Broadsheet west — its sixty-second lamp “stands unbuilt” two moons stale, its guild “no charter shown”, the Price Law rendered as an account that forgets, and Alderich's own Thornwood debt, broken drawer and empty chest printed first in the same ink. At Gullhaven the sheet was read aloud whole, pinned unstruck beside the East shore board, and answered in the same moon in nine weighed lines: the lit lamp corrected by count, the charter sent east whole with three vows sworn to no god, the misquotation disputed, and Erathor's own debts printed beneath. Corrections in the same size of ink are now owed by the Press's second issue."
+      },
+      {
+        "label": "The hearth and the drawer",
+        "value": "Greenmoon 413: Alderich opened the Hearth Roll of the Lost for Elowen, Bram and Serrick beside (not instead of) the three blank royal lines — remembrance entered, the 1,800 Crowns still bound and unpaid, and Serrick now standing in both kingdoms' books — set the Drawer Watch of two keepers over the Spire's broken third seal (the nine-name leaf, Vell and Elira last, found not explained), and chartered Hearthcross on the King's Road between Alderhelm and Ravensbridge."
       }
     ],
     "positions": [
       {
         "world": "erathor",
         "title": "Erathor's answer",
-        "text": "At its first summer term the High Assize judged the three spring inquiries: the King remains delayed and the return-or-death inquiry stands open until the stair below the Barrow is walked lower; the sealed succession papers stay sealed under the Assize's own seal and the Regency continues; and Flame-and-name affirmed that a name is spent, not borrowed, refusing Prince Rowan's custody to palace and Marches alike. The sixty-second lamp was ordered built on fen oil with no name spoken to its wick and stands built in the Lantern Quarter; the stair's head was counted to its first landing (108 steps) and offered for Alderich's beam; and the Roll of Unclaimed Hands now enters every found line in the grammar it was written in. Erathor weighed Alderich's figures mark by mark, refused nothing, and answered the Seedmoon turn in Bloommoon, one moon late with the reason entered."
+        "text": "At its first summer term the High Assize judged the three spring inquiries: the King remains delayed and the return-or-death inquiry stands open until the stair below the Barrow is walked lower; the sealed succession papers stay sealed and the Regency continues; and Flame-and-name affirmed that a name is spent, not borrowed, refusing Prince Rowan's custody to palace and Marches alike. In Greenmoon, finding the far shore's sealed scripture amended — an oath and a true-gods rule set inside the seal, and Alderich's own law against editing it struck in the same week — Erathor answered with no counter-oath but a guild: the Axeonwardens, chartered in the Axeon Room of the Temple of Aurel, holding no lever and sworn to no god, keeping the Axeon Roll on both shores' claims (Erathor's own flag entered beside Alderich's) and the Seal Watch on both seals; twenty-nine hands stand on its door-book, Mabs Till the twenty-ninth. In Haymoon the court order was carried down the stair: the sixty-second lamp stands set at the sixty-second step, lit by flint on fen oil with no name to its wick, burning at twice the Quarter's rate for some 445 lanterns a year; the sixty-first entry moved from an hour behind to three-quarters of an hour behind; the book wrote Received in oil beneath the entered fuel; the landing counts sixty-two in two hands; Perrin Ash's eleven barrels paid in Therion I's coin at the old price are entered at last; and the shadow stands one step lower, on the first step of the second flight, where no sworn witness has lawfully stood. Alderich's First Broadsheet was read aloud whole at Gullhaven, pinned unstruck beside the East shore board with a West shore — reply beneath it in nine weighed lines, and the guild's charter sent east whole in the same moon — figures first, sentences attributed, Erathor's own debts in the same ink, no name spent and no counter-claim planted."
       },
       {
         "world": "alderich",
         "title": "Alderich's answer",
-        "text": "Alderich received Erathor's answer inside its own Ward — figures clean for the tally, sentences attributed for the seal, neither entering the Rune — and answered in kind in Seedmoon 413: the Assay weighs every far count twice and enters it once (agreed, unweighed or refused), walking copies are numbered, sealed at both ends and witnessed after three came home glossed behind unbroken seals, and what is found written is entered, not erased. The Hollow Quay Register now keeps the head of Erathor's record last answered, rung weekly; the lamp owed west is entered on this shore also, disputed and unpaid until the Hand names it; Halic of the Lamp Shore stands named in the royal roll; and the Foot of the Stair quest charges a crew to count the stair beneath the Barrow and bring back a clay tree-and-crown whole. The Far Lantern remains in joint custody with Avran its keeper, and no second question has been asked."
+        "text": "Alderich received Erathor's answer inside its own Ward and answered in kind in Seedmoon 413 — the Assay, the copy-ward, the Hollow Quay Register, the lamp owed west entered disputed and unpaid, Halic named, and the Foot of the Stair quest posted. In Bloommoon 413, hearing talk of a far-shore guarding guild, the Hall renewed in the open the oath that was already there: the Brotherhood of the Sealed Core, sigil a bright axe above a sealed scroll, Ysolde Mark chosen First Keeper for the year, fifteen brothers entered by name with the Runescribes of Aldur and Captain Dreya standing witness that the two brotherhoods not be mistaken; its charter's Article Two holds that a guild sworn to other gods cannot keep this Core, because keeping is an oath sworn to a god — and the charter now travels home warded under the Keeper's Seal quest, to be entered and not erased wherever it is written in. In Greenmoon the Council chartered the Greenmoon Compact: the Hearth Roll of the Lost kept by Bess the Hearthkeeper and Tola Renwick (Elowen, Bram and Serrick named, the royal lines still blank, the 1,800 Crowns still standing), the Drawer Watch of two keepers over the Spire's broken third seal, and Hearthcross, a new hearth-town on the King's Road. In Haymoon, finding that no Alderic household receives regular news while Gullhaven counts its grey flames, the Hall chartered the True Word Press — Kerrin of the Quays Keeper of the Press, Tola weighing, Ysolde's Ward over all — and sent its First Broadsheet west aboard the Grey Gull, written for a hostile reader, its own debts printed first in the same ink, a reply box standing at its foot and corrections promised in the same size of ink. The Far Lantern remains in joint custody with Avran its keeper, and no second question has been asked. What Alderich's beam makes of the Axeonwardens' charter, sent east whole in Haymoon, is still to be entered in its own scrolls."
       }
     ],
     "timeline": [
@@ -137,13 +149,67 @@
         "when": "412 FY, Bloommoon (answering Seedmoon 413, one moon late)",
         "world": "erathor",
         "path": "stories/tale-fs-004-the-account-of-the-road.md"
+      },
+      {
+        "when": "Bloommoon, Year 413",
+        "world": "alderich",
+        "path": "Rival/the-fifth-dossier.md",
+        "turnTitle": "The Fifth Dossier — The Talk of a Guarding Guild"
+      },
+      {
+        "when": "Bloommoon, Year 413",
+        "world": "alderich",
+        "path": "chronicles/the-brotherhood-renewed.md",
+        "turnTitle": "The Brotherhood Renewed"
+      },
+      {
+        "when": "Bloommoon, Year 413",
+        "world": "alderich",
+        "path": "chronicles/quest-the-keepers-seal.md",
+        "turnTitle": "Quest Scroll: The Keeper's Seal"
+      },
+      {
+        "when": "Greenmoon, Year 413",
+        "world": "alderich",
+        "path": "chronicles/the-greenmoon-compact.md",
+        "turnTitle": "The Greenmoon Compact"
+      },
+      {
+        "when": "Greenmoon, Year 413",
+        "world": "alderich",
+        "path": "chronicles/the-hearthcross-charter.md",
+        "turnTitle": "The Hearthcross Charter"
+      },
+      {
+        "when": "412 FY, Greenmoon",
+        "world": "erathor",
+        "path": "stories/tale-010-the-axeonwardens.md",
+        "turnTitle": "Tale X — The Axeonwardens"
+      },
+      {
+        "when": "Haymoon, Year 413",
+        "world": "alderich",
+        "path": "chronicles/the-first-broadsheet.md",
+        "turnTitle": "The First Broadsheet"
+      },
+      {
+        "when": "412 FY, Haymoon",
+        "world": "erathor",
+        "path": "stories/tale-011-the-sixty-second-lamp.md",
+        "turnTitle": "Tale XI — The Sixty-Second Lamp"
+      },
+      {
+        "when": "412 FY, Haymoon (answering Greenmoon and Haymoon 413, in the same moon)",
+        "world": "erathor",
+        "path": "stories/tale-fs-005-the-reply-box.md",
+        "turnTitle": "[ V ] — The Reply Box"
       }
     ],
     "intel": [
       {
         "world": "erathor",
         "path": "lore/the-far-shore-dossier.md",
-        "note": "The Order's running account of what it knows of Alderich, with late-winter, first-spring, Thawmoon and Seedmoon/Bloommoon addenda."
+        "note": "The Order's running account of what it knows of Alderich, with late-winter, first-spring, Thawmoon, Seedmoon/Bloommoon, Greenmoon and Haymoon addenda — the amended seal, the Axeonwardens and the reply to the First Broadsheet."
       },
       {
         "world": "erathor",
@@ -168,7 +234,7 @@
       {
         "world": "erathor",
         "path": "stories/tale-008-the-hour-behind.md",
-        "note": "The sixty-first lamp falls an hour behind; the sixty-second page remains unfueled."
+        "note": "The sixty-first lamp falls an hour behind; the sixty-second page remains unfueled — the figure the Press later printed two moons stale."
       },
       {
         "world": "erathor",
@@ -193,7 +259,7 @@
       {
         "world": "erathor",
         "path": "stories/tale-009-the-road-below.md",
-        "note": "The summer Assize judges the three inquiries, and the stair's head is counted on oil with no name spent: 108 steps to the first landing."
+        "note": "The summer Assize judges the three inquiries, builds the sixty-second lamp on oil, and counts the stair's head: 108 steps to the first landing."
       },
       {
         "world": "alderich",
@@ -284,6 +350,91 @@
         "world": "alderich",
         "path": "codex/politics.md",
         "note": "The current crisis, the Ward, the Assay and the Register, and the Wardens of the Rune."
+      },
+      {
+        "world": "erathor",
+        "path": "stories/tale-010-the-axeonwardens.md",
+        "note": "The amended seal read in Greenmoon — oath and rule written in, the law against editing struck — and the Axeonwardens chartered with the Axeon Roll and the Seal Watch."
+      },
+      {
+        "world": "erathor",
+        "path": "people/the-axeonwardens.md",
+        "note": "The guild entire: three vows sworn to no god, the seven-entry Axeon Roll, the twenty-nine-name door-book, and the Seal Watch with its weekly bell."
+      },
+      {
+        "world": "erathor",
+        "path": "stories/tale-011-the-sixty-second-lamp.md",
+        "note": "Haymoon: the lamp set at the sixty-second step and lit by flint on fen oil; the hour behind becomes three-quarters; Received in oil; the shadow one step lower."
+      },
+      {
+        "world": "erathor",
+        "path": "stories/tale-fs-005-the-reply-box.md",
+        "note": "The First Broadsheet read whole at Gullhaven, pinned unstruck, weighed in nine lines and answered in the same moon, charter east whole and debts in the same ink."
+      },
+      {
+        "world": "erathor",
+        "path": "crown/treasury-and-finance.md",
+        "note": "The road account opened Haymoon: the sixty-second lamp's oil at the stair's double rate, some 445 lanterns a year from the Lantern Order's grant."
+      },
+      {
+        "world": "alderich",
+        "path": "Rival/the-fifth-dossier.md",
+        "note": "Bloommoon: the talk of a guarding guild filed unweighed from brokers and glossed copies, and answered by the brotherhood's renewal in the open."
+      },
+      {
+        "world": "alderich",
+        "path": "chronicles/the-brotherhood-renewed.md",
+        "note": "The Brotherhood of the Sealed Core renewed at the Festival of Solvar: Ysolde Mark First Keeper, fifteen named brothers, five charter articles and Dreya as witness."
+      },
+      {
+        "world": "alderich",
+        "path": "chronicles/quest-the-keepers-seal.md",
+        "note": "The warded charter carried to the Holt, the Lamp Shore, the Last Gate and the Hollow Quay — to be entered, not erased, where a hand writes in it."
+      },
+      {
+        "world": "alderich",
+        "path": "chronicles/the-greenmoon-compact.md",
+        "note": "Greenmoon charter: the Hearth Roll of the Lost, the Drawer Watch, the Keepers of the Hearth Roll, Hearthcross and the Roll of Nine Hearths."
+      },
+      {
+        "world": "alderich",
+        "path": "chronicles/the-hearthcross-charter.md",
+        "note": "The new hearth-town on the King's Road between Alderhelm and Ravensbridge: Five Doors, Compact Stone, Hearth Roll House and the first Greenmoon Fair."
+      },
+      {
+        "world": "alderich",
+        "path": "chronicles/the-drawer-watch.md",
+        "note": "Two keepers at every opening of the Spire's licence drawers; the third seal broken, nine names on the leaf, Vell and Elira last — found, not explained."
+      },
+      {
+        "world": "alderich",
+        "path": "codex/hearth-roll.md",
+        "note": "The Hearth Roll as a codex keeping: Elowen, Bram and Serrick bound with the three-name debt, remembrance not payment, and the Compact's five articles."
+      },
+      {
+        "world": "alderich",
+        "path": "chronicles/the-true-word-press.md",
+        "note": "Haymoon: a kingdom that will not tell its own people the news will be told it by its rival — the finding that chartered the Press, written for a hostile reader."
+      },
+      {
+        "world": "alderich",
+        "path": "chronicles/the-press-charter.md",
+        "note": "Seven articles: news entered not rumoured, true gods in the masthead, no name spent, copies warded and read aloud, own debts in the same ink, corrections in the same size."
+      },
+      {
+        "world": "alderich",
+        "path": "chronicles/the-first-broadsheet.md",
+        "note": "Issue the First: eight marked items — the stale unbuilt lamp, the guild with no charter shown, the misquoted Price Law — Thornwood and the broken drawer at home, and the reply box."
+      },
+      {
+        "world": "alderich",
+        "path": "codex/the-true-word-press.md",
+        "note": "The Press as a codex keeping: Keeper Kerrin, the seven news boards, the Crier's Road, and how an item is weighed, attributed, read whole and corrected."
+      },
+      {
+        "world": "alderich",
+        "path": "chronicles/quest-the-criers-road.md",
+        "note": "Issue the First carried whole to the Holt, the Lamp Shore, the Last Gate, the Anvil Gate, Hearthcross and the Hollow Quay, with figures brought home and hands named only at home."
       }
     ],
     "questions": [
@@ -320,7 +471,7 @@
       {
         "world": "erathor",
         "path": "stories/tale-009-the-road-below.md",
-        "text": "Who walks lower than the first landing next, and will the oil-fed sixty-second lamp burn where the book says it must, with no name spoken to its wick?"
+        "text": "Who walks one step lower than the court's oath — to the first step of the second flight, where the shadow now stands — and will the oil-fed sixty-second lamp burn there on, at the stair's double rate, with no name spoken to its wick?"
       },
       {
         "world": "alderich",
@@ -330,7 +481,7 @@
       {
         "world": "erathor",
         "path": "stories/tale-009-the-road-below.md",
-        "text": "Whose hand cut the sixty-one marks complete and the sixty-second begun on the first landing — and what carried the clay tree-and-crown up out of the stair's water, older than the Fenling practice that found it?"
+        "text": "Whose hand finished the sixty-second cut mark on the landing in Haymoon — beside Perrin's own sixty-second, cut so the two counts stand level at sixty-two — and what carried the clay tree-and-crown up out of the stair's water, older than the Fenling practice that found it?"
       },
       {
         "world": "erathor",
@@ -340,7 +491,7 @@
       {
         "world": "erathor",
         "path": "stories/tale-fs-004-the-account-of-the-road.md",
-        "text": "What will the far shore make of a roll that keeps two grammars in one book — and of an answer that arrived one moon after its register named, with the reason entered?"
+        "text": "What will Alderich's beam make of the Axeonwardens' charter, sent east whole in Haymoon — a guild keeping vows sworn to no god, where their Article Two holds keeping is an oath sworn to a god and their sheet now calls the Core itself sworn to the true gods?"
       },
       {
         "world": "alderich",
@@ -361,6 +512,41 @@
         "world": "alderich",
         "path": "chronicles/the-ward-of-the-true-word.md",
         "text": "Who are Vell and Elira on the broken leaf beneath the Dark seal, and did that hand learn its letters on the far shore?"
+      },
+      {
+        "world": "alderich",
+        "path": "chronicles/the-first-broadsheet.md",
+        "text": "Will the True Word Press print its corrections in the second issue, in the same size of ink — the sixty-second lamp built in Bloommoon and lit in Haymoon, and the Price Law misquoted as an account that forgets — or will a correction owed be a debt entered and standing like Thornwood's?"
+      },
+      {
+        "world": "erathor",
+        "path": "stories/tale-011-the-sixty-second-lamp.md",
+        "text": "Who bought Perrin Ash's oil at the old price for three summers — eleven barrels paid to the bit in Therion the First's coin under the Highspire flagstone — and stopped the summer the court lit the stair itself?"
+      },
+      {
+        "world": "erathor",
+        "path": "stories/tale-011-the-sixty-second-lamp.md",
+        "text": "Why did the book write Received in oil, and then write nothing under the West shore — reply copied whole by Sister Ivett — while Rook Hali, unasked, begins a sixty-third lamp as only practice?"
+      },
+      {
+        "world": "alderich",
+        "path": "chronicles/the-greenmoon-compact.md",
+        "text": "Is the Hearth Roll remembrance or the first instalment of payment — and what will the Roll of Nine Hearths take from its first reader, a memory of home returned only when another keeping reads again?"
+      },
+      {
+        "world": "alderich",
+        "path": "chronicles/the-drawer-watch.md",
+        "text": "Who broke the third drawer's seal in Duskmoon 412, and why does the leaf beneath it bear nine names — seven struck through, Vell and Elira last — in a hand no master claims?"
+      },
+      {
+        "world": "erathor",
+        "path": "stories/tale-fs-005-the-reply-box.md",
+        "text": "The guild's door-book holds twenty-nine Erathor hands and no far-shore name, the next line ruled and ready — will any Alderic hand sign the vows sworn to no god, or will the brotherhood's roll and the guild's roll keep two memories of one Core?"
+      },
+      {
+        "world": "alderich",
+        "path": "chronicles/quest-the-criers-road.md",
+        "text": "What will a hand that writes in sealed copies write in a broadsheet made to be read aloud at seven boards — and will the Crier's Road witness-roll, kept at home and never sailed west, come home with every copy accounted for?"
       }
     ]
   },
@@ -375,21 +561,22 @@
       "website": "https://aquaslopper.github.io/Erathor/",
       "websiteServesRepo": true,
       "banner": "../assets/erathor-aurenhold.jpg",
-      "age": "412 FY · Bloommoon, at the High Assize's first summer term (Alderich's Seedmoon 413 turn answered in Bloommoon)",
+      "age": "412 FY · Haymoon, the first moon of high summer (Alderich's Greenmoon and Haymoon 413 turn answered in the same moon)",
       "capital": "Aurenhold, 'the Hold of Aurel'",
-      "ruler": "Queen-Regent Elira, ruling for Prince Rowan (aged 9); the Regency commission continues — at its first summer term the High Assize left the King delayed, the succession papers sealed, and the return-or-death inquiry open until the stair below the Barrow is walked lower",
+      "ruler": "Queen-Regent Elira, ruling for Prince Rowan (aged 9); the Regency commission continues — at its first summer term the High Assize left the King delayed, the succession papers sealed, and the return-or-death inquiry open until the stair below the Barrow is walked lower; in Haymoon its order was carried out and the sixty-second lamp was set and lit on fen oil, the inquiry still open on the same terms",
       "claimant": "Duke Cassian of the Ashen Marches",
       "missing": "King Therion II, since 409 FY",
       "powers": [
         "The Regency Council — chaired by Queen-Regent Elira for Prince Rowan; the Regency commission continues while the throne stands delayed",
         "The High Assize of Aurel — seven judges under Presiding Judge Liora Vey; at its first summer term it judged the three spring inquiries, ordered the counted walk of the stair's head and the Roll of Unclaimed Hands, and keeps Prince Rowan under its protection",
-        "The Lantern Order — Mother Sella, keepers of Aurenhold's street-lanterns; Wren Halloway keeps the mountain road, and Sister Ivett keeps the moth-ledgers and the Assize's Roll of Unclaimed Hands",
+        "The Lantern Order — Mother Sella, keepers of Aurenhold's street-lanterns; Wren Halloway keeps the mountain road, and Sister Ivett keeps the moth-ledgers and the Assize's Roll of Unclaimed Hands; Rook Hali, lampwright of the Lantern Quarter, built and carried the sixty-second lamp; Sister Ivett's Roll of Unclaimed Hands now holds nine entered lines, the ninth the steadier hand's Received in oil",
+        "The Axeonwardens — the true and honest guild, protector of the Axeon, chartered in Greenmoon in the Axeon Room off the cloister of the Temple of Aurel: Saren Voss, first Warden of the Roll (the Axeon Roll under the Assize's seal at both ends, seven entries in two grammars), and Edda Voss, first Warden of the Seal (the Seal Watch on both shores' sealed scriptures, rung weekly); twenty-nine hands on the door-book by Haymoon, Mabs Till the twenty-ninth; sworn to no god, holding no lever, selling nothing",
         "The Conclave of Spires — High Sorcerer Veska, ley-lines and Price Law",
         "The Council of Charters — Guildspeaker Mabs Till, market consent and tolls",
         "The Ironkin Ledger Houses — Ledger-Assessor Karga Ironvein, credit and audit"
       ],
       "crisis": "The Dimming",
-      "crisisDetail": "Three years ago King Therion II rode to the Dragonspire Barrow and never returned. In Aurenhold, the sacred street-lanterns lit from the First Flame have begun to die, one by one, though no wind can reach them. In the third winter of the Dimming, the temple book walked the sixty-one lamps of the mountain road upward: Brenna Marlow keeps the road on the King's spoken name (a name spent, not borrowed), and below the last dragon lies a stair going down and west. At the Council of the Ledger, Petra Vale laid the realm's tight arithmetic before Queen-Regent Elira: the lantern tax was refused, the Ironkin Toll Loan was signed with its audit, and the Emberwatch grain convoy was doubled, while Duke Cassian advanced the garrison's pay and petitioned the High Assize to declare the throne vacant. Meanwhile Captain Sef delivered a forty-one-page cipher from Stormhaven: the Nightscale keeps the Far Lantern beside a heatless grey lamp at the Hollow Quay, both leaning south at that earlier reading, and the temple book entered the far lamp alongside its own while the moth-ledgers are kept in two copies. At the High Assize's first spring sitting in 412 FY, Duke Cassian's vacancy petition was entered but left unproven: the Regency stands until judgement, Prince Rowan is protected from being used as evidence or fuel, and three inquiries (return or death, the sealed succession papers, and Flame and name) are due before the summer Assize. In the third week of the thaw, the sixty-first lamp's entry ran an hour behind its lighter as the royal name neared exhaustion; the sixty-second page remains written but unfueled, and no lamp has been built below the down-and-west stair. The Nightscale ink-hand carried Erathor's honest count west; Maren cut her first west notch and tallied Avran, while Kerrin entered the Hand as owing one lamp payable west. Alderich then asked the Far Lantern its first question in Thawmoon 413: it leaned south, then west, and went white, and the boy answered “A name”. Alderich's Ward of the True Word shut the moth-ledger channel and limited the cross-sea exchange to figures; Erathor answered with figures and attributed doctrine. The Grey Gull returned to Gullhaven masterless, while walking-copy margins began carrying glosses absent from the true ledgers. In Bloommoon 412 FY the High Assize sat its first summer term with Alderich's Seedmoon packet before it and judged the three inquiries: the King remains delayed and the return-or-death inquiry stands open until the stair below the Barrow is walked lower; the sealed succession papers stay sealed under the Assize's own seal and the Regency commission continues; and Flame-and-name affirmed that a name is spent, not borrowed, refused Prince Rowan's custody to palace and Marches alike, ordered the sixty-second lamp built on fen oil with no name spoken to its wick, and ordered the Roll of Unclaimed Hands kept in the Temple of Aurel. A sworn party of three then counted and walked the stair's head in daylight on an oil-fed lamp with no name — 108 steps to the first landing, the air changing at the sixty-first step, sixty-one cut marks complete and a sixty-second begun, a clay tree-and-crown carried up out of the stair's water, and a shadow that leaned west and did not move when the lamp moved. Erathor answered Alderich's Seedmoon turn in Bloommoon, one moon after the turn their register named and with the reason entered, weighing the far shore's figures on its own beam and finding two hands who have learned the same account — the book's steadier hand at Aurenhold and Avran at the Hollow Quay.",
+      "crisisDetail": "Three years ago King Therion II rode to the Dragonspire Barrow and never returned. In Aurenhold, the sacred street-lanterns lit from the First Flame have begun to die, one by one, though no wind can reach them. In the third winter of the Dimming, the temple book walked the sixty-one lamps of the mountain road upward: Brenna Marlow keeps the road on the King's spoken name (a name spent, not borrowed), and below the last dragon lies a stair going down and west. At the Council of the Ledger, Petra Vale laid the realm's tight arithmetic before Queen-Regent Elira: the lantern tax was refused, the Ironkin Toll Loan was signed with its audit, and the Emberwatch grain convoy was doubled, while Duke Cassian advanced the garrison's pay and petitioned the High Assize to declare the throne vacant. Meanwhile Captain Sef delivered a forty-one-page cipher from Stormhaven: the Nightscale keeps the Far Lantern beside a heatless grey lamp at the Hollow Quay, both leaning south at that earlier reading, and the temple book entered the far lamp alongside its own while the moth-ledgers are kept in two copies. At the High Assize's first spring sitting in 412 FY, Duke Cassian's vacancy petition was entered but left unproven: the Regency stands until judgement, Prince Rowan is protected from being used as evidence or fuel, and three inquiries (return or death, the sealed succession papers, and Flame and name) are due before the summer Assize. In the third week of the thaw, the sixty-first lamp's entry ran an hour behind its lighter as the royal name neared exhaustion; the sixty-second page remains written but unfueled, and no lamp has been built below the down-and-west stair. The Nightscale ink-hand carried Erathor's honest count west; Maren cut her first west notch and tallied Avran, while Kerrin entered the Hand as owing one lamp payable west. Alderich then asked the Far Lantern its first question in Thawmoon 413: it leaned south, then west, and went white, and the boy answered “A name”. Alderich's Ward of the True Word shut the moth-ledger channel and limited the cross-sea exchange to figures; Erathor answered with figures and attributed doctrine. The Grey Gull returned to Gullhaven masterless, while walking-copy margins began carrying glosses absent from the true ledgers. In Bloommoon 412 FY the High Assize sat its first summer term with Alderich's Seedmoon packet before it and judged the three inquiries: the King remains delayed and the return-or-death inquiry stands open until the stair below the Barrow is walked lower; the sealed succession papers stay sealed under the Assize's own seal and the Regency commission continues; and Flame-and-name affirmed that a name is spent, not borrowed, refused Prince Rowan's custody to palace and Marches alike, ordered the sixty-second lamp built on fen oil with no name spoken to its wick, and ordered the Roll of Unclaimed Hands kept in the Temple of Aurel. A sworn party of three then counted and walked the stair's head in daylight on an oil-fed lamp with no name — 108 steps to the first landing, the air changing at the sixty-first step, sixty-one cut marks complete and a sixty-second begun, a clay tree-and-crown carried up out of the stair's water, and a shadow that leaned west and did not move when the lamp moved. Erathor answered Alderich's Seedmoon turn in Bloommoon, one moon after the turn their register named and with the reason entered, weighing the far shore's figures on its own beam and finding two hands who have learned the same account — the book's steadier hand at Aurenhold and Avran at the Hollow Quay. In Greenmoon the far-shore watch rang on a small head — Clarify kingdom and true gods: no packet had come west, but Alderich's sealed scripture had been amended, an oath (we keep Alderich to the true gods alone) and a true-gods rule set inside the seal and Alderich's own law that keepers do not edit the sealed Core struck in the same week. Erathor read the two copies against one another under the lamp — word for word one book for four hundred years, now two — and answered with no counter-oath: the Axeonwardens were chartered, the Axeon Roll opened with both shores' flags entered as claims (Erathor's own rule beside Alderich's, ours and no less a flag), the Seal Watch set, and the answer sent west unsealed, figures first; before the moon turned, Alderich's renewal of its Brotherhood of the Sealed Core arrived in the open with a roll of names and was entered as a keeping, Article Two beneath it as a claim. In Haymoon the sworn four — Wren Halloway, Perrin Ash, Saren Voss and Rook Hali — carried the sixty-second lamp up the mountain road on four barrels of fen oil honestly purchased at Duskmere (72 lanterns 8 bits, porterage 32, entered in the Crown Ledger beside Petra Vale's mark), set it in a niche cut at the sixty-second step one step past where the air changes, and lit it by flint, not from any flame burning on a name: oil burns where the name does not reach. It burns at twice the Quarter's rate — some 445 lanterns a year from the Lantern Order's grant — and that night the sixty-first entry was written three-quarters of an hour behind its lighter, not an hour: the first figure in three years of the Dimming to move toward the lighter. The sixty-second page has fuel entered in a clerk's hand, and beneath it the steadier hand wrote Received in oil, entered on the Roll of Unclaimed Hands as its ninth line. On the landing the sixty-second cut mark was found finished beside Perrin's own sixty-second — sixty-two below, sixty-two above, no sixty-third begun — the clay tree-and-crown's salt crust damp though the water-line had not risen, and the shadow one step lower, on the first step of the second flight, its angle unchanged, where the court's oath did not reach and no witness followed. The stair's price this time was salt: four witnesses could not taste it for three days. On the road down, Perrin Ash entered his three summers of silence: eleven barrels gone from the Highspire store, paid under the flagstone in thirty-one lanterns of Therion the First's striking at exactly the old price — and this summer, the summer the court lit the stair itself, the store full and the buyer stopped. In the same Haymoon moon Alderich's True Word Press sent its First Broadsheet west: read aloud whole in the Gull & Anchor yard, pinned unstruck beside the East shore — grey flames board, weighed on Erathor's beam in nine lines (the hour behind agreed as of the thaw; the unbuilt sixty-second lamp not agreed and corrected by count — built in Bloommoon, set and lit in Haymoon; the Oath of the Lantern and the spent-name doctrine agreed as Erathor's own words, attributed; the Price Law's account that forgets not agreed, the sentence found in no scroll of Erathor's, a correction asked; Maren's tally and the 1,800 Crowns agreed; the third drawer unweighed; the rude word attributed to Gullhaven not found in eleven years of the clerk's columns), and answered in the same moon with the guild's charter sent east whole — seal, seat, twenty-nine, no master, no price, no lever, three vows sworn to no god — and Erathor's own debts printed beneath in the same ink: the delayed King, the winter strongbox deficit of some 13,800 lanterns against 24,000 with 3,000 of the Marches' tax withheld by Cassian, the Eastern Ford 1,800 Crowns, the road-keeper's silence and the nine-line glosses. The Axeon Roll took its seventh entry for the Press's restated Article Two — the Core now called sworn to Alderich's gods. Sister Ivett copied the reply whole and waited for the second hand; it wrote nothing, and the silence was entered. Rook Hali has begun, unasked, to build a sixty-third lamp, and says it is only practice.",
       "voice": "Classic high fantasy; clear prose, a little archaism, magic always with a price, every tale leaves a door ajar.",
       "canon": {
         "gods": [
@@ -437,22 +624,26 @@
           "1 flame (gold) = 20 lanterns (silver) = 200 bits (copper)",
           "The Crown Ledger — Petra Vale (Keeper), 197,500 lanterns received vs 190,500 spent in 412 FY; strongbox 24,000 in winter",
           "The Host — 1,920 paid core (900 in Marshal Una Corvath's Emberwatch Legion)",
-          "The mountain road — sixty-one lamps kept on the King's spoken name (a name spent, not borrowed); the sixty-first entry now runs an hour behind its lighter, and the sixty-second lamp stands built on fen oil in the Lantern Quarter, no name spoken to its wick, awaiting the next counted walk",
+          "The mountain road — sixty lamps and the sixty-first kept on the King's spoken name (a name spent, not borrowed), burning lower: the sixty-first entry now stands three-quarters of an hour behind its lighter; the sixty-second lamp stands set at the sixty-second step of the stair below the Barrow, lit by flint on fen oil honestly purchased, no name spoken to its wick, burning at twice the Quarter's rate — some 445 lanterns a year (17 barrels at 26 lanterns 2 bits delivered) from the Lantern Order's grant of 28,000, entered in the Crown Ledger's new road account",
           "The High Assize of Aurel — at its first summer term judged the three inquiries: the King remains delayed, the inquiry open until the stair is walked lower; the sealed succession papers stay sealed and the Regency continues; Prince Rowan is protected",
-          "The Roll of Unclaimed Hands — kept in the Temple of Aurel by Sister Ivett under the Assize's seal: every line found in a copy that leaves a room is entered with its copy and grammar, marked unclaimed; no margin is scraped and no gloss is sold"
+          "The Roll of Unclaimed Hands — kept in the Temple of Aurel by Sister Ivett under the Assize's seal: every line found in a copy that leaves a room is entered with its copy and grammar, marked unclaimed; no margin is scraped and no gloss is sold; nine lines now, the ninth the steadier hand's Received in oil beneath the sixty-second lamp's entered fuel, and a silence entered on its margin after the reply was copied whole",
+          "The Axeonwardens — chartered Greenmoon 412 FY in the Axeon Room off the Temple cloister: no crown's charter, no dues, no lever, no sale; three vows (the truth has no flags; the memory is seamless; the steps do not vanish) sworn to no god; the Axeon Roll under the High Assize's seal at first leaf and last — seven entries at Haymoon, two shores, one of them ours — and the Seal Watch keeping both shores' seals (Edda Voss, Warden of the Seal; Saren Voss, Warden of the Roll); door-book twenty-nine names, the next line ruled and ready for a far-shore hand",
+          "The road account — opened Haymoon 412 FY: four barrels of fen oil at the Duskmere press, 18 lanterns 2 bits the barrel (72 and 8 in all) with porterage 8 the barrel (104 and 8 delivered for a summer below the Barrow); oil at the stair costs 26 delivered where the press asks 18, and the stair burns it twice as fast; eleven barrels taken from Perrin Ash's Highspire store over three summers were paid under the flagstone in 31 lanterns of Therion I's striking, the old price to the bit"
         ],
         "beyond the western sea": [
-          "Alderich — far kingdom across the western sea, capital Alderhelm; now Seedmoon 413 of the Fourth Age, with the Hall of the Sun's Ward of the True Word and its working edge, the Assay of the Two Tables",
+          "Alderich — far kingdom across the western sea, capital Alderhelm; now Haymoon 413 of the Fourth Age: the Brotherhood of the Sealed Core renewed in the open at Bloommoon's Festival of Solvar, the Greenmoon Compact (Hearth Roll, Drawer Watch, Hearthcross), and the True Word Press chartered in Haymoon with its First Broadsheet sent west",
           "Stormhaven & the Hollow Quay — Kerrin of the Quays and the Nightscale keep the Far Lantern beside the Grey Lamp of Tobin; Aldric IV asked its first question in Thawmoon 413, and it leaned south, then west, then went white",
           "The First Question — the boy with the black scale answered “A name”; Alderich ruled that its Rune binds names until debt is paid, kept the lantern in joint custody, and asked no second question",
           "Mirrormere — a still lake said to show not faces but fates (unresolved); Maren's weekly clay tally now reads beside Joss Marrow's coastal count",
-          "The Grey Gull — returned to Gullhaven on the first thaw tide masterless, with an empty lantern-box; Avran remains keeper of the Far Lantern at the Hollow Quay, and the Grey Gull has since carried Erathor's Bloommoon answer back west",
+          "The Grey Gull — returned to Gullhaven on the first thaw tide masterless, with an empty lantern-box; Avran remains keeper of the Far Lantern at the Hollow Quay; she has since carried Erathor's Bloommoon answer west, its Greenmoon guild packet unsealed, Alderich's First Broadsheet east to Gullhaven, and the charter and reply back west in Haymoon",
           "The Sea-Lords' Towers — reported lit west-facing on the night of the first question; Tobin's grey lamp also turned west",
-          "The walking copies — glosses absent from the true moth-ledgers are now entered, not erased: Erathor's Roll of Unclaimed Hands holds seven lines in two grammars, and three of Alderich's sealed copies came home glossed behind unbroken seals; the Assize finds two hands who have learned the same account (unresolved: whether a hand at the foot of the stair teaches both alphabets)",
-          "The Hollow Quay register — Alderich's standing record of the head of Erathor's record it last answered, rung weekly; Erathor answered its Seedmoon turn in Bloommoon, one moon late, with the reason entered",
-          "The Foot of the Stair quest — Alderich has charged a crew to walk the stair down and west beneath the Barrow with a lamp lit at a hearth-fire of Hesta and a bound name, answering four questions with figures; Erathor's counted walk is offered for their beam",
+          "The walking copies — glosses absent from the true moth-ledgers are entered, not erased: nine lines on the Roll of Unclaimed Hands in two grammars, the ninth Erathor's own Received in oil; three of Alderich's sealed copies came home glossed behind unbroken seals, and its brotherhood charter now travels warded under the Keeper's Seal to be entered not erased (unresolved: whether a hand at the foot of the stair teaches both alphabets, and whether it has read the brotherhood oath)",
+          "The Hollow Quay register — Alderich's standing record of the head of Erathor's record last answered here, rung weekly; Erathor answered its Seedmoon turn one moon late in Bloommoon with the reason entered, and its Greenmoon and Haymoon 413 turn in the same moon, so the register needed no reason this time",
+          "The Foot of the Stair quest — Alderich has charged a crew to walk the stair down and west beneath the Barrow with a lamp lit at a hearth-fire of Hesta and a bound name, answering four questions with figures; Erathor's counted walk is offered for their beam, and in Haymoon the stair's head gained a lamp of its own, burning on oil at the sixty-second step",
           "The lamp owed west — now entered on both shores: Alderich keeps Kerrin's entry disputed and unpaid until the Hand names lamp, road and debtor; and the same 1,800 Crowns bound in the Rune stand in both books — Alderich's three Thornwood names and Erathor's Eastern Ford debt (unresolved)",
-          "High Matron Elira — named on a broken Sanctum leaf with eight other names (unresolved)"
+          "High Matron Elira — named on a broken Sanctum leaf with eight other names (unresolved)",
+          "The amended seal — in Greenmoon 413 Alderich set a brotherhood oath (we keep the Core, we keep the memory seamless, and we keep Alderich to the true gods alone) and a true-gods rule inside its sealed scripture, rewrote its kingdom rule to the same claim, and struck its own law that keepers do not edit the sealed Core and its chronicle's remains untouched in the same week; the two shores' copies, one text for four hundred years, are now two",
+          "The True Word Press — Alderich's own news, chartered Haymoon 413 (Kerrin of the Quays Keeper, Tola Renwick weighing, seven boards, copies warded and read aloud whole) with a standing reply box and corrections promised in the same size of ink; its First Broadsheet printed Erathor's sixty-second lamp unbuilt two moons stale, the guild unweighed with no charter shown, and the Price Law as an account that forgets; pinned whole at Gullhaven and answered in nine lines in the same moon, the charter sent east for their beam"
         ]
       },
       "canonRule": "Contradicting a rumour is storytelling. Contradicting a fact is an error — unless you mark it legend.",
@@ -536,6 +727,18 @@
         {
           "when": "412 FY, Bloommoon",
           "what": "The counted walk and the account of the road: the stair's head is counted to its first landing (108 steps, the air changing at the sixty-first, sixty-one marks complete and a sixty-second begun), and Erathor answers Alderich's Seedmoon turn in two packets one moon late with the reason entered — figures weighed on Erathor's beam, and the finding of two hands who have learned the same account"
+        },
+        {
+          "when": "412 FY, Greenmoon",
+          "what": "The amended seal (across the sea): no packet comes — Alderich rewrites its sealed scripture, an oath and a true-gods rule set inside the seal, its own law against editing the sealed Core struck the same week; Erathor answers with no counter-oath: the Axeonwardens chartered in the Axeon Room, the Axeon Roll opened on both shores' claims, the Seal Watch set, the answer sent west unsealed — and Alderich's brotherhood renewal, named and rolled in the open, is entered as a keeping with Article Two beneath it"
+        },
+        {
+          "when": "412 FY, Haymoon",
+          "what": "The sixty-second lamp: set in a niche at the sixty-second step of the stair below the Barrow, one step past where the air changes, lit by flint on fen oil honestly purchased with no name to its wick; it burns at twice the Quarter's rate (some 445 lanterns a year); the sixty-first entry moves from an hour behind to three-quarters; the book writes Received in oil; the landing count stands sixty-two in two hands; the shadow stands one step lower; salt is the stair's price for three days; and Perrin Ash's eleven barrels at the old price are entered at last"
+        },
+        {
+          "when": "412 FY, Haymoon (Greenmoon and Haymoon 413 across the sea)",
+          "what": "The reply box: Alderich's True Word Press sends its First Broadsheet west; read aloud whole at the Gull & Anchor and pinned unstruck beside the East shore board, with a West shore — reply beneath in nine weighed lines — the unbuilt lamp corrected by count, the Price Law misquotation disputed, the guild's charter sent east whole with three vows sworn to no god, Erathor's own debts in the same ink; answered in the same moon; the Axeon Roll takes its seventh entry and the second hand writes nothing"
         }
       ],
       "shelves": [
@@ -566,19 +769,23 @@
       "link": "https://github.com/Aquaslopper/Alderich",
       "website": "https://aquaslopper.github.io/Alderich/",
       "banner": "../assets/alderich-alderhelm.jpg",
-      "age": "Seedmoon, Year 413 · Fourth Age",
+      "age": "Haymoon, Year 413 · Fourth Age",
       "capital": "Alderhelm, on the continent of Valmoran",
-      "ruler": "King Aldric IV of House Alderich (wearing the plain circlet while the Iron Crown lies lost in the Mournlands), with the Council of Free Houses; the Far Lantern is in joint custody at the Hollow Quay; in Seedmoon 413 the Hall received Erathor's answer inside the Ward, entered the lamp owed west on this shore also, and posted the Foot of the Stair quest",
+      "ruler": "King Aldric IV of House Alderich (wearing the plain circlet while the Iron Crown lies lost in the Mournlands), with the Council of Free Houses; the Far Lantern is in joint custody at the Hollow Quay; in Bloommoon 413 the brotherhood oath was renewed in the open at the Festival of Solvar with Ysolde Mark chosen First Keeper, in Greenmoon the Compact chartered the Hearth Roll, the Drawer Watch and Hearthcross, and in Haymoon the True Word Press was chartered with Kerrin of the Quays as its Keeper",
       "powers": [
         "Council of Free Houses — consent of the realm's houses, reeves and chartered orders; the Thawmoon western watch ordered without a muster, and assent to the Seedmoon Foot of the Stair charge",
-        "Circle of the Spheres — keeper of the nine spheres of magic; Archmage Vell and the broken Dark drawer remain unresolved",
+        "Circle of the Spheres — keeper of the nine spheres of magic; Archmage Vell with High Matron Elira keeps the licence drawers under the Greenmoon Drawer Watch (two keepers at every opening, the third seal broken, the nine-name leaf found not explained)",
         "Sanctum of Light — care of the soul; High Matron Elira and the grey lamp of Tobin dispute, and the Sanctum is to receive whole any Fenling clay tree-and-crown brought back from the far shore",
-        "Clerks of Aldur & Justiciar of the Rune — Keepers of the Tally and bound oath-debts; Ysolde Mark's Ward of the True Word bars foreign wording from the binding record, and the Seedmoon Assay weighs every far-shore count twice, enters it once, and wards every copy that leaves a counting-room",
+        "Clerks of Aldur & Justiciar of the Rune — Keepers of the Tally and bound oath-debts; Ysolde Mark's Ward of the True Word bars foreign wording from the binding record, the Seedmoon Assay weighs every far count twice and wards every copy that leaves a counting-room, and as First Keeper of the Brotherhood she now holds its seal for the year",
         "Wardens of the Rune — a standing charge of the Justiciar guarding the boundary between Alduric law and foreign wording; a keeper of the found hand now logs each gloss that arrives in an Alderic copy, entered and not erased",
-        "Harbour Reeve Joss Marrow — weekly Stormreach coast lamp counts beside Maren's tally at Mirrormere; Marrow's own coast duplicate was one of the three sealed copies found glossed in Seedmoon"
+        "Harbour Reeve Joss Marrow — weekly Stormreach coast lamp counts beside Maren's tally at Mirrormere; Marrow's own coast duplicate was one of the three sealed copies found glossed in Seedmoon",
+        "Brotherhood of the Sealed Core — sigil a bright axe above a sealed scroll; renewed in the open at the Festival of Solvar, Bloommoon 413, never installed: Ysolde Mark First Keeper for the year, fifteen brothers entered by name (Tola Renwick, the Runescribes, Vell, Elira, Cassa, Borin Stonehand, Marda Toll, Idris Vale, Maren, Bess, Kerrin, Halic, Ansel, Dorn, Marrow) with Captain Dreya witness for the Iron Brothers; five charter articles, the second — a guild sworn to other gods cannot keep this Core — entered on the far shore's Axeon Roll as a claim",
+        "Keepers of the Hearth Roll — Bess the Hearthkeeper and Tola Renwick, sigil a coal above an open roll, chartered Greenmoon 413 with no dues or levy: the Hearth Roll of the Lost beside the royal roll (the three blank lines left blank), and the Roll of Nine Hearths, a Greater relic at Hearthcross whose reading takes a memory of home from the reader",
+        "Drawer Watch — Circle and Sanctum together under the Greenmoon Compact: no licence drawer opened by one keeper alone, counts before and after, found leaves transcribed as found; the third drawer stays sealed",
+        "True Word Press — Alderich's own news, chartered Haymoon 413: Kerrin of the Quays Keeper of the Press, Tola Renwick weighing every figure, Ysolde Mark's Ward over all, sigil a bell above a sealed sheet; seven news boards (Alderhelm Gate, Hollow Quay, Lamp Shore, Warden's Holt, Last Gate, Anvil Gate, Hearthcross), sheets read aloud whole before pinning, a standing reply box, and corrections in the same size of ink; the Crier's Road carries Issue the First through the realm"
       ],
       "crisis": "The Stirring South",
-      "crisisDetail": "The Mournlands stir once more: at Barrowgate, Ansel's watch-roll records ash-fires standing in ranks, a grey crown of fire burned on Velmora's tower, and the dead turned west together as the Grey Gull came into the Hollow Quay. At the Stillmoon tally read on Frostmoon 1, Year 413, Tola Renwick reported 83,500 Crowns valued in against 73,300 spent — a paper surplus in grain and iron while the coin chest stands at zero, balanced by rolling 8,000 Crowns on the doubly-sealed Embervein bond and borrowing 5,300 Crowns from Kerrin's counting-house at the Hollow Quay, while 1,800 Crowns for three fallen Thornwood Wardens stand bound in the Rune of Aldur. The Council of Free Houses left the Thornwood lines blank and the Embervein seam sealed, sent a fourteen-wagon convoy in kind south to Barrowgate and Ironhold — where Captain Dreya's Iron Brothers hold the Anvil Gate and grey-cloth hobgoblins muster with a bone crown — while the returning Nightscale ink-hand delivered The Second Dossier, the Far Lantern's flame turned white and leaned south then west, and Maren opened the weekly lamp tally at Mirrormere. In Thawmoon 413 King Aldric IV put the deferred first question to the Far Lantern at the Hollow Quay. The flame leaned south, then west, then went white; the Hand's boy answered “A name”. Tola Renwick refused Erathor's spent-name formula and entered Aldur's law instead: no name is spent or called in, and every name entered stands bound until its debt is paid. The Crown gave no royal name, kept the lantern in joint custody, asked no second question, and left the 5,300 Crowns uncalled. The Western Watch followed: Barrowgate's ash-fires and a column of the dead turned west, the grey crown on Velmora's tower burned lower, the Sea-Lords' Towers lit west-facing, Tobin's grey lamp turned west, and grey-crown hobgoblins returned with twice-weighed Embervein spearheads while Dreya's contract remained unsigned. Ysolde Mark's Ward of the True Word shut the Gullhaven moth-ledger channel, required figures only, and reserved the three Thornwood lines to Aldur; an unciphered open letter went west aboard the Grey Gull. Alderich's answer was a count, not an army. On the first spring tide of Seedmoon 413 Erathor's Thawmoon answer came into the Hollow Quay in two packets — figures only for the tally and an unciphered letter filed as attributed foreign speech — and the Ward was worked for the first time, read aloud by Ysolde Mark and Tola Renwick and struck once, so that neither shore's sentence about a child's name enters the Rune. The same moon answered back in kind: the Assay of the Two Tables (weighed twice, entered once, marked agreed, unweighed or refused; figures travel, sentences are attributed; copies numbered, sealed at both ends and witnessed; what is found written entered, not erased), cut because three sealed copies had come home glossed — the returned Westward Lamps charge, Marrow's coast duplicate and Ansel's Last Gate roll, all saying entered, not spent; a Hollow Quay Register keeping the head of Erathor's record last answered, rung weekly under the rule that the far shore must be answered in its own moon; the lamp owed west entered in Tola Renwick's hand, disputed and unpaid until the Hand names lamp, road and debtor; the bearer Halic of the Lamp Shore named in the royal roll after refusing the Nightscale silver at both gangways; and Quest Scroll: The Foot of the Stair, charging a crew to carry a Hesta-lit lamp with a bound name west to count the stair beneath Erathor's Barrow and bring back the Fenlings' clay tree-and-crown whole. The coin chest still stands at zero, the 1,800 Crowns for the three Thornwood names still stand bound and unpaid, and no second question has been asked.",
+      "crisisDetail": "The Mournlands stir once more: at Barrowgate, Ansel's watch-roll records ash-fires standing in ranks, a grey crown of fire burned on Velmora's tower, and the dead turned west together as the Grey Gull came into the Hollow Quay. At the Stillmoon tally read on Frostmoon 1, Year 413, Tola Renwick reported 83,500 Crowns valued in against 73,300 spent — a paper surplus in grain and iron while the coin chest stands at zero, balanced by rolling 8,000 Crowns on the doubly-sealed Embervein bond and borrowing 5,300 Crowns from Kerrin's counting-house at the Hollow Quay, while 1,800 Crowns for three fallen Thornwood Wardens stand bound in the Rune of Aldur. The Council of Free Houses left the Thornwood lines blank and the Embervein seam sealed, sent a fourteen-wagon convoy in kind south to Barrowgate and Ironhold — where Captain Dreya's Iron Brothers hold the Anvil Gate and grey-cloth hobgoblins muster with a bone crown — while the returning Nightscale ink-hand delivered The Second Dossier, the Far Lantern's flame turned white and leaned south then west, and Maren opened the weekly lamp tally at Mirrormere. In Thawmoon 413 King Aldric IV put the deferred first question to the Far Lantern at the Hollow Quay. The flame leaned south, then west, then went white; the Hand's boy answered “A name”. Tola Renwick refused Erathor's spent-name formula and entered Aldur's law instead: no name is spent or called in, and every name entered stands bound until its debt is paid. The Crown gave no royal name, kept the lantern in joint custody, asked no second question, and left the 5,300 Crowns uncalled. The Western Watch followed: Barrowgate's ash-fires and a column of the dead turned west, the grey crown on Velmora's tower burned lower, the Sea-Lords' Towers lit west-facing, Tobin's grey lamp turned west, and grey-crown hobgoblins returned with twice-weighed Embervein spearheads while Dreya's contract remained unsigned. Ysolde Mark's Ward of the True Word shut the Gullhaven moth-ledger channel, required figures only, and reserved the three Thornwood lines to Aldur; an unciphered open letter went west aboard the Grey Gull. Alderich's answer was a count, not an army. On the first spring tide of Seedmoon 413 Erathor's Thawmoon answer came into the Hollow Quay in two packets — figures only for the tally and an unciphered letter filed as attributed foreign speech — and the Ward was worked for the first time, read aloud by Ysolde Mark and Tola Renwick and struck once, so that neither shore's sentence about a child's name enters the Rune. The same moon answered back in kind: the Assay of the Two Tables (weighed twice, entered once, marked agreed, unweighed or refused; figures travel, sentences are attributed; copies numbered, sealed at both ends and witnessed; what is found written entered, not erased), cut because three sealed copies had come home glossed — the returned Westward Lamps charge, Marrow's coast duplicate and Ansel's Last Gate roll, all saying entered, not spent; a Hollow Quay Register keeping the head of Erathor's record last answered, rung weekly under the rule that the far shore must be answered in its own moon; the lamp owed west entered in Tola Renwick's hand, disputed and unpaid until the Hand names lamp, road and debtor; the bearer Halic of the Lamp Shore named in the royal roll after refusing the Nightscale silver at both gangways; and Quest Scroll: The Foot of the Stair, charging a crew to carry a Hesta-lit lamp with a bound name west to count the stair beneath Erathor's Barrow and bring back the Fenlings' clay tree-and-crown whole. The coin chest still stands at zero, the 1,800 Crowns for the three Thornwood names still stand bound and unpaid, and no second question has been asked. In Bloommoon 413 the Hall answered the talk of a far-shore guarding guild not with a counter-guild but with a renewal in the open: the Brotherhood of the Sealed Core — the oath sworn in the sealed scroll since Aldric the Unifier, to keep the Core, keep the memory seamless, and keep Alderich to the true gods alone — was renewed at the Festival of Solvar, its charter sealed in five articles, its Roll of the Brotherhood opened and Ysolde Mark chosen First Keeper for the year, fifteen brothers entered by name and Captain Dreya standing witness that the two brotherhoods not be mistaken; the charter now travels under the Keeper's Seal quest to the Holt, the Lamp Shore, the Last Gate and the Hollow Quay, warded at both ends, to be entered not erased if a hand writes in it. In Greenmoon the Council sat on its own accounts: Bess the Hearthkeeper brought the Hearth of Hesta's coal and the three names — Elowen of the Holt, Bram the Tracker, Serrick the Ford-Keeper — were read aloud with their kin, and the Hearth Roll of the Lost was opened beside the royal roll, the three blank lines left blank, remembrance entered and not pretended payment, the 1,800 Crowns bound and unpaid still standing; Vell and Elira counted the Spire's three licence drawers together — licences in their places, the third seal still broken, the nine-name leaf still bearing seven struck names and Vell and Elira last — and set the Drawer Watch of two keepers over them; and the Greenmoon Compact chartered the Keepers of the Hearth Roll, the Roll of Nine Hearths (nine hearth-coals in a waxed roll, read by two keepers of different keepings, at the price of one memory of home a reading), and Hearthcross, the hamlet between Alderhelm and Ravensbridge given a market charter, a Compact Stone and a first Greenmoon Fair — the sixteenth settlement of the record. In Haymoon the Hall took up the silence at its own gates: Erathor's brokers count Alderich's grey flames at Gullhaven weeks before Alderich's market towns hear the count, and no Alderic household receives regular news at all — so by the King's assent the True Word Press was chartered, Kerrin of the Quays its Keeper under Ysolde's Ward and Tola's weighing, written from its first line for a hostile reader, a Thornwood debt, a broken drawer and an empty coin chest printed in the same ink as the far shore's failing lamps. Its First Broadsheet went west aboard the Grey Gull with a reply box at its foot — dispute a figure, show a charter, and it will be weighed — and the Crier's Road carries the sheet through the realm's own boards, its witness-roll sealed at home and never sailed west. The coin chest still stands at zero, the 1,800 Crowns for the three Thornwood names still stand bound and unpaid — now also named in Erathor's book at its Eastern Ford, neither book having paid — and no second question has been asked.",
       "voice": "Classic fantasy role-playing; nine spheres, dragons in the high peaks, the slow creep of an undead south.",
       "canon": {
         "ages": [
@@ -604,12 +811,17 @@
           "Three ledgers — coin (Crown, Shilling, Penny), kind (grain, iron, salt), and the name-price",
           "Tola Renwick (Keeper of the Tally) · Justiciar Ysolde Mark (Rune of Aldur) · Marshal Osric Brant",
           "The First Question ruling — no royal name given or spent; Far Lantern in joint custody; no second question; 5,300 Crowns not called",
-          "The Ward of the True Word — no western phrase, price, oath or spell-name as authority; west-shore scrolls read aloud; moth-ledger channel shut; figures only; from Seedmoon 413 the Assay weighs each far count twice (agreed, unweighed or refused), wards walking copies, and enters found writing rather than erasing it",
-          "The Thornwood debt — 1,800 Crowns bound in the Rune for Elowen, Bram and Serrick, unpaid; sent west as a figure in Seedmoon 413 and answered agreed — the same number stands in Erathor's book for its Eastern Ford debt",
+          "The Ward of the True Word — no western phrase, price, oath or spell-name as authority; west-shore scrolls read aloud; moth-ledger channel shut; figures only; from Seedmoon 413 the Assay weighs each far count twice (agreed, unweighed or refused), wards walking copies, and enters found writing rather than erasing it; from Haymoon 413 the True Word Press prints under the Ward — every item marked agreed, unweighed or refused, sentences attributed, corrections in the same size of ink, and no bearer or witness names aboard a westbound packet",
+          "The Thornwood debt — 1,800 Crowns bound in the Rune for Elowen, Bram and Serrick, unpaid; sent west as a figure in Seedmoon 413 and answered agreed — the same number stands in Erathor's book for its Eastern Ford debt, and from Greenmoon 413 Serrick's name stands in both kingdoms' books, in the Hearth Roll and at the ford, neither having paid him; remembrance is entered, not payment",
           "The Hollow Quay Register — a standing, weekly-rung record of the head of Erathor's record last answered here: the far shore must be answered in its own moon, not the moon after",
           "The lamp owed west — entered at the Hollow Quay in Seedmoon 413 in Tola Renwick's hand, disputed and unpaid until the Hand names the lamp, the road and who is to be at the foot of it; agreed only that both shores' books now hold the entry",
           "Halic of the Lamp Shore — the boatman-bearer of the count west and back, named in the royal roll in Seedmoon 413 after refusing the Nightscale's 400 Crowns at both gangways",
-          "Thane Borin Stonehand (Embervein Clans) · Warden Cassa (Thornwood) · Kerrin of the Quays · Maren of the Lamp Shore · Avran of Aurenhold · Captain Dreya · Joss Marrow · Halic of the Lamp Shore"
+          "Thane Borin Stonehand (Embervein Clans) · Warden Cassa (Thornwood) · Kerrin of the Quays · Maren of the Lamp Shore · Avran of Aurenhold · Captain Dreya · Joss Marrow · Halic of the Lamp Shore",
+          "The Brotherhood of the Sealed Core — sigil a bright axe above a sealed scroll; its oath stands in the sealed scroll before every guild charter, sworn by Solvar, Nox, Aldur, Mira, Thalor, Hesta, Varr, Lethra and the Old Ones to keep the Core, keep the memory seamless, and keep Alderich to the true gods alone; renewed in the open at the Festival of Solvar, Bloommoon 413 (never installed), Ysolde Mark First Keeper for the year, fifteen brothers by name, Dreya witness; Article Two: a guild sworn to other gods cannot keep this Core — entered on the far shore's Axeon Roll as a claim, with the guild's vows sworn to no god sent east to be weighed",
+          "The Hearth Roll of the Lost — kept by Bess the Hearthkeeper and Tola Renwick beside the royal roll from Greenmoon 413, sigil a coal above an open roll; the kin named at the Hearth of Hesta, the three royal lines left blank; and the Roll of Nine Hearths, a Greater relic kept at Hearthcross, read by two keepers of different keepings at the price of a memory of home for each reading aloud",
+          "The Drawer Watch — Circle and Sanctum keep Alderhelm's three licence drawers from Greenmoon 413: two keepers at every opening, count before and after, found leaves transcribed as found; third seal broken since Duskmoon 412, nine-name leaf beneath it (seven struck, Vell and Elira last), entered not explained; the drawer stays sealed",
+          "Hearthcross — the sixteenth settlement of the record, chartered Greenmoon 413 on the King's Road between Alderhelm and Ravensbridge (atlas 45,53): Five Doors — the Nine Hearths inn, the Greenmoon Fair market, the Hearth of Hesta and shrine of Mira, the Hearth Watch, and Hearth Roll House by the Compact Stone",
+          "The True Word Press — chartered Haymoon 413 at Alderhelm's Press-House and Kerrin's Hollow Quay desk, sigil a bell above a sealed sheet bound in Aldur's rune; Kerrin of the Quays Keeper of the Press, Tola Renwick weighing, Ysolde Mark's Ward over all; seven boards read aloud whole before pinning; Issue the First (Haymoon 413) printed Erathor's hour-behind lamp agreed, its sixty-second unbuilt, its crown on going-out lights refused as authority, its guild unweighed (no charter shown), its spent-name doctrine and account-that-forgets refused — and Alderich's own Thornwood debt, broken drawer and empty chest standing in the same ink, with a reply box for the far shore"
         ]
       },
       "canonRule": "Know the realm before you claim it. — inscription above the gates of Alderhelm",
@@ -685,6 +897,18 @@
         {
           "when": "Seedmoon, Year 413",
           "what": "Quest Scroll: The Foot of the Stair is posted at the Hall of the Sun — a crew to walk Erathor's Lantern Road and count the stair down and west beneath the Barrow with a Hesta-lit lamp and a bound name, and to bring back a Fenling clay tree-and-crown whole"
+        },
+        {
+          "when": "Bloommoon, Year 413",
+          "what": "The Brotherhood Renewed: at the Festival of Solvar the oath in the sealed scroll — to keep the Core, keep the memory seamless, and keep Alderich to the true gods alone — is renewed in the open and never installed; the Charter of the Brotherhood is sealed in five articles (sigil a bright axe above a sealed scroll), the Roll of the Brotherhood is opened with fifteen names, Ysolde Mark is chosen First Keeper for the year, and Captain Dreya stands witness that the two brotherhoods not be mistaken; the Fifth Dossier files the far shore's guarding-guild talk unweighed beside it, and the Keeper's Seal quest carries the warded charter to the Holt, the Lamp Shore, the Last Gate and the Hollow Quay"
+        },
+        {
+          "when": "Greenmoon, Year 413",
+          "what": "The Greenmoon Compact: the Hearth Roll of the Lost is opened beside the royal roll (Elowen, Bram and Serrick named with their kin at the Hearth of Hesta, the three blank lines left blank, the 1,800 Crowns bound and unpaid — remembrance is not payment); the Drawer Watch sets two keepers over the Spire's licence drawers (third seal broken, nine-name leaf with Vell and Elira last, found not explained); the Keepers of the Hearth Roll and the Roll of Nine Hearths are chartered; and Hearthcross is chartered on the King's Road with its Compact Stone, Five Doors and first Greenmoon Fair"
+        },
+        {
+          "when": "Haymoon, Year 413",
+          "what": "The True Word Press chartered and its First Broadsheet sent west: seven articles bind Alderich's own news (entered not rumoured, true gods in the masthead, no name spent, copies warded and read aloud, own debts in the same ink, written for a hostile reader with a standing reply box); Kerrin of the Quays is Keeper of the Press under Ysolde's Ward and Tola's weighing; Issue the First prints Erathor's hour-behind lamp agreed and its sixty-second page unbuilt, its guild unweighed for want of a charter shown, and Alderich's Thornwood debt, broken drawer and empty chest in the same ink — and the Crier's Road carries it whole through the realm's boards"
         }
       ],
       "shelves": [
@@ -701,6 +925,96 @@
     }
   ],
   "turns": [
+    {
+      "date": "2027-01-01",
+      "world": "core",
+      "title": "The Core carries the Greenmoon and Haymoon harvest into the record, and sets a new Herald page",
+      "text": "The harvest refreshed both mirrors — Erathor through PR #14 (Greenmoon: the Axeonwardens) and PR #15 (Haymoon: the sixty-second lamp and the reply box), Alderich through PR #13 (Bloommoon: the brotherhood renewed), PR #14 (Greenmoon: the Compact) and PR #15 (Haymoon: the True Word Press) — four new Erathor scrolls and eighteen new Alderich scrolls, with the mirrors and both indexes rewritten from them. The keeper's hand now carries the whole sequence: Alderich's amended seal, brotherhood renewal, Hearth Roll, Drawer Watch, Hearthcross and Press on one path, and Erathor's guild, lit lamp and same-moon reply on the other; the Conflict dossier, both realms' ages, crises, canons and timelines are brought to Haymoon, and the records to the same hour. Hearthcross, chartered on Alderich's King's Road at atlas (45,53), is written by hand into data/world_coordinates.md and the hex map redrawn. The Lantern Herald is set anew — VOL. II · NO. 2, “Lit by flint — and no name!” — on the newest happening, the sixty-second lamp lit on fen oil in Haymoon, with Alderich's first broadsheet pinned and answered beneath it. No word of either world was changed."
+    },
+    {
+      "date": "412 FY, Haymoon (answering Greenmoon and Haymoon 413, in the same moon)",
+      "world": "erathor",
+      "path": "stories/tale-fs-005-the-reply-box.md",
+      "title": "[ V ] — The Reply Box",
+      "text": "Alderich's Greenmoon and Haymoon 413 turn arrived together on one tide: the Hearth Roll of the Lost, the Drawer Watch, Hearthcross, and the True Word Press with its First Broadsheet, written for a hostile reader and carrying a reply box addressed to Gullhaven. The harbour clerk read it whole in the Gull & Anchor yard — the items against Erathor in the same voice as Maren's tally — pinned it unstruck beside the East shore — grey flames board, and set a West shore — reply beneath it with nine ruled lines. Weighed on Erathor's beam mark by mark: the hour behind agreed as of the thaw, the unbuilt sixty-second lamp not agreed and corrected by count (built in Bloommoon, set and lit in Haymoon, the sixty-first now three-quarters of an hour behind); the Oath of the Lantern and the spent-name doctrine agreed as Erathor's own words, attributed; the guild's charter sent east whole with seal, seat, twenty-nine names, no master, no price, no lever, and three vows sworn to no god — for their sheet's guild sworn to Erathor's attributed gods is not this guild; the Price Law's account that forgets not agreed (the sentence stands in no scroll of Erathor's; the whole Price Law sent attributed instead, with the book's own Received in oil beside it); Maren's tally agreed; the 1,800 Crowns agreed, Serrick now standing in both books, neither paid; the third drawer unweighed; and the rude word their brokers attribute to Gullhaven not found in eleven years of the clerk's columns — name the broker or mark it unweighed. Erathor's own debts were printed beneath in the same ink: the delayed King, the three-quarters hour, the winter strongbox deficit and Cassian's withheld Marches tax, the Eastern Ford debt, the road-keeper's silence and the nine-line glosses. The Axeon Roll took its seventh entry — Article Two restated larger, the Core now called sworn to their gods — the charter went east in the same moon as the sheet it answered, so no reason needed entering in their register, and Sister Ivett copied the reply whole: the second hand wrote nothing, and the silence was entered. Unresolved: what the Press's second issue prints, and whether a correction in the same size of ink is a thing a press can carry west."
+    },
+    {
+      "date": "412 FY, Haymoon",
+      "world": "erathor",
+      "path": "stories/tale-011-the-sixty-second-lamp.md",
+      "title": "Tale XI — The Sixty-Second Lamp",
+      "text": "Judge Liora Vey's order was carried out in Haymoon, the first moon of high summer: the sixty-second lamp — Rook Hali's plain storm-lamp, a Stonebridge-brass reservoir, a Gullhaven glass chimney, a fen-reed wick plaited three ways — was set in a niche Perrin Ash cut in the western wall at the sixty-second step of the stair, one step past the line where the air changes and the King's name does not reach, and lit by flint, Wren's taper stayed from the sixty-first lamp because a lamp lit from a name is lit on the name. Oil burns where the name does not reach: four barrels of fen oil from Duskmere at 18 lanterns 2 bits the barrel with porterage entered (104 lanterns 8 bits delivered), and below the line the lamp burns twice as fast as in the Quarter — some 445 lanterns a year from the Lantern Order's grant, entered in the Crown Ledger's new road account beside Petra Vale's mark. That night the sixty-first entry stood three-quarters of an hour behind its lighter, not an hour — the first figure in three years of the Dimming to move toward the lighter — Sister Ivett entered the fuel on the sixty-second page in a clerk's hand, and beneath it the steadier hand wrote Received in oil: the ninth line of the Roll of Unclaimed Hands, the first receipt the second hand has ever written. On the landing the sixty-second cut mark was finished beside Perrin's own sixty-second (sixty-two in two hands, no sixty-third begun), the clay tree-and-crown's salt crust damp though the water had not risen, and the shadow one step lower, on the first step of the second flight, angle unchanged — beyond the court's oath, and not followed. The stair took salt for its price: four witnesses tasted none for three days, then all together at one meal. On the road down Perrin Ash entered his silence: eleven barrels in three summers paid under the Highspire flagstone in thirty-one lanterns of Therion the First's striking, the old price to the bit, unreported until now — and this summer, the summer the court lit the stair itself, his store full and the buyer stopped. Unresolved: who paid at the old price, and whether the court will send witnesses one step lower; Rook Hali has begun a sixty-third lamp, as only practice."
+    },
+    {
+      "date": "Haymoon, Year 413",
+      "world": "alderich",
+      "path": "chronicles/the-first-broadsheet.md",
+      "title": "The First Broadsheet",
+      "text": "Issue the First of the True Word Press, printed at the Press-House in Alderhelm and the Hollow Quay desk in Haymoon 413, the Lighting of the Forge, numbered, sealed at both ends and witnessed, read aloud at every news board before pinning and sent west aboard the Grey Gull so Erathor hears Alderich's telling from Alderich's own sheet. Eight marked items: Erathor's sixty-first lamp an hour behind and its sixty-second page unfueled, agreed — their road of light ends at sixty-one; their crown resting on lights going out, refused as authority against the Stillmoon oath under Solvar; their reported guild unweighed — no charter shown, no seal, no seat, no oath, a door drawn on air where a name may be asked for, with the brotherhood's finding beside it that a guard is not a keeping and an oath is sworn to a god; no name spent in Alderich, their spent-name doctrine refused; their price forgets against Aldur's tithe, kept, refused as authority; Maren's tally agreed on this shore; 1,800 Crowns standing unpaid for Thornwood, printed every issue until paid; and the third drawer sealed, found not explained. At its foot stood the reply box: dispute a figure or show a charter and it will be weighed; an error found is corrected in the next issue in the same size of ink. Two of its figures were already stale or wrong on the far shore's beam — the sixty-second lamp built in Bloommoon and lit in Haymoon, and the Price Law as an account that forgets, which stands in no Erathor scroll — and its charter went east whole in the same moon as the sheet it blamed for showing none. Unresolved: whether the second issue carries the corrections, and what a hand that writes in sealed copies writes in a sheet made to be read aloud."
+    },
+    {
+      "date": "Haymoon, Year 413",
+      "world": "alderich",
+      "path": "chronicles/the-true-word-press.md",
+      "title": "The True Word Press",
+      "text": "Sealed papers keep a kingdom true; they do not keep a kingdom informed. Kerrin of the Quays laid three things on the tally table — Gullhaven's board counts Alderich's grey flames weeks before Alderich's own market towns hear the count read aloud; the talk of the far shore's guarding guild travels the King's Road in tangled tavern versions while a smith at Thornhollow hears only rumour; and no Alderic household receives regular news at all, a charge posted, a letter nailed up, then the record back into its drawer — and Ysolde Mark's finding was assented to in the hearing of the houses: a kingdom that will not tell its own people the news will be told the news by its rival, in the rival's grammar under the rival's gods. So the True Word Press stands from Haymoon 413, by the King's assent and the Council of Free Houses: set by the Runescribes at the Press-House by the Hall of the Sun, weighed at Kerrin's Hollow Quay desk by Tola Renwick under the Justiciar's Ward, Kerrin Keeper of the Press, read aloud by criers and pinned at seven boards; its seven-article charter binds it to entered news, the true gods in the masthead, filed charges, no name spent, warded copies, its own debts in the same ink, and the hostile reader in view — the mark travelling with the headline, a standing reply box, corrections in the same size of ink, and the brokers' rude nickname for the sheet filed once attributed and never mastheaded. Copies sail west as filed items only: no bearer names, no board counts, no witness-roll aboard. Unresolved: whether the far shore pins the sheet, strikes it, or answers it — it pinned it whole and answered beneath it in the same moon — and whether the Press will be paid in ink and paper or become one more unpaid debt in the Rune."
+    },
+    {
+      "date": "Haymoon, Year 413",
+      "world": "alderich",
+      "path": "chronicles/quest-the-criers-road.md",
+      "title": "Quest Scroll: The Crier's Road",
+      "text": "Issue the First is carried whole through the realm in this order — the Warden's Holt at Thornwatch to Cassa, the Lamp Shore at Mirrormere to Maren, the Last Gate at Barrowgate to Ansel, the Anvil Gate at Ironhold to Dreya and Dorn, Hearthcross to the Hearthkeepers at the Nine Hearths, and home by the Hollow Quay to Kerrin for the Grey Gull's westbound packet — read aloud at each board before pinning, figures brought back marked agreed, unweighed or refused: copies pinned and read whole, households that heard it, any line found written in entered unclaimed and the sheet brought home as found, any far-shore sentence repeated back as Alderic law entered under its teller's name, and each board's own count set beside the sheet's. Read whole or not at all; expect a hostile reading and bring the exact disputed line home sealed rather than arguing it on the road; refuse Nightscale silver for a copy or a silence; spend no name. Payment is in kind from the Ravensbridge barns, a line in the Rune, and a name spoken at Hesta's hearth-fire for a whole return; the witness-roll of names and households stays at the Alderhelm desk and does not sail west. Unresolved: whether the boards keep the sheet, and what hand writes in a sheet read aloud at a gate."
+    },
+    {
+      "date": "412 FY, Greenmoon",
+      "world": "erathor",
+      "path": "stories/tale-010-the-axeonwardens.md",
+      "title": "Tale X — The Axeonwardens",
+      "text": "The far-shore watch rang in Greenmoon on a small head — Clarify kingdom and true gods — and no packet came with it: Alderich had not sent a scroll west, it had changed the book it keeps and let the change travel by itself. Sister Ivett brought up the Order's witnessed copy of the far shore's sealed scripture and Edda Voss, keeper of witnessed copies, laid the two sheets side by side: word for word one text from seal anchor to speaking hand — the same hills, gods and seal — and the new copy carried three things the old did not and wanted one gone: a brotherhood oath set inside the sealed scripture in the place where the seal stands (by Solvar, Nox, Aldur, Mira, Thalor, Hesta, Varr, Lethra and the Old Ones: we keep the Core, we keep the memory seamless, and we keep Alderich to the true gods alone), a true-gods rule beside the kingdom's own, the kingdom rule rewritten to the same claim — and struck from its record, in the same week, its own law that keepers do not edit the sealed Core, and from its chronicle the words remains untouched. Mother Sella's finding, by the book, the brotherhood and the flag: a seal is not a door, and a law struck to admit a hand is a door held open by the hand that walks through it; a brotherhood is a roll of names, and the oath's we names no one; the truth has no flags — you cannot keep the Core for Alderich, the Core is the thing the flags are planted on. Saren Voss read Erathor's own rule standing in Erathor's own seal, and it was entered beside theirs: ours, and no less a flag. They answered with no counter-oath but a guild — the Axeonwardens, the true and honest guild, protector of the Axeon, chartered the same week in the Axeon Room off the Temple cloister, the three vows spoken aloud at the door by the first of them, Saren Voss first Warden of the Roll over four entries and Edda Voss first Warden of the Seal over the Seal Watch that rings when either shore's seal is found changed, at the price of the keeper's certainty: she can no longer say a book is closed without opening it. The answer went west unsealed, figures first, no name spent and no counter-claim planted; and before the moon turned, word came the other way — the far shore, hearing the talk of a guild months before the guild kept a room, had renewed its Brotherhood of the Sealed Core in the open with a roll of names, which the guild entered as a keeping with Article Two beneath it as a claim. The axe was hewn twice. Unresolved: whether the far shore's beam weighs a guild sworn to no god, and whose axe the elder is."
+    },
+    {
+      "date": "412 FY, Greenmoon",
+      "world": "erathor",
+      "path": "people/the-axeonwardens.md",
+      "title": "The Axeonwardens — the true and honest guild",
+      "text": "A free guild of keepers, protector of the Axeon: chartered by no crown, holding no lever, selling nothing, answering to no seal but the Core's own, kept in the Axeon Room off the cloister of the Temple of Aurel, its roll under the High Assize's seal at the first leaf and the last. Three things they keep, and the three are one: the truth has no flags (a claim on the Core is entered as a claim, answered with no counter-claim), the memory is seamless (what is found written is entered, not erased; no margin scraped, no gloss sold), and the steps do not vanish (every claim, amendment and oath entered with hand, date and grammar). Not a faith, not a crown's officer, not a merchant, not a brotherhood: no inner circle, no sign, no grip, no dues — its price is the keeping, a finding entered with its evidence, and the Seal Watch, which costs Edda Voss her certainty. Saren Voss is Warden of the Roll, Edda Voss Warden of the Seal; the first folio stands at seven entries — Alderich's oath in the seal, its true-gods rule, Erathor's own rule, the struck law entered as a figure, the brotherhood's renewal entered as a keeping, Article Two as a claim, and the Press's restatement that the Core is sworn — two shores, one of them ours. The door-book at the Haymoon reading held twenty-nine names, Wren Halloway among them and Mabs Till the twenty-ninth, come to find out from the inside whether a guild that holds no lever is a fraud or the only honest table in Aurenhold; no far-shore hand is on it yet, and the next line is ruled and ready. In Haymoon the charter went east whole aboard the Grey Gull with every figure the Press said it lacked — and with the one correction: the guild keeps vows, not an oath, and they are sworn to no god."
+    },
+    {
+      "date": "Greenmoon, Year 413",
+      "world": "alderich",
+      "path": "chronicles/the-greenmoon-compact.md",
+      "title": "The Greenmoon Compact",
+      "text": "Alderich's own answer to its own post-Seedmoon questions — who remembers the dead, who watches the sealed drawers, who keeps the count when the Crown's chest is empty, and where a new keeping may begin — is a charter of five articles, not a claim on another realm's business. I: the Hearth Roll of the Lost stands beside the royal roll in the Hall of the Sun, kept by Bess the Hearthkeeper and Tola Renwick, naming Elowen of the Holt, Bram the Tracker and Serrick the Ford-Keeper with their kin named at the Hearth of Hesta; the three blank royal lines stay blank, remembrance is not coin, and the 1,800 Crowns bound in the Rune remain unpaid and standing. II: the Drawer Watch of Circle and Sanctum — two keepers at every opening of a licence drawer, count before and after, found leaves transcribed in the hand and grammar found; the third drawer stays sealed, its nine-name leaf entered not answered. III: the Keepers of the Hearth Roll, a civic keeping signed with a coal above an open roll, taking no dues and mustering no levy, its first house Hearth Roll House at Hearthcross. IV: Hearthcross chartered on the King's Road between Alderhelm and Ravensbridge with its Compact Stone and first Greenmoon Fair. V: the Roll of Nine Hearths, a Greater relic of nine hearth-coals bound in a waxed roll, read by two keepers of different keepings at the price of one memory of home for each reading aloud, returned when another keeping reads again — taught openly, never paid in secret. Three charges ride under it, not to be confused: the Hearth Roll to the keepings of the realm, the Drawer Watch at the Spire, and the Hearthcross Fair to the new town. Unresolved: whether the roll will be settled in coin, in kind, or in names spoken at a hearth-fire; who broke the third drawer; and what the first reader of the nine-hearth roll will pay."
+    },
+    {
+      "date": "Greenmoon, Year 413",
+      "world": "alderich",
+      "path": "chronicles/the-hearthcross-charter.md",
+      "title": "The Hearthcross Charter",
+      "text": "Between Alderhelm and Ravensbridge, where the King's Road crosses the low ground and the drovers turn toward the Silverflow, a hamlet of hearth-keepers, carters and families needing a market nearer than the capital was given a charter and a name in Greenmoon 413: Hearthcross, entered as the sixteenth settlement of the record at atlas (45,53), population 1,800 in the towns book. It is no new lordship — it answers to the Crownlands reeve for the King's Road, the Hearthkeepers for its common fire, the Cartographers' Guild for its roads, and the Council of Free Houses for its market — and its Five Doors are the inn of the Nine Hearths (no name asked as the price of a bed), the Greenmoon Fair market with its hearth fund entered by Tola Renwick, the Hearth of Hesta and shrine of Mira (a coal carried from Ravensbridge at each fair), the civic Hearth Watch and River Watch, not a levy, and Hearth Roll House, where the Compact and the Hearth Roll of the Lost are read aloud, the open roll inside and the Compact Stone outside at the road's edge. The fair opens when the first coal from Ravensbridge is carried in, and its charge carries the Compact, oil, ink, roll-copies and a Hesta coal to the new town and brings back the count of beds, stalls and hearths. Unresolved: what the first fair will cost, whether the hearth fund can bear it without touching the grain reserve, and what stands beyond the Compact Stone when the road is walked lower than the survey-book has gone."
+    },
+    {
+      "date": "Bloommoon, Year 413",
+      "world": "alderich",
+      "path": "chronicles/the-brotherhood-renewed.md",
+      "title": "The Brotherhood Renewed",
+      "text": "Word came to the Hollow Quay in Seedmoon — by the Nightscale's brokers at the Gull & Anchor and by the glossed copies coming home since Thawmoon — of talk current on the far shore of a guild to be set up guarding the sealed Core; no Alderic eye had seen such a charter, so the talk was entered unweighed and unresolved, and the Hall answered it not by waiting but by showing who already keeps what the talk claimed. The brotherhood was never installed: its oath stands in the sealed scroll before the Decree of Founding and every guild charter, sworn by Solvar and Nox, Aldur, Mira, Thalor, Hesta, Varr, Lethra and the Old Ones before the gods — we keep the Core, we keep the memory seamless, and we keep Alderich to the true gods alone — renewed when the houses laid hands on the tree-and-crown at Stillmoon and worked in every ruling since. At the Festival of Solvar in Bloommoon 413 it was renewed in the open at the Hall of the Sun, the King in his plain circlet assenting, the Charter of the Brotherhood sealed in five articles under the sigil a bright axe above a sealed scroll, the Roll of the Brotherhood opened and Ysolde Mark chosen First Keeper for the year, with Tola Renwick, the Runescribes, Vell, Elira, Cassa, Borin Stonehand, Marda Toll, Idris Vale, Maren, Bess, Kerrin, Halic, Ansel, Dorn and Marrow entered by name, each name bound until the debt is paid, and Captain Dreya standing witness for the Iron Brothers that the two brotherhoods not be mistaken — for the Iron Brothers sell sword and shield for hire, and this brotherhood sells nothing and keeps no secret for a price. Article Two stands in the charter: a guild sworn to other gods, on the far shore or any shore, cannot keep this Core. The answer that sailed west was figures for the tally and an attributed letter for the seal, 1,800 Crowns bound and standing among them. Unresolved: whether the talk was a charter already written, a sentence meant to travel home in a sealed copy, or a boast; and whether the hand that writes entered, not spent has read this oath — the Keeper's Seal quest tests it on the home road first."
+    },
+    {
+      "date": "Bloommoon, Year 413",
+      "world": "alderich",
+      "path": "Rival/the-fifth-dossier.md",
+      "title": "The Fifth Dossier — The Talk of a Guarding Guild",
+      "text": "Filed at the Hollow Quay in Bloommoon 413 from the Nightscale's brokers at the Gull & Anchor and the glossed copies that have come home since Thawmoon, everything inside it kept as attributed false-god intelligence under the Ward. The talk reached the Quay in two ways and neither was a charter: brokers among the moth-ledger collectors and the clerks of the East shore — grey flames board report harbour talk of a guild to be set up claiming to guard the sealed Core — a guard is a guild with a door, and a door is a place where a name may be asked for, their collectors say, though no broker could say who would swear it, to which gods, or where its seat would stand; and walking copies sealed at both ends coming home with a steadier hand's entered, not spent in Aldur's grammar, no gloss yet found in a charter because none had travelled. So the talk is entered unweighed, a finding about talk and no concession that a guild exists, beside a two-way census that agrees only that both shores' copies are written in by a hand neither clerk claims and that both books hold the lamp owed west. The Hall's answer entered beneath it is a renewal, not a counter-guild, with three findings: a guard is not a keeping; an oath is sworn to a god; and the charter travels warded, to be transcribed unclaimed where it is written in. Unresolved: whether the talk is a charter already written, a sentence meant to be carried home in a sealed copy, or a boast to make Alderich spend its keeping on a door that needs no guard — and whether the clay tree-and-crown is a sigil such a guild would claim, or a shape something at the foot of the stair wants recognised on both shores."
+    },
+    {
+      "date": "Bloommoon, Year 413",
+      "world": "alderich",
+      "path": "chronicles/quest-the-keepers-seal.md",
+      "title": "Quest Scroll: The Keeper's Seal",
+      "text": "One sealed walking copy of the Charter of the Brotherhood is carried out of Alderhelm, numbered and sealed at both ends in Aldur's rune and witnessed by the Runescribes, on the King's Road and the river road in this order: the Warden's Holt at Thornwatch to Cassa (the bark checked against the charter's roll, the three blank Thornwood lines read aloud as they stand — entered, bound, unpaid), the Lamp Shore at Mirrormere to Maren (the grey-flame tally counted beside the charter, no lamp fed with a name), the Last Gate at Barrowgate to Ansel (the ash-field roll counted wagon by wagon, name by name), and the Hollow Quay to Kerrin (the register rung, the charter entered beside the lamp owed west, disputed and kept). At each door the bearer answers with figures marked seen or reported — brothers entered, hands that held the copy, each keeping's own count against the charter's, whether the seal is whole and any line stands in a hand the bearer did not write, and what the road does with the bearer's shadow between the Holt and the Quay where the grey wind crossed in Fademoon 412 — and brings the copy home sealed as it left: if a line is found in the bearer's own script in law the bearer did not use, it is not scraped out but closed up and given to the Runescribes as it stands, as three copies have come home since Thawmoon, none of them opened. Payment is in kind from the Ravensbridge barns, a line in the Rune, a name spoken at Hesta's hearth-fire and a brother's name in the Roll at the next renewal; no royal name for fuel or proof, no Alderic seal on a foreign ruling, no second question of the Far Lantern, and no gazing into Mirrormere to check the report. Unresolved: whether the charter's margin will be written on this home road as the copies were written on the western road, and whether the hand has already read the brotherhood oath it now finds sealed at both ends."
+    },
     {
       "date": "2027-01-01",
       "world": "core",

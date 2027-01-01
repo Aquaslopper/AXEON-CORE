@@ -3210,7 +3210,7 @@
 <polyline points="2122.9,482.0 2164.5,602.0 2150.6,674.0 2164.5,746.0" fill="none" stroke="#6e4e21" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="5,4"/>
 <polyline points="1970.5,506.0 1831.9,650.0 1887.3,794.0" fill="none" stroke="#6e4e21" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="5,4"/>
 <polyline points="1970.5,506.0 1970.5,410.0 1998.2,314.0 2025.9,266.0" fill="none" stroke="#6e4e21" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="5,4"/>
-<polyline points="501.7,602.0 557.1,554.0 626.4,530.0 598.7,626.0 654.1,770.0 598.7,818.0" fill="none" stroke="#6e4e21" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="5,4"/>
+<polyline points="501.7,602.0 557.1,554.0 626.4,530.0 626.4,578.0 598.7,626.0 654.1,770.0 598.7,818.0" fill="none" stroke="#6e4e21" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="5,4"/>
 <polyline points="446.3,650.0 501.7,602.0" fill="none" stroke="#6e4e21" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="5,4"/>
 <polyline points="501.7,602.0 501.7,746.0" fill="none" stroke="#6e4e21" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="5,4"/>
 <polyline points="626.4,530.0 737.3,482.0 875.8,530.0 875.8,578.0" fill="none" stroke="#6e4e21" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="5,4"/>
@@ -3255,6 +3255,8 @@
 <text x="501.7" y="735.0" text-anchor="middle" font-family="DejaVu Serif, serif" font-size="10.5" font-weight="bold" fill="#fff6dc" stroke="#0d1730" stroke-width="2.6" paint-order="stroke">Saltmere (14,25)</text>
 <circle cx="598.7" cy="626.0" r="5.5" fill="#e68e73" stroke="#141310" stroke-width="1.6"/>
 <text x="598.7" y="615.0" text-anchor="middle" font-family="DejaVu Serif, serif" font-size="10.5" font-weight="bold" fill="#fff6dc" stroke="#0d1730" stroke-width="2.6" paint-order="stroke">Ravensbridge (18,20)</text>
+<circle cx="626.4" cy="578.0" r="5.5" fill="#e68e73" stroke="#141310" stroke-width="1.6"/>
+<text x="626.4" y="567.0" text-anchor="middle" font-family="DejaVu Serif, serif" font-size="10.5" font-weight="bold" fill="#fff6dc" stroke="#0d1730" stroke-width="2.6" paint-order="stroke">Hearthcross (19,18)</text>
 <circle cx="668.0" cy="698.0" r="5.5" fill="#e68e73" stroke="#141310" stroke-width="1.6"/>
 <text x="668.0" y="687.0" text-anchor="middle" font-family="DejaVu Serif, serif" font-size="10.5" font-weight="bold" fill="#fff6dc" stroke="#0d1730" stroke-width="2.6" paint-order="stroke">Silverford (20,23)</text>
 <circle cx="737.3" cy="482.0" r="5.5" fill="#e68e73" stroke="#141310" stroke-width="1.6"/>

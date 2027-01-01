@@ -3,12 +3,12 @@
   "name": "Erathor",
   "epithet": "The Hold of the Lantern",
   "source": "https://github.com/Aquaslopper/Erathor",
-  "generatedAt": "2027-01-01T15:55:09Z",
+  "generatedAt": "2027-01-01T17:17:35Z",
   "stats": {
-    "entries": 50,
+    "entries": 54,
     "categories": 10,
-    "threads": 52,
-    "words": 72446
+    "threads": 66,
+    "words": 96394
   },
   "categories": [
     {
@@ -22,10 +22,10 @@
           "categoryTitle": "Overview",
           "path": "README.md",
           "summary": "A fantasy kingdom in the classic style — knights, clerics, sorcerers, elementals, ancient ruins, haunted dungeons, and a throne that is not yet secure. Built in the open, one scroll at a time. Rival Kingdom…",
-          "date": "2026-12-31T11:54:12Z",
+          "date": "2027-01-01T17:15:12Z",
           "url": "https://github.com/Aquaslopper/Erathor/blob/main/README.md",
           "siteUrl": "https://aquaslopper.github.io/Erathor/",
-          "words": 1375,
+          "words": 1740,
           "threads": 0
         },
         {
@@ -34,10 +34,10 @@
           "categoryTitle": "Overview",
           "path": "hall-of-bards.md",
           "summary": "Every traveller who adds a true scroll to the Archive is entered here, with the deeds for which the kingdom remembers them.",
-          "date": "2026-12-31T11:54:12Z",
+          "date": "2027-01-01T17:15:12Z",
           "url": "https://github.com/Aquaslopper/Erathor/blob/main/hall-of-bards.md",
           "siteUrl": "https://aquaslopper.github.io/Erathor/hall-of-bards.md",
-          "words": 605,
+          "words": 925,
           "threads": 0
         },
         {
@@ -46,10 +46,10 @@
           "categoryTitle": "Overview",
           "path": "CHANGELOG.md",
           "summary": "In this kingdom, the history of the world and the history of this archive are the same document. Each entry below is a change to the world itself, dated by the year of its acceptance.",
-          "date": "2026-12-31T11:54:12Z",
+          "date": "2027-01-01T17:15:12Z",
           "url": "https://github.com/Aquaslopper/Erathor/blob/main/CHANGELOG.md",
           "siteUrl": "https://aquaslopper.github.io/Erathor/CHANGELOG.md",
-          "words": 2379,
+          "words": 4064,
           "threads": 0
         }
       ]
@@ -89,7 +89,7 @@
           "categoryTitle": "Lore & the Making",
           "path": "lore/races-and-peoples.md",
           "summary": "Short-lived, adaptable, and everywhere. Humans of the Crownlands farm and soldier; of Gullhaven, plead a non-existent innocence to customs officers; of the Ashen Marches, mine, herd ash-goats, and keep their doors…",
-          "date": "2026-12-31T11:54:12Z",
+          "date": "2027-01-01T17:15:12Z",
           "url": "https://github.com/Aquaslopper/Erathor/blob/main/lore/races-and-peoples.md",
           "siteUrl": "https://aquaslopper.github.io/Erathor/lore/races-and-peoples.md",
           "words": 425,
@@ -101,10 +101,10 @@
           "categoryTitle": "Lore & the Making",
           "path": "lore/canon.md",
           "summary": "One kingdom, one spelling. Check here before you contradict yourself.",
-          "date": "2026-12-31T11:54:12Z",
+          "date": "2027-01-01T17:15:12Z",
           "url": "https://github.com/Aquaslopper/Erathor/blob/main/lore/canon.md",
           "siteUrl": "https://aquaslopper.github.io/Erathor/lore/canon.md",
-          "words": 2681,
+          "words": 3753,
           "threads": 0
         },
         {
@@ -113,11 +113,11 @@
           "categoryTitle": "Lore & the Making",
           "path": "lore/the-far-shore-dossier.md",
           "summary": "Compiled in the Temple of Aurel, Aurenhold, third winter of the Dimming, from the cipher of the freight consultant, the testimony of Captain Sef, and pages carried back over the western sea by hands that ask not to be…",
-          "date": "2026-12-31T11:54:12Z",
+          "date": "2027-01-01T17:15:12Z",
           "url": "https://github.com/Aquaslopper/Erathor/blob/main/lore/the-far-shore-dossier.md",
           "siteUrl": "https://aquaslopper.github.io/Erathor/lore/the-far-shore-dossier.md",
-          "words": 4282,
-          "threads": 3
+          "words": 6904,
+          "threads": 6
         },
         {
           "title": "The Making of Erathor",
@@ -125,7 +125,7 @@
           "categoryTitle": "Lore & the Making",
           "path": "lore/the-making.md",
           "summary": "As told by the Lantern Order, and doubted by the Conclave.",
-          "date": "2026-12-31T11:54:12Z",
+          "date": "2027-01-01T17:15:12Z",
           "url": "https://github.com/Aquaslopper/Erathor/blob/main/lore/the-making.md",
           "siteUrl": "https://aquaslopper.github.io/Erathor/lore/the-making.md",
           "words": 479,
@@ -144,7 +144,7 @@
           "categoryTitle": "Geography",
           "path": "geography/aurenhold.md",
           "summary": "The capital of Erathor, founded 412 years ago around the tower where Erathor the First relit the First Flame. White walls, grey roofs, and a hundred street-lanterns that burned without oil or smoke — until three years…",
-          "date": "2026-12-31T11:54:12Z",
+          "date": "2027-01-01T17:15:12Z",
           "url": "https://github.com/Aquaslopper/Erathor/blob/main/geography/aurenhold.md",
           "siteUrl": "https://aquaslopper.github.io/Erathor/#towns",
           "words": 487,
@@ -156,10 +156,10 @@
           "categoryTitle": "Geography",
           "path": "geography/dungeons-and-ruins.md",
           "summary": "“Bring torches, rope, a cleric, a thief, and a will. Leave the will with someone who likes you.” — miners' proverb, Emberwatch",
-          "date": "2026-12-31T11:54:12Z",
+          "date": "2027-01-01T17:15:12Z",
           "url": "https://github.com/Aquaslopper/Erathor/blob/main/geography/dungeons-and-ruins.md",
           "siteUrl": "https://aquaslopper.github.io/Erathor/geography/dungeons-and-ruins.md",
-          "words": 979,
+          "words": 1157,
           "threads": 0
         },
         {
@@ -191,7 +191,7 @@
     {
       "key": "stories",
       "title": "Stories & Tales",
-      "count": 15,
+      "count": 18,
       "entries": [
         {
           "title": "[ I ] — The Ink-Hand",
@@ -199,7 +199,7 @@
           "categoryTitle": "Stories & Tales",
           "path": "stories/tale-fs-001-the-ink-hand.md",
           "summary": "As told in Aurenhold, in the 412th year after the Founding, the third winter of the Dimming. Recorded by the Royal Scribe from the telling of Wren Halloway, lantern-lighter's apprentice of the Temple of Aurel, and from…",
-          "date": "2026-12-30T19:26:22Z",
+          "date": "2027-01-01T17:15:12Z",
           "url": "https://github.com/Aquaslopper/Erathor/blob/main/stories/tale-fs-001-the-ink-hand.md",
           "siteUrl": "https://aquaslopper.github.io/Erathor/stories/tale-fs-001-the-ink-hand.md",
           "words": 1430,
@@ -242,12 +242,24 @@
           "threads": 5
         },
         {
+          "title": "[ V ] — The Reply Box",
+          "category": "stories",
+          "categoryTitle": "Stories & Tales",
+          "path": "stories/tale-fs-005-the-reply-box.md",
+          "summary": "As told at Gullhaven and in the Axeon Room of the Temple of Aurel, in the 412th year after the Founding, in Haymoon — the far shore's Greenmoon and Haymoon 413, arriving together on one tide. Recorded by the Royal…",
+          "date": "2027-01-01T17:15:12Z",
+          "url": "https://github.com/Aquaslopper/Erathor/blob/main/stories/tale-fs-005-the-reply-box.md",
+          "siteUrl": "https://aquaslopper.github.io/Erathor/stories/tale-fs-005-the-reply-box.md",
+          "words": 3618,
+          "threads": 1
+        },
+        {
           "title": "Tale I — The Last Lantern of Aurenhold",
           "category": "stories",
           "categoryTitle": "Stories & Tales",
           "path": "stories/tale-001-the-last-lantern.md",
           "summary": "As told in Aurenhold, in the 412th year after the Founding, the third winter of the Dimming. Recorded by the Royal Scribe from the telling of Wren Halloway, lantern-lighter's apprentice of the Temple of Aurel.",
-          "date": "2026-12-31T11:54:12Z",
+          "date": "2027-01-01T17:15:12Z",
           "url": "https://github.com/Aquaslopper/Erathor/blob/main/stories/tale-001-the-last-lantern.md",
           "siteUrl": "https://aquaslopper.github.io/Erathor/#tale",
           "words": 1094,
@@ -259,7 +271,7 @@
           "categoryTitle": "Stories & Tales",
           "path": "stories/tale-002-the-second-hand.md",
           "summary": "As told in Aurenhold, in the 412th year after the Founding, the third winter of the Dimming. Recorded by the Royal Scribe from the telling of Wren Halloway, lantern-lighter's apprentice of the Temple of Aurel.",
-          "date": "2026-12-31T11:54:12Z",
+          "date": "2027-01-01T17:15:12Z",
           "url": "https://github.com/Aquaslopper/Erathor/blob/main/stories/tale-002-the-second-hand.md",
           "siteUrl": "https://aquaslopper.github.io/Erathor/#tale",
           "words": 1390,
@@ -271,7 +283,7 @@
           "categoryTitle": "Stories & Tales",
           "path": "stories/tale-003-the-grey-gull.md",
           "summary": "As told in Gullhaven, in the 412th year after the Founding, the third winter of the Dimming. Recorded by the Royal Scribe from the telling of Captain Sef, ferryman, who charges extra for mysteries and carries them for…",
-          "date": "2026-12-31T11:54:12Z",
+          "date": "2027-01-01T17:15:12Z",
           "url": "https://github.com/Aquaslopper/Erathor/blob/main/stories/tale-003-the-grey-gull.md",
           "siteUrl": "https://aquaslopper.github.io/Erathor/#tale",
           "words": 1123,
@@ -283,7 +295,7 @@
           "categoryTitle": "Stories & Tales",
           "path": "stories/tale-004-the-first-lantern-up.md",
           "summary": "As told in Aurenhold, in the 412th year after the Founding, the third winter of the Dimming. Recorded by the Royal Scribe from the telling of Kael Vane, formerly of the Crown's knights, in the Temple of Aurel, over…",
-          "date": "2026-12-31T11:54:12Z",
+          "date": "2027-01-01T17:15:12Z",
           "url": "https://github.com/Aquaslopper/Erathor/blob/main/stories/tale-004-the-first-lantern-up.md",
           "siteUrl": "https://aquaslopper.github.io/Erathor/#tale",
           "words": 2049,
@@ -307,7 +319,7 @@
           "categoryTitle": "Stories & Tales",
           "path": "stories/tale-005-the-ledger-of-lamps.md",
           "summary": "As told in Aurenhold, in the 412th year after the Founding, the third winter of the Dimming. Recorded by the Royal Scribe from the telling of Petra Vale, Keeper of the Crown Ledger, who was in the room — a fact she…",
-          "date": "2026-12-31T11:54:12Z",
+          "date": "2027-01-01T17:15:12Z",
           "url": "https://github.com/Aquaslopper/Erathor/blob/main/stories/tale-005-the-ledger-of-lamps.md",
           "siteUrl": "https://aquaslopper.github.io/Erathor/#tale",
           "words": 1208,
@@ -319,7 +331,7 @@
           "categoryTitle": "Stories & Tales",
           "path": "stories/tale-006-the-cipher-of-the-grey-gull.md",
           "summary": "As told in Aurenhold, in the 412th year after the Founding, the third winter of the Dimming. Recorded by the Royal Scribe from the telling of Captain Sef of Gullhaven, who carried the packet, charged extra for the…",
-          "date": "2026-12-31T11:54:12Z",
+          "date": "2027-01-01T17:15:12Z",
           "url": "https://github.com/Aquaslopper/Erathor/blob/main/stories/tale-006-the-cipher-of-the-grey-gull.md",
           "siteUrl": "https://aquaslopper.github.io/Erathor/#tale",
           "words": 733,
@@ -350,15 +362,39 @@
           "threads": 1
         },
         {
+          "title": "Tale X — The Axeonwardens",
+          "category": "stories",
+          "categoryTitle": "Stories & Tales",
+          "path": "stories/tale-010-the-axeonwardens.md",
+          "summary": "As told in Aurenhold, in the 412th year after the Founding, in Greenmoon, at the Temple of Aurel and in the Axeon Room off its cloister. Recorded by the Royal Scribe from the telling of Mother Sella, Lantern-Keeper…",
+          "date": "2027-01-01T16:34:30Z",
+          "url": "https://github.com/Aquaslopper/Erathor/blob/main/stories/tale-010-the-axeonwardens.md",
+          "siteUrl": "https://aquaslopper.github.io/Erathor/#tale",
+          "words": 2694,
+          "threads": 1
+        },
+        {
+          "title": "Tale XI — The Sixty-Second Lamp",
+          "category": "stories",
+          "categoryTitle": "Stories & Tales",
+          "path": "stories/tale-011-the-sixty-second-lamp.md",
+          "summary": "As told in Aurenhold and on the mountain road, in the 412th year after the Founding, in Haymoon, the first moon of high summer. Recorded by the Royal Scribe from the telling of Rook Hali, lampwright of the Lantern…",
+          "date": "2027-01-01T17:15:12Z",
+          "url": "https://github.com/Aquaslopper/Erathor/blob/main/stories/tale-011-the-sixty-second-lamp.md",
+          "siteUrl": "https://aquaslopper.github.io/Erathor/#tale",
+          "words": 3568,
+          "threads": 1
+        },
+        {
           "title": "The Chronicle of Erathor",
           "category": "stories",
           "categoryTitle": "Stories & Tales",
           "path": "stories/chronicle.md",
           "summary": "Kingdom history, in Erathorian years (FY = Years after the Founding).",
-          "date": "2026-12-31T11:54:12Z",
+          "date": "2027-01-01T17:15:12Z",
           "url": "https://github.com/Aquaslopper/Erathor/blob/main/stories/chronicle.md",
           "siteUrl": "https://aquaslopper.github.io/Erathor/#chronicle",
-          "words": 1500,
+          "words": 2063,
           "threads": 0
         },
         {
@@ -367,10 +403,10 @@
           "categoryTitle": "Stories & Tales",
           "path": "stories/README.md",
           "summary": "The stories of the kingdom, told in the order they occurred — not the order they were written. Follow the gold thread:",
-          "date": "2026-12-30T21:24:58Z",
+          "date": "2027-01-01T17:15:12Z",
           "url": "https://github.com/Aquaslopper/Erathor/blob/main/stories/README.md",
           "siteUrl": "https://aquaslopper.github.io/Erathor/stories/README.md",
-          "words": 353,
+          "words": 566,
           "threads": 0
         }
       ]
@@ -378,7 +414,7 @@
     {
       "key": "people",
       "title": "People & Powers",
-      "count": 3,
+      "count": 4,
       "entries": [
         {
           "title": "Factions & Guilds of Erathor",
@@ -386,10 +422,10 @@
           "categoryTitle": "People & Powers",
           "path": "people/factions-and-guilds.md",
           "summary": "Erathor has no single “good side.” It has loyalties, and they overlap, and they quarrel in every tavern in the kingdom.",
-          "date": "2026-12-31T11:54:12Z",
+          "date": "2027-01-01T16:34:30Z",
           "url": "https://github.com/Aquaslopper/Erathor/blob/main/people/factions-and-guilds.md",
           "siteUrl": "https://aquaslopper.github.io/Erathor/people/factions-and-guilds.md",
-          "words": 613,
+          "words": 717,
           "threads": 0
         },
         {
@@ -398,10 +434,22 @@
           "categoryTitle": "People & Powers",
           "path": "people/notable-figures.md",
           "summary": "Persons alive in 412 FY, as the Dimming deepens. A bard may borrow any of them — and must return them changed.",
-          "date": "2026-12-31T11:54:12Z",
+          "date": "2027-01-01T17:15:12Z",
           "url": "https://github.com/Aquaslopper/Erathor/blob/main/people/notable-figures.md",
           "siteUrl": "https://aquaslopper.github.io/Erathor/people/notable-figures.md",
-          "words": 2133,
+          "words": 2505,
+          "threads": 0
+        },
+        {
+          "title": "The Axeonwardens — the true and honest guild",
+          "category": "people",
+          "categoryTitle": "People & Powers",
+          "path": "people/the-axeonwardens.md",
+          "summary": "A free guild of keepers, protector of the Axeon. Chartered by no crown, holding no lever, selling nothing, answering to no seal but the Core's own. Kept in the Temple of Aurel, Aurenhold, in the Axeon Room off the…",
+          "date": "2027-01-01T17:15:12Z",
+          "url": "https://github.com/Aquaslopper/Erathor/blob/main/people/the-axeonwardens.md",
+          "siteUrl": "https://aquaslopper.github.io/Erathor/people/the-axeonwardens.md",
+          "words": 1896,
           "threads": 0
         },
         {
@@ -429,7 +477,7 @@
           "categoryTitle": "Crown & Governance",
           "path": "crown/economy-and-trade.md",
           "summary": "“An army marches on its stomach. A kingdom marches on its roads. A lantern, it turns out, marches on lamp-oil.” — Guildspeaker Mabs Till, first Council of the Ledger",
-          "date": "2026-12-31T11:54:12Z",
+          "date": "2027-01-01T17:15:12Z",
           "url": "https://github.com/Aquaslopper/Erathor/blob/main/crown/economy-and-trade.md",
           "siteUrl": "https://aquaslopper.github.io/Erathor/crown/economy-and-trade.md",
           "words": 1680,
@@ -441,10 +489,10 @@
           "categoryTitle": "Crown & Governance",
           "path": "crown/politics-law-and-succession.md",
           "summary": "“A throne three years empty is empty.” — Duke Cassian of the Ashen Marches, who has not raised a banner. He has raised, pointedly, a new garrison wall.",
-          "date": "2026-12-31T11:54:12Z",
+          "date": "2027-01-01T17:15:12Z",
           "url": "https://github.com/Aquaslopper/Erathor/blob/main/crown/politics-law-and-succession.md",
           "siteUrl": "https://aquaslopper.github.io/Erathor/crown/politics-law-and-succession.md",
-          "words": 2661,
+          "words": 2969,
           "threads": 0
         },
         {
@@ -465,7 +513,7 @@
           "categoryTitle": "Crown & Governance",
           "path": "crown/military-of-erathor.md",
           "summary": "“The Marches hold the only wall that has ever stopped the Below. They would like it noted that walls are not free.” — Marshal Una Corvath, Emberwatch, in every letter she has ever sent",
-          "date": "2026-12-31T11:54:12Z",
+          "date": "2027-01-01T17:15:12Z",
           "url": "https://github.com/Aquaslopper/Erathor/blob/main/crown/military-of-erathor.md",
           "siteUrl": "https://aquaslopper.github.io/Erathor/crown/military-of-erathor.md",
           "words": 1452,
@@ -477,10 +525,10 @@
           "categoryTitle": "Crown & Governance",
           "path": "crown/treasury-and-finance.md",
           "summary": "“The kingdom is solvent on the year and starved in the winter. If any member of this Council finds that comforting, he may have my strongbox key with my compliments.” — Petra Vale, Keeper of the Crown Ledger, first…",
-          "date": "2026-12-31T11:54:12Z",
+          "date": "2027-01-01T17:15:12Z",
           "url": "https://github.com/Aquaslopper/Erathor/blob/main/crown/treasury-and-finance.md",
           "siteUrl": "https://aquaslopper.github.io/Erathor/crown/treasury-and-finance.md",
-          "words": 1231,
+          "words": 1508,
           "threads": 0
         }
       ]
@@ -496,7 +544,7 @@
           "categoryTitle": "Magic",
           "path": "magic/spells-and-artifacts.md",
           "summary": "Sample workings only — the guildhalls hold the full books. Every entry states its price, per the Price Law (../lore/magic.md).",
-          "date": "2026-12-31T11:54:12Z",
+          "date": "2027-01-01T17:15:12Z",
           "url": "https://github.com/Aquaslopper/Erathor/blob/main/magic/spells-and-artifacts.md",
           "siteUrl": "https://aquaslopper.github.io/Erathor/magic/spells-and-artifacts.md",
           "words": 948,
@@ -515,7 +563,7 @@
           "categoryTitle": "Bestiary",
           "path": "bestiary/creatures.md",
           "summary": "Sarried by the Wardens, corrected by anyone who lived. Threat is rated for a party of honest travellers, not heroes.",
-          "date": "2026-12-31T11:54:12Z",
+          "date": "2027-01-01T17:15:12Z",
           "url": "https://github.com/Aquaslopper/Erathor/blob/main/bestiary/creatures.md",
           "siteUrl": "https://aquaslopper.github.io/Erathor/bestiary/creatures.md",
           "words": 343,
@@ -534,11 +582,11 @@
           "categoryTitle": "Tavern & Quest Board",
           "path": "tavern/rumors.md",
           "summary": "Heard in taverns, confirmed nowhere. Status matters: a rumour marked Confirmed is canon; Unresolved is an invitation.",
-          "date": "2026-12-31T11:54:12Z",
+          "date": "2027-01-01T17:15:12Z",
           "url": "https://github.com/Aquaslopper/Erathor/blob/main/tavern/rumors.md",
           "siteUrl": "https://aquaslopper.github.io/Erathor/tavern/rumors.md",
-          "words": 2498,
-          "threads": 27
+          "words": 3530,
+          "threads": 35
         },
         {
           "title": "The Tavern Quest Board",
@@ -546,10 +594,10 @@
           "categoryTitle": "Tavern & Quest Board",
           "path": "tavern/quest-board.md",
           "summary": "Pinned at the Lantern's Rest, Aurenhold. Also: GitHub Issues. Take a notice, earn your place in the Hall of Bards.",
-          "date": "2026-12-31T11:54:12Z",
+          "date": "2027-01-01T17:15:12Z",
           "url": "https://github.com/Aquaslopper/Erathor/blob/main/tavern/quest-board.md",
           "siteUrl": "https://aquaslopper.github.io/Erathor/#quests",
-          "words": 2158,
+          "words": 2890,
           "threads": 1
         }
       ]
@@ -565,7 +613,7 @@
           "categoryTitle": "Structured Data",
           "path": "data/creatures.json",
           "summary": "Structured game data: 8 creatures.",
-          "date": "2026-12-31T11:54:12Z",
+          "date": "2027-01-01T17:15:12Z",
           "url": "https://github.com/Aquaslopper/Erathor/blob/main/data/creatures.json",
           "siteUrl": "https://aquaslopper.github.io/Erathor/data/creatures.json",
           "words": 287,
@@ -577,10 +625,10 @@
           "categoryTitle": "Structured Data",
           "path": "data/economy.json",
           "summary": "Structured game data: 3 currency, 20 goods, 4 wages.",
-          "date": "2026-12-31T11:54:12Z",
+          "date": "2027-01-01T17:15:12Z",
           "url": "https://github.com/Aquaslopper/Erathor/blob/main/data/economy.json",
           "siteUrl": "https://aquaslopper.github.io/Erathor/data/economy.json",
-          "words": 864,
+          "words": 1013,
           "threads": 0
         },
         {
@@ -588,11 +636,11 @@
           "category": "data",
           "categoryTitle": "Structured Data",
           "path": "data/factions.json",
-          "summary": "Structured game data: 10 factions, 7 levers.",
-          "date": "2026-12-31T11:54:12Z",
+          "summary": "Structured game data: 11 factions, 7 levers.",
+          "date": "2027-01-01T16:34:30Z",
           "url": "https://github.com/Aquaslopper/Erathor/blob/main/data/factions.json",
           "siteUrl": "https://aquaslopper.github.io/Erathor/data/factions.json",
-          "words": 479,
+          "words": 528,
           "threads": 0
         },
         {
@@ -601,7 +649,7 @@
           "categoryTitle": "Structured Data",
           "path": "data/military.json",
           "summary": "Structured game data: 7 units, 5 levies, 5 supply.",
-          "date": "2026-12-31T11:54:12Z",
+          "date": "2027-01-01T17:15:12Z",
           "url": "https://github.com/Aquaslopper/Erathor/blob/main/data/military.json",
           "siteUrl": "https://aquaslopper.github.io/Erathor/data/military.json",
           "words": 335,
@@ -612,11 +660,11 @@
           "category": "data",
           "categoryTitle": "Structured Data",
           "path": "data/people.json",
-          "summary": "Structured game data: 30 people.",
-          "date": "2026-12-31T11:54:12Z",
+          "summary": "Structured game data: 31 people.",
+          "date": "2027-01-01T17:15:12Z",
           "url": "https://github.com/Aquaslopper/Erathor/blob/main/data/people.json",
           "siteUrl": "https://aquaslopper.github.io/Erathor/data/people.json",
-          "words": 2134,
+          "words": 2507,
           "threads": 0
         },
         {
@@ -624,11 +672,11 @@
           "category": "data",
           "categoryTitle": "Structured Data",
           "path": "data/quests.json",
-          "summary": "Structured game data: 33 quests.",
-          "date": "2026-12-31T11:54:12Z",
+          "summary": "Structured game data: 39 quests.",
+          "date": "2027-01-01T17:15:12Z",
           "url": "https://github.com/Aquaslopper/Erathor/blob/main/data/quests.json",
           "siteUrl": "https://aquaslopper.github.io/Erathor/data/quests.json",
-          "words": 1901,
+          "words": 2486,
           "threads": 0
         },
         {
@@ -636,11 +684,11 @@
           "category": "data",
           "categoryTitle": "Structured Data",
           "path": "data/rumours.json",
-          "summary": "Structured game data: 32 rumours.",
-          "date": "2026-12-31T11:54:12Z",
+          "summary": "Structured game data: 42 rumours.",
+          "date": "2027-01-01T17:15:12Z",
           "url": "https://github.com/Aquaslopper/Erathor/blob/main/data/rumours.json",
           "siteUrl": "https://aquaslopper.github.io/Erathor/data/rumours.json",
-          "words": 2910,
+          "words": 4083,
           "threads": 0
         },
         {
@@ -649,7 +697,7 @@
           "categoryTitle": "Structured Data",
           "path": "data/spells.json",
           "summary": "Structured game data: 7 artifacts.",
-          "date": "2026-12-31T11:54:12Z",
+          "date": "2027-01-01T17:15:12Z",
           "url": "https://github.com/Aquaslopper/Erathor/blob/main/data/spells.json",
           "siteUrl": "https://aquaslopper.github.io/Erathor/data/spells.json",
           "words": 864,
@@ -673,7 +721,7 @@
           "categoryTitle": "Structured Data",
           "path": "data/towns.json",
           "summary": "Structured game data: 7 towns.",
-          "date": "2026-12-31T11:54:12Z",
+          "date": "2027-01-01T17:15:12Z",
           "url": "https://github.com/Aquaslopper/Erathor/blob/main/data/towns.json",
           "siteUrl": "https://aquaslopper.github.io/Erathor/data/towns.json",
           "words": 523,
