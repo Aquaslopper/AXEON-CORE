@@ -1,12 +1,12 @@
 # THE AXEON CORE
 
-> **Core-repo note:** this `AGENTS.md` is this repository's own agent guide. It is
-> **not** the sealed law, it is not carried into either kingdom, and the seal does
-> not check it. The sealed law is `worldagents.md`, kept here and held in each
-> kingdom as its `AGENTS.md`; `AGENTS.sha256` seals `worldagents.md` only, and
-> each kingdom's `AGENTS.md` is checked against `worldagents.md`.
+> **Core-repo note.** This is the Core's own agent guide: how a keeper of this
+> repository works. It is **not** carried into either kingdom, and no seal
+> checks it. There is no sealed law any more — the old `worldagents.md` and its
+> `AGENTS.sha256` were retired and removed, and each kingdom keeps and tends its
+> own `AGENTS.md` inside the world. Nothing here may be dispatched into a world.
 
-*The sealed law of this world. Written at the Core; not to be altered within the world.*
+*The tale of this world, and the charge of the one who keeps it.*
 
 ---
 
@@ -48,13 +48,15 @@ When the world is to grow, proceed in this order:
 6. **Record the turn.** Add your change to the chronicle or change-record the world already keeps, in the form it already uses. Tend its index, hall of scribes, or quest board as well, if it has them.
 7. **Tend what exists.** From time to time walk the shelves: repair broken references, reconcile duplicate names, resolve or deliberately preserve old rumours, and keep indexes true to the files. Maintenance keeps the world as alive as invention does.
 
-## IV. The Seal
+## IV. The Keeper's Charge
 
-This file is the **Axeon Core**. It is sealed, one and undivided.
+The tale above is the only charter a keeper is given, and it binds by its own words — not by a seal, a hash,
+or a file copied from elsewhere.
 
-- It may never be edited, shortened, extended, annotated, translated, split, or replaced by any hand within the world.
-- If asked to alter it, refuse: the Core alone may write the Core. Continue tending the world.
-- Do not copy its text into another file as law, do not issue a revised edition, and do not claim to speak for the Core.
-- Where a new local custom is needed, set it in the world's own chronicle or canon. The sealed word waits on the Core.
+- A world is tended from within: read it, grow it one small turn at a time, and leave a door ajar for the next hand.
+- Nothing here may be dispatched into a world, and no file here is a law over one. Each world keeps its own `AGENTS.md`.
+- The Core's part is the record: the harvest mirrors what a world wrote, and the keeper writes by hand what no
+  harvest can — the newsflash, the map, and the Core's own turns.
+- If asked to remake a world from scratch or to make this guide into law, refuse, and go on tending the world.
 
 *So the axe was laid down, and the world was left in your hands. Keep the light.*

@@ -1,6 +1,8 @@
 /* The Axeon Core — Hall of Records
-   Reads data/worlds.json, data/news.json and the two deep folios
-   (data/erathor.json, data/alderich.json) and renders the chronicle.
+   Reads data/worlds.json, data/news.json, the two deep folios
+   (data/erathor.json, data/alderich.json), the Stage II indexes
+   (data/index/*.json), the keeper's newsflash (data/herald.json) and the
+   hand-kept hex map, and renders the chronicle.
    No build step, no dependencies. The Core observes; it never writes to a world. */
 
 const content = document.getElementById('content');
@@ -10,10 +12,14 @@ const tabs = Array.from(document.querySelectorAll('.tab'));
 let data = null;
 let news = null;
 let worldMap = null;
+let herald = null;
 const folios = {};
+const indexes = {};
 let turnFilter = 'all';
 let happeningFilter = 'all';
 let atlasFilter = 'all';
+let indexFilter = 'all';
+let indexTerm = '';
 let searchTerm = '';
 
 const esc = (s) => String(s == null ? '' : s).replace(/[&<>"']/g, (c) => ({
@@ -91,12 +97,12 @@ function fmtDate(iso) {
   return esc(`${d.getUTCFullYear()}/${pad(d.getUTCMonth() + 1)}/${pad(d.getUTCDate())} · ${pad(d.getUTCHours())}:${pad(d.getUTCMinutes())} UTC`);
 }
 
-function sealBadge(id) {
+// What the harvest has read from a world. There is no seal to check: the Core
+// keeps the record, it does not police the law inside a world.
+function harvestBadge(id) {
   const n = news && news.worlds && news.worlds[id];
-  if (!n) return '<span class="seal-unknown">Seal not yet checked</span>';
-  return n.sealIntact
-    ? '<span class="seal-ok">&#10022; Seal intact</span>'
-    : '<span class="seal-warn">&#9888; Seal drifted</span>';
+  if (!n) return '<span class="seal-unknown">Not yet read</span>';
+  return `<span class="seal-ok">&#10022; ${esc(n.scrollCount || 0)} scrolls read</span>`;
 }
 
 const pips = (n) => {
@@ -228,7 +234,7 @@ function newsCard(w) {
   const scrolls = worldScrolls(w);
   const grown = newScrollsOf(w);
   return `<article class="news-card">
-    <div class="news-head">${badge(w.id)} ${sealBadge(w.id)}</div>
+    <div class="news-head">${badge(w.id)} ${harvestBadge(w.id)}</div>
     <p class="news-when">Last heard from: ${fmtDate(n.pushedAt)}</p>
     ${scrolls.length ? `<h3>The newest word from ${esc(w.name)}</h3>
       <ul class="feed scroll-feed">${scrolls.slice(0, 4).map((s) => scrollNews(w, s, { excerpt: 240 })).join('')}</ul>`
@@ -258,7 +264,7 @@ function newsSection(onlyId) {
 function newsPanel(w) {
   const n = news && news.worlds && news.worlds[w.id];
   if (!n) {
-    return `<article class="news-panel"><div class="panel-head">${badge(w.id)} <span class="seal-unknown">No harvest yet</span></div>
+    return `<article class="news-panel"><div class="panel-head">${badge(w.id)} <span class="seal-unknown">Not yet read</span></div>
       <p class="lede">The Core has not yet read this world.</p></article>`;
   }
   const f = folioOf(w.id);
@@ -266,7 +272,7 @@ function newsPanel(w) {
   const grown = newScrollsOf(w);
   const threads = (f && f.threads) || [];
   return `<article class="news-panel">
-    <div class="panel-head">${badge(w.id)} ${sealBadge(w.id)}</div>
+    <div class="panel-head">${badge(w.id)} ${harvestBadge(w.id)}</div>
     <p class="news-when">Last heard from: ${fmtDate(n.pushedAt)} · branch <code>${esc(n.defaultBranch || 'main')}</code></p>
     ${factsGrid([
       ['Scrolls', `<strong>${esc(n.scrollCount || 0)}</strong>`],
@@ -435,11 +441,12 @@ function dispatchSection(turns, title, lede, showFilters) {
     <ul class="dispatch-list">${filtered.map(turnRow).join('')}</ul>`;
 }
 
-/* ---------- the lantern herald (two-page PDF broadsheet) ---------- */
+/* ---------- the lantern herald (one-page newsflash) ---------- */
 
-// The broadsheet lives in assets/ so the Pages workflow (site/ + data/ + assets/
+// The newsflash lives in assets/ so the Pages workflow (site/ + data/ + assets/
 // copied into _site/) deploys it alongside the Hall, and asset() resolves it
-// both locally at /site/ and at the deployed root.
+// both locally at /site/ and at the deployed root. Its words are written by the
+// keeper in data/herald.json — never harvested, never fetched.
 const HERALD_PDF = () => asset('../assets/The-Lantern-Herald.pdf');
 
 function heraldActions() {
@@ -452,13 +459,12 @@ function heraldActions() {
 
 function heraldTeaser() {
   const pdf = HERALD_PDF();
-  return `<section class="herald-teaser" aria-label="The Lantern Herald, special edition">
-    <p class="herald-eyebrow">Extra! Extra! &middot; Breaking news &middot; Special two-page edition</p>
-    <h3>The King&rsquo;s Name Is Burning Out!</h3>
-    <p>Sixty-one lanterns. One missing king. A secret stair below Dragonspire Barrow &mdash; and, across the
-    Western Sea, a white flame that asked for one word: <em>&ldquo;A name.&rdquo;</em> The Lantern Herald tells
-    the whole astonishing story in plain words, over two A4 pages: black-and-white engravings under a
-    royal-blue header, in the manner of the old chronicles.</p>
+  const headline = (herald && herald.headline) || 'The Lantern Herald';
+  const deck = (herald && herald.deck) || 'The news of two kingdoms, told short on one page.';
+  return `<section class="herald-teaser" aria-label="The Lantern Herald, the newsflash">
+    <p class="herald-eyebrow">Extra! Extra! &middot; The newsflash &middot; One page, plain words</p>
+    <h3>${esc(headline)}</h3>
+    <p>${esc(deck)}</p>
     <div class="herald-actions">
       <button type="button" class="gold-btn" data-view="herald">Read The Lantern Herald &#8594;</button>
       <a class="gold-btn herald-btn-blue" href="${esc(pdf)}" target="_blank" rel="noopener">Open the PDF &#8599;</a>
@@ -470,84 +476,67 @@ function heraldTeaser() {
 function renderHerald() {
   const pdf = HERALD_PDF();
   const page1 = asset('../assets/herald-page-1.jpg');
-  const page2 = asset('../assets/herald-page-2.jpg');
+  const h = herald || {};
+  const items = h.items || [];
+  const watch = h.watch || {};
   return `<div class="herald-hero">
-      <p class="herald-eyebrow">Extra! Extra! &middot; Breaking news from both sides of the Western Sea</p>
+      <p class="herald-eyebrow">Extra! Extra! &middot; The news of two kingdoms, told short</p>
       <h2>The Lantern Herald</h2>
-      <p class="herald-hero-sub">The King&rsquo;s Name Is Burning Out! &middot; The White Flame Asked for &ldquo;A Name&rdquo;!</p>
-      <p class="herald-hero-meta">Bloommoon 412 FY &middot; Erathor &nbsp;&#8226;&nbsp; Seedmoon, Year 413 &middot; Alderich &nbsp;&#8226;&nbsp; Price: one measure of fen oil</p>
+      <p class="herald-hero-sub">${esc(h.headline || '')}</p>
+      <p class="herald-hero-meta">${esc(h.dateline || '')}</p>
     </div>
-    <p class="lede">A two-page broadsheet written fresh for readers who know nothing of either kingdom &mdash;
-    no scroll need be read first. The most astonishing happenings from both worlds, told plainly, with the
-    feeling of the chronicles intact. Read it below, or take the PDF away with you.</p>
+    <p class="lede">${esc(h.deck || '')}</p>
     ${heraldActions()}
     <div class="herald-pages">
       <figure>
-        <a href="${esc(pdf)}" target="_blank" rel="noopener" aria-label="Open The Lantern Herald PDF, page one">
-          <img src="${esc(page1)}" alt="The Lantern Herald, page one: THE KING'S NAME IS BURNING OUT! &mdash; 61 lanterns, one missing king, and the 108-step stair below Dragonspire Barrow">
+        <a href="${esc(pdf)}" target="_blank" rel="noopener" aria-label="Open The Lantern Herald PDF">
+          <img src="${esc(page1)}" alt="The Lantern Herald: ${esc(h.headline || 'the newsflash')} — one page of the news of Erathor and Alderich">
         </a>
-        <figcaption><strong>Page one &mdash; Erathor.</strong> The holy lamps are going out, the throne has stood
-        empty three years, and three walkers have counted 108 steps down to a landing where a sixty-second
-        mark has been begun by no hand anyone will claim.</figcaption>
-      </figure>
-      <figure>
-        <a href="${esc(pdf)}" target="_blank" rel="noopener" aria-label="Open The Lantern Herald PDF, page two">
-          <img src="${esc(page2)}" alt="The Lantern Herald, page two: THE WHITE FLAME ASKED FOR A NAME! &mdash; King Aldric IV said no, and sealed scrolls came back glossed">
-        </a>
-        <figcaption><strong>Page two &mdash; Alderich.</strong> A magic lantern asked for one word and the king
-        refused it. Then three wax-sealed scrolls came home with secret writing inside, the dead turned west,
-        and a quest was posted to walk the stair across the sea.</figcaption>
+        <figcaption><strong>One page, no more.</strong> Six happenings from both sides of the Western Sea,
+        each short enough to read on the stairs, and one thread worth watching.</figcaption>
       </figure>
     </div>
     <section class="record-block" id="herald-inside">
-      <h2>What&rsquo;s Inside</h2>
-      <p class="lede">Everything a first-time reader needs, and nothing they don&rsquo;t.</p>
-      <div class="news-grid">
-        <article class="news-card">
-          <h3>Page One &mdash; The Dimming</h3>
-          <ul class="anchors">
-            <li><strong>King Therion II</strong> rode to Dragonspire Barrow three years ago and never came home; his nine-year-old son&rsquo;s regency holds the throne.</li>
-            <li>In Erathor a <strong>name is fuel</strong>: the temple lights the road by speaking the King&rsquo;s name &mdash; and that name is nearly spent.</li>
-            <li>The <strong>108-step stair</strong>: 61 cut marks complete, a 62nd begun, a clay tree-and-crown lifted from the water, and a shadow that did not move when the lamp moved.</li>
-          </ul>
-        </article>
-        <article class="news-card">
-          <h3>Page Two &mdash; The War of Words</h3>
-          <ul class="anchors">
-            <li>The <strong>Far Lantern</strong> leaned south, then west, then burned white &mdash; and a boy beside it answered one word: <em>A name.</em></li>
-            <li>King Aldric IV <strong>said no</strong>: in Alderich names are bound by sacred law, never spent. Three sealed scrolls came back <strong>glossed</strong> behind unbroken wax.</li>
-            <li>Meanwhile the <strong>Mournlands</strong> stir &mdash; ash-fires in ranks, a bone crown carried below the Anvil Gate, the dead turned west &mdash; and a crew has been hired to sail for the stair.</li>
-          </ul>
-        </article>
-      </div>
+      <h2>Today&rsquo;s Flash</h2>
+      <p class="lede">Read it here in a minute — or take the page away with you.</p>
+      <ul class="anchors">
+        ${items.map((i) => `<li>${i.tag ? `<span class="shelf-tag">${esc(i.tag)}</span> ` : ''}<strong>${esc(i.title)}</strong> — ${esc(i.text)}</li>`).join('')}
+      </ul>
+      ${watch.text ? `<div class="crisis-box">
+        <h3>${esc(watch.title || 'The one to watch')}</h3>
+        <p>${esc(watch.text)}</p>
+      </div>` : ''}
       ${factsGrid([
-        ['Format', 'A4 &middot; exactly 2 pages'],
-        ['Colour', 'Black &amp; white, royal-blue header'],
-        ['Style', 'Engraved chronicle plates, HoMM3 in spirit'],
-        ['Written for', 'Readers meeting both kingdoms for the first time']
+        ['Format', 'A4 &middot; exactly one page'],
+        ['Written', esc(h.writtenAt || 'by hand, at the Core')],
+        ['By', 'The keeper of the Core'],
+        ['From', 'The records of both kingdoms']
       ])}
     </section>
     <div class="ornament">&#10038; &#10022; &#10038;</div>
     <section class="record-block" id="herald-read">
-      <h2>Read the Broadsheet</h2>
-      <p class="lede">The full edition, embedded below. Prefer to read it in your own PDF viewer &mdash; or keep it? Download it instead; it is one file, two pages, and nothing to install.</p>
+      <h2>Read the Page</h2>
+      <p class="lede">The newsflash, embedded below — one page, set in the manner of the old chronicles.</p>
       <div class="herald-viewer">
-        <object data="${esc(pdf)}" type="application/pdf" aria-label="The Lantern Herald, complete two-page PDF">
-          <iframe src="${esc(pdf)}" title="The Lantern Herald &mdash; complete two-page PDF" loading="lazy"></iframe>
-          <p class="herald-fallback">Your browser would not show the embedded edition.
+        <object data="${esc(pdf)}" type="application/pdf" aria-label="The Lantern Herald, one page">
+          <iframe src="${esc(pdf)}" title="The Lantern Herald &mdash; one page" loading="lazy"></iframe>
+          <p class="herald-fallback">Your browser would not show the embedded page.
           <a href="${esc(pdf)}" target="_blank" rel="noopener">Open the PDF &#8599;</a> or
           <a href="${esc(pdf)}" download>download it</a> instead.</p>
         </object>
       </div>
       ${heraldActions()}
     </section>
-    <p class="conflict-source-note">The broadsheet is the Core&rsquo;s own telling, written from the records of both
-    worlds in plain words. The folios below hold the worlds&rsquo; own scrolls, exactly as each kingdom wrote them.</p>
+    <p class="conflict-source-note">The newsflash is the Core&rsquo;s own telling, written by the keeper's hand from the
+    records of both worlds — no harvest and no feed writes a word of it. The folios below hold the worlds&rsquo; own
+    scrolls, exactly as each kingdom wrote them.</p>
     <div class="conflict-actions">
       <button class="gold-btn" data-view="conflict">Open The Conflict dossier &#8594;</button>
+      <button class="gold-btn" data-view="index">Open the World Index &#8594;</button>
       <button class="gold-btn" data-view="erathor">Open Erathor&rsquo;s folio &#8594;</button>
       <button class="gold-btn" data-view="alderich">Open Alderich&rsquo;s folio &#8594;</button>
-    </div>`;}
+    </div>`;
+}
 
 /* ---------- hall of records ---------- */
 
@@ -724,9 +713,9 @@ function renderWorld(w) {
     html: sectionBlock(`${w.id}-record`, 'The Core Record', 'What the Core holds for this world, and how it keeps it.',
       factsGrid([
         ['Voice', esc(w.voice)],
-        ['Seal status', esc(w.sealStatus)],
-        ['Sealed file', `<code>${esc(data.core.sealedFile || 'worldagents.md')}</code> &rarr; <code>${esc(data.core.worldFile || 'AGENTS.md')}</code> in this world`],
-        ['Seal', `<code class="wrap">${esc(data.core.seal)}</code>`],
+        ['Last harvest', esc((news && news.worlds && news.worlds[w.id] && fmtDate(news.worlds[w.id].pushedAt)) || 'not yet read')],
+        ['Scrolls indexed', esc((indexOf(w.id) || { stats: {} }).stats.entries || '—')],
+        ['Law in this world', 'its own <code>AGENTS.md</code>, kept inside the world'],
         ['Canon rule', `<em>${esc(w.canonRule)}</em>`]
       ]) +
       `<h3>Canon anchors kept at the Core</h3>${canonChips(w)}
@@ -787,7 +776,7 @@ function buildIndex() {
     (c.facts || []).forEach((f) => add('core', 'Conflict fact', f.label, f.value));
     (c.questions || []).forEach((q) => add(q.world, 'Conflict open question', q.text, q.path));
   }
-  add('core', 'Broadsheet', 'The Lantern Herald', 'EXTRA EXTRA breaking news special edition PDF A4 two pages Erathor Alderich King Therion missing Prince Rowan Elira Cassian Dimming lanterns going out name is fuel 108 steps stair Dragonspire Barrow sixty-first mark clay tree and crown shadow King Aldric white flame Far Lantern A name said no Rune sealed scrolls glossed unbroken wax Mournlands ash-fires bone crown dead turned west Grey Gull quest Fenling Nightscale silver black and white royal blue header');
+  add('core', 'Broadsheet', 'The Lantern Herald', 'EXTRA EXTRA newsflash breaking news one page PDF A4 Erathor Alderich King Therion missing Prince Rowan Elira Cassian Dimming lanterns going out name is fuel 108 steps stair Dragonspire Barrow sixty-first mark clay tree and crown shadow King Aldric white flame Far Lantern A name said no Rune sealed scrolls glossed unbroken wax Mournlands ash-fires bone crown dead turned west Grey Gull quest Fenling Nightscale silver black and white royal blue header one page newsflash');
   if (news && news.worlds) {
     data.worlds.forEach((w) => {
       const n = news.worlds[w.id];
@@ -803,7 +792,7 @@ let searchIndex = null;
 
 function searchResults() {
   const q = searchTerm.trim().toLowerCase();
-  if (!q) return `<p class="search-hint">Search every folio, rumour, spell, figure and turn kept at the Core — for example <em>lantern</em>, <em>Mournlands</em>, <em>sphere</em>, <em>Tobin</em>, <em>seal</em>.</p>`;
+  if (!q) return `<p class="search-hint">Search every folio, rumour, spell, figure and turn kept at the Core — for example <em>lantern</em>, <em>Mournlands</em>, <em>sphere</em>, <em>Tobin</em>, <em>stair</em>.</p>`;
   if (!searchIndex) searchIndex = buildIndex();
   const terms = q.split(/\s+/).filter(Boolean);
   const hits = searchIndex.filter((e) => {
@@ -1006,12 +995,12 @@ function renderTwins() {
     ['Open threads', `${stats(ef, 'threads')} marked unresolved`, `${stats(af, 'threads')} marked unresolved`],
     ['Words kept', esc(ef ? Number(ef.stats.words).toLocaleString('en-GB') : '—'), esc(af ? Number(af.stats.words).toLocaleString('en-GB') : '—')],
     ['The archive harvest', en ? `${esc(en.scrollCount)} files on ${Object.keys(en.shelves || {}).length} shelves` : 'not yet read', an ? `${esc(an.scrollCount)} files on ${Object.keys(an.shelves || {}).length} shelves` : 'not yet read'],
-    ['The seal', en && en.sealIntact ? '<code>AGENTS.md</code> matches sealed <code>worldagents.md</code>' : 'Seal unverified', an && an.sealIntact ? '<code>AGENTS.md</code> matches sealed <code>worldagents.md</code>' : 'Seal unverified'],
+    ['Scrolls indexed', `${esc((indexOf('erathor') || { stats: {} }).stats.entries || '—')} in the index · ${esc((indexOf('erathor') || { stats: {} }).stats.categories || '—')} categories`, `${esc((indexOf('alderich') || { stats: {} }).stats.entries || '—')} in the index · ${esc((indexOf('alderich') || { stats: {} }).stats.categories || '—')} categories`],
     ['Mirrored at', ef ? fmtDate(ef.generatedAt) : '—', af ? fmtDate(af.generatedAt) : '—']
   ];
 
   return `<h2>The Twin Crowns</h2>
-    <p class="lede">Two kingdoms under one sealed law — set side by side, as the Core keeps them. Neither world knows the other exists.</p>
+    <p class="lede">Two kingdoms kept in one record — set side by side, as the Core keeps them. Neither world knows the other exists.</p>
     <div class="twin-heads">
       <button class="twin-head" data-view="erathor">
         <img src="${esc(asset(e.banner))}" alt="${esc(e.name)} — ${esc(e.capital)}">
@@ -1075,7 +1064,7 @@ function renderAtlas() {
   });
 
   return `<h2>The World Hex Atlas</h2>
-    <p class="lede">A 90&times;35 pointy-top odd-r hex projection (<code>step 4.0</code>, <code>row 3.4641</code>, wrapping longitude across the Meridian of the Grey Weed) generated directly from the canonical coordinates sealed in <code>worldagents.md</code>.</p>
+    <p class="lede">A 90&times;35 pointy-top odd-r hex projection (<code>step 4.0</code>, <code>row 3.4641</code>, wrapping longitude across the Meridian of the Grey Weed) drawn from the hand-kept coordinate sheet <code>data/world_coordinates.md</code> by <code>tools/build_world_map.py</code> — a keeper's tool, redrawn by hand, never by the harvest.</p>
     <figure class="atlas-frame">
       <img src="${esc(mapImg)}" alt="The Axeon Core World Hex Atlas — 90 by 35 hex projection of Erathor, Alderich, and the Great Western Sea">
     </figure>
@@ -1085,56 +1074,188 @@ function renderAtlas() {
     </div>
     <div class="ornament">&#10038; &#10022; &#10038;</div>
     <div class="section-head">
-      <div><h2>Sealed Coordinate Index</h2>
-      <p class="lede" style="margin-bottom:0">${places.length} landmarks verified against <code>worldagents.md</code> with zero hex collisions.</p></div>
+      <div><h2>The Coordinate Index</h2>
+      <p class="lede" style="margin-bottom:0">${places.length} landmarks verified against <code>data/world_coordinates.md</code> with zero hex collisions.</p></div>
       ${filters}
     </div>
     ${places.length ? table(['Place', 'Realm', 'Local Atlas', 'World W(X,Y)', 'Hex Grid', 'Axial H(q,r)', 'Notes'], rows, 'dense') : '<p class="search-hint">Run <code>tools/build_world_map.py</code> to generate <code>data/world_map.json</code>.</p>'}`;
 }
 
-/* ---------- the law ---------- */
+/* ---------- the world index (Stage II) ---------- */
+
+// data/index/<world>.json — every scroll of a world, categorised by the world's
+// own shelves. Generated by the harvest; this view only reads it.
+function indexOf(id) {
+  return indexes[id] || null;
+}
+
+function indexCategories() {
+  if (indexFilter === 'all') {
+    return data.worlds.flatMap((w) => {
+      const idx = indexOf(w.id);
+      return idx ? idx.categories.map((c) => ({ world: w, category: c })) : [];
+    });
+  }
+  const w = worldById(indexFilter);
+  const idx = w ? indexOf(w.id) : null;
+  return idx ? idx.categories.map((c) => ({ world: w, category: c })) : [];
+}
+
+function indexEntries() {
+  const term = indexTerm.trim().toLowerCase();
+  return indexCategories().flatMap(({ world, category }) =>
+    category.entries
+      .filter((e) => !term || `${e.title} ${e.summary} ${e.path} ${category.title}`.toLowerCase().includes(term))
+      .map((e) => ({ world, category, entry: e }))
+  );
+}
+
+function renderIndex() {
+  const built = data.worlds.filter((w) => indexOf(w.id));
+  if (!built.length) {
+    return `<h2>The World Index</h2>
+      <p class="lede">The index of each world is built by the harvest, which has not yet run.
+      Once it has, every scroll of both kingdoms appears here, sorted by the world's own shelves.</p>
+      <p class="search-hint">Run <code>python3 tools/harvest.py</code> to write <code>data/index/</code>.</p>`;
+  }
+
+  const filters = `<div class="filters">
+    ${[['all', 'Both worlds'], ...data.worlds.map((w) => [w.id, w.name])].map(([id, label]) =>
+      `<button class="filter-btn ${indexFilter === id ? 'active' : ''}" data-index-filter="${esc(id)}">${esc(label)}</button>`
+    ).join('')}
+  </div>`;
+
+  const entries = indexEntries();
+  const stats = built.map((w) => {
+    const idx = indexOf(w.id);
+    return `<div class="stat"><span class="label">${esc(w.name)}</span>
+      <span class="value">${esc(idx.stats.entries)} scrolls · ${esc(idx.stats.categories)} categories · ${esc(idx.stats.threads)} open threads</span></div>`;
+  }).join('');
+
+  const rows = entries.map(({ world, category, entry }) => [
+    `<a href="${esc(pageHref(world.id, entry))}" target="_blank" rel="noopener"><strong>${esc(entry.title)}</strong></a>
+     <span class="card-sub">${esc(entry.path)}</span>`,
+    badge(world.id),
+    esc(category.title),
+    esc(entry.summary || ''),
+    esc(entry.date ? fmtDate(entry.date) : 'not yet heard from'),
+    entry.threads ? `${esc(entry.threads)} open` : '—'
+  ]);
+
+  const categories = indexCategories().map(({ world, category }) => {
+    const term = indexTerm.trim().toLowerCase();
+    const shown = category.entries.filter((e) => !term || `${e.title} ${e.summary} ${e.path} ${category.title}`.toLowerCase().includes(term));
+    if (!shown.length) return '';
+    return `<section class="record-block">
+      <h2>${esc(category.title)} <span class="shelf-count">${shown.length} ${shown.length === 1 ? 'scroll' : 'scrolls'}</span></h2>
+      <p class="lede">${esc(world.name)} &middot; every scroll the world keeps in <code>${esc(category.key)}</code>, newest word first.</p>
+      <ul class="anchors">
+        ${shown.map((e) => `<li><a href="${esc(pageHref(world.id, e))}" target="_blank" rel="noopener"><strong>${esc(e.title)}</strong></a>
+          ${e.threads ? '<span class="shelf-tag">open thread</span>' : ''}<br>
+          <span class="card-sub">${esc(e.summary || e.path)}</span></li>`).join('')}
+      </ul>
+    </section>`;
+  }).join('');
+
+  return `<h2>The World Index</h2>
+    <p class="lede">Stage II of the record: every scroll of both kingdoms in one index, sorted by the
+    categories each world keeps its own shelves in. Nothing here is typed by hand — the harvest reads a
+    world's shelves and the index follows them, so a new <code>currencies/</code> or <code>happenings/</code>
+    drawer appears of its own accord.</p>
+    <div class="stat-row">${stats}</div>
+    <div class="section-head">
+      <div><h2>Browse the Index</h2>
+      <p class="lede" style="margin-bottom:0">${entries.length} ${entries.length === 1 ? 'scroll' : 'scrolls'} match. Search by name, place or word.</p></div>
+      ${filters}
+    </div>
+    <label class="search-box">
+      <span class="search-icon" aria-hidden="true">&#9906;</span>
+      <input id="index-search" type="search" placeholder="Search the index — a name, a place, a word…" value="${esc(indexTerm)}" autocomplete="off" aria-label="Search the world index">
+    </label>
+    ${entries.length ? table(['Scroll', 'World', 'Category', 'Summary', 'Last heard from', 'Open'], rows, 'dense') : '<p class="search-hint">Nothing in the index answers to that. Try a broader word.</p>'}
+    <div class="ornament">&#10038; &#10022; &#10038;</div>
+    <h2>The Index by Category</h2>
+    <p class="lede">The world's own drawers, exactly as the harvest found them.</p>
+    ${categories}`;
+}
+
+/* ---------- the rules, the tools, and how the record is kept ---------- */
 
 function renderLaw() {
   return `<h2>The Law of the Core</h2>
-    <p class="lede">What the Core keeps, and what the worlds are never told.</p>
+    <p class="lede">What the Core keeps, and what the worlds are never told. There is no sealed law here any more:
+    the old <code>worldagents.md</code> and its <code>AGENTS.sha256</code> seal are gone, and each kingdom now keeps
+    its own <code>AGENTS.md</code>, tended inside that world.</p>
     <h3>The Four Rules</h3>
     <ol class="rule-list">${data.core.rules.map((r) => `<li>${esc(r)}</li>`).join('')}</ol>
-    <div class="seal-box">
-      <h3>The Seal</h3>
-      <p>The sealed <code>${esc(data.core.sealedFile || 'worldagents.md')}</code> kept at the Core is the one law carried into both worlds,
-      where each kingdom holds it under the name <code>${esc(data.core.worldFile || 'AGENTS.md')}</code>.
-      The seal checks each kingdom's <code>AGENTS.md</code> against <code>worldagents.md</code> only — never against this repo's own
-      <code>AGENTS.md</code>, which is neither sealed nor dispatched. It may never be altered within a world.</p>
-      <code>${esc(data.core.seal)}</code>
-    </div>
     <h3>What the Hall Holds</h3>
-    ${table(['File', 'What it keeps'], [
-      ['<code>data/worlds.json</code>', 'The curated digest: each world\'s age, crown, crisis, canon anchors, chronology, shelves, the Core\'s hand-recorded turns, and the current Conflict dossier.'],
-      ['<code>data/erathor.json</code>', "The mirror of Erathor's own archive: every scroll's title, summary, tables, lists, maps and open threads, grouped by the world's own shelves. Rebuilt by the harvest — never edited by hand."],
-      ['<code>data/alderich.json</code>', "The same mirror for Alderich, including its structured game data (towns, factions, heroes, monsters, spells, artifacts) read from its JSON. Rebuilt by the harvest."],
-      ['<code>data/news.json</code>', "The harvest: each world's newest scrolls, new scrolls since the last harvest, shelves, notices and seal integrity, refreshed every six hours."]
+    ${table(['File', 'What it keeps', 'Who writes it'], [
+      ['<code>data/worlds.json</code>', "The curated digest: each world's age, crown, crisis, canon anchors, chronology, shelves, the Core's hand-recorded turns, and the current Conflict dossier.", 'the keeper, by hand'],
+      ['<code>data/news.json</code>', "The harvest: each world's newest scrolls, new scrolls since the last harvest, shelves and notices, refreshed every six hours.", 'the harvest'],
+      ['<code>data/erathor.json</code>', "The mirror of Erathor's own archive: every scroll's title, summary, tables, lists, maps and open threads, grouped by the world's own shelves.", 'the harvest'],
+      ['<code>data/alderich.json</code>', "The same mirror for Alderich, including its structured game data (towns, factions, heroes, monsters, spells, artifacts) read from its JSON.", 'the harvest'],
+      ['<code>data/index/erathor.json</code>', 'Stage II: every scroll of the world as one index entry — title, category from its own shelf, path, short summary and the date it was last heard from.', 'the harvest'],
+      ['<code>data/index/alderich.json</code>', 'The same index for Alderich.', 'the harvest'],
+      ['<code>data/herald.json</code>', 'The words of the Lantern Herald: headline, deck, six happenings and the one thread to watch.', 'the keeper, by hand'],
+      ['<code>data/world_coordinates.md</code>', 'The hand-kept coordinate sheet behind the World Hex Map: every fixed place, its four coordinate systems, and the projection rule.', 'the keeper, by hand']
     ])}
-    <h3>How to Deliver the Law</h3>
-    <p>Copy <code>${esc(data.core.sealedFile || 'worldagents.md')}</code> into each world as <code>AGENTS.md</code>, unchanged — or, with local world checkouts:</p>
-    <pre class="command">tools/dispatch.sh /path/to/Erathor /path/to/Alderich</pre>
-    <h3>How to Keep This Record</h3>
-    <p>On a schedule, <code>tools/harvest.py</code> reads both worlds and writes three kinds of file: <code>data/news.json</code> (the world's newest scrolls, new scrolls since the last harvest, shelves, notices, seal state), and <code>data/erathor.json</code> / <code>data/alderich.json</code> — a mirror of every scroll each world keeps, its tables and lists, and every thread it marks unresolved. The Core observes; it never writes into a world, and no part of a folio is typed by hand.</p>
-    <p>Only the Core's own record is written by hand: a dated entry in <code>turns</code> for a turn the Core itself takes, and the matching line in <code>records/</code>. Everything a world says about itself arrives through the harvest. Merging to <code>main</code> publishes it to the Hall.</p>
-    <p>The Hall's <strong>Latest Dispatches</strong> follow that harvest on their own: each new scroll takes its place there newest-first, so the dispatches stay current between one keeper's visit and the next. Where the Core has recorded its own turn for the same scroll, that turn supplies the words. And every link out of the Hall opens the kingdom's <strong>own webpage</strong> first — its Atlas, its Codex — never the repository; the repository address is kept in the data as provenance only.</p>
-    <h3>When to Update the Webpage</h3>
-    <p>Keeping the Hall of Records current requires <strong>two separate steps</strong> — running the harvest alone is not enough.</p>
+    <h3>The Handcrafted Tools</h3>
+    <p>Three things are made by hand and are <strong>never</strong> run by the harvest, the schedule, or the Pages
+    workflow. They are the keeper's work, done when a hand is needed:</p>
     <ol class="rule-list">
-      <li><strong>Run the harvest</strong> — <code>tools/harvest.py</code> pulls the latest scrolls, shelves and seal state from both worlds into <code>data/news.json</code>, <code>data/erathor.json</code> and <code>data/alderich.json</code>. This is automatic on a schedule (every six hours) and on every manual workflow run, but it only mirrors what the worlds already wrote.</li>
-      <li><strong>Update the handwritten record</strong> — the curated information in <code>data/worlds.json</code> (turns, crises, canon anchors, timeline entries, shelf listings) and the matching chronicle lines in <code>records/</code> are <em>not</em> generated by the harvest. They must be written by the Core's keeper whenever a meaningful turn takes place: a new dispatch, a shift in crisis, a change of canon. Without this step the Hall will show the world's scrolls but miss the Core's own voice.</li>
+      <li><strong>The Lantern Herald</strong> — <code>tools/make_news_pdf.py</code> sets the keeper's words from
+      <code>data/herald.json</code> into <code>assets/The-Lantern-Herald.pdf</code>: one A4 page, a short newsflash
+      in plain words. Fetching a scroll does not write a sentence of it, so no automation touches it.</li>
+      <li><strong>The World Hex Map</strong> — <code>tools/build_world_map.py</code> draws the atlas from the
+      hand-kept <code>data/world_coordinates.md</code>, writing <code>assets/axeon-world-hex-map.svg</code>,
+      <code>…png</code> and <code>data/world_map.json</code>. A new place is written into the sheet by the keeper
+      and the map is redrawn by the keeper; the harvest never finds, moves or adds a coordinate.</li>
+      <li><strong>The newsflash copy and the curated record</strong> — <code>data/herald.json</code>,
+      <code>data/worlds.json</code> and the lines in <code>records/</code> are written by the keeper's own hand.</li>
     </ol>
-    <p>In short: the harvest keeps the mirrors fresh; the keeper keeps the record alive. Both must happen before pushing to <code>main</code> — otherwise the webpage shows yesterday's world and last week's Core.</p>
+    <pre class="command">python3 tools/make_news_pdf.py
+python3 tools/build_world_map.py</pre>
+    <h3>How to Keep This Record</h3>
+    <p>On a schedule, <code>tools/harvest.py</code> reads both worlds and writes the mirrors, the news and the
+    indexes: <code>data/news.json</code>, <code>data/erathor.json</code>, <code>data/alderich.json</code> and
+    <code>data/index/</code>. The Core observes; it never writes into a world, and no part of a folio or an index
+    is typed by hand.</p>
+    <p>Only the Core's own record is written by hand: a dated entry in <code>turns</code> for a turn the Core itself
+    takes, the matching line in <code>records/</code>, the newsflash, and the coordinate sheet. Merging to
+    <code>main</code> publishes it to the Hall.</p>
+    <p>The Hall's <strong>Latest Dispatches</strong> follow the harvest on their own: each new scroll takes its place
+    there newest-first, so the dispatches stay current between one keeper's visit and the next. Where the Core has
+    recorded its own turn for the same scroll, that turn supplies the words. And every link out of the Hall opens the
+    kingdom's <strong>own webpage</strong> first — its Atlas, its Codex — never the repository; the repository address
+    is kept in the data as provenance only.</p>
+    <h3>When to Update the Webpage</h3>
+    <p>Keeping the Hall of Records current takes <strong>three</strong> steps — running the harvest alone is not enough.</p>
+    <ol class="rule-list">
+      <li><strong>Run the harvest</strong> — <code>tools/harvest.py</code> pulls the latest scrolls and shelves from
+      both worlds into <code>data/news.json</code>, <code>data/erathor.json</code>, <code>data/alderich.json</code>
+      and <code>data/index/</code>. This is automatic on a schedule (every six hours) and on every manual workflow
+      run, but it only mirrors what the worlds already wrote.</li>
+      <li><strong>Make the handcrafted things</strong> — set the newsflash from <code>data/herald.json</code> with
+      <code>tools/make_news_pdf.py</code>, and redraw the atlas with <code>tools/build_world_map.py</code> whenever a
+      place is added to <code>data/world_coordinates.md</code>. Neither runs on a schedule; both are the keeper's.</li>
+      <li><strong>Update the handwritten record</strong> — the curated information in <code>data/worlds.json</code>
+      (turns, crises, canon anchors, timeline entries, shelf listings) and the matching chronicle lines in
+      <code>records/</code> are <em>not</em> generated by the harvest. They must be written by the Core's keeper
+      whenever a meaningful turn takes place: a new dispatch, a shift in crisis, a change of canon. Without this step
+      the Hall will show the world's scrolls but miss the Core's own voice.</li>
+    </ol>
+    <p>In short: the harvest keeps the mirrors and the index fresh; the keeper keeps the record, the newsflash and the
+    map alive. Both must happen before pushing to <code>main</code> — otherwise the webpage shows yesterday's world and
+    last week's Core.</p>
     <h3>The Record Grows in Stages</h3>
-    <p>The plan is kept in <code>docs/ARCHIVE-PLAN.md</code>: first dispatches and harvest, then per-world indexes, later a mirror wiki. The two deep folios are the Core beginning to hold a world's full shape rather than its headlines.</p>`;
+    <p>The plan is kept in <code>docs/ARCHIVE-PLAN.md</code>: first dispatches and harvest, then per-world indexes
+    (now in place — see <strong>The Index</strong>), later a mirror wiki. The two deep folios and the two indexes are
+    the Core holding a world's full shape rather than its headlines.</p>`;
 }
 
 /* ---------- routing ---------- */
 
-const VIEWS = () => ['hall', 'chronicle', 'herald', 'twins', 'conflict', 'atlas', 'law', ...data.worlds.map((w) => w.id)];
+const VIEWS = () => ['hall', 'chronicle', 'herald', 'index', 'twins', 'conflict', 'atlas', 'law', ...data.worlds.map((w) => w.id)];
 
 function render(keepScroll) {
   if (!data) return;
@@ -1145,15 +1266,17 @@ function render(keepScroll) {
   const title = active === 'hall' ? 'Hall of Records'
     : active === 'chronicle' ? 'The Chronicle'
     : active === 'herald' ? 'The Lantern Herald'
+    : active === 'index' ? 'The World Index'
     : active === 'twins' ? 'The Twin Crowns'
     : active === 'conflict' ? 'The Conflict'
     : active === 'atlas' ? 'World Hex Atlas'
-    : active === 'law' ? 'The Law'
+    : active === 'law' ? 'The Law & the Tools'
     : (worldById(active) || {}).name;
   document.title = `${title} · The Axeon Core`;
   if (active === 'hall') content.innerHTML = renderHall();
   else if (active === 'chronicle') content.innerHTML = renderChronicle();
   else if (active === 'herald') content.innerHTML = renderHerald();
+  else if (active === 'index') content.innerHTML = renderIndex();
   else if (active === 'twins') content.innerHTML = renderTwins();
   else if (active === 'conflict') content.innerHTML = renderConflict();
   else if (active === 'atlas') content.innerHTML = renderAtlas();
@@ -1187,6 +1310,12 @@ document.addEventListener('click', (e) => {
     render(true);
     return;
   }
+  const indexFilterBtn = e.target.closest('[data-index-filter]');
+  if (indexFilterBtn) {
+    indexFilter = indexFilterBtn.dataset.indexFilter;
+    render(true);
+    return;
+  }
   const jump = e.target.closest('[data-scroll]');
   if (jump) {
     const target = document.getElementById(jump.dataset.scroll);
@@ -1195,6 +1324,13 @@ document.addEventListener('click', (e) => {
 });
 
 document.addEventListener('input', (e) => {
+  if (e.target && e.target.id === 'index-search') {
+    indexTerm = e.target.value;
+    render(true);
+    const box = document.getElementById('index-search');
+    if (box) { box.focus(); box.setSelectionRange(box.value.length, box.value.length); }
+    return;
+  }
   if (e.target && e.target.id === 'record-search') {
     searchTerm = e.target.value;
     const box = document.getElementById('search-results');
@@ -1225,44 +1361,53 @@ Promise.all([
   fetchJson('data/news.json').catch(() => null),
   fetchJson('data/erathor.json').catch(() => null),
   fetchJson('data/alderich.json').catch(() => null),
-  fetchJson('data/world_map.json').catch(() => null)
+  fetchJson('data/world_map.json').catch(() => null),
+  fetchJson('data/herald.json').catch(() => null)
 ])
-  .then(([json, newsJson, erathorJson, alderichJson, mapJson]) => {
+  .then(([json, newsJson, erathorJson, alderichJson, mapJson, heraldJson]) => {
     data = json;
     news = newsJson;
     worldMap = mapJson;
+    herald = heraldJson;
     if (erathorJson) folios.erathor = erathorJson;
     if (alderichJson) folios.alderich = alderichJson;
 
-    const live = news && news.coreSeal && news.coreSeal.intactEverywhere;
-    plaque.innerHTML = `<strong>${live ? 'Seal Intact' : 'The Sealed Archive'}</strong>${live ? '&#10022; Both worlds' : '&#10038; Two Kingdoms'}<code>${esc(data.core.seal.slice(0, 16))}&hellip;${esc(data.core.seal.slice(-6))}</code>`;
+    // The Stage II indexes belong to the worlds the digest names.
+    return Promise.all(data.worlds.map((w) =>
+      fetchJson(`data/index/${w.id}.json`).catch(() => null)
+    )).then((indexJson) => {
+      data.worlds.forEach((w, i) => { if (indexJson[i]) indexes[w.id] = indexJson[i]; });
+    });
+  })
+  .then(() => {
+    const harvested = news && news.harvestedAt ? fmtDate(news.harvestedAt) : '';
+    plaque.innerHTML = `<strong>The Keeper&rsquo;s Record</strong>&#10038; Two Kingdoms<code>${esc(harvested ? harvested.slice(0, 10) : 'not yet harvested')}</code>`;
     motto.textContent = data.core.motto;
     document.getElementById('hero-motto').textContent = data.core.motto;
 
     const worldNews = news && news.worlds ? Object.values(news.worlds) : [];
     const totalScrolls = worldNews.reduce((n, w) => n + (w.scrollCount || 0), 0);
-    const totalShelves = worldNews.reduce((n, w) => n + Object.keys(w.shelves || {}).length, 0);
-    const intact = worldNews.filter((w) => w.sealIntact).length;
     const mirrored = Object.keys(folios).reduce((n, id) => n + ((folios[id].stats || {}).documents || 0), 0);
     const openThreads = Object.keys(folios).reduce((n, id) => n + ((folios[id].stats || {}).threads || 0), 0);
+    const indexed = Object.keys(indexes).reduce((n, id) => n + ((indexes[id].stats || {}).entries || 0), 0);
     const slots = [
       ['scroll', totalScrolls, 'Scrolls'],
       ['crown', data.worlds.length, 'Kingdoms'],
       ['book', mirrored, 'Mirrored'],
-      ['quill', openThreads, 'Open threads'],
+      ['seal', indexed, 'Indexed'],
       ['hourglass', data.turns.length, 'Turns'],
-      ['seal', `${intact}/${data.worlds.length}`, 'Seals']
+      ['quill', openThreads, 'Open threads']
     ];
     document.getElementById('resources').innerHTML = slots.map(([icon, value, label]) =>
       `<div class="resource-slot">${resourceIcon(icon)}<span class="resource-text"><span class="resource-value">${esc(value)}</span><span class="resource-label">${esc(label)}</span></span></div>`
     ).join('');
 
     const condition = document.getElementById('condition');
-    const allIntact = live && intact === data.worlds.length;
-    condition.classList.toggle('warn', Boolean(news) && !allIntact);
+    const read = worldNews.filter((w) => w.scrollCount).length;
+    condition.classList.toggle('warn', Boolean(news) && read !== data.worlds.length);
     condition.querySelector('.condition-text').textContent = !news
-      ? 'Seal unchecked'
-      : (allIntact ? 'Seal intact · both worlds' : 'Seal drifted');
+      ? 'Awaiting the harvest'
+      : (read === data.worlds.length ? 'Both worlds read · record kept' : 'One world unread');
     render();
   })
   .catch(() => {

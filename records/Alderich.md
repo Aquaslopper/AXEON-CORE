@@ -25,12 +25,11 @@
 
 `codex/` · `chronicles/` · `Rival/` · `data/` (JSON game data) · `tools/` · `assets/` · `site/`
 
-## Core seal
+## The world's law
 
-- `worldagents.md` — the sealed law, kept at the Core; this world holds it as its `AGENTS.md`
-- Sealed `worldagents.md` sha256 (`AGENTS.sha256`): `fd8acc14cb46a708014303ac920de6901063f7655d2efa933078f33e2c9fe783`
-- Seal check: this world's `AGENTS.md` against `worldagents.md` only — the Core repo's own `AGENTS.md` is not sealed, not dispatched, and not checked
-- Dispatch status: **delivered and verified** — world `AGENTS.md` blob `e3c9b1b781cfea09fa32aa7c65f19cc44a11674e` matches `worldagents.md`; re-verified at the Core harvest on 2026-12-31 12:03 UTC
+- `AGENTS.md` — this world's own law, kept and tended **inside** the world; the Core neither seals it nor dispatches it any more
+- The Core's old sealed law (`worldagents.md`) and its `AGENTS.sha256` seal were retired on 2027-01-01 and removed from the Core; nothing is checked against them
+- The Core still reads this world and never writes into it
 
 ## Growth log
 
@@ -61,3 +60,4 @@
 | Seedmoon, Year 413 | *The Fourth Dossier* (`Rival/the-fourth-dossier.md`): Nightscale intelligence files Erathor's own telling of the hour behind at the sixty-first lamp, the empty sixty-second page, the court that refused Prince Rowan to palace and Marches alike, and the moths turned west to east; and it records Erathor's standing far-shore watch — a script and weekly bell that fail when Alderich turns — answered in kind by the Hall's own register. Unresolved: whether the watch will be run by hand or by machine after the first red week. |
 | Seedmoon, Year 413 | *Quest Scroll: The Foot of the Stair*: a crew is charged to go west on the first cog, walk the Lantern Road to the Barrow's mouth, and count the stair going down and west with a lamp lit at a hearth-fire of Hesta and a bound name — to keep, not to finish — answering four questions with figures, seen or reported, and bringing back whole a Fenling clay tree-and-crown for the Sanctum at Mirrormere. Payment is in kind, or the Nightscale's 400 Crowns in escrow if taken openly; no royal name for fuel or proof, and no second question of the Far Lantern. Unresolved: whether that stair and the road the dead of Velmora turned onto are the same ground. |
 | 2026-12-31 | The Core harvest is carried into the record: both mirrors refreshed through Alderich PR #12 and Erathor PR #13, both seals intact and re-verified at 12:03 UTC; the Seedmoon turn above is recorded, with Erathor's Bloommoon answer in `records/Erathor.md`. No website code or sealed law was changed. |
+| 2027-01-01 | The Core retires the sealed law: `worldagents.md` and `AGENTS.sha256` are gone, this world keeps its own `AGENTS.md`, and the harvest stops checking a seal. The Core's newsflash is now one hand-written page, its hex map stands on a hand-kept coordinate sheet, and the harvest begins writing the world index. No word of this world was changed. |

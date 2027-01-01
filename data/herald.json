@@ -1,0 +1,46 @@
+{
+  "note": "Hand-written by the keeper of the Core. This is the one file no harvest touches: the newsflash is read, weighed and written by a hand, then set in type by tools/make_news_pdf.py. Fetching a world's scrolls does not write a sentence of it.",
+  "edition": "VOL. II · NO. 1 · ONE PAGE ONLY",
+  "kicker": "EXTRA! EXTRA! THE NEWS OF TWO KINGDOMS, TOLD SHORT",
+  "headline": "THE KING'S NAME IS RUNNING OUT!",
+  "deck": "Sixty-one lamps burn on a missing king's name. A stair under the mountain goes down and west. And across the sea, a lantern asked politely for one word — a name — and was told no.",
+  "dateline": "Aurenhold, Bloommoon 412 FY · Alderhelm, Seedmoon 413 · Price: one measure of fen oil",
+  "items": [
+    {
+      "tag": "ERATHOR",
+      "title": "One lamp falls an hour behind",
+      "text": "The temple walked its mountain road again and found the sixty-first lamp still burning on King Therion II's name — a name nearly spent. For the first time, the entry was written an hour after its lighter."
+    },
+    {
+      "tag": "ERATHOR",
+      "title": "108 steps down — and a mark nobody will claim",
+      "text": "Three walkers counted the stair below Dragonspire Barrow by daylight and oil: 108 steps to the first landing, sixty-one cut marks finished, a sixty-second begun. They lifted a clay tree-and-crown out of the water. A shadow on the wall did not move when the lamp moved."
+    },
+    {
+      "tag": "ERATHOR",
+      "title": "The court's answer: a lamp with no name",
+      "text": "At its first summer term the High Assize refused to call the throne vacant, kept Prince Rowan, aged nine, under its protection, left the succession papers sealed — and ordered a sixty-second lamp filled with common fen oil and no royal name spoken to its wick."
+    },
+    {
+      "tag": "ALDERICH",
+      "title": "A lantern asked for one word. The answer was no",
+      "text": "Across the Western Sea the Far Lantern leaned south, then west, then burned white, and asked for a name. King Aldric IV gave none. In Alderich a name is law, never fuel — not even for a wonder."
+    },
+    {
+      "tag": "ALDERICH",
+      "title": "Three sealed scrolls came home written inside",
+      "text": "Sealed copies returned glossed behind unbroken wax. Alderich's reply was a rule: weigh every far count twice, enter what is found, erase nothing, and answer the far shore in its own moon."
+    },
+    {
+      "tag": "THE SOUTH",
+      "title": "The dead turned west",
+      "text": "Ash-fires stand in ranks at Barrowgate, grey-cloth hobgoblins carry a bone crown below the Anvil Gate, and the crown's coin chest stands at zero against a debt of 1,800 Crowns bound in the Rune of Aldur."
+    }
+  ],
+  "watch": {
+    "title": "THE ONE TO WATCH",
+    "text": "Alderich has posted a quest to walk Erathor's stair; Erathor has offered its count of the stair's head. Nobody has paid the debt bound in the Rune, and nobody has walked below the first landing. Watch the stair."
+  },
+  "byline": "Written by the keeper of the Core, in plain words, from the records of both kingdoms.",
+  "writtenAt": "2027-01-01"
+}

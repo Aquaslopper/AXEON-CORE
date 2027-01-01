@@ -3,14 +3,11 @@
     "name": "THE AXEON CORE",
     "subtitle": "Chronicle of the Two Kingdoms",
     "motto": "The axe rests here. The worlds go on.",
-    "seal": "fd8acc14cb46a708014303ac920de6901063f7655d2efa933078f33e2c9fe783",
-    "sealedFile": "worldagents.md",
-    "worldFile": "AGENTS.md",
     "rules": [
-      "One core, never edited in the worlds — worldagents.md is written only in AXEON CORE, and both worlds receive it unchanged as their AGENTS.md. The seal checks each world's AGENTS.md against worldagents.md only; this repo's own AGENTS.md is not sealed and not dispatched.",
-      "The worlds know none of this — to them the Axeon Core is only the fairytale told in their AGENTS.md.",
+      "One record, never written into a world — the Core reads both kingdoms, mirrors their scrolls, keeps their index, and never changes a word inside either world. Each kingdom now keeps its own AGENTS.md; the old sealed law and its hash are gone.",
+      "The worlds know none of this — to them the Axeon Core is only the fairytale told in their own AGENTS.md.",
       "Each world lives its own life — its people, gods, maps, and chronicles are maintained inside its own world, by its own agents, in its own voice.",
-      "Here we keep the record — we watch both worlds, note their growth, and guide their agents through the sealed core."
+      "Here we keep the record — the harvest keeps the mirrors and the index fresh, and the keeper writes by hand what no harvest can: the newsflash, the map, and the Core's own turns."
     ]
   },
   "conflict": {
@@ -558,7 +555,7 @@
         "CHANGELOG.md",
         "hall-of-bards.md"
       ],
-      "sealStatus": "AGENTS.md verified against sealed worldagents.md (blob e3c9b1b7…; re-verified 2026-12-31 12:03 UTC)"
+      "lawStatus": "its own AGENTS.md, kept and tended inside the world; the Core no longer seals or dispatches it"
     },
     {
       "id": "alderich",
@@ -700,10 +697,16 @@
         "site/",
         "OPEN-LETTER.md"
       ],
-      "sealStatus": "AGENTS.md verified against sealed worldagents.md (blob e3c9b1b7…; re-verified 2026-12-31 12:03 UTC)"
+      "lawStatus": "its own AGENTS.md, kept and tended inside the world; the Core no longer seals or dispatches it"
     }
   ],
   "turns": [
+    {
+      "date": "2027-01-01",
+      "world": "core",
+      "title": "The Core retires the sealed law and takes up the handcrafted record",
+      "text": "The sealed law is retired: worldagents.md and its AGENTS.sha256 are gone, each kingdom keeps and tends its own AGENTS.md, and the harvest no longer checks a seal — the scheduled run that had been failing on the missing hash reads clean again. The Lantern Herald is now a one-page newsflash written by the keeper in data/herald.json and set by tools/make_news_pdf.py, in place of the two-page broadsheet, and it is never part of the harvest. The World Hex Map now stands on the hand-kept coordinate sheet data/world_coordinates.md, redrawn by the keeper with tools/build_world_map.py. And Stage II arrives: the harvest writes data/index/erathor.json and data/index/alderich.json — every scroll of each world, categorised by its own shelves — and the Hall opens The Index."
+    },
     {
       "date": "2026-12-31",
       "world": "core",

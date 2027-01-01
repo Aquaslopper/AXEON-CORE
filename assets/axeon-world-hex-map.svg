@@ -3,7 +3,7 @@
 <rect x="18" y="18" width="2644" height="1067" fill="#122146" stroke="#d8ad52" stroke-width="3"/>
 <rect x="26" y="26" width="2628" height="1051" fill="none" stroke="#8a6220" stroke-width="1.2"/>
 <text x="1340.0" y="66" text-anchor="middle" font-family="DejaVu Serif, serif" font-size="30" font-weight="bold" fill="#f7dc93" letter-spacing="4">THE AXEON CORE — HEX ATLAS OF THE TWO KINGDOMS</text>
-<text x="1340.0" y="94" text-anchor="middle" font-family="DejaVu Serif, serif" font-size="14" fill="#d8c488" font-style="italic">World Grid 90×35 (Pointy-Top Odd-R · Step 4.0 · Axial Origin H(0,0) at W(0,0)) · Sealed Coords from worldagents.md</text>
+<text x="1340.0" y="94" text-anchor="middle" font-family="DejaVu Serif, serif" font-size="14" fill="#d8c488" font-style="italic">World Grid 90×35 (Pointy-Top Odd-R · Step 4.0 · Axial Origin H(0,0) at W(0,0)) · Hand-kept coords · data/world_coordinates.md</text>
 <polygon points="113.7,138.0 113.7,154.0 99.9,162.0 86.0,154.0 86.0,138.0 99.9,130.0" fill="#2c3e55" stroke="#4c627a" stroke-width="0.8"/>
 <polygon points="141.4,138.0 141.4,154.0 127.6,162.0 113.7,154.0 113.7,138.0 127.6,130.0" fill="#162c52" stroke="#224070" stroke-width="0.8"/>
 <polygon points="169.1,138.0 169.1,154.0 155.3,162.0 141.4,154.0 141.4,138.0 155.3,130.0" fill="#162c52" stroke="#224070" stroke-width="0.8"/>
