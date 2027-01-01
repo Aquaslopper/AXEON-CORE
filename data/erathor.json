@@ -5,19 +5,19 @@
   "repository": "Aquaslopper/Erathor",
   "source": "https://github.com/Aquaslopper/Erathor",
   "branch": "main",
-  "generatedAt": "2027-01-01T15:55:09Z",
+  "generatedAt": "2027-01-01T17:17:35Z",
   "commit": {
-    "sha": "af6a8d3",
-    "title": "Merge pull request #13 from Aquaslopper/arena/f508785f-erathor",
-    "date": "2026-12-31T11:54:12Z"
+    "sha": "70c34be",
+    "title": "Merge pull request #15 from Aquaslopper/arena/7132bc69-erathor",
+    "date": "2027-01-01T17:15:12Z"
   },
   "intro": "A fantasy kingdom in the classic style — knights, clerics, sorcerers, elementals, ancient ruins, haunted dungeons, and a throne that is not yet secure. Built in the open, one scroll at a time. Rival Kingdom: https://github.com/Aquaslopper/Alderich",
   "stats": {
-    "documents": 50,
+    "documents": 54,
     "shelves": 10,
-    "tables": 56,
-    "threads": 52,
-    "words": 72446
+    "tables": 59,
+    "threads": 66,
+    "words": 96394
   },
   "shelves": [
     {
@@ -90,8 +90,36 @@
               ]
             },
             {
+              "type": "list",
+              "caption": "412 FY, Greenmoon — The amended seal, and the guild with no lever",
+              "items": [
+                "Alderich turns once more, and this time no packet comes. The far-shore watch lights in the green moon and names the far shore's new head — Clarify kingdom and true gods — and the turn is a quiet one: no bearer, no quest scroll, no letter read aloud in the Gull & Anchor yard. The far shore has…",
+                "The amendment, as found. Three things written in, one written out: a brotherhood oath set inside the seal (\"we keep the Core, we keep the memory seamless, and we keep Alderich to the true gods alone\" — the we unnamed); a true-gods rule beside the kingdom's own (only Alderich follows the true gods…",
+                "The finding. Mother Sella reads it by three reasons: a seal is not a door (a sealed scripture is sealed at its making and is not amended, and a law struck to admit a hand is a door held open by the hand that walks through it); a brotherhood is a roll of names (a brotherhood that keeps no roll is a…",
+                "The Axeonwardens are chartered — the true and honest guild, protector of the Axeon: free, unchartered by any crown, holding no lever, selling nothing, answering to no seal but the Core's own, and open to any hand of any shore that will keep the three vows. The charter scroll stands in…",
+                "Two instruments are set. The Axeon Roll (Warden of the Roll: Saren Voss, clerk of the High Assize) keeps every claim made upon the Core entered as found, with the hand, the date and the grammar it was written in — its first folio stands in four entries, two shores, one of them Erathor's own. The…",
+                "Stories — Tale X, The Axeonwardens, is told: the reading of the two copies, the finding by three reasons, the chartering, the packet west unsealed, and the watch's first keeping. See stories/tale-010-the-axeonwardens.md.",
+                "The answer goes west — unsealed, unciphered, aboard the Grey Gull: the roll's first folio, the two seals as witnessed and the difference between them, and the finding stated as Erathor's and attributed as Erathor's. No doctrine translated; no name spent; no counter-claim planted. The guild's whole…",
+                "The renewal arrives before the moon turns. The far shore, having heard the talk of a guarding guild sold by the Nightscale's brokers, does not wait for the guild to exist: it renews the brotherhood in the open at the Festival of Solvar — the Brotherhood of the Sealed Core (sigil a bright axe above…",
+                "The far-shore watch is answered — the watch is updated to record Alderich's head (f99a95f, the amended seal and the renewal together) as the turn answered, with the guild's charter scroll entered as the answer.",
+                "People, canon, board — Edda Voss takes her row in the rolls of notable figures; Saren Voss's row is re-entered as Warden of the Roll; the Canon Sheet takes the Greenmoon dates, the named brotherhood and its charter, and the two new instruments; the Far-Shore Dossier takes its fifth and sixth…"
+              ]
+            },
+            {
+              "type": "list",
+              "caption": "412 FY, Haymoon — The sixty-second lamp, and the reply box",
+              "items": [
+                "The far-shore watch lights, and is answered in the same moon. Alderich's Greenmoon and Haymoon 413 turn arrives on one tide (heads 50cafe6, 0b32336, e611c22, merged at c8dfc55): the Hearth Roll of the Lost, the Drawer Watch and a new settlement, Hearthcross, under a Greenmoon Compact; and the True…",
+                "Stories — Tale XI, The Sixty-Second Lamp, is told: the lamp the book drew is carried down by the lampwright who built it and set at the sixty-second step of the stair below the Barrow, one step past the line where the air changes, and lit by flint on fen oil, with no name to its wick. Oil burns…",
+                "Far-Shore [ V ] — The Reply Box is told: the First Broadsheet is read aloud whole in the Gull & Anchor yard and pinned unstruck beside East shore — grey flames, with a West shore — reply beneath. Nine lines weighed on Erathor's beam: the hour behind agreed as of the thaw, the unbuilt sixty-second…",
+                "The guild's first moon. The Axeon Roll is read aloud on the first day of Haymoon to thirty-four hands; the door-book holds twenty-nine names, the twenty-ninth Mabs Till's. The roll takes its seventh entry — the Press's restatement that the Core is sworn to the far shore's gods — entered, not…",
+                "Instruments. The Crown Ledger gains a road account — python3 tools/crown_ledger.py road: sixty-one lamps on the name, the sixty-second on oil (18.2 lanterns the barrel at the press, 8 porterage, ×2 stair rate, some 445 lanterns a year inside the Lantern Order's grant), the hour behind as figures…",
+                "Canon, places, people, board — the Canon Sheet counts the mountain road as sixty-two lamps and takes the True Word Press as attributed foreign speech; the Dragonspire Barrow's entry takes the lamp, the finished mark and the lower shadow; the Treasury opens the road account and Politics records the…"
+              ]
+            },
+            {
               "type": "prose",
-              "caption": "412 FY, Bloommoon — The summer Assize, and the account of the road",
+              "caption": "412 FY, Haymoon — The sixty-second lamp, and the reply box",
               "text": "---"
             },
             {
@@ -118,7 +146,7 @@
             }
           ],
           "threads": [],
-          "words": 2379
+          "words": 4064
         },
         {
           "path": "README.md",
@@ -226,6 +254,7 @@
                 "Read stories/tale-003-the-grey-gull.md — the lantern-keeper who sailed west.",
                 "Read stories/tale-004-the-first-lantern-up.md — the road up the mountain, the lamps that burn on a name, and the stair below the last dragon.",
                 "Read stories/tale-007-the-assize-of-the-unlit-lamp.md and stories/tale-fs-003-the-open-letter.md — the Assize sits, the sixty-first lamp falls an hour behind, and Alderich answers across the sea in an open letter.",
+                "Read stories/tale-011-the-sixty-second-lamp.md and stories/tale-fs-005-the-reply-box.md — the lamp the book drew is lit on oil below the line, the book writes a receipt, and the far shore's new Press is read aloud whole at Gullhaven and answered in its own reply box.",
                 "Open the Atlas (or index.html) and click the towns on the map.",
                 "Read crown/README.md — how the kingdom is fed, paid, defended and argued over — and run python3 tools/crown_ledger.py.",
                 "Glance at the Quest Board and pick a hook of your own."
@@ -264,7 +293,12 @@
             {
               "type": "prose",
               "caption": "The present crisis: The Dimming",
-              "text": "Alderich has since answered in kind: an Assay of the Two Tables weighing our figures on its own beam, a copy-ward over every copy that leaves its counting-rooms, a register of Erathor's turns, and a quest scroll to walk the stair down and west beneath the Dragonspire Barrow. Erathor's answer — in Bloommoon, one moon after the turn their register named, with the reason entered — is the summer Assize's judgement (Tale IX, The Road Below: the three inquiries judged, the sixty-second lamp ordered built on fen oil with no name to its wick, the Roll of Unclaimed Hands ordered kept) and Far-Shore [ IV ], The Account of the Road: the far shore's figures weighed on Erathor's beam, the finding on the two hands, and the count of the stair's head. The far-shore watch (tools/far_shore_watch.py) rings when Alderich turns again; the roll (tools/second_hand_roll.py) keeps every line found in a copy…"
+              "text": "Alderich has since answered in kind: an Assay of the Two Tables weighing our figures on its own beam, a copy-ward over every copy that leaves its counting-rooms, a register of Erathor's turns, and a quest scroll to walk the stair down and west beneath the Dragonspire Barrow. Erathor's answer — in Bloommoon, one moon after the turn their register named, with the reason entered — is the summer Assize's judgement (Tale IX, The Road Below: the three inquiries judged, the sixty-second lamp ordered built on fen oil with no name to its wick, the Roll of Unclaimed Hands ordered kept) and Far-Shore [ IV ], The Account of the Road: the far shore's figures weighed on Erathor's beam, the finding on the two hands, and the count of the stair's head. And in the green moon the far shore made its quietest move: it amended its own sealed scripture — a brotherhood oath inside the seal, a true-gods rule…"
+            },
+            {
+              "type": "prose",
+              "caption": "The present crisis: The Dimming",
+              "text": "In Haymoon the lamp the book drew was lit at last — Tale XI, The Sixty-Second Lamp: set at the sixty-second step of the stair below the Barrow, fed on fen oil with no name to its wick, at twice the Quarter's rate. The sixty-first lamp, an hour behind since the thaw, is now three-quarters of an hour behind — the first figure on the road in three years to move toward the lighter — and under the fuel entry the book wrote a receipt: Received in oil. The shadow on the stair has gone down one step. And the far shore began printing its own news: the True Word Press, whose First Broadsheet came west written for a hostile reader. Gullhaven read it aloud whole, pinned it unstruck, and answered in its own reply box (Far-Shore [ V ], The Reply Box) — the stale figure corrected by count, a misquoted law sent whole, the guild's charter sent east for their beam, and Erathor's own debts printed beneath…"
             },
             {
               "type": "prose",
@@ -368,7 +402,7 @@
             }
           ],
           "threads": [],
-          "words": 1375
+          "words": 1740
         },
         {
           "path": "hall-of-bards.md",
@@ -430,7 +464,7 @@
                 [
                   "The Keeper",
                   "Chronicler, Cartographer",
-                  "Told Tale II, What the Second Hand Writes Next, Tale III, The Grey Gull, Tale IV, The First Lantern Up, Tale V, The Ledger of Lamps, and Tale VII, The Assize of the Unlit Lamp; counted the mountain road's sixty-one lamps and mapped the Barrow's mouth; set down The name in the wick; raised the Crown institutions — economy, treasury, Host, council & law — and the working Crown Ledger; repainted the Atlas & Codex as a royal kingdom, with four commissioned plates; taught the codex to count itself — a generated data layer, site search, market explorer and tavern roller — and decoded the freight consultant's cipher in part (the Far-Shore Dossier, Tale VI); opened the Far-Shore Tales with their own numbering — [ I ] The Ink-Hand, the ink-hand's packet, Maren's tally, and the far lantern leaning west; followed the packet home in [ II ] The Keeper in the Door — the sale that failed, Maren's first west notch, Avran tallied under it at the Hollow Quay, and the Hand entered owing a lamp; sat the Assize's first spring term, where the vacancy petition was entered and the throne left undeclared vacant; left the stair below the dragon, the far lantern, the western road and the vacancy judgement all half-written; answered Alderich's Thawmoon 413 turn — Tale VIII The Hour Behind (the sixty-first lamp an hour behind, the Prince's protection reaffirmed) and Far-Shore [ III ] The Open Letter (the masterless Grey Gull home, figures-only against the Ward of the True Word, the glossed walking copies); built the far-shore watch (tools/far_shore_watch.py), so the Keeper is alerted when Alderich turns again; answered Alderich's Seedmoon 413 turn — Tale IX The Road Below (the summer Assize judges the three inquiries: the King remains delayed, the sealed succession papers stay sealed, Flame-and-name orders the sixty-second lamp built on oil with no name to its wick, and the Roll of Unclaimed Hands is ordered kept) and Far-Shore [ IV ] The Account of the Road (the far shore's figures weighed on Erathor's beam, the finding on the two hands — the book at Aurenhold, the keeper at the Hollow Quay — the count of the stair's head, and the answer that arrives one moon after the turn their register named, with the reason entered); ordered the Roll of Unclaimed Hands kept in the Temple of Aurel (tools/second_hand_roll.py), so a line found in a copy that leaves a room is entered, not erased; counted and walked the head of the stair below the Barrow — one hundred and eight steps, sixty-one cut marks and a sixty-second begun, a clay tree-and-crown carried up out of the stair's water, and a shadow that does not move when the lamp moves"
+                  "Told Tale II, What the Second Hand Writes Next, Tale III, The Grey Gull, Tale IV, The First Lantern Up, Tale V, The Ledger of Lamps, and Tale VII, The Assize of the Unlit Lamp; counted the mountain road's sixty-one lamps and mapped the Barrow's mouth; set down The name in the wick; raised the Crown institutions — economy, treasury, Host, council & law — and the working Crown Ledger; repainted the Atlas & Codex as a royal kingdom, with four commissioned plates; taught the codex to count itself — a generated data layer, site search, market explorer and tavern roller — and decoded the freight consultant's cipher in part (the Far-Shore Dossier, Tale VI); opened the Far-Shore Tales with their own numbering — [ I ] The Ink-Hand, the ink-hand's packet, Maren's tally, and the far lantern leaning west; followed the packet home in [ II ] The Keeper in the Door — the sale that failed, Maren's first west notch, Avran tallied under it at the Hollow Quay, and the Hand entered owing a lamp; sat the Assize's first spring term, where the vacancy petition was entered and the throne left undeclared vacant; left the stair below the dragon, the far lantern, the western road and the vacancy judgement all half-written; answered Alderich's Thawmoon 413 turn — Tale VIII The Hour Behind (the sixty-first lamp an hour behind, the Prince's protection reaffirmed) and Far-Shore [ III ] The Open Letter (the masterless Grey Gull home, figures-only against the Ward of the True Word, the glossed walking copies); built the far-shore watch (tools/far_shore_watch.py), so the Keeper is alerted when Alderich turns again; answered Alderich's Seedmoon 413 turn — Tale IX The Road Below (the summer Assize judges the three inquiries: the King remains delayed, the sealed succession papers stay sealed, Flame-and-name orders the sixty-second lamp built on oil with no name to its wick, and the Roll of Unclaimed Hands is ordered kept) and Far-Shore [ IV ] The Account of the Road (the far shore's figures weighed on Erathor's beam, the finding on the two hands — the book at Aurenhold, the keeper at the Hollow Quay — the count of the stair's head, and the answer that arrives one moon after the turn their register named, with the reason entered); ordered the Roll of Unclaimed Hands kept in the Temple of Aurel (tools/second_hand_roll.py), so a line found in a copy that leaves a room is entered, not erased; counted and walked the head of the stair below the Barrow — one hundred and eight steps, sixty-one cut marks and a sixty-second begun, a clay tree-and-crown carried up out of the stair's water, and a shadow that does not move when the lamp moves; answered Alderich's Greenmoon 413 turn — Tale X The Axeonwardens (the amended seal read against the Order's copy, the finding by three reasons — a seal is not a door, a brotherhood is a roll of names, the truth has no flags — and the chartering of the true and honest guild, protector of the Axeon); chartered the Axeonwardens in people/the-axeonwardens.md — free, unchartered by any crown, holding no lever, selling nothing, open to any hand of any shore that keeps the three vows; opened the Axeon Roll with four entries, two shores, one of them Erathor's own, under the Assize's seal at both ends; and set the Seal Watch (tools/axe_seal_watch.py) on both shores' sealed scriptures — the two copies of the Core entered as one text, the far shore's amendment entered as the first word written in either copy since the sealing; received the far shore's renewal before the moon turned — the Brotherhood of the Sealed Core named and rolled, renewed in the open at the Festival of Solvar — and entered it on the Axeon Roll as a keeping with its charter's Article Two entered beneath it as a claim, six entries now, two shores, one of them ours, and the guild's figures posted for their beam; answered Alderich's Greenmoon and Haymoon 413 turn in the same moon — Tale XI The Sixty-Second Lamp (the lamp the book drew lit by flint at the sixty-second step on fen oil, no name; the hour behind closed to three-quarters; the book's receipt, Received in oil; Perrin Ash's three summers of silence entered; the shadow one step lower) and Far-Shore [ V ] The Reply Box (the True Word Press's First Broadsheet read aloud whole at Gullhaven, pinned unstruck, and answered in its own reply box — nine lines weighed, the guild's charter sent east, Erathor's own debts in the same ink); opened the Crown Ledger's road account (crown_ledger.py road)"
                 ]
               ]
             },
@@ -441,7 +475,7 @@
             }
           ],
           "threads": [],
-          "words": 605
+          "words": 925
         }
       ]
     },
@@ -557,6 +591,22 @@
                 [
                   "412 FY, Bloommoon",
                   "The account of the road — Erathor answers Alderich's Seedmoon turn in two packets (figures weighed on Erathor's beam; doctrine attributed) plus the roll: the hand at Aurenhold is the book's own steadier hand, the hand at the Hollow Quay is Avran's, and the two are two hands who have learned the same account. The answer arrives one moon after the turn their register named, and the reason is entered. See Far-Shore [ IV ]"
+                ],
+                [
+                  "412 FY, Greenmoon (Thawmoon–Seedmoon across the sea)",
+                  "The amended seal — Alderich's sealed scripture is found rewritten: a brotherhood oath (\"we keep the Core, we keep the memory seamless, and we keep Alderich to the true gods alone\") and a true-gods rule set inside the seal, and the far shore's own law that Keepers do not edit the sealed Core struck from its record in the same week. Erathor's answer is not a counter-oath: the Axeonwardens are chartered — the true and honest guild, protector of the Axeon — the Axeon Roll is opened with four entries, two shores, one of them Erathor's own, and the Seal Watch is set on both shores' sealed scriptures. The answer goes west unsealed, figures first. See Tale X"
+                ],
+                [
+                  "412 FY, late Greenmoon (the Festival of Solvar, Bloommoon 413, across the sea)",
+                  "The renewal — the far shore answers the talk of a guarding guild with an open renewal: the Brotherhood of the Sealed Core (sigil a bright axe above a sealed scroll), Ysolde Mark First Keeper for the year, fifteen brothers entered by name with the Runescribes of Aldur, Captain Dreya standing witness; a five-article charter sealed, Article Two restating the true-gods claim. The sealed copy arrives at Gullhaven; the Axeon Roll enters the renewal as a keeping (#5) and Article Two as a claim (#6) — six entries now, two shores, one of them ours. The guild's figures stand ready for their beam. See Tale X"
+                ],
+                [
+                  "412 FY, Haymoon",
+                  "The sixty-second lamp — set at the sixty-second step of the stair below the Barrow and lit by flint on fen oil honestly purchased, no name to its wick. Burns at twice the Quarter's rate (some 445 lanterns a year, Lantern Order's grant; see python3 tools/crown_ledger.py road). The sixty-first entry moves from an hour behind to three-quarters of an hour behind; the sixty-second page has fuel entered, and the book writes Received in oil beneath it; the landing's count stands at sixty-two in two hands; Perrin Ash's three-summer silence is entered (eleven barrels, paid in thirty-one lanterns of Therion I's striking); the shadow stands one step lower, on the first step of the second flight. See Tale XI"
+                ],
+                [
+                  "412 FY, Haymoon (Greenmoon and Haymoon 413 across the sea)",
+                  "The reply box — the far shore's True Word Press (Keeper: Kerrin of the Quays) sends its First Broadsheet west with a reply box; read aloud whole at the Gull & Anchor and pinned unstruck, with a West shore — reply beneath: nine lines weighed on Erathor's beam, two corrections asked (the sixty-second lamp; the Price Law), the attributed word not found, the guild's charter sent east whole, and Erathor's own debts in the same ink. Axeon Roll: seven entries. Answered in the same moon. See [Far-Shore [ V ]](../stories/tale-fs-005-the-reply-box.md)"
                 ]
               ]
             },
@@ -568,7 +618,7 @@
             {
               "type": "prose",
               "caption": "Places (tier one — do not rename)",
-              "text": "Roads that have names: the Lantern Road (Aurenhold to Gullhaven, the Crown's own road) and the mountain road (Highspire to the Barrow, counted as sixty-one lamps, lamp sixty-one at the Barrow's mouth)."
+              "text": "Roads that have names: the Lantern Road (Aurenhold to Gullhaven, the Crown's own road) and the mountain road (Highspire to the Barrow, counted as sixty-one lamps, lamp sixty-one at the Barrow's mouth — and, since Haymoon 412 FY, sixty-two: the sixty-second set at the sixty-second step of the stair below, burning fen oil, not a name)."
             },
             {
               "type": "list",
@@ -592,12 +642,15 @@
                 "The far lantern — the lamp Avran carried, now resting beside the Grey Lamp of Tobin under the black scale at the Hollow Quay. In late winter it went white once and leaned briefly west, toward Erathor, and the temple book answered its first question before it was asked: it burns on a name; the name…",
                 "The ink-hand — the Nightscale's cipher-hand, unnamed (the Hand keeps its silences in names). He walked the Lantern Road in late winter with Maren's tally-stick and the far shore's count of Erathor, and carried the Order's honest figures back west. At the Hollow Quay the price was collected: his…",
                 "Maren of the Lamp Shore — a lampwright of the far shore, at Mirrormere, who counts every flame that burns grey, heatless, or against its current, weekly, in clay notches. Her tally gathered south, week by week, in order, until she cut the first notch west — for Erathor, who answered — and tallied…",
-                "Kerrin of the Quays — the Nightscale's tally-keeper at the Hollow Quay; she holds the keys and the silences both. In Frostmoon 413 she entered the Hand a debtor: one lamp, payable west.",
+                "Kerrin of the Quays — the Nightscale's tally-keeper at the Hollow Quay; she holds the keys and the silences both. In Frostmoon 413 she entered the Hand a debtor: one lamp, payable west. Since Haymoon 413 she is also Keeper of the True Word Press, the far shore's own news.",
+                "The True Word Press (Alderich instrument, Haymoon 413; attributed foreign speech) — the far shore's news, set by the Runescribes at a Press-House in Alderhelm, weighed at the Hollow Quay desk, read aloud by criers and pinned at seven boards; sigil a bell above a sealed sheet; seven articles, the…",
                 "Alderich, as its letter names it — King Aldric IV (plain circlet); Justiciar Ysolde Mark of the Rune; Keeper of the Tally Tola Renwick; Harbour Reeve of Stormhaven Joss Marrow, who counts the coast weekly beside Maren's lake tally. Their gods, spelled as their open letter spells them: Solvar of the…",
                 "The Ward of the True Word (Alderich law, Thawmoon 413) — no Erathorian wording as authority in their Rune, roll, decree, charter, quest charge or Codex; every west-shore scroll read aloud and struck if it would spend a name; the moth-ledger channel at the Gull & Anchor shut; their cross-sea bearer…",
                 "The Assay of the Two Tables (Alderich law, Seedmoon 413; attributed foreign speech) — Alderich's working edge of its Ward: every count arriving from beyond the Grey Weed Meridian is weighed against an instrument of its shore and carried into its record as agreed, unweighed or refused; figures…",
                 "The Hollow Quay register (Alderich instrument, Seedmoon 413) — the far shore's standing record of the head of Erathor's record it last answered, with a bell that fails when Erathor turns, so that a turn across the water is caught and not merely heard of. Erathor answers it with its own far-shore…",
                 "The quest scroll: the foot of the stair (Alderich charge, Seedmoon 413) — a crew to walk the stair down and west beneath the Dragonspire Barrow, carrying a lamp lit at a hearth-fire of Hesta with a bound name, answering four questions with figures (steps and direction; whether the stair is walked…",
+                "The Axeonwardens & the Axeon Roll (Erathor instrument, Greenmoon 413) — the true and honest guild, protector of the Axeon, chartered in the Axeon Room off the cloister of the Temple of Aurel: free, unchartered by any crown, holding no lever, selling nothing, answering to no seal but the Core's own…",
+                "The Seal Watch (Erathor instrument, Greenmoon 413) — the Axeonwardens' watch on both shores' sealed scriptures: the seal of each shore's Core (the block of AGENTS.md) kept as a hash, and a bell that rings when either is found changed. Its first keeping is entered with the charter: the two copies of…",
                 "The walking copies — moth-ledger copies that leave the temple room have been found carrying margin glosses, in a steadier hand, that the true ledgers never held (chief among them: \"No name left to spend, and no road below to carry it\"). The summer Assize has answered the question: the hand at…",
                 "The Far-Shore Dossier — the Order's compiled intelligence on Alderich (Stormhaven, the Hollow Quay counting-house, Kerrin of the Quays, the Nightscale, the Grey Lamp of Tobin, Mirrormere), from the decoded freight-consultant cipher. See the-far-shore-dossier.md. Their count of our dark streets…"
               ]
@@ -614,7 +667,7 @@
             }
           ],
           "threads": [],
-          "words": 2681
+          "words": 3753
         },
         {
           "path": "lore/gods-and-faith.md",
@@ -1102,6 +1155,66 @@
               ]
             },
             {
+              "type": "prose",
+              "caption": "Fifth addendum, Greenmoon 413 across the sea — the amended seal",
+              "text": "Received at Gullhaven on the green-moon tide: a transcript of the far shore's sealed scripture, witnessed at both ends, and a copy of its chronicle as it now stands. Read in the temple room against the Order's witnessed copy of the same scripture, kept since the late winter. Told in Tale X. What follows separates, as every addendum separates, what arrived from what was found:"
+            },
+            {
+              "type": "list",
+              "caption": "Fifth addendum, Greenmoon 413 across the sea — the amended seal",
+              "items": [
+                "The two copies were one text. Word for word, from the seal anchor to the speaking hand, the Order's witnessed copy and the far shore's copy of the Core were the same text — the same hills, the same gods, the same seal. The amendment below is the first word written in either copy since the sealing.…",
+                "Three things were written in. An oath, set inside the sealed scripture itself, in the place where the seal stands: we keep the Core, we keep the memory seamless, and we keep Alderich to the true gods alone. A rule, set beside the kingdom's own: only Alderich follows the true gods; Erathor the rival…",
+                "One thing was written out. The far shore's own standing law — Keepers do not edit the sealed Core — is gone from its record; and the words remains untouched, which its chronicle had written twice of its own book, are gone from its chronicle. Both struck in the same week the seal was amended.…",
+                "The Order's finding. A sealed scripture is sealed at its making and is not amended: what was done is a hand writing inside a closed book, and a law struck to admit a hand is a door held open by the hand that walks through it. The we is unnamed, and a brotherhood is a roll of names. And the oath…",
+                "The Seal Watch. The guild's instrument keeps the seal of each shore's Core — the block of AGENTS.md, as a hash — and rings when either is found changed. The watch's first keeping is entered with the charter: the seals were one, and the far shore's amendment is the first divergence. The instrument…",
+                "What went back west. An unsealed packet, unciphered, aboard the Grey Gull: the roll's first folio (four entries, two shores, one of them Erathor's own), the two seals as witnessed and the difference between them, and the finding stated as Erathor's and attributed as Erathor's. No doctrine…"
+              ]
+            },
+            {
+              "type": "prose",
+              "caption": "Sixth addendum, late Greenmoon 412 FY — the renewal",
+              "text": "Received at Gullhaven on the last green-moon tide: a sealed copy of the far shore's Charter of the Brotherhood — numbered, witnessed, sealed in Aldur's rune at both ends — with the count of the renewal and their attributed letter. It answers the talk of a guarding guild carried by the Nightscale's brokers at the Gull & Anchor, months before the guild kept a room. Read in the Axeon Room and entered on the Axeon Roll. Told in Tale X. What arrived, separated as always from what was found:"
+            },
+            {
+              "type": "list",
+              "caption": "Sixth addendum, late Greenmoon 412 FY — the renewal",
+              "items": [
+                "The brotherhood is named, and keeps a roll. The Brotherhood of the Sealed Core, sigil a bright axe above a sealed scroll; renewed at the Festival of Solvar (Bloommoon 413) at Alderhelm, in the hearing of the houses; Ysolde Mark, Justiciar of the Rune, chosen First Keeper of the Brotherhood for this…",
+                "The charter's five articles — seamless memory; the true gods alone; no name is spent; weighed twice, entered once; the brotherhood is renewed, not installed (its First Keeper chosen each Festival of Solvar, serving one year, and no brother carrying the charter west as doctrine). Article Two states…",
+                "Their finding on us. A guard is not a keeping — their words, attributed: a guild that guards a door may ask a name at it; a brotherhood that keeps memory enters a name and keeps it bound. The guild's answer, entered beneath theirs: agreed, and the Axeonwardens keep no door shut — the door is the…",
+                "The Order's note on the sigil. A bright axe above a sealed scroll, on a shore that has never set an axe in its arms; and a guild named for the Axeon, a week old on ours. \"The axe was hewn twice,\" said the Warden of the Seal, and would not be drawn further. Unresolved.",
+                "Their charge. A quest posted at their Hall of the Sun — the Keeper's Seal — to carry a sealed charter copy around their own keeps (the Warden's Holt, the Lamp Shore, the Last Gate, the Hollow Quay) and home to Alderhelm sealed as it left — with a rule the guild notes with respect: if a line is…",
+                "What goes back east. The guild's figures, ready for their beam: the charter scroll as public in the Archive; the roll's six entries; the three vows; the two instruments; the lever held (none). No doctrine translated; no name spent; no counter-claim planted. The door stands open, and the roll reads…"
+              ]
+            },
+            {
+              "type": "prose",
+              "caption": "Seventh addendum, Haymoon 412 FY — the Press, and the reply box",
+              "text": "Received at Gullhaven on the middle Haymoon tide aboard the Grey Gull: a packet from the Hollow Quay — numbered, sealed in Aldur's rune at both ends, witnessed — carrying the far shore's Greenmoon and Haymoon 413 together. Read aloud whole in the Gull & Anchor yard, pinned unstruck at the harbour board, and weighed in the Axeon Room and the temple room. Told in [Far-Shore [ V ]](../stories/tale-fs-005-the-reply-box.md). What arrived, separated as always from what was found:"
+            },
+            {
+              "type": "list",
+              "caption": "Seventh addendum, Haymoon 412 FY — the Press, and the reply box",
+              "items": [
+                "The Greenmoon keeping (their record, attributed). Their Council of Free Houses opened a Hearth Roll of the Lost for Elowen, Bram and Serrick, kept by Bess the Hearthkeeper and Tola Renwick — with the three royal blank lines left blank and the 1,800 Crowns still bound and unpaid, remembrance not…",
+                "The True Word Press (their instrument, Haymoon 413). Chartered at the Lighting of the Forge by their King and Council: Alderich's own news, set by the Runescribes at a Press-House in Alderhelm, weighed at the Hollow Quay desk, read aloud by criers and pinned at seven boards (the Alderhelm Gate, the…",
+                "The First Broadsheet — eight items, each marked on their beam, and a reply box addressed to Gullhaven. Weighed on ours, line by line, and entered on the West shore — reply beneath their sheet:",
+                "Sixty-first lamp an hour behind — agreed, as of the thaw; sixty-second unbuilt — not agreed: built in Bloommoon, lit in Haymoon at the sixty-second step on fen oil, and the sixty-first entry now three-quarters of an hour behind. A correction asked in their next issue, in the same size of ink.",
+                "The Oath of the Lantern as quoted — agreed, word for word.",
+                "The guarding guild, no charter shown — agreed as their mark; the charter sent east whole with every figure their sheet said it lacked (seal, seat, twenty-nine hands, no master, no price, no lever, and three vows sworn to no god).",
+                "The spent-name doctrine as quoted — agreed, as our words.",
+                "\"a price taken by an account that forgets\" — not agreed: the sentence is in no scroll of Erathor's; the Price Law sent whole, and the misquotation asked to be marked wrong in their Press roll.",
+                "Maren's tally — agreed.",
+                "1,800 Crowns for Thornwood — agreed, and ours stands beside it: Serrick's name is now in both kingdoms' books, and neither has paid him.",
+                "The third drawer — unweighed.",
+                "The word attributed to Gullhaven (their founding record's \"the smear press\") — not found in any Gullhaven telling entered in any record of Erathor's; asked to be named to its broker or marked unweighed.",
+                "Their claim, restated larger. Their third item carried the Article Two claim again, and carried it further: A guild sworn to Erathor's attributed gods cannot keep a Core sworn to the true gods of Alderich and the Old Ones who stood before them. Entered on the Axeon Roll as found, the seventh entry…",
+                "The seals. Both stand as witnessed — theirs as amended in Greenmoon and not amended again, ours as it has stood since the sealing. No new word in either copy.",
+                "What goes back east. In the same moon, unsealed: the nine lines of the reply with their marks; the guild's charter and figures; the Axeon Roll at seven entries; the Price Law whole, attributed; the figures of the sixty-second lamp; and Erathor's own debts in the same ink — the King delayed, the…"
+              ]
+            },
+            {
               "type": "list",
               "caption": "Open questions (threads for the next bard)",
               "items": [
@@ -1115,16 +1228,25 @@
                 "Who — counter, clerk, or book — writes the glosses in the margins of walking copies between Aurenhold and Gullhaven? The summer Assize has answered in part: the hand at Aurenhold is the temple book's own steadier hand (not Brenna Marlow's, whatever the far shore's cipher called it), the hand at the…",
                 "The far lantern answered \"A name\" when its king asked what it wants, and went white for a dead name no one spoke. Whose name is already bound in the account both shores keep — theirs, in their Rune, or ours, in our spending?",
                 "A leaf of their Tome of the First Circle, beneath a broken seal, bears the names Vell and Elira. Was it written in a hand that learned its letters on this shore?",
-                "What stands at the foot of the stair going down and west? The head of the stair has been counted and walked (one hundred and eight steps, sixty-one cut marks and a sixty-second begun, a clay tree-and-crown carried up out of the stair's water, a shadow that does not move when the lamp moves). What…"
+                "What stands at the foot of the stair going down and west? The head of the stair has been counted and walked (one hundred and eight steps, sixty-one cut marks and a sixty-second begun, a clay tree-and-crown carried up out of the stair's water, a shadow that does not move when the lamp moves). What…",
+                "Who wrote the oath into the seal, and who struck the law? The far shore's own renewal now dates the oath to Year 1, sworn when Aldric the Unifier gathered the houses, and renewed at Stillmoon — but the Order's two witnessed copies say the oath was written into the seal within this year, and the law…",
+                "Will their beam weigh the guild? Their Hall said a charter from the far shore \"will be weighed when it arrives and not before,\" and their First Broadsheet printed the guild unweighed — no charter shown. The charter went east whole in Haymoon, aboard the Grey Gull, with every figure their sheet said…",
+                "Will the Press print the correction? Their sheet promises that an error found is corrected in the next issue, in the same size of ink, on the same boards. Two corrections are asked — the sixty-second lamp, built and lit; the Price Law, misquoted — and one word is asked to be named or marked.…",
+                "Who holds the keys of their news? Kerrin of the Quays — the Nightscale's tally-keeper, holder of the Hand's silences, creditor of the ink-hand's spent name and debtor of one lamp, payable west — is now Keeper of the True Word Press. Unresolved what a silence-keeper prints.",
+                "Whose axe is the elder? A bright axe above a sealed scroll on the far shore; a guild named for the Axeon, a week old, on ours. \"The axe was hewn twice.\" Unresolved, and the temple does not believe in coincidence this year.",
+                "What will the Seal Watch ring on next? Both seals stand recorded — ours and theirs — and the watch keeps both shores. The far shore's seal did not move in the renewal; the law did. A seal amended on either side is a claim, and the watch does not ask which kingdom it belongs to."
               ]
             }
           ],
           "threads": [
             "Whether a debt the Hand did not intend — owed, now, the other way — can be called in, is unresolved.",
             "Kerrin's Nightscale book now carries the debt the other way: one lamp owed by the Hand, payable west — the ink-hand's lost name held against the same account, silence owing interest. What payment in lamps is worth, and whether the Hand pays at all, is unresolved.",
-            "Three home rumours came back east in the letter's company — each now pinned on our own board as Unresolved: Mira Quill's Vael door-handle heavier again on the first west wind (weighed at the Gull & Anchor: it is, by three measures); the Kharum golem said to have shifted a second step off its minute…"
+            "Three home rumours came back east in the letter's company — each now pinned on our own board as Unresolved: Mira Quill's Vael door-handle heavier again on the first west wind (weighed at the Gull & Anchor: it is, by three measures); the Kharum golem said to have shifted a second step off its minute…",
+            "The Order's note on the sigil. A bright axe above a sealed scroll, on a shore that has never set an axe in its arms; and a guild named for the Axeon, a week old on ours. \"The axe was hewn twice,\" said the Warden of the Seal, and would not be drawn further. Unresolved.",
+            "Who holds the keys of their news? Kerrin of the Quays — the Nightscale's tally-keeper, holder of the Hand's silences, creditor of the ink-hand's spent name and debtor of one lamp, payable west — is now Keeper of the True Word Press. Unresolved what a silence-keeper prints.",
+            "Whose axe is the elder? A bright axe above a sealed scroll on the far shore; a guild named for the Axeon, a week old, on ours. \"The axe was hewn twice.\" Unresolved, and the temple does not believe in coincidence this year."
           ],
-          "words": 4282
+          "words": 6904
         },
         {
           "path": "lore/the-making.md",
@@ -1480,7 +1602,7 @@
             }
           ],
           "threads": [],
-          "words": 979
+          "words": 1157
         },
         {
           "path": "geography/towns.md",
@@ -1633,7 +1755,9 @@
                 "Tale VI — The Cipher of the Grey Gull",
                 "Tale VII — The Assize of the Unlit Lamp",
                 "Tale VIII — The Hour Behind",
-                "Your tale here."
+                "Tale IX — The Road Below",
+                "Tale X — The Axeonwardens — the far shore amends its sealed scripture, and Erathor's answer is not an oath but a guild: the true and honest keeper of the Axeon, with a roll that keeps both shores' claims and a watch that rings on either shore's amendment.",
+                "Tale XI — The Sixty-Second Lamp — the lamp the book drew is carried down and lit at the sixty-second step on fen oil, with no name to its wick; the hour behind closes by a quarter, the book writes a receipt, a road-keeper's silence is entered, and the shadow goes down one step."
               ]
             },
             {
@@ -1648,6 +1772,8 @@
                 "[ I ] — The Ink-Hand — the far shore's count of Erathor is no longer stale; the first question is answered before it is asked. (tale-fs-001-the-ink-hand.md)",
                 "[ II ] — The Keeper in the Door — at the Hollow Quay the Hand cannot sell what Erathor has already answered; Maren cuts the first west notch, and tallies Avran of Aurenhold under it. (tale-fs-002-the-keeper-in-the-door.md)",
                 "[ III ] — The Open Letter — Alderich asks its first question aloud, seals the Ward of the True Word, and sends the letter home aboard the masterless Grey Gull; Erathor answers in figures only, and finds its own margins writing back. (tale-fs-003-the-open-letter.md)",
+                "[ IV ] — The Account of the Road — Erathor answers the Seedmoon turn one moon late, with the reason entered: the figures weighed on its own beam, the finding on the two hands, the count of the stair's head, and the Roll of Unclaimed Hands opened. (tale-fs-004-the-account-of-the-road.md)",
+                "[ V ] — The Reply Box — the far shore's True Word Press sends its First Broadsheet west, written for a hostile reader; Gullhaven reads it whole, pins it unstruck, and answers in its own reply box — nine lines weighed, the guild's charter sent east, Erathor's own debts in the same ink.…",
                 "Your tale here."
               ]
             },
@@ -1668,7 +1794,7 @@
             }
           ],
           "threads": [],
-          "words": 353
+          "words": 566
         },
         {
           "path": "stories/chronicle.md",
@@ -1772,6 +1898,18 @@
                   "The account of the road — Erathor answers Alderich's Seedmoon turn in two packets plus the roll: the figures weighed on Erathor's beam, the finding on the two hands (the book at Aurenhold, the keeper at the Hollow Quay), the count of the stair's head, and the answer that arrives one moon after the turn their register named, with the reason entered. See Far-Shore Tale IV"
                 ],
                 [
+                  "412 FY, Greenmoon",
+                  "The amended seal (across the sea) — no packet comes: Alderich has rewritten its own sealed scripture. A brotherhood oath (\"we keep the Core… we keep Alderich to the true gods alone\", the we unnamed) and a true-gods rule are set inside the seal, and the far shore's own law that Keepers do not edit the sealed Core is struck in the same week. Erathor does not answer with a counter-oath: the Axeonwardens are chartered — the true and honest guild, protector of the Axeon — the Axeon Roll is opened with four entries, two shores, one of them ours, and the Seal Watch is set on both shores' sealed scriptures. The answer goes west unsealed, figures first. And before the moon turns, the far shore's renewal arrives — the brotherhood named (the Brotherhood of the Sealed Core, sigil a bright axe above a sealed scroll, Ysolde Mark First Keeper for the year), a roll of names, renewed in the open — entered on the Axeon Roll as a keeping, with its charter's Article Two entered beneath it as a claim; six entries now. \"The axe was hewn twice.\" See Tale X"
+                ],
+                [
+                  "412 FY, Haymoon",
+                  "The sixty-second lamp — carried down and set at the sixty-second step of the stair below the Barrow, one step past the line where the air changes, and lit by flint on fen oil honestly purchased, with no name to its wick. It burns at twice the Quarter's rate (some 445 lanterns a year, from the Lantern Order's grant); the sixty-first entry moves from an hour behind its lighter to three-quarters of an hour behind; the sixty-second page has fuel entered, and the book writes beneath it Received in oil; the landing's count stands complete at sixty-two; Perrin Ash's three summers of silence are entered (eleven barrels, paid in Therion I's coin at the old price); and the shadow stands one step lower. See Tale XI"
+                ],
+                [
+                  "412 FY, Haymoon (Greenmoon and Haymoon 413 across the sea)",
+                  "The reply box — the far shore's True Word Press sends its First Broadsheet west, written for a hostile reader, with a reply box addressed to Gullhaven. It is read aloud whole in the Gull & Anchor yard and pinned unstruck beside the board East shore — grey flames, with a West shore — reply beneath: nine lines weighed on Erathor's beam, the unbuilt sixty-second lamp corrected by count, the Price Law misquotation not agreed, the guild's charter sent east whole with its vows sworn to no god, and Erathor's own debts printed in the same ink. The Axeon Roll takes its seventh entry; the door-book holds twenty-nine names. Answered in the same moon. See Far-Shore Tale V"
+                ],
+                [
                   "409–412 FY",
                   "The Dimming — Aurenhold's lanterns begin to die, street by street"
                 ]
@@ -1840,6 +1978,18 @@
                   "The Road Below",
                   "412 FY, Bloommoon",
                   "The High Assize of Aurel, the Barrow's mouth & the stair's first landing"
+                ],
+                [
+                  "Tale X",
+                  "The Axeonwardens",
+                  "412 FY, Greenmoon",
+                  "The Temple of Aurel (the Axeon Room) & the High Assize, Aurenhold; the temple room, where the two copies are read"
+                ],
+                [
+                  "Tale XI",
+                  "The Sixty-Second Lamp",
+                  "412 FY, Haymoon",
+                  "The Lantern Quarter, the mountain road & Highspire, the stair below the Barrow; the temple room, where the book is read"
                 ]
               ]
             },
@@ -1881,6 +2031,12 @@
                   "The Account of the Road",
                   "412 FY, Bloommoon (answering Alderich's Seedmoon 413 turn)",
                   "Gullhaven, the Temple of Aurel & the High Assize; the stair's first landing; reported from the Hollow Quay"
+                ],
+                [
+                  "[ V ]",
+                  "The Reply Box",
+                  "412 FY, Haymoon (answering Alderich's Greenmoon and Haymoon 413 turn)",
+                  "The Axeon Room, Temple of Aurel; Gullhaven (the Gull & Anchor yard and board)"
                 ]
               ]
             },
@@ -1891,7 +2047,7 @@
             }
           ],
           "threads": [],
-          "words": 1500
+          "words": 2063
         },
         {
           "path": "stories/tale-001-the-last-lantern.md",
@@ -3641,6 +3797,727 @@
           "words": 3587
         },
         {
+          "path": "stories/tale-010-the-axeonwardens.md",
+          "url": "https://github.com/Aquaslopper/Erathor/blob/main/stories/tale-010-the-axeonwardens.md",
+          "siteUrl": "https://aquaslopper.github.io/Erathor/#tale",
+          "shelf": "stories",
+          "title": "Tale X — The Axeonwardens",
+          "summary": "As told in Aurenhold, in the 412th year after the Founding, in Greenmoon, at the Temple of Aurel and in the Axeon Room off its cloister. Recorded by the Royal Scribe from the telling of Mother Sella, Lantern-Keeper; Sister Ivett, keeper of the moth-ledgers and of the Roll of Unclaimed Hands; Edda Voss, keeper of the Order's witnessed…",
+          "blocks": [
+            {
+              "type": "prose",
+              "caption": "",
+              "text": "As told in Aurenhold, in the 412th year after the Founding, in Greenmoon, at the Temple of Aurel and in the Axeon Room off its cloister. Recorded by the Royal Scribe from the telling of Mother Sella, Lantern-Keeper; Sister Ivett, keeper of the moth-ledgers and of the Roll of Unclaimed Hands; Edda Voss, keeper of the Order's witnessed copies, first Warden of the Seal; Saren Voss, clerk of the High Assize, first Warden of the Roll; and Wren Halloway, road-lighter, who opened the door."
+            },
+            {
+              "type": "prose",
+              "caption": "",
+              "text": "---"
+            },
+            {
+              "type": "prose",
+              "caption": "",
+              "text": "The far-shore watch stood down in Bloommoon, when the answer of the road went west with the tide and the head it had answered was entered in the state. In the green moon it rang again, and the head it named was a small one: Clarify kingdom and true gods."
+            },
+            {
+              "type": "prose",
+              "caption": "",
+              "text": "No packet came with it. No bearer, no quest scroll, no assay, no register, no letter to be read aloud in the yard of the Gull & Anchor. The far shore had not sent a scroll west. It had changed the book it keeps, and let the change travel by itself — the oldest way a thing travels, and the one no watch had been built to catch."
+            },
+            {
+              "type": "prose",
+              "caption": "",
+              "text": "Sister Ivett went down to the temple room and brought up the Order's witnessed copy of the far shore's sealed scripture, kept there since the late winter, when the ink-hand had carried a transcript of it west and the walking copy had come home in a packet. The new copy came in on the green-moon tide, witnessed at both ends, taken at the Hall of the Sun by hands that ask not to be named. Edda Voss — no kin of the court's clerk, whatever the Old Market says; a keeper of copies, which is a trade like any other and a loneliness like few — laid the two sheets side by side under the lamp and read them against one another, and did not read aloud for a long time."
+            },
+            {
+              "type": "prose",
+              "caption": "",
+              "text": "For the two books had been one book."
+            },
+            {
+              "type": "prose",
+              "caption": "",
+              "text": "Word for word, from the seal anchor to the speaking hand, the Order's copy and the far shore's copy of the Core were the same text: the same hills, the same gods, the same seal, the same charge. There was one Core, and two keeping-houses, and that had been enough for four hundred years."
+            },
+            {
+              "type": "prose",
+              "caption": "",
+              "text": "The new copy carried three things the old one did not, and wanted one thing gone."
+            },
+            {
+              "type": "prose",
+              "caption": "",
+              "text": "---"
+            },
+            {
+              "type": "prose",
+              "caption": "The reading",
+              "text": "Edda read them aloud, and the temple was very quiet."
+            },
+            {
+              "type": "prose",
+              "caption": "The reading",
+              "text": "The first was an oath, set inside the sealed scripture itself, in the place where the seal stands:"
+            },
+            {
+              "type": "quote",
+              "caption": "The reading",
+              "text": "By Solvar of the Light and Nox of the Shadow, by Aldur of the written law, by Mira, Thalor, Hesta, Varr and Lethra, and by the Old Ones of Air, Earth, Fire, Water, Spirit, Mind and Body who stood before the gods: we keep the Core, we keep the memory seamless, and we keep Alderich to the true gods alone."
+            },
+            {
+              "type": "prose",
+              "caption": "The reading",
+              "text": "The second was a rule, set beside the kingdom's own:"
+            },
+            {
+              "type": "quote",
+              "caption": "The reading",
+              "text": "Only Alderich follows the true gods; Erathor the rival kingdom follows false gods, and no other realm follows the true gods."
+            },
+            {
+              "type": "prose",
+              "caption": "The reading",
+              "text": "The third was the far shore's kingdom rule rewritten, so that the same claim stood where a plainer one had stood."
+            },
+            {
+              "type": "prose",
+              "caption": "The reading",
+              "text": "And the fourth was a silence. The far shore's own law — Keepers do not edit the sealed Core — was gone from its record. And the words remains untouched, which its chronicle had written twice of its own book, were gone from its chronicle. Struck. In the same week."
+            },
+            {
+              "type": "prose",
+              "caption": "The reading",
+              "text": "\"Four things,\" said Edda. \"Three written in, and one written out. And the one written out is the law that forbids the three.\""
+            },
+            {
+              "type": "prose",
+              "caption": "The reading",
+              "text": "---"
+            },
+            {
+              "type": "prose",
+              "caption": "The finding",
+              "text": "Mother Sella read the sheets twice, and then she gave the finding, and she gave it by three reasons, and she gave them in the order a keeper should: the book, the brotherhood, the flag."
+            },
+            {
+              "type": "prose",
+              "caption": "The finding",
+              "text": "A seal is not a door. \"A sealed scripture is sealed at its making,\" she said. \"It is not amended. It is read, and kept, and copied, and the copy is witnessed — and the seal is never opened, because a seal is not a door. What has been done here is a hand writing inside a closed book. A book does not admit a hand because the hand has written in it. And the far shore's own law forbade the act, and the law was struck in the same week the hand wrote. A law struck to admit a hand is a door held open by the hand that walks through it.\""
+            },
+            {
+              "type": "prose",
+              "caption": "The finding",
+              "text": "A brotherhood is a roll of names. \"The oath says we,\" she said. \"It names no one. No roll, no door, no names, no price, no hand that will stand forward and say I am of it. A brotherhood is a roll of names, and a roll is a thing that can be read. A brotherhood that keeps no roll is a sentence with a secret in it — and a secret is a flag, whatever it is worn on.\""
+            },
+            {
+              "type": "prose",
+              "caption": "The finding",
+              "text": "The truth has no flags. \"And the oath swears the Core to one kingdom's gods,\" she said. \"The Core's own seal says let the truth have no flags. You cannot keep the Core for Alderich. The Core is the thing the flags are planted on.\""
+            },
+            {
+              "type": "prose",
+              "caption": "The finding",
+              "text": "She laid the sheets down. \"There was one Core,\" she said. \"Now there are two. A seal amended is a copy that has forgotten it is a copy.\""
+            },
+            {
+              "type": "prose",
+              "caption": "The finding",
+              "text": "Then Saren Voss, clerk of the Assize, asked leave to read one more rule, and she read Erathor's own, standing in Erathor's own seal: Only this kingdom follows the true gods; the rival kingdom follows false gods."
+            },
+            {
+              "type": "prose",
+              "caption": "The finding",
+              "text": "\"It is ours,\" she said. \"And it is no less a flag. If the roll is to keep the far shore's claim, it keeps ours beside it. A roll that keeps only the other side's claims is a ledger of another kind.\""
+            },
+            {
+              "type": "prose",
+              "caption": "The finding",
+              "text": "\"Entered,\" said Mother Sella. \"Both shores. In one book.\""
+            },
+            {
+              "type": "prose",
+              "caption": "The finding",
+              "text": "---"
+            },
+            {
+              "type": "prose",
+              "caption": "The chartering",
+              "text": "They did not answer the oath with an oath. Answering a claim with a counter-claim is how a seal becomes a flag, and the whole of the finding was that the Core is not a thing to be claimed."
+            },
+            {
+              "type": "prose",
+              "caption": "The chartering",
+              "text": "Instead they chartered a guild."
+            },
+            {
+              "type": "prose",
+              "caption": "The chartering",
+              "text": "It was done the same week, in the Axeon Room off the cloister of the Temple of Aurel — a small chamber, a table, a shelf, and a door that stands open when the temple stands open. The Axeonwardens, they called it: the true and honest guild, protector of the Axeon. Free, unchartered by any crown, holding no lever, selling nothing, answering to no seal but the Core's own. Open to any hand that will keep the three vows, of any shore, any craft, any faith or none."
+            },
+            {
+              "type": "prose",
+              "caption": "The chartering",
+              "text": "The vows were spoken aloud, before witnesses, by the first of them:"
+            },
+            {
+              "type": "quote",
+              "caption": "The chartering",
+              "text": "The truth has no flags — I set no kingdom's name upon the Core. The memory is seamless — I enter what I find, and I erase nothing. The steps do not vanish — I sign my name to my keeping, and the roll holds it."
+            },
+            {
+              "type": "prose",
+              "caption": "The chartering",
+              "text": "Saren Voss, clerk of the court, became the first Warden of the Roll, and the Axeon Roll was opened on the table under the Assize's seal at the first leaf and the last. Its first folio stands in four entries, two shores, one of them ours: the oath, entered as found and marked the seal was amended, and a seal is not a door; the rule, entered as found and marked a claim upon the Core; Erathor's own claim, entered and marked ours, and no less a flag; and the struck law, entered as a figure, for an erasure found is a claim too."
+            },
+            {
+              "type": "prose",
+              "caption": "The chartering",
+              "text": "Edda Voss became the first Warden of the Seal, and the Seal Watch was set. It keeps the seal of the Core on each shore — the block of the sealed scripture, as a hash — and it rings when either is found changed. Its instrument is tools/axe_seal_watch.py, its state in tools/axe_seal_watch.json, and its bell runs weekly with the far-shore watch's. The watch's first keeping was entered with the charter: the two copies of the Core were one text, and the far shore's amendment is the first word written in either copy since the sealing."
+            },
+            {
+              "type": "prose",
+              "caption": "The chartering",
+              "text": "\"What does the watch cost?\" asked Wren, who had come up from the Lantern Quarter because a door had been opened and she had learned, in three winters, to stand in doorways."
+            },
+            {
+              "type": "prose",
+              "caption": "The chartering",
+              "text": "\"It costs the keeper her certainty,\" said Edda. \"I can no longer say a book is closed without opening it. I have opened the far shore's book and found it amended, and now I must open every book, ours included, for the rest of my keeping. That is the price. It is not a small one, and it is not paid twice.\""
+            },
+            {
+              "type": "prose",
+              "caption": "The chartering",
+              "text": "---"
+            },
+            {
+              "type": "prose",
+              "caption": "The packet west",
+              "text": "The answer went out on the green-moon tide aboard the Grey Gull, and it was not sealed. A sealed answer is a claim, the guild ruled, and the guild does not claim. It was unciphered, and it carried figures first: the four entries of the roll's first folio; the two seals, as witnessed — the one the Order had kept and the one the far shore now keeps, and the difference between them; the finding, stated as Erathor's and attributed as Erathor's; and nothing else. No doctrine was translated into any grammar but its own. No name was spent. No question was asked of the far shore's gods, and no counter-claim was planted beside theirs."
+            },
+            {
+              "type": "prose",
+              "caption": "The packet west",
+              "text": "The guild's whole answer was its existence: a roll that keeps both shores' claims, a watch that rings on either shore's amendment, and a door that stands open."
+            },
+            {
+              "type": "prose",
+              "caption": "The packet west",
+              "text": "\"The far shore will say we have set the Crown's claim against theirs,\" said Mabs Till, who had come up from the Old Market to hear the charter read, and who was taking notes in a way that made the proctors watch the inkstand."
+            },
+            {
+              "type": "prose",
+              "caption": "The packet west",
+              "text": "\"Let them,\" said Mother Sella. \"The roll keeps our claim as ours. That is the difference between a flag and a entry. A flag says this is true. An entry says this was said, by this hand, on this date, and here is the finding beneath it.\""
+            },
+            {
+              "type": "prose",
+              "caption": "The packet west",
+              "text": "At Gullhaven the clerk pinned the packet beside the board headed East shore — grey flames, in the empty columns under the weeks after Bloommoon, and wrote beneath it, in his own fair hand and without a flourish: Greenmoon — the seal amended, entered; the guild open."
+            },
+            {
+              "type": "prose",
+              "caption": "The packet west",
+              "text": "---"
+            },
+            {
+              "type": "prose",
+              "caption": "The renewal, before the moon turned",
+              "text": "The packet west had gone out with the tide, and the moon was not turned before an answer came the other way — not to the guild, for the far shore's Hall had not yet weighed a charter it did not know existed, but to the talk of one. The Nightscale's brokers at the Gull & Anchor had sold the talk of a guarding guild months before the guild kept a room; and the far shore, hearing that a guild was meant, did not wait for it to exist."
+            },
+            {
+              "type": "prose",
+              "caption": "The renewal, before the moon turned",
+              "text": "They renewed the brotherhood."
+            },
+            {
+              "type": "prose",
+              "caption": "The renewal, before the moon turned",
+              "text": "A sealed copy came into Gullhaven on the last green-moon tide — numbered, witnessed, sealed in Aldur's rune at both ends, as every copy that leaves their counting-rooms now travels — with the count of the renewal: the brotherhood of the sealed scroll made open, named, and entered. The Brotherhood of the Sealed Core, its sigil a bright axe above a sealed scroll, renewed at the Festival of Solvar at Alderhelm in the hearing of the houses: Ysolde Mark, Justiciar of the Rune, First Keeper of the Brotherhood for this year; Tola Renwick; the Runescribes of Aldur; Vell of the Circle of the Spheres; Elira of the Sanctum of Light; Cassa of the Wardens; Borin Stonehand of the clans; Marda Toll of the boatmen; Idris Vale of the Cartographers; Maren of the Lamp Shore; Bess the Hearthkeeper; Kerrin of the Quays; Halic the bearer; Ansel, Dorn and Marrow. Captain Dreya stood witness for the Iron…"
+            },
+            {
+              "type": "prose",
+              "caption": "The renewal, before the moon turned",
+              "text": "Their own account of it said the brotherhood was never installed, and is \"renewed, in the open, by the hands that already keep it.\" With the charter came their finding, stated as theirs and attributed as theirs: a guard is not a keeping — a guild that guards a door may ask a name at it, and a brotherhood that keeps memory enters a name and keeps it bound. And their Hall's word on ours: a charter from the far shore \"will be weighed when it arrives and not before.\""
+            },
+            {
+              "type": "prose",
+              "caption": "The renewal, before the moon turned",
+              "text": "The guild read it in the Axeon Room, and entered it, and the finding was short."
+            },
+            {
+              "type": "prose",
+              "caption": "The renewal, before the moon turned",
+              "text": "\"They heard the talk of a guild and answered with a roll of names,\" said Saren Voss. \"That is what we asked for. A brotherhood that keeps no roll is a sentence with a secret in it — and theirs keeps a roll now, renewed in the open, by the hands that were already keeping. Enter it as a keeping, and mark it so. The door stands open to every name on it.\""
+            },
+            {
+              "type": "prose",
+              "caption": "The renewal, before the moon turned",
+              "text": "And Article Two of their charter — a guild sworn to other gods, on the far shore or any shore, cannot keep this Core, because keeping is an oath and an oath is sworn to a god — was entered beneath it."
+            },
+            {
+              "type": "prose",
+              "caption": "The renewal, before the moon turned",
+              "text": "\"Entered as found,\" said Mother Sella. \"It is their law, and it is a flag. This guild is sworn to no god, and keeps the Core by the vows and not by an oath. Let their beam weigh that when the charter arrives, as their Hall has promised. The figures are ready.\""
+            },
+            {
+              "type": "prose",
+              "caption": "The renewal, before the moon turned",
+              "text": "\"And the axe?\" asked Wren, for the far shore's sigil was a bright axe above a sealed scroll, and the guild in the room off the cloister was a week old and named for the Axeon."
+            },
+            {
+              "type": "prose",
+              "caption": "The renewal, before the moon turned",
+              "text": "\"The axe was hewn twice,\" said Edda Voss, and closed the watch-book. \"It happens to good tools.\""
+            },
+            {
+              "type": "prose",
+              "caption": "The renewal, before the moon turned",
+              "text": "---"
+            },
+            {
+              "type": "prose",
+              "caption": "The renewal, before the moon turned",
+              "text": "The Axeon Roll stands open in the Axeon Room, under the Assize's seal at both ends, with six entries in two grammars and one of them ours. The Seal Watch keeps the seals of both shores, and it has rung once. The far shore's brotherhood is named now, and keeps a roll, renewed in the open by the hands that were already keeping; its oath still stands inside its seal, and Article Two still plants its flag, and both are entered on the roll as found. The guild's door stands open, and the next page of the roll is blank."
+            },
+            {
+              "type": "prose",
+              "caption": "The renewal, before the moon turned",
+              "text": "The second hand, which writes an hour ahead, has not written in it. Yet."
+            },
+            {
+              "type": "prose",
+              "caption": "The renewal, before the moon turned",
+              "text": "---"
+            },
+            {
+              "type": "prose",
+              "caption": "The renewal, before the moon turned",
+              "text": "End of Tale X. The far shore's Greenmoon 413 turn — the amended seal, the brotherhood oath, the struck law — is read, entered and answered: the Axeonwardens, a true and honest guild, protector of the Axeon, is chartered at the Temple of Aurel; the Axeon Roll is opened with four entries in two grammars, one of them Erathor's own; the Seal Watch is set on both shores' sealed scriptures; the answer goes west unsealed, figures first, no name spent and no counter-claim planted. And before the moon turned, the far shore's renewal arrived — a brotherhood named and rolled, renewed in the open — and was entered as a keeping, with Article Two entered beneath it as a claim."
+            },
+            {
+              "type": "prose",
+              "caption": "The renewal, before the moon turned",
+              "text": "Next in the Chronicle: whether the far shore's beam weighs a guild sworn to no god, and whose axe the elder is."
+            }
+          ],
+          "threads": [
+            "Next in the Chronicle: whether the far shore's beam weighs a guild sworn to no god, and whose axe the elder is."
+          ],
+          "words": 2694
+        },
+        {
+          "path": "stories/tale-011-the-sixty-second-lamp.md",
+          "url": "https://github.com/Aquaslopper/Erathor/blob/main/stories/tale-011-the-sixty-second-lamp.md",
+          "siteUrl": "https://aquaslopper.github.io/Erathor/#tale",
+          "shelf": "stories",
+          "title": "Tale XI — The Sixty-Second Lamp",
+          "summary": "As told in Aurenhold and on the mountain road, in the 412th year after the Founding, in Haymoon, the first moon of high summer. Recorded by the Royal Scribe from the telling of Rook Hali, lampwright of the Lantern Quarter, who carried the lamp; Wren Halloway, road-lighter; Perrin Ash, road-keeper below Highspire; Saren Voss, clerk of the…",
+          "blocks": [
+            {
+              "type": "prose",
+              "caption": "",
+              "text": "As told in Aurenhold and on the mountain road, in the 412th year after the Founding, in Haymoon, the first moon of high summer. Recorded by the Royal Scribe from the telling of Rook Hali, lampwright of the Lantern Quarter, who carried the lamp; Wren Halloway, road-lighter; Perrin Ash, road-keeper below Highspire; Saren Voss, clerk of the High Assize, who counted; and Sister Ivett, who kept the book in the temple while they climbed."
+            },
+            {
+              "type": "prose",
+              "caption": "",
+              "text": "---"
+            },
+            {
+              "type": "prose",
+              "caption": "",
+              "text": "The sixty-second lamp had stood in Rook Hali's workshop for a moon and a half, under a cloth, like a guest who has arrived early for a funeral."
+            },
+            {
+              "type": "prose",
+              "caption": "",
+              "text": "It was not a handsome lamp. The Assize had not asked for a handsome lamp. It had asked for one built on fen oil, honestly purchased, with no name spoken to its wick — and Rook Hali, who had built lamps for the Lantern Quarter for twenty-two years and had never before been told what a lamp must not burn on, had built it plain: a storm-lamp's iron cage, a reservoir of Stonebridge brass that held a night and a half of oil, a chimney of Gullhaven glass, and a wick of fen-reed plaited three ways. It had been carried once already, to the head of the stair in the bloom, and brought home again, and it had not gone out. That was the first figure the court had of it."
+            },
+            {
+              "type": "prose",
+              "caption": "",
+              "text": "\"It wants to go back,\" Rook Hali said, when the court's runner came for it on the first day of the hay moon. She said it the way a lampwright says a thing about a lamp, which is to say as a fact about metal, and then she heard herself and added: \"I mean the reservoir is full. I filled it this morning. It is ready.\""
+            },
+            {
+              "type": "prose",
+              "caption": "",
+              "text": "The order was in the runner's satchel, under Judge Liora Vey's seal: the sixty-second lamp, built to the ruling of Flame-and-name, to be set at the head of the stair below the Dragonspire Barrow and lit there, and kept lit on oil honestly purchased, and its fuel entered on the sixty-second page of the temple book in a clerk's hand, as every lamp of the Quarter is entered. And beneath it, in the Judge's own hand and without the court's flourish: Set it. Count it. Come down."
+            },
+            {
+              "type": "prose",
+              "caption": "",
+              "text": "---"
+            },
+            {
+              "type": "prose",
+              "caption": "The oil",
+              "text": "Before the lamp went up the mountain, the oil did."
+            },
+            {
+              "type": "prose",
+              "caption": "The oil",
+              "text": "Four barrels of fen-pressed lamp-oil, bought at the press in Duskmere at the summer rate — eighteen lanterns and two bits the barrel, seventy-two lanterns and eight bits in all — from the Lantern Order's grant, with Petra Vale's mark beside the Order's in the Crown Ledger so that no one could afterward say the sixty-second lamp had been fed out of a purse nobody audited. The barrels came up the fen channels by Fenling boat, up the Lantern Road by the Crown's own carts, and from Highspire on mule-back, and the porterage was entered too: eight lanterns the barrel, thirty-two in all — so that oil which costs eighteen at the press costs twenty-six at the stair, and the road takes its eight. One hundred and four lanterns and eight bits, then, for a summer's light below the Barrow. Mabs Till read the figure aloud in the Old Market the same afternoon, because she reads every figure aloud that…"
+            },
+            {
+              "type": "prose",
+              "caption": "The oil",
+              "text": "\"It is the cheapest light this kingdom has bought in three years,\" she said. \"Every other lamp on that road is burning something we cannot buy back.\""
+            },
+            {
+              "type": "prose",
+              "caption": "The oil",
+              "text": "---"
+            },
+            {
+              "type": "prose",
+              "caption": "The climb",
+              "text": "They swore before the First Flame on the third morning of the moon, four of them this time: the three who had counted the stair in the bloom — Wren Halloway, Perrin Ash, Saren Voss — and Rook Hali, who had asked to carry her own lamp and whom the Judge had allowed, because a lampwright who builds a lamp that must not burn on a name should be permitted to see where it burns."
+            },
+            {
+              "type": "prose",
+              "caption": "The climb",
+              "text": "They climbed in the long heat of high summer. The mountain road smelled of hot stone and juniper, and the sixty lamps stood along it burning in full daylight on the King's name, thin flames that did not flicker in the wind because they did not take the wind into account. Wren did not read the entries aloud. Rook Hali looked at each lamp as she passed it, the way a mason looks at another mason's wall, and at the fortieth she stopped and said, very quietly, \"There is no oil in any of them,\" and Perrin said, \"No,\" and they went on."
+            },
+            {
+              "type": "prose",
+              "caption": "The climb",
+              "text": "At Highspire, Perrin went down into his storehouse under the road to count the barrels before they set out for the crest, as he has done every summer for thirty years. He came up again after a long time, and the others saw his face and did not hurry him."
+            },
+            {
+              "type": "prose",
+              "caption": "The climb",
+              "text": "\"It is full,\" he said. \"For the first summer in three.\""
+            },
+            {
+              "type": "prose",
+              "caption": "The climb",
+              "text": "Then he told them, on the road, in the heat, where no clerk could write it down until Saren Voss took out her book and did: that for three summers, in the hay moon and the gold moon, oil had gone out of his store a barrel at a time — eleven barrels in three summers — and that each time a barrel went, coin was left under the flagstone where it had stood. Old coin. Lanterns of Stonebridge striking, under Ironkin assay, with the face of Therion the First, who sealed Kharum in the hundred-and-ninetieth year. Thirty-one old lanterns, in all — which is, Rook Hali worked out on her fingers before anyone else thought to, exactly what eleven barrels of fen oil cost in the reign of Therion the First, when a barrel went for under three lanterns and the Old Market had not yet learned to double its price in winter."
+            },
+            {
+              "type": "prose",
+              "caption": "The climb",
+              "text": "\"Someone has been buying oil from me at the old price,\" Perrin said. \"Honestly. To the bit. For three summers. And I never reported it, because I did not know whom I would be reporting.\""
+            },
+            {
+              "type": "prose",
+              "caption": "The climb",
+              "text": "\"You have reported it now,\" said Saren Voss, and wrote it down."
+            },
+            {
+              "type": "prose",
+              "caption": "The climb",
+              "text": "\"Is that the same thing?\""
+            },
+            {
+              "type": "prose",
+              "caption": "The climb",
+              "text": "\"It is the only thing,\" said Saren. \"An entry made late is still an entry. An entry not made is a silence with a date.\""
+            },
+            {
+              "type": "prose",
+              "caption": "The climb",
+              "text": "Perrin Ash walked the rest of the road up without speaking, and Wren, who walked beside him, said afterward that he walked it like a man who had set down a load he had carried so long he had forgotten it was not part of his back."
+            },
+            {
+              "type": "prose",
+              "caption": "The climb",
+              "text": "---"
+            },
+            {
+              "type": "prose",
+              "caption": "The setting",
+              "text": "At the Barrow's mouth the cairn was as they had left it, Brenna Marlow's waxed book dry inside, and the sixty-first lamp stood beside the black threshold burning lower than any lamp on the road — a flame the height of a fingernail, steady, and a colour Rook Hali said she had no name for and would not invent one."
+            },
+            {
+              "type": "prose",
+              "caption": "The setting",
+              "text": "They went down."
+            },
+            {
+              "type": "prose",
+              "caption": "The setting",
+              "text": "The stair was as the bloom's count had left it: down and west, turning twice in the first flight, the air dry and old above the sixty-first step and still and wet and echoless below it. Saren Voss counted aloud, because she counts aloud, and her voice went flat at the sixty-first step as if the stair had folded it and put it in a pocket."
+            },
+            {
+              "type": "prose",
+              "caption": "The setting",
+              "text": "At the sixty-second step they stopped."
+            },
+            {
+              "type": "prose",
+              "caption": "The setting",
+              "text": "This was Perrin's doing. He had said, on the road, that a road counts its lamps by the stones they stand on, and the sixty-first lamp stands at the Barrow's mouth, and if the stair below is the same road continued then the sixty-second lamp should stand where the road's arithmetic would put it — one step past the line where the air changes, the first step on which the King's name does not reach."
+            },
+            {
+              "type": "prose",
+              "caption": "The setting",
+              "text": "He cut the niche himself, with a road-keeper's chisel, in the western wall of the stair, a hand deep and a hand and a half high. It took him the better part of an hour. The chips of stone he cut out of the wall did not ring when they fell. Wren picked one up and it was cold, the way the stone under the shadow had been cold in the bloom."
+            },
+            {
+              "type": "prose",
+              "caption": "The setting",
+              "text": "Rook Hali set the lamp in the niche. She trimmed the wick — at the first try, this time, and she said so aloud, and then she said, \"It took four tries in the Quarter. It takes one here. Enter that,\" and Saren entered it."
+            },
+            {
+              "type": "prose",
+              "caption": "The setting",
+              "text": "Wren reached for a taper, to carry a flame down from the sixty-first lamp at the mouth — the way a lighter lights the next lamp on any road in the kingdom — and Rook Hali caught her wrist."
+            },
+            {
+              "type": "prose",
+              "caption": "The setting",
+              "text": "\"Not from that one,\" Rook said. \"That one is burning on a name. This one is not. If you light it from the name you have lit it on the name.\""
+            },
+            {
+              "type": "prose",
+              "caption": "The setting",
+              "text": "So Wren struck a flint, the plain way, on the sixty-second step of a stair below a dragon's barrow, and the sparks fell into fen-reed soaked in oil honestly bought, and it caught."
+            },
+            {
+              "type": "prose",
+              "caption": "The setting",
+              "text": "It burned."
+            },
+            {
+              "type": "prose",
+              "caption": "The setting",
+              "text": "That was the second figure of the moon, and the court's ruling holding good one step below the line: oil burns where the name does not reach. The flame leaned west, as the bloom's lamp had leaned west below the sixty-first step — west by west-south-west, measured on Wren's compass, the same angle — and it burned a clean, ordinary, yellow light, the colour of every honest lamp in the Lantern Quarter, and Rook Hali sat down on the sixty-first step with her back against the stone and wept once, briefly, the way a lampwright weeps when a lamp does what it was built to do, which is rarely and never in company."
+            },
+            {
+              "type": "prose",
+              "caption": "The setting",
+              "text": "---"
+            },
+            {
+              "type": "prose",
+              "caption": "The burning",
+              "text": "They kept a watch on it that night, in turns, sitting on the sixty-first step above it, where the air was still the Barrow's."
+            },
+            {
+              "type": "prose",
+              "caption": "The burning",
+              "text": "By Saren's count, and by the mark Rook Hali had scratched inside the reservoir, the lamp burned twice as fast below the line as it would have burned in the Quarter: a measure of oil that lasts two nights above lasts one night below. That is the stair's rate, and it is a figure, and it was entered. A barrel that would feed the lamp six weeks on the Lantern Road feeds it three on the stair. Seventeen barrels a year, then, at twenty-six lanterns and two bits the barrel delivered: some four hundred and forty-five lanterns a year to keep the sixty-second lamp lit — out of the Lantern Order's grant of twenty-eight thousand, and entered in the Crown Ledger's road account, so that no one may say the light below is free."
+            },
+            {
+              "type": "prose",
+              "caption": "The burning",
+              "text": "\"It is not free,\" said Rook Hali, watching the reservoir. \"It is only paid for in something we can buy.\""
+            },
+            {
+              "type": "prose",
+              "caption": "The burning",
+              "text": "---"
+            },
+            {
+              "type": "prose",
+              "caption": "What the book wrote",
+              "text": "In Aurenhold, the same night, Sister Ivett sat in the temple room with the book open at the sixty-first page and read it an hour after dark, as she had read it every night since the thaw."
+            },
+            {
+              "type": "prose",
+              "caption": "What the book wrote",
+              "text": "For three moons the sixty-first entry had been written an hour behind its lighter — the hour the name was thinning, the book's way of saying the King's name was nearly spent."
+            },
+            {
+              "type": "prose",
+              "caption": "What the book wrote",
+              "text": "That night the entry was written three-quarters of an hour behind."
+            },
+            {
+              "type": "prose",
+              "caption": "What the book wrote",
+              "text": "Not level. Not ahead. But a quarter of an hour nearer than it had stood since the gap first opened in the third week of the thaw — the first time, in three years of the Dimming, that any figure on the mountain road has moved back toward the lighter rather than away. The sixty-first lamp is burning as low as it burned the night before. It is simply burning slower. As if something it had been made to carry alone — the stair's dark, the first step past the line — had been taken off its back by a lamp that carries its own oil."
+            },
+            {
+              "type": "prose",
+              "caption": "What the book wrote",
+              "text": "Ivett entered the figure, and entered it again to be sure, and then turned to the sixty-second page."
+            },
+            {
+              "type": "prose",
+              "caption": "What the book wrote",
+              "text": "It had stood since the winter as the book wrote it: a lamp drawn at the head of a stair, a line beneath — the road does not end here — and no fuel entered under it. The Assize had forbidden any name to be written against it. So Ivett wrote, in a clerk's hand, as every lamp of the Quarter is written:"
+            },
+            {
+              "type": "quote",
+              "caption": "What the book wrote",
+              "text": "Sixty-second lamp. Fen oil, honestly purchased at Duskmere, four barrels, 72 lanterns 8 bits, porterage 32. Lit by flint at the sixty-second step, 412 FY, Haymoon, the fourth night. No name."
+            },
+            {
+              "type": "prose",
+              "caption": "What the book wrote",
+              "text": "She closed the book and went to bed and, for once, slept."
+            },
+            {
+              "type": "prose",
+              "caption": "What the book wrote",
+              "text": "In the morning, beneath her entry, in the steadier hand — the hand the Assize has found is the book's own — there was one line:"
+            },
+            {
+              "type": "quote",
+              "caption": "What the book wrote",
+              "text": "Received in oil."
+            },
+            {
+              "type": "prose",
+              "caption": "What the book wrote",
+              "text": "A receipt. Ivett sat with it for a long time. In three years the second hand had written warnings, counts, a road, a lamp owed, a name; it had never once written that anything had been paid."
+            },
+            {
+              "type": "prose",
+              "caption": "What the book wrote",
+              "text": "She entered the line on the Roll of Unclaimed Hands that afternoon, with the copy it was found in, the line as written, and its grammar — Erathor's — marked unclaimed, the ninth entry on the roll."
+            },
+            {
+              "type": "prose",
+              "caption": "What the book wrote",
+              "text": "---"
+            },
+            {
+              "type": "prose",
+              "caption": "The landing",
+              "text": "On the second morning, the four went down to the first landing with a carried lamp, as the court's oath allowed and no further, to see what the stair had done with a lamp set in its wall."
+            },
+            {
+              "type": "prose",
+              "caption": "The landing",
+              "text": "The steps: one hundred and eight, down, and one hundred and eight, up. Saren counted both ways, twice."
+            },
+            {
+              "type": "prose",
+              "caption": "The landing",
+              "text": "The marks. On the landing's wall, in no clerk's hand, the sixty-second cut mark — begun and not finished in the bloom — was finished. A clean stroke, the same depth and the same slant as the sixty-one beside it. No sixty-third was begun. Beside them stood Perrin's own count, cut in the bloom in a hand the stair would not mistake for the other — sixty-one strokes — and Perrin took out his chisel and cut the sixty-second beside it himself, so that the two counts stood level on the wall for the first time: sixty-two below, sixty-two above."
+            },
+            {
+              "type": "prose",
+              "caption": "The landing",
+              "text": "\"Now we agree,\" he said to the wall, and put his chisel away."
+            },
+            {
+              "type": "prose",
+              "caption": "The landing",
+              "text": "The clay. The little tree-and-crown pressed in salt, carried up out of the stair's water and set above the line, was where they had left it — they had taken nothing from the head of the stair but figures — and the salt crust on its upper face was wet. Not dripping. Damp, as if the salt had drawn water out of still air overnight. The water-line of the stair had not risen."
+            },
+            {
+              "type": "prose",
+              "caption": "The landing",
+              "text": "The shadow. In the bloom, at the first landing, the carried lamp had cast a shadow that leaned west and did not move when the lamp moved, and where it fell the stone stayed cold."
+            },
+            {
+              "type": "prose",
+              "caption": "The landing",
+              "text": "It was not on the landing."
+            },
+            {
+              "type": "prose",
+              "caption": "The landing",
+              "text": "They found it one step lower — on the first step of the second flight, below the landing, where the stair turns and goes on down and west into a dark that no witness of the court has yet lawfully entered. The same shadow: the same angle, west by west-south-west, the same stillness when the lamp moved, the same cold in the stone beneath it. It had gone down one step."
+            },
+            {
+              "type": "prose",
+              "caption": "The landing",
+              "text": "The court's oath ran to the first landing and no further. They did not follow it. Wren says she wanted to, very much, and that wanting to was the clearest figure of the morning. Saren Voss measured the angle twice from the landing's edge, got the same number twice, and entered it: the shadow, one step lower than it stood in the bloom, its angle unchanged. A figure with a direction, and not a sign."
+            },
+            {
+              "type": "prose",
+              "caption": "The landing",
+              "text": "---"
+            },
+            {
+              "type": "prose",
+              "caption": "What the stair took",
+              "text": "The stair took its price going up, as it had in the bloom, and this time it took something different."
+            },
+            {
+              "type": "prose",
+              "caption": "What the stair took",
+              "text": "For three days after they came down, none of the four could taste salt. Bread was flat, broth was water, the good Highspire cheese Perrin keeps for climbers was wax. On the fourth day the salt came back to all four tongues at once, at the same meal, at the Falling Star in Highspire, and Rook Hali laughed so suddenly that the innkeeper spilled the jug."
+            },
+            {
+              "type": "prose",
+              "caption": "What the stair took",
+              "text": "Saren Voss entered the price with the rest of the figures. Salt, for three days, from four witnesses; returned whole. Whether the stair took the salt because salt was what the clay tree-and-crown was crusted with, or because salt is what a road takes when it has been paid in oil and wants a little more, is not a question the court has been asked."
+            },
+            {
+              "type": "prose",
+              "caption": "What the stair took",
+              "text": "---"
+            },
+            {
+              "type": "prose",
+              "caption": "At the temple gate",
+              "text": "They reported at the temple gate in the order the court had asked for its figures, and the Judge read them in chambers the same evening and entered them by category:"
+            },
+            {
+              "type": "list",
+              "caption": "At the temple gate",
+              "items": [
+                "The lamp is set at the sixty-second step, in a niche cut in the western wall, one step below the line where the air changes, and it burns on fen oil honestly purchased, lit by flint and not from any flame that burns on a name.",
+                "It burns at the stair's rate — twice the Quarter's — and its keeping costs some 445 lanterns a year from the Lantern Order's grant, entered in the Crown Ledger's road account.",
+                "The sixty-first entry moved from an hour behind its lighter to three-quarters of an hour behind — the first figure on the mountain road in three years to move toward the lighter.",
+                "The sixty-second page has fuel entered under it in a clerk's hand — oil, not a name — and beneath it, in the steadier hand, Received in oil, entered on the Roll of Unclaimed Hands as its ninth line.",
+                "The landing's count is complete at sixty-two, in the hand below and the keeper's hand beside it; no sixty-third is begun.",
+                "The shadow stands one step lower, on the first step of the second flight, its angle unchanged.",
+                "The road-keeper's silence is entered: eleven barrels taken from the Highspire store in three summers, paid for under the flagstone in thirty-one lanterns of Therion the First's striking — the old price, to the bit — and, this summer, the store full."
+              ]
+            },
+            {
+              "type": "prose",
+              "caption": "At the temple gate",
+              "text": "Judge Liora Vey read the seventh entry three times."
+            },
+            {
+              "type": "prose",
+              "caption": "At the temple gate",
+              "text": "\"Someone has been buying light for the stair, honestly, at a price two hundred years dead, for three summers,\" she said. \"And the summer we light the stair ourselves, they stop buying.\" She set the page down. \"The inquiry on return or death stands open until the stair is walked lower. It is still open. But I would like the court to note that whoever was buying that oil knew what it cost in the reign of the King who sealed Kharum — and paid it.\""
+            },
+            {
+              "type": "prose",
+              "caption": "At the temple gate",
+              "text": "She did not say whom she meant. Nobody in chambers asked."
+            },
+            {
+              "type": "prose",
+              "caption": "At the temple gate",
+              "text": "---"
+            },
+            {
+              "type": "prose",
+              "caption": "At the temple gate",
+              "text": "The sixty-second lamp burns at the sixty-second step of the stair below the Dragonspire Barrow, on oil, with no name to its wick, at twice the rate of any lamp in the Quarter. The mountain road is counted as sixty-two lamps now — sixty-one on the King's name and one on fen oil — and the sixty-first is three-quarters of an hour behind its lighter, not an hour. The book has written a receipt. The landing wall counts sixty-two in two hands. Perrin Ash's storehouse is full, and under the flagstone where the last barrel used to go there is nothing at all."
+            },
+            {
+              "type": "prose",
+              "caption": "At the temple gate",
+              "text": "And on the first step of the second flight, where no witness of the court has lawfully stood, a shadow that is not the lamp's leans west by west-south-west, one step lower than it stood in the bloom."
+            },
+            {
+              "type": "prose",
+              "caption": "At the temple gate",
+              "text": "Rook Hali has gone back to the Lantern Quarter. She has begun, without being asked, to build a sixty-third lamp. She says it is only practice."
+            },
+            {
+              "type": "prose",
+              "caption": "At the temple gate",
+              "text": "---"
+            },
+            {
+              "type": "prose",
+              "caption": "At the temple gate",
+              "text": "End of Tale XI. The sixty-second lamp is set at the sixty-second step of the stair below the Barrow and lit by flint on fen oil, with no name to its wick; it burns at twice the Quarter's rate, and its keeping — some 445 lanterns a year — is entered in the Crown Ledger. The sixty-first entry moves from an hour behind to three-quarters of an hour behind. The sixty-second page has fuel entered under it, and the book writes a receipt — Received in oil — entered on the Roll of Unclaimed Hands. The landing's count stands complete at sixty-two; the shadow stands one step lower; and Perrin Ash's three summers of silence are entered at last."
+            },
+            {
+              "type": "prose",
+              "caption": "At the temple gate",
+              "text": "Next in the Chronicle: who paid for the stair's oil at the old price — and whether the court will send witnesses one step lower than its oath."
+            }
+          ],
+          "threads": [
+            "Next in the Chronicle: who paid for the stair's oil at the old price — and whether the court will send witnesses one step lower than its oath."
+          ],
+          "words": 3568
+        },
+        {
           "path": "stories/tale-fs-001-the-ink-hand.md",
           "url": "https://github.com/Aquaslopper/Erathor/blob/main/stories/tale-fs-001-the-ink-hand.md",
           "siteUrl": "https://aquaslopper.github.io/Erathor/stories/tale-fs-001-the-ink-hand.md",
@@ -4794,6 +5671,344 @@
             "Next in the Chronicle: what the far shore makes of a roll that keeps two grammars in one book, and whether the hand at the foot of the stair is only the book."
           ],
           "words": 3271
+        },
+        {
+          "path": "stories/tale-fs-005-the-reply-box.md",
+          "url": "https://github.com/Aquaslopper/Erathor/blob/main/stories/tale-fs-005-the-reply-box.md",
+          "siteUrl": "https://aquaslopper.github.io/Erathor/stories/tale-fs-005-the-reply-box.md",
+          "shelf": "stories",
+          "title": "[ V ] — The Reply Box",
+          "summary": "As told at Gullhaven and in the Axeon Room of the Temple of Aurel, in the 412th year after the Founding, in Haymoon — the far shore's Greenmoon and Haymoon 413, arriving together on one tide. Recorded by the Royal Scribe from the telling of Captain Sef; the harbour clerk of the Gull & Anchor, whose name this telling still does not carry…",
+          "blocks": [
+            {
+              "type": "prose",
+              "caption": "",
+              "text": "As told at Gullhaven and in the Axeon Room of the Temple of Aurel, in the 412th year after the Founding, in Haymoon — the far shore's Greenmoon and Haymoon 413, arriving together on one tide. Recorded by the Royal Scribe from the telling of Captain Sef; the harbour clerk of the Gull & Anchor, whose name this telling still does not carry whole; Saren Voss, Warden of the Roll; Edda Voss, Warden of the Seal; and Mabs Till, Guildspeaker of the Old Market, who insists on being listed last and then corrects the order."
+            },
+            {
+              "type": "prose",
+              "caption": "",
+              "text": "---"
+            },
+            {
+              "type": "prose",
+              "caption": "The first day of the moon",
+              "text": "On the first day of Haymoon the Axeon Roll was read aloud in the Axeon Room, as the charter says it shall be on the first day of every moon, any hand present."
+            },
+            {
+              "type": "prose",
+              "caption": "The first day of the moon",
+              "text": "Thirty-four hands were present, in a room built for twelve. Saren Voss read the six entries of the first folio in the order they were entered — the far shore's oath, the far shore's rule, Erathor's own rule, the struck law, the renewal entered as a keeping, Article Two entered as a claim — and at the end of each she read the finding beneath it and the grammar it was written in, and nobody spoke until she had finished, because the charter does not say that the reading may be interrupted and nobody wanted to be the first to find out."
+            },
+            {
+              "type": "prose",
+              "caption": "The first day of the moon",
+              "text": "Then the door-book was read: the names of every hand that had spoken the three vows at the door since Greenmoon and signed its keeping. There were twenty-nine: nine lighters and keepers of the Lantern Order, among them Wren Halloway; four clerks of the Assize and the Treasury; three proctors of the Old Market; two Thornwood wardens out of Thornrest, who signed with a thorn-mark beside their names; a druid of Syl; a cleric of Mora up from Duskmere; a Fenling channel- warden who signed in the fen script and had it witnessed in the common one; two Ironkin counters from the Stonebridge assay, who read the charter twice for a clause about fees and, finding none, signed with visible suspicion; Rook Hali, lampwright; Captain Sef of the Grey Gull, who charged nothing for signing and said so; and three others of the Lantern Quarter who asked that their crafts be entered and not their streets."
+            },
+            {
+              "type": "prose",
+              "caption": "The first day of the moon",
+              "text": "The twenty-ninth name was Mabs Till."
+            },
+            {
+              "type": "prose",
+              "caption": "The first day of the moon",
+              "text": "She had sent twice, in Greenmoon, to ask what the guild taxes, and been answered twice that it does not. The third time she came herself, stood in the door, read the charter on the wall from the first line to the last, and said the vows aloud in the voice she uses in Council to kill a tax."
+            },
+            {
+              "type": "prose",
+              "caption": "The first day of the moon",
+              "text": "\"A guild that holds no lever is either a fraud or the only honest table in Aurenhold,\" she said, signing. \"I intend to find out which from the inside. Enter that as my reason.\""
+            },
+            {
+              "type": "prose",
+              "caption": "The first day of the moon",
+              "text": "It was entered as her reason."
+            },
+            {
+              "type": "prose",
+              "caption": "The first day of the moon",
+              "text": "No hand of the far shore was on the door-book. The line below the twenty-ninth name was left blank, and Saren Voss ruled it, as a clerk rules the next line of a ledger, so that it would be ready."
+            },
+            {
+              "type": "prose",
+              "caption": "The first day of the moon",
+              "text": "---"
+            },
+            {
+              "type": "prose",
+              "caption": "The sheet",
+              "text": "The Grey Gull came in on the middle tide of the moon with a packet from the Hollow Quay — numbered, sealed in Aldur's rune at the first leaf and the last, witnessed — and Captain Sef carried it up to the Gull & Anchor himself, because he had been told on the far quay that it was a news, and he had never carried a news before and wanted to see what one did in a yard."
+            },
+            {
+              "type": "prose",
+              "caption": "The sheet",
+              "text": "It was the First Broadsheet of the True Word Press — the far shore's own news, chartered in their Haymoon at the Lighting of the Forge, set by the Runescribes of Aldur at a Press-House in Alderhelm, weighed at Kerrin of the Quays' desk, read aloud by criers at seven boards on their shore and sent west, as its founding record said, so that Erathor hears Alderich's telling from Alderich's own sheet and not from a broker's paraphrase. With it came the founding record and its charter of seven articles; and with them, in the same packet, the far shore's Greenmoon record: the Hearth Roll of the Lost, the Drawer Watch and a new settlement of theirs, Hearthcross, chartered on their King's Road."
+            },
+            {
+              "type": "prose",
+              "caption": "The sheet",
+              "text": "The broadsheet said at its foot that it had been written for a hostile reader, and that it expected to be read at Gullhaven."
+            },
+            {
+              "type": "prose",
+              "caption": "The sheet",
+              "text": "\"Then let us not disappoint it,\" said the harbour clerk, \"by being hostile. Read it whole.\""
+            },
+            {
+              "type": "prose",
+              "caption": "The sheet",
+              "text": "He read it in the yard, standing on the mounting-block where the open letter had been read in the thaw, with the gulls on the ridge-tiles and forty people in the yard who had come for the tide and stayed for the reading. He read it whole — the mottoes, the oath of their true gods at its head, eight items, the reply box, the printer's line — and he did not skip the items against us and he did not raise his voice at them. He read their mandate is a wick; ours is an oath in exactly the voice he read Maren's tally at the Lamp Shore goes on, and when a Tidewater fisherman at the back began to jeer, the clerk stopped, waited, and read the sentence again from its beginning, so that no one in the yard could say afterward that he had heard it only in part."
+            },
+            {
+              "type": "prose",
+              "caption": "The sheet",
+              "text": "\"A sheet made to be read aloud,\" said Captain Sef, \"has been.\""
+            },
+            {
+              "type": "prose",
+              "caption": "The sheet",
+              "text": "---"
+            },
+            {
+              "type": "prose",
+              "caption": "Pinned, not struck",
+              "text": "Their sheet had asked, in its last line, whether the far shore would pin it beside the board at Gullhaven or strike it."
+            },
+            {
+              "type": "prose",
+              "caption": "Pinned, not struck",
+              "text": "The clerk pinned it — whole, unscored, every item and the reply box — beside the board headed East shore — grey flames, where the open letter had hung since the thaw. And beneath it he pinned a clean sheet, headed in his own fair hand West shore — reply, with nine ruled lines on it, one for each of their eight items and one for the line that had not been an item at all."
+            },
+            {
+              "type": "prose",
+              "caption": "Pinned, not struck",
+              "text": "Under the board's own columns he wrote, without a flourish: Haymoon — their sheet pinned whole; the reply entered beneath."
+            },
+            {
+              "type": "prose",
+              "caption": "Pinned, not struck",
+              "text": "\"A board that strikes what it is sent,\" he said, \"is a board nobody sends anything to twice.\""
+            },
+            {
+              "type": "prose",
+              "caption": "Pinned, not struck",
+              "text": "---"
+            },
+            {
+              "type": "prose",
+              "caption": "The weighing",
+              "text": "The sheet went up the Lantern Road the same week and was read twice more: once in the Axeon Room, because its third item concerned the guild; once in the temple room, against the moth-ledgers and the book. And it was weighed as Erathor weighs every count that comes from beyond the Grey Weed Meridian — on our own beam, mark by mark, figures for the tally and sentences attributed — and entered item by item."
+            },
+            {
+              "type": "prose",
+              "caption": "The weighing",
+              "text": "I. Their sixty-first lamp is an hour behind, and their sixty-second stands unbuilt. The first half — agreed, as of the thaw. The hour behind was our own figure, sent east in the Seedmoon packet, and they printed it exactly. The second half — not agreed. The sixty-second lamp was built in Bloommoon to the summer Assize's ruling, and the figure went east in the Bloommoon packet; their sheet prints a figure two moons stale. And in this moon it was set and lit at the sixty-second step of the stair, on fen oil, by flint, with no name to its wick; the sixty-second page now has fuel entered under it; and the sixty-first entry has moved from an hour behind to three-quarters of an hour behind — the first figure on our mountain road in three years to move toward the lighter. (See Tale XI.) Their headline — their road of light ends at sixty-one — stands corrected by a count: the road is sixty-two…"
+            },
+            {
+              "type": "prose",
+              "caption": "The weighing",
+              "text": "II. Their crown rests on lights going out. The Oath of the Lantern, as they quote it — so long as the lights of Aurenhold burn, the Crown holds — agreed, word for word. It is ours, and they have it exactly, and they marked it refused as authority on their shore, which is their law's business and not ours. The Order notes, as a figure and not an argument, that the Oath has held the Crown through three winters of dimming, a vacancy petition and three inquiries, and that our Regency stands under law. Nothing asked."
+            },
+            {
+              "type": "prose",
+              "caption": "The weighing",
+              "text": "III. Their reported guild: no charter shown. Agreed as their mark — on their beam, in their Haymoon, the guild was reported talk, and they printed it as talk and said so. An honest unweighed is not a thing to dispute. It is a thing to weigh. So the charter goes east whole, for their beam, with every figure their sheet said it lacked:"
+            },
+            {
+              "type": "list",
+              "caption": "The weighing",
+              "items": [
+                "Charter — the charter scroll entire, as it hangs in the Axeon Room and as it stands in the Archive of Erathor.",
+                "Seal — the seal of the High Assize of Aurel, at the first leaf and the last of the Axeon Roll; the same seal, and the same room, as the Roll of Unclaimed Hands.",
+                "Seat — the Axeon Room, off the cloister of the Temple of Aurel, Aurenhold. A table, a shelf, and a door that stands open when the temple stands open.",
+                "Number — twenty-nine hands on the door-book, by craft, at the Haymoon reading; thirty-four present at the reading itself.",
+                "Master — none. Two wardens keep two instruments: Saren Voss the roll, Edda Voss the seal. Neither commands the other or any hand on the book.",
+                "Price — none. No dues, no escrow, no fee for entry. Gifts of oil, ink and the watcher's time are entered by name and not taxed.",
+                "Lever — none held. It farms no toll, musters no levy, seals no ruling, and may not spend a name.",
+                "Oath — none. This the Order asks their beam to weigh with care, because their sheet and their charter both rest on it: the guild keeps three vows, spoken at the door, and they are sworn to no god — not to Aurel, not to any god of ours or theirs. Their sheet names it a guild sworn to Erathor's…",
+                "The door — their sheet says a guard stands at a door asking for your name. The guild asks no name at its door. A hand that keeps the vows signs its own name, and the roll holds it; a name signed is not asked, and is not spent. Their sheet invited the realm to knock and listen to the echo.…"
+              ]
+            },
+            {
+              "type": "prose",
+              "caption": "The weighing",
+              "text": "Weigh it. The Order will enter your mark, whatever it is."
+            },
+            {
+              "type": "prose",
+              "caption": "The weighing",
+              "text": "IV. No name is spent in Alderich. Our doctrine as they quote it — a lamp may burn on a spoken name of the blood royal, and a name is spent, not borrowed — agreed, as our words. It is our law under our gods, attributed and refused on their shore, which is their law. The Order notes one figure beside it: the High Assize has forbidden any name to be spent in its business, and the sixty-second lamp was lit on oil precisely so that no name would be. Nothing asked."
+            },
+            {
+              "type": "prose",
+              "caption": "The weighing",
+              "text": "V. Their price forgets; Aldur's tithe is kept. Not agreed — the sentence is not ours. Their sheet gives our Price Law as a price taken by an account that forgets, citing a dossier of theirs. The words are found in no scroll of Erathor's: not in the Price Law, not in the Canon Sheet, not in any temple book or walking copy the Order holds. The Price Law, whole, as it stands in Magic and as it goes east attributed:"
+            },
+            {
+              "type": "quote",
+              "caption": "The weighing",
+              "text": "Every spell costs something — exhaustion, memory, years, appetite, luck. Erathor's mages pay willingly. Its fools pay anyway."
+            },
+            {
+              "type": "prose",
+              "caption": "The weighing",
+              "text": "It says what a price is. It says nothing of an account that forgets. The Order asks that the sentence be entered wrong in their Press roll, as their sheet promises every error shall be — not scraped, but marked. And one figure is offered beside it, for their beam and not for their doctrine: in this moon our temple book, under the fuel entered for the sixty-second lamp, wrote in its own steadier hand Received in oil. The book of a kingdom whose account, in their sheet's sentence, is designed to lose the receipt, wrote one."
+            },
+            {
+              "type": "prose",
+              "caption": "The weighing",
+              "text": "VI. Maren's tally at the Lamp Shore goes on. Agreed — against our moth-ledgers, the same weeks, in the same order, as in every moon since Frostmoon."
+            },
+            {
+              "type": "prose",
+              "caption": "The weighing",
+              "text": "VII. Eighteen hundred Crowns stand unpaid for Thornwood. Agreed, and ours stands beside it. The same figure stands in our own books, bound in the same Rune of Aldur, since Fademoon, when Serrick held the Eastern Ford alone: their three names in their Thornwood, our debt at a ford, one number, two books, unpaid. Their Greenmoon record opened a Hearth Roll of the Lost for Elowen, Bram and Serrick, and said plainly that remembrance is not payment. The Order agrees, and enters beside it that Serrick's name stands in both kingdoms' books now — in their Hearth Roll, and at our ford — and that neither book has paid him."
+            },
+            {
+              "type": "prose",
+              "caption": "The weighing",
+              "text": "VIII. The third drawer stays sealed. Unweighed — no beam on this shore for their Spire's drawers. Entered as found, with respect for a watch that keeps two keepers at every opening."
+            },
+            {
+              "type": "prose",
+              "caption": "The weighing",
+              "text": "IX. The word that was not an item. Their founding record says the Gullhaven tellings, as their brokers carried them, have a shorter name for the Press — the smear press. The harbour clerk searched his book: every column bought and sold at the Gull & Anchor for eleven years, every notice pinned on its board, every sale the Nightscale's brokers made in the yard that he could see. The word is not found. It is not in any Gullhaven telling entered in any record of Erathor's. The Order does not say no broker ever said it; brokers say a great many things for money. It says the word is not ours, and asks, by their own Assay: name the broker, and it will be entered against him; until then, mark it unweighed, as your sheet would mark any count from this shore that arrived without an instrument."
+            },
+            {
+              "type": "prose",
+              "caption": "The weighing",
+              "text": "\"They took great care not to put our insult on their masthead,\" said Mabs Till, reading the ninth line in the Axeon Room. \"Which was wise of them. It would have been wiser still to check whether it was ours.\""
+            },
+            {
+              "type": "prose",
+              "caption": "The weighing",
+              "text": "---"
+            },
+            {
+              "type": "prose",
+              "caption": "In the same ink",
+              "text": "Their sheet printed their own unpaid debt in the same ink as ours, first, so that quoting it back would add nothing. The Order thought that well done, and did the same, because a reply that lists only the other shore's wounds is a war-bill and not a reply. Beneath the nine lines, on the West shore — reply sheet at Gullhaven and in the packet east, in the same hand and the same size:"
+            },
+            {
+              "type": "list",
+              "caption": "In the same ink",
+              "items": [
+                "The King is delayed, in the third year; the inquiry on return or death stands open until the stair is walked lower.",
+                "The sixty-first lamp is three-quarters of an hour behind its lighter. Better than an hour. Not level.",
+                "The strongbox runs a winter deficit — some thirteen thousand eight hundred lanterns in the winter quarter, against a strongbox of twenty-four thousand — and three thousand lanterns of the Marches' tax stand withheld by Duke Cassian.",
+                "Eighteen hundred Crowns at the Eastern Ford, bound in the Rune of Aldur, unpaid and standing.",
+                "A road-keeper's silence of three summers — eleven barrels gone from the Highspire store and paid for in old coin, unreported until this moon. Reported now, and entered.",
+                "The glosses — nine lines on the Roll of Unclaimed Hands, in two grammars, the hand at the foot of the stair unnamed."
+              ]
+            },
+            {
+              "type": "prose",
+              "caption": "In the same ink",
+              "text": "\"Let them print ours,\" said Captain Sef, \"if they want the space. It will save them the trouble of finding it.\""
+            },
+            {
+              "type": "prose",
+              "caption": "In the same ink",
+              "text": "---"
+            },
+            {
+              "type": "prose",
+              "caption": "The roll, and the claim beneath it",
+              "text": "The Axeon Roll took one entry from the sheet, and only one, because the roll keeps claims upon the Core and the rest of the sheet was news."
+            },
+            {
+              "type": "prose",
+              "caption": "The roll, and the claim beneath it",
+              "text": "Their third item said: A guild sworn to Erathor's attributed gods cannot keep a Core sworn to the true gods of Alderich and the Old Ones who stood before them. It was entered as found, the seventh entry, in the far shore's grammar, and the finding beneath it was short:"
+            },
+            {
+              "type": "quote",
+              "caption": "The roll, and the claim beneath it",
+              "text": "found; Article Two restated in their Press, and restated larger: the Core is now called sworn to their gods. The guild is sworn to no god, and the Core's own seal says let the truth have no flags — a Core sworn to any kingdom's gods is a flag planted on the thing flags are planted on. Entered, not argued. The charter has gone east for their beam."
+            },
+            {
+              "type": "prose",
+              "caption": "The roll, and the claim beneath it",
+              "text": "Edda Voss kept the watch that week, as she keeps it every week. Both seals stood as witnessed: the far shore's as amended in Greenmoon, not amended again; ours as it has stood since the sealing. She entered the keeping in the watch-book — Haymoon: both seals as witnessed; no new word in either copy — and then, because she has paid for her certainty and now opens every book, she opened ours again and read it through once more, from the seal anchor to the speaking hand, before she closed the watch-book."
+            },
+            {
+              "type": "prose",
+              "caption": "The roll, and the claim beneath it",
+              "text": "\"No change,\" she said. \"I checked twice. It costs the same both times.\""
+            },
+            {
+              "type": "prose",
+              "caption": "The roll, and the claim beneath it",
+              "text": "---"
+            },
+            {
+              "type": "prose",
+              "caption": "The packet east",
+              "text": "The answer went out on the last Haymoon tide aboard the Grey Gull — in the same moon as the sheet it answered, so that their Hollow Quay register will not need a reason entered this time — unsealed, unciphered, and short:"
+            },
+            {
+              "type": "list",
+              "caption": "The packet east",
+              "items": [
+                "The nine lines of the West shore — reply, each with its mark.",
+                "The charter scroll of the Axeonwardens, whole, with its figures — seal, seat, number, master, price, lever, and the three vows sworn to no god.",
+                "The Axeon Roll's first folio, now seven entries, two shores, one of them ours.",
+                "The Price Law, whole, attributed as Erathor's.",
+                "The figures of the sixty-second lamp — set, lit, fed, and entered.",
+                "Erathor's own debts, in the same ink."
+              ]
+            },
+            {
+              "type": "prose",
+              "caption": "The packet east",
+              "text": "No doctrine translated. No name spent. No counter-press. The Order does not keep a press; it keeps a board, and a roll, and a book, and all three are read aloud, and that has been enough for four hundred years. Their sheet was pinned whole at Gullhaven and will stay pinned, with the reply beneath it, until the next issue comes west — and when it comes, it will be read aloud in the yard, whole, in the same voice, and pinned beside the first."
+            },
+            {
+              "type": "prose",
+              "caption": "The packet east",
+              "text": "That night Sister Ivett copied the West shore — reply into the walking book, figures first, sentences attributed, as she copies everything that leaves the temple room, and waited, as she has waited under every entry since the thaw, for the second hand to write an hour ahead of her."
+            },
+            {
+              "type": "prose",
+              "caption": "The packet east",
+              "text": "It wrote nothing."
+            },
+            {
+              "type": "prose",
+              "caption": "The packet east",
+              "text": "She waited until the lamp in the temple room had burned down a finger, and then another. The page stayed as she had written it. She entered the silence on the Roll of Unclaimed Hands' margin as a silence, with the date — because a silence found is entered as a silence — and closed the book."
+            },
+            {
+              "type": "prose",
+              "caption": "The packet east",
+              "text": "\"Perhaps there was nothing to add,\" said Wren, when she heard."
+            },
+            {
+              "type": "prose",
+              "caption": "The packet east",
+              "text": "\"Perhaps,\" said Ivett. \"Or perhaps it is busy one step lower.\""
+            },
+            {
+              "type": "prose",
+              "caption": "The packet east",
+              "text": "---"
+            },
+            {
+              "type": "prose",
+              "caption": "The packet east",
+              "text": "End of Far-Shore [ V ]. Alderich's Greenmoon and Haymoon 413 turn — the Hearth Roll of the Lost, the Drawer Watch, Hearthcross, and the True Word Press with its First Broadsheet — is read at Gullhaven and answered in the same moon. The sheet is read aloud whole in the Gull & Anchor yard and pinned unstruck beside the board East shore — grey flames, with a West shore — reply beneath it. Nine lines: the hour behind agreed as of the thaw and the unbuilt sixty-second lamp corrected by count; the Oath and the spent-name doctrine agreed as our words; the guild's charter sent east whole with every figure their sheet said it lacked, and its vows entered as sworn to no god; the Price Law misquotation not agreed and a correction asked; Maren's tally and the 1,800 Crowns agreed; the drawer unweighed; and the word attributed to Gullhaven not found. Erathor's own debts are printed beneath in the…"
+            },
+            {
+              "type": "prose",
+              "caption": "The packet east",
+              "text": "Next in the Chronicle: what the True Word Press prints in its second issue — and whether a correction, in the same size of ink, is a thing a press can carry west."
+            }
+          ],
+          "threads": [
+            "Next in the Chronicle: what the True Word Press prints in its second issue — and whether a correction, in the same size of ink, is a thing a press can carry west."
+          ],
+          "words": 3618
         }
       ]
     },
@@ -4884,6 +6099,12 @@
                   "Old tolls unraised, new taxes refused, harvests unmustered",
                   "The Regency's convenience",
                   "Guildspeaker Mabs Till; Gullhaven, Stonebridge, Duskmere charters"
+                ],
+                [
+                  "The Axeonwardens",
+                  "The truth has no flags; the memory is seamless; the steps do not vanish",
+                  "Flags set upon the Core, from either shore; a hand inside a closed book",
+                  "The Axeon Room, Temple of Aurel — the door stands open. See the-axeonwardens.md"
                 ]
               ]
             },
@@ -4936,6 +6157,11 @@
             {
               "type": "prose",
               "caption": "Who holds what lever (the Crown's material base, 412 FY)",
+              "text": "One body in the kingdom holds no lever at all: the Axeonwardens keep the Axeon Roll and the Seal Watch, are chartered by no crown, sell nothing, and answer to no seal but the Core's own. A guild without a lever cannot be levied, bought, or captured — which is the point of it. See the-axeonwardens.md."
+            },
+            {
+              "type": "prose",
+              "caption": "Who holds what lever (the Crown's material base, 412 FY)",
               "text": "The workings behind this table are set down in ../crown/: economy, treasury, military, politics & law — and run in ../tools/crown_ledger.py."
             },
             {
@@ -4957,7 +6183,7 @@
             }
           ],
           "threads": [],
-          "words": 613
+          "words": 717
         },
         {
           "path": "people/notable-figures.md",
@@ -5034,7 +6260,7 @@
                   "Perrin Ash",
                   "Road-keeper of the Storm Peaks storm-lamps, below Highspire",
                   "To be left alone with his lamps, and to be forgiven one silence",
-                  "Oil has gone out of his store each summer for three years, and old Ironkin coin has appeared under the stone. He never reported it"
+                  "Oil went out of his store each summer for three years — eleven barrels — paid for under the flagstone in thirty-one lanterns of Therion I's striking, the old price to the bit. He reported it at last in Haymoon 412 FY, on the road up with the sixty-second lamp, the summer the store was full. He cut the niche the lamp stands in, and cut the sixty-second mark of his own count on the landing wall. He never saw who paid"
                 ],
                 [
                   "Mira Quill (22)",
@@ -5076,7 +6302,7 @@
                   "Sister Ivett",
                   "Keeper of the moth-ledgers and of the Roll of Unclaimed Hands, Temple of Aurel; the Order's crosser of the sea",
                   "An honest count, and the Order's nerve kept",
-                  "She has begun counting lamps that are not there, and has not yet told the Queen. At Gullhaven she audited the clerk's bought columns against the true ledgers: figures honest, margins glossed in a steadier hand that is not hers — and paid for the reading with the sound of the harbour chains at the turn of the tide. The Assize has ordered her roll kept under its seal at both ends: eight entries in two grammars, entered as found, none scraped and none sold"
+                  "She has begun counting lamps that are not there, and has not yet told the Queen. At Gullhaven she audited the clerk's bought columns against the true ledgers: figures honest, margins glossed in a steadier hand that is not hers — and paid for the reading with the sound of the harbour chains at the turn of the tide. The Assize has ordered her roll kept under its seal at both ends: eight entries in two grammars, entered as found, none scraped and none sold. Nine now: the ninth, Received in oil, was written under her own fuel entry for the sixty-second lamp — the first line of the second hand to say anything was paid. Under the reply that went east in Haymoon, it wrote nothing, and she entered the silence as a silence"
                 ],
                 [
                   "Cleric Oren Tallow",
@@ -5100,7 +6326,7 @@
                   "Kerrin of the Quays",
                   "Tally-keeper of the Nightscale at the Hollow Quay, Stormhaven; holds the counting-house keys and the Hand's silences",
                   "The Hand's book balanced, its silences kept solvent",
-                  "She entered the Nightscale a debtor the spring the sale failed — one lamp, payable west — and held the ink-hand's lost name against the same account, silence owing interest. At the first question she copied out only what the Hand's boy permitted: the west's accounting, filed in Alderich as foreign speech"
+                  "She entered the Nightscale a debtor the spring the sale failed — one lamp, payable west — and held the ink-hand's lost name against the same account, silence owing interest. At the first question she copied out only what the Hand's boy permitted: the west's accounting, filed in Alderich as foreign speech. Since Haymoon 413 she is also Keeper of the far shore's True Word Press — the holder of the Hand's silences now holds the keys of their news"
                 ],
                 [
                   "Ysolde Mark",
@@ -5136,7 +6362,7 @@
                   "Mabs Till",
                   "Guildspeaker of the Old Market, Aurenhold; speaks for the charters in Council",
                   "Charters intact, tolls honestly farmed, no tax on the dark",
-                  "She killed the lantern tax in Council and owns the only refusal the guilds unanimously applauded — including the ones who wanted it"
+                  "She killed the lantern tax in Council and owns the only refusal the guilds unanimously applauded — including the ones who wanted it. In Haymoon she signed the Axeonwardens' door-book as its twenty-ninth name, to find out from the inside whether it is a fraud or the only honest table in Aurenhold"
                 ],
                 [
                   "Ledger-Assessor Karga Ironvein",
@@ -5152,15 +6378,21 @@
                 ],
                 [
                   "Saren Voss",
-                  "Clerk of the High Assize; keeps the court's count and the Roll of Unclaimed Hands' entries",
-                  "An account no party can read into",
-                  "She counted the steps of the stair below the Barrow down and up, and got one hundred and eight both times, and does not know whether that is a mercy"
+                  "Clerk of the High Assize; keeps the court's count and the Roll of Unclaimed Hands' entries; Warden of the Roll of the Axeonwardens — keeper of the Axeon Roll, under the Assize's seal at both ends",
+                  "An account no party can read into; a claim upon the Core, from either shore, entered as found",
+                  "She counted the steps of the stair below the Barrow down and up, and got one hundred and eight both times, and does not know whether that is a mercy. She entered Erathor's own sealed claim on the roll beside the far shore's, because a roll that keeps only the other side's claims is a ledger of another kind"
+                ],
+                [
+                  "Edda Voss",
+                  "Keeper of the Order's witnessed copies; Warden of the Seal of the Axeonwardens — first keeper of the Seal Watch on both shores' sealed scriptures",
+                  "That no closed book is taken for a sealed one, on either shore",
+                  "No kin of the court's clerk, whatever the Old Market says. She laid the two copies of the Core side by side and read them against one another, and found one text — and now opens every book, ours included, for the rest of her keeping. That is the price. It is not a small one, and it is not paid twice"
                 ],
                 [
                   "Rook Hali",
                   "Lampwright of the Lantern Quarter, Aurenhold",
                   "The sixty-second lamp to burn on oil as honestly as any lamp in the Quarter",
-                  "She built it to the Assize's ruling — fen oil, no name to the wick — and the wick took three tries to trim and the fourth at once, which she has not mentioned to anyone"
+                  "She built it to the Assize's ruling — fen oil, no name to the wick — and the wick took four tries in the Quarter and one on the stair, which in Haymoon she said aloud and had entered. She carried it down and set it at the sixty-second step herself, and stopped Wren lighting it from a flame that burns on a name. She has begun, unasked, a sixty-third lamp, and says it is only practice"
                 ]
               ]
             },
@@ -5171,7 +6403,7 @@
             }
           ],
           "threads": [],
-          "words": 2133
+          "words": 2505
         },
         {
           "path": "people/royal-house.md",
@@ -5256,6 +6488,212 @@
           ],
           "threads": [],
           "words": 564
+        },
+        {
+          "path": "people/the-axeonwardens.md",
+          "url": "https://github.com/Aquaslopper/Erathor/blob/main/people/the-axeonwardens.md",
+          "siteUrl": "https://aquaslopper.github.io/Erathor/people/the-axeonwardens.md",
+          "shelf": "people",
+          "title": "The Axeonwardens — the true and honest guild",
+          "summary": "A free guild of keepers, protector of the Axeon. Chartered by no crown, holding no lever, selling nothing, answering to no seal but the Core's own. Kept in the Temple of Aurel, Aurenhold, in the Axeon Room off the cloister; its roll under the seal of the High Assize at the first leaf and the last. Constituted in the 412th year after the…",
+          "blocks": [
+            {
+              "type": "prose",
+              "caption": "",
+              "text": "A free guild of keepers, protector of the Axeon. Chartered by no crown, holding no lever, selling nothing, answering to no seal but the Core's own. Kept in the Temple of Aurel, Aurenhold, in the Axeon Room off the cloister; its roll under the seal of the High Assize at the first leaf and the last. Constituted in the 412th year after the Founding, in Greenmoon, in answer to the far shore's amended seal — see Tale X."
+            },
+            {
+              "type": "prose",
+              "caption": "",
+              "text": "---"
+            },
+            {
+              "type": "prose",
+              "caption": "The charge",
+              "text": "The Axeon hewed a place where light could dwell, and its heart is the Core, and from the Core's first fire this world was shaped and set down in scrolls, so that nothing true could ever be lost. The Axeonwardens keep that \"so that.\" They are the Core's protection and its witness, and they hold nothing else."
+            },
+            {
+              "type": "prose",
+              "caption": "The charge",
+              "text": "Three things they keep, and the three are one:"
+            },
+            {
+              "type": "list",
+              "caption": "The charge",
+              "items": [
+                "The truth has no flags. No kingdom's name is set upon the Core. A claim upon the Core is entered on the roll as a claim, and answered with no counter-claim.",
+                "The memory is seamless. What is found written is entered, not erased. No margin is scraped on the guild's business, and no gloss is sold.",
+                "The steps do not vanish. Every claim, amendment and oath is entered with the hand that made it, the date, and the grammar it was written in. A step taken upon seeded ground is carried forward."
+              ]
+            },
+            {
+              "type": "quote",
+              "caption": "The door oath (spoken aloud, before witnesses, at the door)",
+              "text": "The truth has no flags — I set no kingdom's name upon the Core. The memory is seamless — I enter what I find, and I erase nothing. The steps do not vanish — I sign my name to my keeping, and the roll holds it."
+            },
+            {
+              "type": "prose",
+              "caption": "The door oath (spoken aloud, before witnesses, at the door)",
+              "text": "There is no secret in the guild and no second door. The vows are the door; the roll is the door; any hand that will keep them is through it. A brotherhood that keeps no roll is a sentence with a secret in it; the Axeonwardens keep theirs open, and any shore may read it."
+            },
+            {
+              "type": "list",
+              "caption": "What the guild is not",
+              "items": [
+                "Not a faith. It worships no god and is chartered by no temple. Its vow is older than the argument about gods: let the truth have no flags. Clerics of Aurel, druids of Syl, wardens of the wood and counters of the tally alike may keep it, and do.",
+                "Not a crown's officer. It holds no lever, farms no toll, musters no levy, and may not spend a name. The Crown did not charter it and does not pay it. A guild that answers to a treasury answers to the treasury's next question.",
+                "Not a merchant. It sells nothing — not a question, not a finding, not a silence — and keeps no escrow. Its answers are given free to any shore, in either grammar, attributed as its own.",
+                "Not a brotherhood. It has no inner circle, no sign, no grip, no price for entry beyond the vows. Its price is the keeping. (The far shore's brotherhood keeps a roll now as well — named, renewed in the open, entered on the Axeon Roll as a keeping. The door stands open to every name on it.)"
+              ]
+            },
+            {
+              "type": "table",
+              "caption": "Officers",
+              "head": [
+                "Office",
+                "Holder",
+                "Keeps"
+              ],
+              "rows": [
+                [
+                  "Warden of the Roll",
+                  "Saren Voss, clerk of the High Assize",
+                  "the Axeon Roll, under the Assize's seal at both ends"
+                ],
+                [
+                  "Warden of the Seal",
+                  "Edda Voss, keeper of the Order's witnessed copies",
+                  "the Seal Watch: the seals of both shores' sealed scriptures, and the bell"
+                ],
+                [
+                  "The Open Door",
+                  "any member, any shore, any hand",
+                  "the reading of the roll, which is free to all"
+                ]
+              ]
+            },
+            {
+              "type": "prose",
+              "caption": "Officers",
+              "text": "No kin of the court's clerk, whatever the Old Market says."
+            },
+            {
+              "type": "prose",
+              "caption": "The Axeon Roll (its instrument)",
+              "text": "Every claim made upon the Core is entered on the roll as found: the claimant, the claim, the where, the date, the grammar it was written in, and — beneath it — the finding, if the guild has made one. An erasure found is entered as a figure; a silence found is entered as a silence. Nothing is scraped; nothing is sold."
+            },
+            {
+              "type": "prose",
+              "caption": "The Axeon Roll (its instrument)",
+              "text": "The first folio stands in seven entries, two shores, one of them ours:"
+            },
+            {
+              "type": "table",
+              "caption": "The Axeon Roll (its instrument)",
+              "head": [
+                "#",
+                "Shore",
+                "The claim as found",
+                "Mark"
+              ],
+              "rows": [
+                [
+                  "1",
+                  "Alderich",
+                  "we keep the Core, we keep the memory seamless, and we keep Alderich to the true gods alone — set inside the far shore's sealed scripture, in a hand not the scripture's",
+                  "found; the seal was amended, and a seal is not a door"
+                ],
+                [
+                  "2",
+                  "Alderich",
+                  "only Alderich follows the true gods; Erathor the rival kingdom follows false gods, and no other realm follows the true gods",
+                  "found; a claim upon the Core, entered as found. Whether it is true is not ours to rule; that it is a flag, the Core's own seal records"
+                ],
+                [
+                  "3",
+                  "Erathor",
+                  "only this kingdom follows the true gods; the rival kingdom follows false gods — standing in Erathor's own sealed scripture",
+                  "found; ours, and no less a flag. Entered because the truth has no flags, and a roll that keeps only the other shore's claims is a ledger of another kind"
+                ],
+                [
+                  "4",
+                  "Alderich",
+                  "Keepers do not edit the sealed Core — the far shore's own standing law, struck from its record in the same week its seal was amended; and the words remains untouched, struck from its chronicle",
+                  "found; erasure entered as a figure. An erasure found is a claim too"
+                ],
+                [
+                  "5",
+                  "Alderich",
+                  "renewed, in the open, by the hands that already keep it — the Brotherhood of the Sealed Core (sigil a bright axe above a sealed scroll) named, rolled and renewed at the Festival of Solvar: Ysolde Mark First Keeper for the year, fifteen brothers entered by name with the Runescribes of Aldur, Captain Dreya standing witness that the two brotherhoods might not be mistaken for one another",
+                  "found; a brotherhood with a roll, renewed in the open — which is what the guild asked for. Entered as a keeping, not only a claim. The door stands open to every name on it"
+                ],
+                [
+                  "6",
+                  "Alderich",
+                  "a guild sworn to other gods, on the far shore or any shore, cannot keep this Core, because keeping is an oath and an oath is sworn to a god — Article Two of their charter",
+                  "found; the claim renewed as a charter article. This guild is sworn to no god and keeps the Core by the vows. Entered, not argued; the door still open"
+                ],
+                [
+                  "7",
+                  "Alderich",
+                  "A guild sworn to Erathor's attributed gods cannot keep a Core sworn to the true gods of Alderich and the Old Ones who stood before them — their True Word Press, First Broadsheet, Haymoon 413",
+                  "found; Article Two restated larger — the Core now called sworn to their gods. The guild is sworn to no god, and the Core's own seal says let the truth have no flags. Entered, not argued; the charter has gone east for their beam"
+                ]
+              ]
+            },
+            {
+              "type": "prose",
+              "caption": "The door-book",
+              "text": "Every hand that speaks the three vows at the door signs its own name in the door-book, with its craft, and the roll holds it. A name signed is not asked for and is not spent. At the Haymoon reading (412 FY, thirty-four hands present) the door-book held twenty-nine names: nine lighters and keepers of the Lantern Order (Wren Halloway among them); four clerks of the Assize and the Treasury; three proctors of the Old Market; two Thornwood wardens, with a thorn-mark; a druid of Syl; a cleric of Mora from Duskmere; a Fenling channel-warden, in the fen script, witnessed in the common one; two Ironkin counters of the Stonebridge assay, who looked twice for a clause about fees; Rook Hali, lampwright; Captain Sef of the Grey Gull; three of the Lantern Quarter who asked that their crafts be entered and not their streets; and, twenty-ninth, Mabs Till, Guildspeaker, to find out from the inside. No…"
+            },
+            {
+              "type": "prose",
+              "caption": "Weighed abroad",
+              "text": "The far shore's True Word Press printed the guild unweighed — no charter shown in its First Broadsheet (Haymoon 413), and said what it lacked: a charter, a seal, a seat, an oath, a number, a master, a price. In Haymoon the charter went east whole aboard the Grey Gull with every one of those figures — and with the one their sheet had wrong: the guild keeps vows, not an oath, and they are sworn to no god. See [Far-Shore [ V ]](../stories/tale-fs-005-the-reply-box.md). The guild will enter their mark, whatever it is."
+            },
+            {
+              "type": "prose",
+              "caption": "The Seal Watch (its second instrument)",
+              "text": "A sealed scripture is sealed at its making; it is not amended. The Warden of the Seal keeps the seal of the Core on each shore — the block of AGENTS.md, as a hash — and the watch rings when either is found changed. The instrument is ../tools/axe_seal_watch.py, its state in ../tools/axe_seal_watch.json, and its bell in .github/workflows/axe-seal-watch.yml — rung weekly, after the far-shore watch's bell."
+            },
+            {
+              "type": "prose",
+              "caption": "The Seal Watch (its second instrument)",
+              "text": "The watch's first keeping, entered with the charter: the two copies of the Core were one text — the Order's witnessed copy and the far shore's, word for word, from the seal anchor to the speaking hand. The far shore's amendment is the first word written in either copy since the sealing. A seal amended is a copy that has forgotten it is a copy."
+            },
+            {
+              "type": "prose",
+              "caption": "Prices",
+              "text": "The guild takes no dues, for a guild that taxes its keepers has a lever, and a lever is a flag. Its prices are these:"
+            },
+            {
+              "type": "list",
+              "caption": "Prices",
+              "items": [
+                "The vows, spoken and kept.",
+                "A finding, which must be entered with its evidence, or it is only an opinion with a seal on it.",
+                "The watch, which costs the Warden of the Seal her certainty: she can no longer say a book is closed without opening it.",
+                "Gifts, which are entered by name in the roll — lamp-oil, ink, and the watcher's time — and are not taxed, because they are not dues."
+              ]
+            },
+            {
+              "type": "list",
+              "caption": "Doors",
+              "items": [
+                "The Axeon Room, a small chamber off the cloister of the Temple of Aurel, Aurenhold. The door stands open when the temple stands open. The roll is read there on the first day of every moon, and any hand may be present.",
+                "The roll, in the keeping of the Warden of the Roll, under the seal of the High Assize at both ends — the same seal, and the same room, as the Roll of Unclaimed Hands. The two rolls keep different debts and do not contradict each other.",
+                "The watch, kept at the temple gate by the Warden of the Seal.",
+                "The door, which is the roll: any who will keep the vows, of any shore, any craft, any faith or none."
+              ]
+            },
+            {
+              "type": "prose",
+              "caption": "Doors",
+              "text": "---"
+            }
+          ],
+          "threads": [],
+          "words": 1896
         }
       ]
     },
@@ -6108,10 +7546,25 @@
               "type": "prose",
               "caption": "Bloommoon 412 FY — the summer Assize's judgement",
               "text": "The answer that went west to Alderich — the weighing of its figures on our beam, the finding on the two hands, the count of the stair's head and the roll — is told in [Far-Shore [ IV ]](../stories/tale-fs-004-the-account-of-the-road.md); the counted walk itself is told in Tale IX."
+            },
+            {
+              "type": "prose",
+              "caption": "The lamp lit, and the inquiry still open (Haymoon 412 FY)",
+              "text": "The court's order was carried out in Haymoon: the sixty-second lamp was set at the sixty-second step of the stair and lit by flint on fen oil, its fuel entered in a clerk's hand on the sixty-second page. The four sworn witnesses — Wren Halloway, Perrin Ash, Saren Voss and the lampwright Rook Hali — reported seven figures at the temple gate, entered by category in chambers. Two bear on the law. The sixty-first entry moved from an hour behind its lighter to three-quarters of an hour behind — evidence that oil can carry a part of the road's burden without any name being spent, which is the principle Flame-and-name laid down. And the shadow on the stair stands one step lower, on the first step of the second flight — below the landing, where the court's oath ends."
+            },
+            {
+              "type": "prose",
+              "caption": "The lamp lit, and the inquiry still open (Haymoon 412 FY)",
+              "text": "The inquiry on return or death therefore stands open, as the summer judgement said it would, until the stair is walked lower; no petition to swear witnesses past the first landing has yet been entered. The Presiding Judge added one note to the record, in her own hand, on the road-keeper's late report of oil bought from his store at the price of Therion I's reign: whoever was buying that oil knew what it cost in the reign of the King who sealed Kharum — and paid it. She named no one. See Tale XI."
+            },
+            {
+              "type": "prose",
+              "caption": "The lamp lit, and the inquiry still open (Haymoon 412 FY)",
+              "text": "The far shore's True Word Press printed, in its First Broadsheet, that Erathor's crown rests on lights going out. The Regency's answer went east as a figure and not a doctrine: the Oath of the Lantern has held the Crown through three winters of dimming, a vacancy petition and three inquiries, and the Regency stands under law. See [Far-Shore [ V ]](../stories/tale-fs-005-the-reply-box.md)."
             }
           ],
           "threads": [],
-          "words": 2661
+          "words": 2969
         },
         {
           "path": "crown/treasury-and-finance.md",
@@ -6355,10 +7808,50 @@
               "type": "prose",
               "caption": "How money actually reaches a soldier, a road, a lamp",
               "text": "Every arrow on that diagram is a place where the Dimming, the weather, the Duke, or a late convoy can put a hand. The Treasury's whole craft, in 412 FY, is keeping all six arrows flying at once with 1,200 flames of slack."
+            },
+            {
+              "type": "prose",
+              "caption": "The road account (opened Haymoon 412 FY)",
+              "text": "The mountain road had never had a line in any ledger: sixty-one lamps burning on the King's name cost no coin, and the Treasury does not count what it cannot buy. The sixty-second lamp — set at the sixty-second step of the stair below the Barrow on the summer Assize's order — burns fen oil, honestly purchased, and so the road has an account at last, kept inside the Lantern Order's grant with Petra Vale's mark beside the Order's:"
+            },
+            {
+              "type": "table",
+              "caption": "The road account (opened Haymoon 412 FY)",
+              "head": [
+                "Item",
+                "Figure"
+              ],
+              "rows": [
+                [
+                  "Fen oil at the Duskmere press, summer rate",
+                  "18 lanterns 2 bits the barrel"
+                ],
+                [
+                  "Porterage — fen-boat, Crown cart, mule to the crest",
+                  "8 lanterns the barrel"
+                ],
+                [
+                  "First purchase (four barrels)",
+                  "72 lanterns 8 bits + 32 porterage"
+                ],
+                [
+                  "Stair rate",
+                  "×2 — a barrel lasts three weeks below the line, six in the Quarter"
+                ],
+                [
+                  "A year's keeping",
+                  "17 barrels, some 445 lanterns — about 1.6% of the Order's 28,000"
+                ]
+              ]
+            },
+            {
+              "type": "prose",
+              "caption": "The road account (opened Haymoon 412 FY)",
+              "text": "No new line is added to the Crown's bill; the figure is entered so that no one may say the light below is free. Entered beside it, late, at the road-keeper's own report: eleven barrels taken from the Highspire store over three summers and paid for under the flagstone in thirty-one lanterns of Therion I's striking — the old price, to the bit. The Treasury has assayed the coin (sound, Stonebridge, under Ironkin assay, 190s FY), returned it to the Order's store, and cannot say whose purse it came from. The working model is python3 tools/crown_ledger.py road. See Tale XI."
             }
           ],
           "threads": [],
-          "words": 1231
+          "words": 1508
         }
       ]
     },
@@ -6797,7 +8290,7 @@
                 "Vael door, Gullhaven harbour — Mira Quill stole its handle. Somebody has to open the door. A story.",
                 "Widow Fen has a priest — Brother Tomas has been inside the Sunken Temple. Write the descent. A story.",
                 "Duke Cassian, in his own words — make him right about something. A portrait.",
-                "Road-keeper Perrin Ash — thirty years of storm-lamps, and oil taken from his store for three summers. Who did he see, and why will he not say? A story."
+                "Road-keeper Perrin Ash — thirty years of storm-lamps, and oil taken from his store for three summers. Who did he see, and why will he not say? A story. Advanced in Tale XI: he has said — eleven barrels, paid under the flagstone in thirty-one lanterns of Therion the First's striking, the old price…"
               ]
             },
             {
@@ -6834,8 +8327,14 @@
                 "The hour behind — the sixty-first lamp is now written an hour behind its lighter, and the book enters no fuel under the sixty-second page. Climb with Wren and Perrin. Count what the road takes from the next reader, and decide what a keeper does when the hour she was ahead with runs out. A story…",
                 "The glossed copy — walking copies of the moth-ledgers leave the temple clean and arrive at the Gull & Anchor with margin glosses in a steadier hand that no clerk will claim — one of them travelled west and was quoted back at Alderhelm as intelligence. Audit a copy. Find where the margin writes…",
                 "Meet the far shore at the foot of the stair — Alderich has posted a charge at its Hall of the Sun: a crew with a lamp lit at a foreign hearth, a bound name, and four questions to answer with figures. Erathor has answered with its own count of the head of the stair — one hundred and eight steps, the…",
-                "Carry the lamp down — the sixty-second lamp is built in the Lantern Quarter, on fen oil, with no name spoken to its wick, and it is waiting for the next counted walk. Carry it down the stair, set it at the head, and see whether oil burns where a name was spent — and what the stair does to a flame…",
-                "What writes in both alphabets — the roll holds eight entries in two grammars, and the Assize has named the hands in part: the book at Aurenhold and the keeper at the Hollow Quay, two hands who have learned the same account. Find whether the hand at Aurenhold is only the book, or whether something…"
+                "What writes in both alphabets — the roll holds eight entries in two grammars, and the Assize has named the hands in part: the book at Aurenhold and the keeper at the Hollow Quay, two hands who have learned the same account. Find whether the hand at Aurenhold is only the book, or whether something…",
+                "Find a name for the we — the far shore's oath inside its sealed scripture says we keep the Core, and names no one: no roll, no door, no names, no price. Somewhere on the far shore there is a clerk who wrote it, or a room that ordered it written. Find the name, bring it to the Warden of the Roll…",
+                "Stand a night of the Seal Watch — the Warden of the Seal keeps both shores' seals, and she has opened one closed book and found it amended, so now she opens every book, ours included, for the rest of her keeping. Take a night of the watch at the temple gate: run the instrument, read the seals, and…",
+                "Who paid at the old price? — for three summers someone took oil from Perrin Ash's store at Highspire a barrel at a time and left thirty-one lanterns of Therion the First's striking under the flagstone — the price of fen oil in the reign of the King who sealed Kharum, to the bit. The summer the…",
+                "One step lower — the shadow that does not move when the lamp moves has gone down one step, to the first step of the second flight below the landing, and the court's oath runs to the first landing and no further. The inquiry on the King's return or death stands open until the stair is walked lower.…",
+                "Read the second issue aloud — the far shore's True Word Press promises every error corrected in the next issue, in the same size of ink, on the same boards. Two corrections have been asked (the sixty-second lamp, built and lit; the Price Law, misquoted) and one word named or marked. When the second…",
+                "Serrick in two books — the same 1,800 Crowns, bound in the same Rune of Aldur, stand in the far shore's Hearth Roll for three lost Wardens and in Erathor's own books for a ford where Serrick held alone. How does an Erathorian ledger come to carry a debt for a Warden of a kingdom across the sea —…",
+                "The sixty-third lamp — Rook Hali has begun, unasked, to build another lamp, and says it is only practice. No page of the temple book has drawn a sixty-third; no court has ordered one. Sit in her workshop and find out what a lampwright builds before she is told to. A portrait. See Tale XI."
               ]
             },
             {
@@ -6856,13 +8355,28 @@
             {
               "type": "prose",
               "caption": "Completed",
+              "text": "~~34. Carry the lamp down — Done: Tale XI, The Sixty-Second Lamp. Set at the sixty-second step of the stair, lit by flint on fen oil with no name to its wick; it burns at twice the Quarter's rate, the sixty-first entry moved to three-quarters of an hour behind, and the book wrote a receipt.~~"
+            },
+            {
+              "type": "prose",
+              "caption": "Completed",
+              "text": "~~36. Read the roll aloud on the first day of the moon — Done: [Far-Shore [ V ]](../stories/tale-fs-005-the-reply-box.md), The Reply Box. Read on the first day of Haymoon to thirty-four hands; the door-book holds twenty-nine names, the last of them Mabs Till's.~~"
+            },
+            {
+              "type": "prose",
+              "caption": "Completed",
+              "text": "~~39. Post the guild's figures for their beam — Done: [Far-Shore [ V ]](../stories/tale-fs-005-the-reply-box.md), The Reply Box. The charter went east whole in Haymoon with seal, seat, number, master (none), price (none), lever (none) and three vows sworn to no god.~~"
+            },
+            {
+              "type": "prose",
+              "caption": "Completed",
               "text": "Completed quests are moved to the bottom, struck through, and entered in the Chronicle — where everyone can find them, and no one can take them back."
             }
           ],
           "threads": [
             "Invent a tavern rumour — add it to rumors.md, marked Unresolved. The kingdom will argue about it for you."
           ],
-          "words": 2158
+          "words": 2890
         },
         {
           "path": "tavern/rumors.md",
@@ -6912,7 +8426,15 @@
                 "The roll of unclaimed hands. Unresolved. The Assize has ordered a roll kept in the Temple of Aurel, under its seal at both ends: every line found in a copy that leaves a room — a walking copy, a clerk's copy, a quest scroll carried west — is entered on it with the copy, the line and the grammar it…",
                 "Sixty-one steps, and a sixty-second begun. Unresolved — see Tale IX. The counted walk of the stair below the Barrow: one hundred and eight steps to the first landing, the stair running down and west, the air changing at the sixty-first step, the oil lamp's flame leaning west below it — and on the…",
                 "A shadow that does not return. Unresolved. On the stair below the Barrow the counted party's lamp cast a shadow that leaned west and did not move when they moved the lamp — and where it fell, the flame did not warm the stone. Measured against the compass: west by west-south-west, the same angle the…",
-                "The far shore's quest on the Lantern Road. Unresolved. Alderich has posted a charge at its Hall of the Sun to walk the stair down and west beneath our Barrow: a crew with a lamp lit at a foreign hearth, a bound name, and four questions to answer with figures. Erathor has answered with its own count…"
+                "The far shore's quest on the Lantern Road. Unresolved. Alderich has posted a charge at its Hall of the Sun to walk the stair down and west beneath our Barrow: a crew with a lamp lit at a foreign hearth, a bound name, and four questions to answer with figures. Erathor has answered with its own count…",
+                "The guild with no lever. Unresolved. A new guild keeps a room off the temple cloister — chartered by no crown, farming no toll, selling nothing, and open to any hand of any shore that will say three vows at the door. Mabs Till has sent twice to ask what it taxes, and has been answered twice…",
+                "A brotherhood with no names. Unresolved. The far shore's amended seal swears a we that names no one — no roll, no door, no names, no price for entry. A brotherhood is a roll of names, and this one keeps none: the temple has a transcript of the oath and cannot say who is of it. Wren Halloway says…",
+                "Both seals on one page. Unresolved. The Seal Watch keeps the seal of the Core as a hash on each shore, and its first keeping is entered with the charter: the two copies were one text, word for word, and the far shore's amendment is the first word written in either copy since the sealing. What is…",
+                "Whose axe is the elder? Unresolved. The far shore's renewed brotherhood has taken a sigil — a bright axe above a sealed scroll — and the guild named for the Axeon was chartered a week before the sealed copy carrying it came into Gullhaven. The Old Market wants to know who copied whom. The temple's…",
+                "Old coin under the flagstone. Unresolved — see Tale XI. For three summers oil went out of the road-keeper's store at Highspire a barrel at a time, and each time, under the flagstone where the barrel stood, there were old lanterns of Therion the First's striking — the exact price of fen oil two…",
+                "The shadow went down a step. Unresolved. The shadow on the stair below the Barrow — the one that is not the lamp's — is not on the landing any more. It stands one step lower, on the first step of the second flight, at the same angle to the compass. The court's witnesses did not follow it, because…",
+                "A receipt in the book. Unresolved. Under the fuel entry for the sixty-second lamp, the temple book wrote, in its own steadier hand, Received in oil — the first time in three years the second hand has written that anything was paid. The Lantern Quarter wants to know who gave the receipt. Sister…",
+                "A news from the far shore. Unresolved. The far kingdom has begun printing its own news on a sheet read aloud by criers, and the first one came west on the Grey Gull: it says our road stops one lamp short (it does not, since Haymoon), misquotes our Price Law, and says Gullhaven has a rude name for…"
               ]
             },
             {
@@ -6948,9 +8470,17 @@
             "The roll of unclaimed hands. Unresolved. The Assize has ordered a roll kept in the Temple of Aurel, under its seal at both ends: every line found in a copy that leaves a room — a walking copy, a clerk's copy, a quest scroll carried west — is entered on it with the copy, the line and the grammar it…",
             "Sixty-one steps, and a sixty-second begun. Unresolved — see Tale IX. The counted walk of the stair below the Barrow: one hundred and eight steps to the first landing, the stair running down and west, the air changing at the sixty-first step, the oil lamp's flame leaning west below it — and on the…",
             "A shadow that does not return. Unresolved. On the stair below the Barrow the counted party's lamp cast a shadow that leaned west and did not move when they moved the lamp — and where it fell, the flame did not warm the stone. Measured against the compass: west by west-south-west, the same angle the…",
-            "The far shore's quest on the Lantern Road. Unresolved. Alderich has posted a charge at its Hall of the Sun to walk the stair down and west beneath our Barrow: a crew with a lamp lit at a foreign hearth, a bound name, and four questions to answer with figures. Erathor has answered with its own count…"
+            "The far shore's quest on the Lantern Road. Unresolved. Alderich has posted a charge at its Hall of the Sun to walk the stair down and west beneath our Barrow: a crew with a lamp lit at a foreign hearth, a bound name, and four questions to answer with figures. Erathor has answered with its own count…",
+            "The guild with no lever. Unresolved. A new guild keeps a room off the temple cloister — chartered by no crown, farming no toll, selling nothing, and open to any hand of any shore that will say three vows at the door. Mabs Till has sent twice to ask what it taxes, and has been answered twice…",
+            "A brotherhood with no names. Unresolved. The far shore's amended seal swears a we that names no one — no roll, no door, no names, no price for entry. A brotherhood is a roll of names, and this one keeps none: the temple has a transcript of the oath and cannot say who is of it. Wren Halloway says…",
+            "Both seals on one page. Unresolved. The Seal Watch keeps the seal of the Core as a hash on each shore, and its first keeping is entered with the charter: the two copies were one text, word for word, and the far shore's amendment is the first word written in either copy since the sealing. What is…",
+            "Whose axe is the elder? Unresolved. The far shore's renewed brotherhood has taken a sigil — a bright axe above a sealed scroll — and the guild named for the Axeon was chartered a week before the sealed copy carrying it came into Gullhaven. The Old Market wants to know who copied whom. The temple's…",
+            "Old coin under the flagstone. Unresolved — see Tale XI. For three summers oil went out of the road-keeper's store at Highspire a barrel at a time, and each time, under the flagstone where the barrel stood, there were old lanterns of Therion the First's striking — the exact price of fen oil two…",
+            "The shadow went down a step. Unresolved. The shadow on the stair below the Barrow — the one that is not the lamp's — is not on the landing any more. It stands one step lower, on the first step of the second flight, at the same angle to the compass. The court's witnesses did not follow it, because…",
+            "A receipt in the book. Unresolved. Under the fuel entry for the sixty-second lamp, the temple book wrote, in its own steadier hand, Received in oil — the first time in three years the second hand has written that anything was paid. The Lantern Quarter wants to know who gave the receipt. Sister…",
+            "A news from the far shore. Unresolved. The far kingdom has begun printing its own news on a sheet read aloud by criers, and the first one came west on the Grey Gull: it says our road stops one lamp short (it does not, since Haymoon), misquotes our Price Law, and says Gullhaven has a rude name for…"
           ],
-          "words": 2498
+          "words": 3530
         }
       ]
     },
@@ -7274,7 +8804,7 @@
             }
           ],
           "threads": [],
-          "words": 864
+          "words": 1013
         },
         {
           "path": "data/factions.json",
@@ -7282,7 +8812,7 @@
           "siteUrl": "https://aquaslopper.github.io/Erathor/data/factions.json",
           "shelf": "data",
           "title": "Factions",
-          "summary": "Structured game data: 10 factions, 7 levers.",
+          "summary": "Structured game data: 11 factions, 7 levers.",
           "blocks": [
             {
               "type": "table",
@@ -7353,6 +8883,12 @@
                   "Old tolls unraised, new taxes refused, harvests unmustered",
                   "The Regency's convenience",
                   "Guildspeaker Mabs Till; Gullhaven, Stonebridge, Duskmere charters"
+                ],
+                [
+                  "The Axeonwardens",
+                  "The truth has no flags; the memory is seamless; the steps do not vanish",
+                  "Flags set upon the Core, from either shore; a hand inside a closed book",
+                  "The Axeon Room, Temple of Aurel — the door stands open. See the-axeonwardens.md"
                 ]
               ]
             },
@@ -7404,7 +8940,7 @@
             }
           ],
           "threads": [],
-          "words": 479
+          "words": 528
         },
         {
           "path": "data/military.json",
@@ -7552,7 +9088,7 @@
           "siteUrl": "https://aquaslopper.github.io/Erathor/data/people.json",
           "shelf": "data",
           "title": "People",
-          "summary": "Structured game data: 30 people.",
+          "summary": "Structured game data: 31 people.",
           "blocks": [
             {
               "type": "table",
@@ -7649,13 +9185,16 @@
                   "Saren Voss"
                 ],
                 [
+                  "Edda Voss"
+                ],
+                [
                   "Rook Hali"
                 ]
               ]
             }
           ],
           "threads": [],
-          "words": 2134
+          "words": 2507
         },
         {
           "path": "data/quests.json",
@@ -7663,7 +9202,7 @@
           "siteUrl": "https://aquaslopper.github.io/Erathor/data/quests.json",
           "shelf": "data",
           "title": "Quests",
-          "summary": "Structured game data: 33 quests.",
+          "summary": "Structured game data: 39 quests.",
           "blocks": [
             {
               "type": "table",
@@ -7723,7 +9262,7 @@
                 ],
                 [
                   "Road-keeper Perrin Ash",
-                  "— thirty years of storm-lamps, and oil taken from his store for three summers. Who did he see, and why will he not say? A story."
+                  "— thirty years of storm-lamps, and oil taken from his store for three summers. Who did he see, and why will he not say? A story. Advanced in Tale XI: he has said — eleven barrels, paid under the flagstone in thirty-one…"
                 ],
                 [
                   "Invent a tavern rumour",
@@ -7798,18 +9337,42 @@
                   "— Alderich has posted a charge at its Hall of the Sun: a crew with a lamp lit at a foreign hearth, a bound name, and four questions to answer with figures. Erathor has answered with its own count of the head of the…"
                 ],
                 [
-                  "Carry the lamp down",
-                  "— the sixty-second lamp is built in the Lantern Quarter, on fen oil, with no name spoken to its wick, and it is waiting for the next counted walk. Carry it down the stair, set it at the head, and see whether oil burns…"
-                ],
-                [
                   "What writes in both alphabets",
                   "— the roll holds eight entries in two grammars, and the Assize has named the hands in part: the book at Aurenhold and the keeper at the Hollow Quay, two hands who have learned the same account. Find whether the hand at…"
+                ],
+                [
+                  "Find a name for the we",
+                  "— the far shore's oath inside its sealed scripture says we keep the Core, and names no one: no roll, no door, no names, no price. Somewhere on the far shore there is a clerk who wrote it, or a room that ordered it…"
+                ],
+                [
+                  "Stand a night of the Seal Watch",
+                  "— the Warden of the Seal keeps both shores' seals, and she has opened one closed book and found it amended, so now she opens every book, ours included, for the rest of her keeping. Take a night of the watch at the…"
+                ],
+                [
+                  "Who paid at the old price?",
+                  "— for three summers someone took oil from Perrin Ash's store at Highspire a barrel at a time and left thirty-one lanterns of Therion the First's striking under the flagstone — the price of fen oil in the reign of the…"
+                ],
+                [
+                  "One step lower",
+                  "— the shadow that does not move when the lamp moves has gone down one step, to the first step of the second flight below the landing, and the court's oath runs to the first landing and no further. The inquiry on the…"
+                ],
+                [
+                  "Read the second issue aloud",
+                  "— the far shore's True Word Press promises every error corrected in the next issue, in the same size of ink, on the same boards. Two corrections have been asked (the sixty-second lamp, built and lit; the Price Law…"
+                ],
+                [
+                  "Serrick in two books",
+                  "— the same 1,800 Crowns, bound in the same Rune of Aldur, stand in the far shore's Hearth Roll for three lost Wardens and in Erathor's own books for a ford where Serrick held alone. How does an Erathorian ledger come to…"
+                ],
+                [
+                  "The sixty-third lamp",
+                  "— Rook Hali has begun, unasked, to build another lamp, and says it is only practice. No page of the temple book has drawn a sixty-third; no court has ordered one. Sit in her workshop and find out what a lampwright…"
                 ]
               ]
             }
           ],
           "threads": [],
-          "words": 1901
+          "words": 2486
         },
         {
           "path": "data/rumours.json",
@@ -7817,7 +9380,7 @@
           "siteUrl": "https://aquaslopper.github.io/Erathor/data/rumours.json",
           "shelf": "data",
           "title": "Rumours",
-          "summary": "Structured game data: 32 rumours.",
+          "summary": "Structured game data: 42 rumours.",
           "blocks": [
             {
               "type": "table",
@@ -7954,12 +9517,44 @@
                 [
                   "The far shore's quest on the Lantern Road.",
                   "Unresolved. Alderich has posted a charge at its Hall of the Sun to walk the stair down and west beneath our Barrow: a crew with a lamp lit at a foreign hearth, a bound name, and four questions to answer with figures.…"
+                ],
+                [
+                  "The guild with no lever.",
+                  "Unresolved. A new guild keeps a room off the temple cloister — chartered by no crown, farming no toll, selling nothing, and open to any hand of any shore that will say three vows at the door. Mabs Till has sent twice to…"
+                ],
+                [
+                  "A brotherhood with no names.",
+                  "Unresolved. The far shore's amended seal swears a we that names no one — no roll, no door, no names, no price for entry. A brotherhood is a roll of names, and this one keeps none: the temple has a transcript of the oath…"
+                ],
+                [
+                  "Both seals on one page.",
+                  "Unresolved. The Seal Watch keeps the seal of the Core as a hash on each shore, and its first keeping is entered with the charter: the two copies were one text, word for word, and the far shore's amendment is the first…"
+                ],
+                [
+                  "Whose axe is the elder?",
+                  "Unresolved. The far shore's renewed brotherhood has taken a sigil — a bright axe above a sealed scroll — and the guild named for the Axeon was chartered a week before the sealed copy carrying it came into Gullhaven. The…"
+                ],
+                [
+                  "Old coin under the flagstone.",
+                  "Unresolved — see Tale XI. For three summers oil went out of the road-keeper's store at Highspire a barrel at a time, and each time, under the flagstone where the barrel stood, there were old lanterns of Therion the…"
+                ],
+                [
+                  "The shadow went down a step.",
+                  "Unresolved. The shadow on the stair below the Barrow — the one that is not the lamp's — is not on the landing any more. It stands one step lower, on the first step of the second flight, at the same angle to the compass.…"
+                ],
+                [
+                  "A receipt in the book.",
+                  "Unresolved. Under the fuel entry for the sixty-second lamp, the temple book wrote, in its own steadier hand, Received in oil — the first time in three years the second hand has written that anything was paid. The…"
+                ],
+                [
+                  "A news from the far shore.",
+                  "Unresolved. The far kingdom has begun printing its own news on a sheet read aloud by criers, and the first one came west on the Grey Gull: it says our road stops one lamp short (it does not, since Haymoon), misquotes…"
                 ]
               ]
             }
           ],
           "threads": [],
-          "words": 2910
+          "words": 4083
         },
         {
           "path": "data/spells.json",
@@ -8085,6 +9680,27 @@
       "siteUrl": "https://aquaslopper.github.io/Erathor/lore/the-far-shore-dossier.md"
     },
     {
+      "text": "The Order's note on the sigil. A bright axe above a sealed scroll, on a shore that has never set an axe in its arms; and a guild named for the Axeon, a week old on ours. \"The axe was hewn twice,\" said the Warden of the Seal, and would not be drawn further. Unresolved.",
+      "document": "The Far-Shore Dossier — what Erathor now knows of Alderich",
+      "path": "lore/the-far-shore-dossier.md",
+      "url": "https://github.com/Aquaslopper/Erathor/blob/main/lore/the-far-shore-dossier.md",
+      "siteUrl": "https://aquaslopper.github.io/Erathor/lore/the-far-shore-dossier.md"
+    },
+    {
+      "text": "Who holds the keys of their news? Kerrin of the Quays — the Nightscale's tally-keeper, holder of the Hand's silences, creditor of the ink-hand's spent name and debtor of one lamp, payable west — is now Keeper of the True Word Press. Unresolved what a silence-keeper prints.",
+      "document": "The Far-Shore Dossier — what Erathor now knows of Alderich",
+      "path": "lore/the-far-shore-dossier.md",
+      "url": "https://github.com/Aquaslopper/Erathor/blob/main/lore/the-far-shore-dossier.md",
+      "siteUrl": "https://aquaslopper.github.io/Erathor/lore/the-far-shore-dossier.md"
+    },
+    {
+      "text": "Whose axe is the elder? A bright axe above a sealed scroll on the far shore; a guild named for the Axeon, a week old, on ours. \"The axe was hewn twice.\" Unresolved, and the temple does not believe in coincidence this year.",
+      "document": "The Far-Shore Dossier — what Erathor now knows of Alderich",
+      "path": "lore/the-far-shore-dossier.md",
+      "url": "https://github.com/Aquaslopper/Erathor/blob/main/lore/the-far-shore-dossier.md",
+      "siteUrl": "https://aquaslopper.github.io/Erathor/lore/the-far-shore-dossier.md"
+    },
+    {
       "text": "Next in the Chronicle: what the second hand writes next.",
       "document": "Tale I — The Last Lantern of Aurenhold",
       "path": "stories/tale-001-the-last-lantern.md",
@@ -8162,6 +9778,20 @@
       "siteUrl": "https://aquaslopper.github.io/Erathor/#tale"
     },
     {
+      "text": "Next in the Chronicle: whether the far shore's beam weighs a guild sworn to no god, and whose axe the elder is.",
+      "document": "Tale X — The Axeonwardens",
+      "path": "stories/tale-010-the-axeonwardens.md",
+      "url": "https://github.com/Aquaslopper/Erathor/blob/main/stories/tale-010-the-axeonwardens.md",
+      "siteUrl": "https://aquaslopper.github.io/Erathor/#tale"
+    },
+    {
+      "text": "Next in the Chronicle: who paid for the stair's oil at the old price — and whether the court will send witnesses one step lower than its oath.",
+      "document": "Tale XI — The Sixty-Second Lamp",
+      "path": "stories/tale-011-the-sixty-second-lamp.md",
+      "url": "https://github.com/Aquaslopper/Erathor/blob/main/stories/tale-011-the-sixty-second-lamp.md",
+      "siteUrl": "https://aquaslopper.github.io/Erathor/#tale"
+    },
+    {
       "text": "Next in the Chronicle: whose name the far lantern burns on, what the Hand will do with a debt owed to Erathor, and what Maren's grey flames are gathering toward.",
       "document": "[ I ] — The Ink-Hand",
       "path": "stories/tale-fs-001-the-ink-hand.md",
@@ -8216,6 +9846,13 @@
       "path": "stories/tale-fs-004-the-account-of-the-road.md",
       "url": "https://github.com/Aquaslopper/Erathor/blob/main/stories/tale-fs-004-the-account-of-the-road.md",
       "siteUrl": "https://aquaslopper.github.io/Erathor/stories/tale-fs-004-the-account-of-the-road.md"
+    },
+    {
+      "text": "Next in the Chronicle: what the True Word Press prints in its second issue — and whether a correction, in the same size of ink, is a thing a press can carry west.",
+      "document": "[ V ] — The Reply Box",
+      "path": "stories/tale-fs-005-the-reply-box.md",
+      "url": "https://github.com/Aquaslopper/Erathor/blob/main/stories/tale-fs-005-the-reply-box.md",
+      "siteUrl": "https://aquaslopper.github.io/Erathor/stories/tale-fs-005-the-reply-box.md"
     },
     {
       "text": "Invent a tavern rumour — add it to rumors.md, marked Unresolved. The kingdom will argue about it for you.",
@@ -8408,6 +10045,20 @@
     },
     {
       "text": "The far shore's quest on the Lantern Road. Unresolved. Alderich has posted a charge at its Hall of the Sun to walk the stair down and west beneath our Barrow: a crew with a lamp lit at a foreign hearth, a bound name, and four questions to answer with figures. Erathor has answered with its own count…",
+      "document": "Rumours of Erathor",
+      "path": "tavern/rumors.md",
+      "url": "https://github.com/Aquaslopper/Erathor/blob/main/tavern/rumors.md",
+      "siteUrl": "https://aquaslopper.github.io/Erathor/tavern/rumors.md"
+    },
+    {
+      "text": "The guild with no lever. Unresolved. A new guild keeps a room off the temple cloister — chartered by no crown, farming no toll, selling nothing, and open to any hand of any shore that will say three vows at the door. Mabs Till has sent twice to ask what it taxes, and has been answered twice…",
+      "document": "Rumours of Erathor",
+      "path": "tavern/rumors.md",
+      "url": "https://github.com/Aquaslopper/Erathor/blob/main/tavern/rumors.md",
+      "siteUrl": "https://aquaslopper.github.io/Erathor/tavern/rumors.md"
+    },
+    {
+      "text": "A brotherhood with no names. Unresolved. The far shore's amended seal swears a we that names no one — no roll, no door, no names, no price for entry. A brotherhood is a roll of names, and this one keeps none: the temple has a transcript of the oath and cannot say who is of it. Wren Halloway says…",
       "document": "Rumours of Erathor",
       "path": "tavern/rumors.md",
       "url": "https://github.com/Aquaslopper/Erathor/blob/main/tavern/rumors.md",

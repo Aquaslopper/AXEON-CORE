@@ -1,45 +1,45 @@
 {
   "note": "Hand-written by the keeper of the Core. This is the one file no harvest touches: the newsflash is read, weighed and written by a hand, then set in type by tools/make_news_pdf.py. Fetching a world's scrolls does not write a sentence of it.",
-  "edition": "VOL. II · NO. 1 · ONE PAGE ONLY",
+  "edition": "VOL. II · NO. 2 · ONE PAGE ONLY",
   "kicker": "EXTRA! EXTRA! THE NEWS OF TWO KINGDOMS, TOLD SHORT",
-  "headline": "THE KING'S NAME IS RUNNING OUT!",
-  "deck": "Sixty-one lamps burn on a missing king's name. A stair under the mountain goes down and west. And across the sea, a lantern asked politely for one word — a name — and was told no.",
-  "dateline": "Aurenhold, Bloommoon 412 FY · Alderhelm, Seedmoon 413 · Price: one measure of fen oil",
+  "headline": "LIT BY FLINT — AND NO NAME!",
+  "deck": "Below the Barrow the sixty-second lamp burns on fen oil, and the sixty-first slips nearer its lighter. Across the sea a new press printed its neighbour two moons stale — and was pinned whole at Gullhaven, and answered.",
+  "dateline": "Aurenhold, Haymoon 412 FY · Alderhelm, Haymoon 413 · Price: one measure of fen oil",
   "items": [
     {
       "tag": "ERATHOR",
-      "title": "One lamp falls an hour behind",
-      "text": "The temple walked its mountain road again and found the sixty-first lamp still burning on King Therion II's name — a name nearly spent. For the first time, the entry was written an hour after its lighter."
+      "title": "The lamp below the stair is lit",
+      "text": "At the sixty-second step, one past where the air changes, Rook Hali set the sixty-second lamp and Wren lit it by flint — not from the lamp that burns on a name. Below the line it burns twice as fast: some 445 lanterns a year."
     },
     {
       "tag": "ERATHOR",
-      "title": "108 steps down — and a mark nobody will claim",
-      "text": "Three walkers counted the stair below Dragonspire Barrow by daylight and oil: 108 steps to the first landing, sixty-one cut marks finished, a sixty-second begun. They lifted a clay tree-and-crown out of the water. A shadow on the wall did not move when the lamp moved."
+      "title": "The book wrote a receipt",
+      "text": "The sixty-first entry stood three-quarters of an hour behind its lighter, not an hour — the first figure in three years to move the right way. Under the fuel entered, the steadier hand wrote Received in oil. The landing count is sixty-two; the shadow is one step lower."
     },
     {
       "tag": "ERATHOR",
-      "title": "The court's answer: a lamp with no name",
-      "text": "At its first summer term the High Assize refused to call the throne vacant, kept Prince Rowan, aged nine, under its protection, left the succession papers sealed — and ordered a sixty-second lamp filled with common fen oil and no royal name spoken to its wick."
+      "title": "A guild sworn to no god opens its roll",
+      "text": "In Greenmoon, after the far shore amended its sealed scripture, the Axeonwardens were chartered in the Temple of Aurel. Sworn to no god, they keep an Axeon Roll of both shores' claims — Erathor's flag beside Alderich's. Twenty-nine hands have signed the door-book."
     },
     {
       "tag": "ALDERICH",
-      "title": "A lantern asked for one word. The answer was no",
-      "text": "Across the Western Sea the Far Lantern leaned south, then west, then burned white, and asked for a name. King Aldric IV gave none. In Alderich a name is law, never fuel — not even for a wonder."
+      "title": "A brotherhood named, a hearth roll opened",
+      "text": "At the Festival of Solvar the Brotherhood of the Sealed Core was renewed in the open, Ysolde Mark First Keeper. In Greenmoon the Hearth Roll of the Lost named Elowen, Bram and Serrick — remembrance entered, 1,800 Crowns still unpaid — and Hearthcross was chartered."
     },
     {
       "tag": "ALDERICH",
-      "title": "Three sealed scrolls came home written inside",
-      "text": "Sealed copies returned glossed behind unbroken wax. Alderich's reply was a rule: weigh every far count twice, enter what is found, erase nothing, and answer the far shore in its own moon."
+      "title": "Alderich has a press of its own",
+      "text": "In Haymoon the True Word Press was chartered, Kerrin its Keeper, and its First Broadsheet read aloud at seven boards and sent west. It called Erathor's sixty-second lamp unbuilt — two moons stale — and printed its own unpaid debt in the same ink."
     },
     {
-      "tag": "THE SOUTH",
-      "title": "The dead turned west",
-      "text": "Ash-fires stand in ranks at Barrowgate, grey-cloth hobgoblins carry a bone crown below the Anvil Gate, and the crown's coin chest stands at zero against a debt of 1,800 Crowns bound in the Rune of Aldur."
+      "tag": "ACROSS THE SEA",
+      "title": "Pinned whole, and answered in the same moon",
+      "text": "At Gullhaven the clerk read the broadsheet whole and pinned it beside the East shore board, a West shore — reply beneath: nine lines weighed, the lamp corrected by count, the guild's charter sent east whole, Erathor's debts below. The Axeon Roll took its seventh entry."
     }
   ],
   "watch": {
     "title": "THE ONE TO WATCH",
-    "text": "Alderich has posted a quest to walk Erathor's stair; Erathor has offered its count of the stair's head. Nobody has paid the debt bound in the Rune, and nobody has walked below the first landing. Watch the stair."
+    "text": "The Press promised corrections in its next issue, same size of ink — the lit lamp, the misquoted Price Law. On the stair, no sworn witness has yet stood where the shadow now stands. Watch the second issue, and the second flight."
   },
   "byline": "Written by the keeper of the Core, in plain words, from the records of both kingdoms.",
   "writtenAt": "2027-01-01"

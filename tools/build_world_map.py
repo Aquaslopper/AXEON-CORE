@@ -118,9 +118,9 @@ def parse_world_law():
                 "kind": classify_place(raw_name, notes),
             })
 
-    if len(places) != 30:
+    if len(places) != 31:
         raise ValueError(
-            f"Expected 30 places from {SHEET_PATH.relative_to(ROOT)}, parsed {len(places)}"
+            f"Expected 31 places from {SHEET_PATH.relative_to(ROOT)}, parsed {len(places)}"
         )
     return places
 
@@ -310,7 +310,7 @@ def build_arteries(places):
             [loc["Aurenhold"], [67, 11], loc["Highspire"], loc["Dragonspire_Barrow"]],
         ],
         "alderich_roads": [
-            [loc["Stormhaven"], [16, 17], loc["Alderhelm"], loc["Ravensbridge"], loc["Barrowgate"], loc["Velmora"]],
+            [loc["Stormhaven"], [16, 17], loc["Alderhelm"], loc["Hearthcross"], loc["Ravensbridge"], loc["Barrowgate"], loc["Velmora"]],
             [loc["The_Hollow_Quay"], loc["Stormhaven"]],
             [loc["Stormhaven"], loc["Saltmere"]],
             [loc["Alderhelm"], loc["Mirrormere"], loc["Thornwatch"], loc["Eastern_Ford"]],

@@ -42,7 +42,7 @@ python3 tools/build_world_map.py
                   [Gullhaven:              L(17,50) | W(237,60) | Grid(59,17) | Axial(51,17) | Tidewater_port · Grey_Gull_berth · 4_days_W]
                   [Stonebridge:            L(72,37) | W(292,47) | Grid(73,14) | Axial(66,14) | Ironvein_foothills · Mint_and_Bridge · 1_day_NE]
                   [Highspire:              L(55,14) | W(275,24) | Grid(68,07) | Axial(65,07) | Storm_Peaks · Hollow_Tower · 61_lamp_base · 6_days_N]
-                  [Dragonspire_Barrow:     L(58,07) | W(278,17) | Grid(69,05) | Axial(67,05) | Storm_Peaks_crest · 61st_lamp · stair_down_west · ☠4]
+                  [Dragonspire_Barrow:     L(58,07) | W(278,17) | Grid(69,05) | Axial(67,05) | Storm_Peaks_crest · 62nd_lamp_at_62nd_step · stair_down_west · ☠4]
                   [Ruins_of_Kharum:        L(64,22) | W(284,32) | Grid(70,09) | Axial(66,09) | Ironvein_pass · Vael_palace · patrol_golem · ☠3]
                   [Barrow_Lantern_Knights: L(40,46) | W(260,56) | Grid(65,16) | Axial(57,16) | Crownlands · Lantern_Road_tomb · sealed_yearly · ☠2]
                   [Thornrest:              L(31,64) | W(251,74) | Grid(62,21) | Axial(52,21) | Thornwood · Sylvari_Wardens · shifting_paths · 3_days_SW]
@@ -53,7 +53,7 @@ python3 tools/build_world_map.py
                 
 </erathor_coordinates>
 
-## Alderich — fifteen fixed places
+## Alderich — sixteen fixed places
 
 <alderich_coordinates>
                   [Alderhelm:              L(47,46) | W(077,56) | Grid(19,16) | Axial(11,16) | Crownlands_capital · Hall_of_the_Sun · Spire_Third_Drawer]
@@ -61,6 +61,7 @@ python3 tools/build_world_map.py
                   [The_Hollow_Quay:        L(22,63) | W(052,73) | Grid(12,21) | Axial(02,21) | Stormreach_berth · Nightscale_counting_house · Far_Lantern]
                   [Saltmere:               L(30,75) | W(060,85) | Grid(14,25) | Axial(02,25) | Stormreach_south · salt_pans · Nightscale_grey_market]
                   [Ravensbridge:           L(44,60) | W(074,70) | Grid(18,20) | Axial(08,20) | Crownlands · Silverflow_Bridge · Sunken_Bell_Depths]
+                  [Hearthcross:            L(45,53) | W(075,63) | Grid(19,18) | Axial(10,18) | Kings_Road_hearth-town · Compact_Stone · Hearth_Roll_House · 16th_settlement]
                   [Silverford:             L(50,69) | W(080,79) | Grid(20,23) | Axial(09,23) | Silverflow_crossing · toll_bridge]
                   [Mirrormere:             L(61,40) | W(091,50) | Grid(23,14) | Axial(16,14) | Central_lake · Still_Lake · shows_fates_not_faces]
                   [The_Lamp_Shore:         L(60,35) | W(090,45) | Grid(22,13) | Axial(16,13) | Lake_Mirrormere · Veil_lamps · Maren_weekly_lamp_tally]
@@ -92,7 +93,7 @@ python3 tools/build_world_map.py
 ## The roads drawn between them
 
 <mapped_arteries>
-[ERATHOR:LANTERN_ROAD(GULLHAVEN-AURENHOLD-STONEBRIDGE)_CONVOY_ROAD(STONEBRIDGE-EMBERWATCH)_MOUNTAIN_ROAD(HIGHSPIRE-DRAGONSPIRE_61_LAMPS) | ALDERICH:KINGS_ROAD(STORMHAVEN-ALDERHELM-RAVENSBRIDGE-BARROWGATE)_SILVERFLOW_RIVER(MIRRORMERE-SILVERFORD-RAVENSBRIDGE-SEA) | OCEANIC:GULLHAVEN_WEST_TO_STORMHAVEN_GREY_GULL_TRACK]
+[ERATHOR:LANTERN_ROAD(GULLHAVEN-AURENHOLD-STONEBRIDGE)_CONVOY_ROAD(STONEBRIDGE-EMBERWATCH)_MOUNTAIN_ROAD(HIGHSPIRE-DRAGONSPIRE_61_LAMPS) | ALDERICH:KINGS_ROAD(STORMHAVEN-ALDERHELM-HEARTHCROSS-RAVENSBRIDGE-BARROWGATE)_SILVERFLOW_RIVER(MIRRORMERE-SILVERFORD-RAVENSBRIDGE-SEA) | OCEANIC:GULLHAVEN_WEST_TO_STORMHAVEN_GREY_GULL_TRACK]
 </mapped_arteries>
 
 ## What the two shores share

@@ -130,7 +130,7 @@
         67,
         5
       ],
-      "notes": "Storm_Peaks_crest · 61st_lamp · stair_down_west · ☠4",
+      "notes": "Storm_Peaks_crest · 62nd_lamp_at_62nd_step · stair_down_west · ☠4",
       "kind": "ruin"
     },
     {
@@ -420,6 +420,30 @@
       ],
       "notes": "Crownlands · Silverflow_Bridge · Sunken_Bell_Depths",
       "kind": "stronghold"
+    },
+    {
+      "id": "hearthcross",
+      "key": "Hearthcross",
+      "name": "Hearthcross",
+      "realm": "alderich",
+      "local": [
+        45,
+        53
+      ],
+      "world": [
+        75,
+        63
+      ],
+      "grid": [
+        19,
+        18
+      ],
+      "axial": [
+        10,
+        18
+      ],
+      "notes": "Kings_Road_hearth-town · Compact_Stone · Hearth_Roll_House · 16th_settlement",
+      "kind": "settlement"
     },
     {
       "id": "silverford",
@@ -813,6 +837,10 @@
         [
           19,
           16
+        ],
+        [
+          19,
+          18
         ],
         [
           18,
