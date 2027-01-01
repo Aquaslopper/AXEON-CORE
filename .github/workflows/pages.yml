@@ -24,7 +24,12 @@ jobs:
       - name: Checkout the Core
         uses: actions/checkout@v4
 
-      - name: Harvest both worlds — news, and a mirror of every scroll
+      # The harvest writes data/news.json, data/erathor.json, data/alderich.json
+      # and data/index/*.json — and nothing else. The handcrafted tools stay out
+      # of this workflow on purpose: the newsflash (tools/make_news_pdf.py) is
+      # the keeper's words, and the hex map (tools/build_world_map.py) is drawn
+      # from a hand-kept coordinate sheet. Both are run by hand.
+      - name: Harvest both worlds — news, a mirror of every scroll, and the index
         if: github.event_name != 'push'
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
@@ -37,12 +42,12 @@ jobs:
             git config user.name "The Axeon Core"
             git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
             git add data/
-            git commit -m "Harvest both worlds: news and mirrored scrolls"
+            git commit -m "Harvest both worlds: news, mirrored scrolls and the index"
             git push
           fi
 
-      # A push still deploys a fresh Hall; the mirrors are read at build time,
-      # but only the scheduled runs commit them back to the repository.
+      # A push still deploys a fresh Hall; the mirrors and indexes are read at
+      # build time, but only the scheduled runs commit them back to the repository.
       - name: Read both worlds for this build
         if: github.event_name == 'push'
         env:

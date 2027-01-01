@@ -25,12 +25,11 @@
 
 `lore/` · `geography/` · `people/` · `crown/` · `magic/` · `bestiary/` · `stories/` · `tavern/` · `data/` · `tools/` · `assets/` · `index.html` · `CONTRIBUTING.md` · `CHANGELOG.md` · `hall-of-bards.md`
 
-## Core seal
+## The world's law
 
-- `worldagents.md` — the sealed law, kept at the Core; this world holds it as its `AGENTS.md`
-- Sealed `worldagents.md` sha256 (`AGENTS.sha256`): `fd8acc14cb46a708014303ac920de6901063f7655d2efa933078f33e2c9fe783`
-- Seal check: this world's `AGENTS.md` against `worldagents.md` only — the Core repo's own `AGENTS.md` is not sealed, not dispatched, and not checked
-- Dispatch status: **delivered and verified** — world `AGENTS.md` blob `e3c9b1b781cfea09fa32aa7c65f19cc44a11674e` matches `worldagents.md`; re-verified at the Core harvest on 2026-12-31 12:03 UTC
+- `AGENTS.md` — this world's own law, kept and tended **inside** the world; the Core neither seals it nor dispatches it any more
+- The Core's old sealed law (`worldagents.md`) and its `AGENTS.sha256` seal were retired on 2027-01-01 and removed from the Core; nothing is checked against them
+- The Core still reads this world and never writes into it
 
 ## Growth log
 
@@ -57,3 +56,4 @@
 | 412 FY, Bloommoon | Tale IX, *The Road Below*: at its first summer term the High Assize — with Alderich's Seedmoon packet before it — judges the three spring inquiries: the King remains delayed and the return-or-death inquiry stands open until the stair below the Barrow is walked lower, the sealed succession papers stay sealed under the Assize's own seal and the Regency commission continues, and Flame-and-name affirms a name is spent not borrowed, refuses Prince Rowan's custody to palace and Marches alike, orders the sixty-second lamp built on fen oil with no name to its wick, and orders the Roll of Unclaimed Hands kept by Sister Ivett. Wren, Perrin Ash and Saren Voss count the stair's head in daylight on an oil lamp: 108 steps to the first landing, air changing at the sixty-first step, sixty-one cut marks complete and a sixty-second begun, a clay tree-and-crown carried up out of the stair's water, and a shadow that does not move when the lamp moves. Unresolved: what waits below the first landing, and whose hand cut the marks. |
 | 412 FY, Bloommoon (answering Seedmoon 413, one moon late) | Far-Shore Tale IV, *The Account of the Road*: Erathor weighs Alderich's figures on its own beam (Maren's tally and Marrow's count agreed; ash-field and spearheads unweighed, the Kharum golem entered as parallel not cause; the 1,800 Crowns agreed in both Rune books; the glossed copies agreed — nothing refused), finds the hand at Aurenhold the book's steadier hand and the hand at the Hollow Quay Avran's, two hands who have learned the same account, offers the count of the stair's head for Alderich's four quest questions, and sends the answer west in two packets with the reason for the late moon entered. Unresolved: whether something at the foot of the stair teaches both alphabets, and what the far shore makes of the roll. |
 | 2026-12-31 | The Core harvest is carried into the record: both mirrors refreshed through Erathor PR #13 and Alderich PR #12, both seals intact and re-verified at 12:03 UTC; Tale IX and Far-Shore [ IV ] recorded above as the Bloommoon turn, with the matching Alderich Seedmoon turn in `records/Alderich.md`. No website code or sealed law was changed. |
+| 2027-01-01 | The Core retires the sealed law: `worldagents.md` and `AGENTS.sha256` are gone, this world keeps its own `AGENTS.md`, and the harvest stops checking a seal. The Core's newsflash is now one hand-written page, its hex map stands on a hand-kept coordinate sheet, and the harvest begins writing the world index. No word of this world was changed. |

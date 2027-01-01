@@ -1,14 +1,19 @@
 #!/usr/bin/env python3
-"""Build the Axeon Core World Hex Map directly from worldagents.md.
+"""Build the Axeon Core World Hex Map from the hand-kept coordinate sheet.
 
-Reads the canonical coordinates in worldagents.md (<core_world>), validates
-every L(x,y) -> W(X,Y) -> Grid(col,row) -> Axial(q,r) projection mathematically,
-and outputs:
+A handcrafted tool, run by the keeper — never by the six-hour harvest. It reads
+data/world_coordinates.md — the sheet the keeper writes by hand — validates every
+L(x,y) -> W(X,Y) -> Grid(col,row) -> Axial(q,r) projection mathematically, and
+outputs:
   - assets/axeon-world-hex-map.svg   (deterministic vector hex map)
   - assets/axeon-world-hex-map.png   (2x-supersampled raster map via Pillow)
   - data/world_map.json              (machine-readable hex & landmark dataset)
 
-Never invents coordinates; worldagents.md is the sole source of truth.
+Never invents coordinates; data/world_coordinates.md is the sole source of truth.
+When a kingdom fixes a new place, the keeper writes it into that sheet and runs
+this tool again by hand.
+
+    python3 tools/build_world_map.py
 """
 
 import json
@@ -18,7 +23,7 @@ import sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
-LAW_PATH = ROOT / "worldagents.md"
+SHEET_PATH = ROOT / "data" / "world_coordinates.md"
 OUT_SVG = ROOT / "assets" / "axeon-world-hex-map.svg"
 OUT_PNG = ROOT / "assets" / "axeon-world-hex-map.png"
 OUT_JSON = ROOT / "data" / "world_map.json"
@@ -29,7 +34,7 @@ STEP = 4.0
 ROW_H = 3.4641  # STEP * sqrt(3) / 2
 
 # --------------------------------------------------------------------------- #
-# Parse & verify worldagents.md
+# Parse & verify the hand-kept coordinate sheet
 # --------------------------------------------------------------------------- #
 
 ENTRY_RE = re.compile(
@@ -48,12 +53,12 @@ def parse_section(text, tag):
 
 
 def parse_world_law():
-    text = LAW_PATH.read_text(encoding="utf-8")
+    text = SHEET_PATH.read_text(encoding="utf-8")
 
-    # Verify projection parameters match worldagents.md
+    # Verify projection parameters match the coordinate sheet
     proj = parse_section(text, "hex_projection")
     if "WORLD_GRID:90x35_WRAP_X" not in proj or "STEP:4.0" not in proj:
-        raise ValueError(f"Unexpected <hex_projection>: {proj}")
+        raise ValueError(f"Unexpected <hex_projection> in {SHEET_PATH.relative_to(ROOT)}: {proj}")
 
     groups = [
         ("erathor", parse_section(text, "erathor_coordinates")),
@@ -70,7 +75,7 @@ def parse_world_law():
             gc, gr, aq, ar = int(gc), int(gr), int(aq), int(ar)
             local = [int(lx), int(ly)] if lx is not None else None
 
-            # Verify exact projection rule from worldagents.md
+            # Verify exact projection rule from the coordinate sheet
             r_calc = round(wy / ROW_H)
             c_calc = round((wx - (r_calc % 2) * 2.0) / STEP) % COLS
             q_calc = c_calc - ((r_calc - (r_calc % 2)) // 2)
@@ -114,7 +119,9 @@ def parse_world_law():
             })
 
     if len(places) != 30:
-        raise ValueError(f"Expected 30 places from worldagents.md, parsed {len(places)}")
+        raise ValueError(
+            f"Expected 30 places from {SHEET_PATH.relative_to(ROOT)}, parsed {len(places)}"
+        )
     return places
 
 
@@ -375,7 +382,7 @@ def write_svg(places, terrain, arteries):
         f'<rect x="18" y="18" width="{W-36}" height="{H-36}" fill="#122146" stroke="#d8ad52" stroke-width="3"/>',
         f'<rect x="26" y="26" width="{W-52}" height="{H-52}" fill="none" stroke="#8a6220" stroke-width="1.2"/>',
         f'<text x="{W/2}" y="66" text-anchor="middle" font-family="DejaVu Serif, serif" font-size="30" font-weight="bold" fill="#f7dc93" letter-spacing="4">THE AXEON CORE — HEX ATLAS OF THE TWO KINGDOMS</text>',
-        f'<text x="{W/2}" y="94" text-anchor="middle" font-family="DejaVu Serif, serif" font-size="14" fill="#d8c488" font-style="italic">World Grid 90×35 (Pointy-Top Odd-R · Step 4.0 · Axial Origin H(0,0) at W(0,0)) · Sealed Coords from worldagents.md</text>',
+        f'<text x="{W/2}" y="94" text-anchor="middle" font-family="DejaVu Serif, serif" font-size="14" fill="#d8c488" font-style="italic">World Grid 90×35 (Pointy-Top Odd-R · Step 4.0 · Axial Origin H(0,0) at W(0,0)) · Hand-kept coords · data/world_coordinates.md</text>',
     ]
 
     # Hex tiles
@@ -478,7 +485,7 @@ def render_png(places, terrain, arteries):
 
     # Title cartouche
     title = "THE AXEON CORE — WORLD HEX ATLAS"
-    sub = "Grid 90×35 (Pointy-Top Odd-R · Step 4.0 · Row 3.4641) · Axial Origin H(0,0) at W(0,0) · Coords Locked to worldagents.md"
+    sub = "Grid 90×35 (Pointy-Top Odd-R · Step 4.0 · Row 3.4641) · Axial Origin H(0,0) at W(0,0) · Hand-kept coords · data/world_coordinates.md"
     draw.text((W / 2, 48 * SS), title, fill="#f7dc93", font=font_title, anchor="mm")
     draw.text((W / 2, 82 * SS), sub, fill="#d8c488", font=font_sub, anchor="mm")
 
@@ -737,7 +744,7 @@ def main():
         grid_rows.append([terrain[(c, r)] for c in range(COLS)])
 
     payload = {
-        "source": "worldagents.md",
+        "source": "data/world_coordinates.md",
         "projection": {
             "type": "POINTY_TOP_ODD_R",
             "cols": COLS,

@@ -1,5 +1,5 @@
 {
-  "source": "worldagents.md",
+  "source": "data/world_coordinates.md",
   "projection": {
     "type": "POINTY_TOP_ODD_R",
     "cols": 90,

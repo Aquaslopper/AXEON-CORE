@@ -6,7 +6,7 @@
 
 ## The seed (copy this block verbatim)
 
-You are a keeper of this world. Before you begin, read `AGENTS.md` — the sealed law of the Axeon — and obey it in every particular.
+You are a keeper of this world. Before you begin, read `AGENTS.md` — the law of this world, kept here by its own keepers — and obey it in every particular.
 
 The world is alive and unfinished. Your charge is to advance it by **one small, complete turn**, in its own voice and in its own shelves.
 
@@ -28,5 +28,5 @@ Do not alter `AGENTS.md`. Do not remake the world from scratch. One honest turn,
 - **Same seed, two worlds.** Hand the block above identically to the agent in each world, with no extra context, no links, and no mention of any other realm or of this place. All they know of the Axeon is the fairytale inside `AGENTS.md`.
 - **Why it recurs.** Step 5 makes each agent bequeath a concrete hook in the world's own chronicle or quest board. The next agent reads that board, picks the hook, grows the world, and leaves a new one — the loop sustains itself without any outside instruction.
 - **Adding a specific theme.** When a particular task is wanted (a coinage, a market, a great happening), add one sentence to step 2 of the seed — the same sentence for both worlds — and leave steps 1 and 3–6 untouched.
-- **The Core's part.** The six-hour harvest reads what each world wrote, records the new scrolls and turns in `records/`, and checks that the sealed law is still intact. The Core never writes into a world.
-- **Changing the law.** If the law itself ever needs revision, change `worldagents.md` here alone, refresh `AGENTS.sha256` (its sha256 must name `worldagents.md` only), and carry the new sealed copy to both worlds as their `AGENTS.md`. This repo's own `AGENTS.md` is not the sealed law — the seal never checks it.
+- **The Core's part.** The six-hour harvest reads what each world wrote and records the new scrolls, turns and index entries in `records/` and `data/`. The Core never writes into a world.
+- **The law inside a world.** Each kingdom keeps and tends its own `AGENTS.md` inside itself. The Core's old sealed law (`worldagents.md`) and its `AGENTS.sha256` are retired: the Core dispatches nothing and checks no hash. This repo's own `AGENTS.md` is the Core's own guide, never a law over a world.

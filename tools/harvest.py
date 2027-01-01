@@ -3,17 +3,23 @@
 
 Writes three kinds of file, all read-only toward the worlds:
 
-  data/news.json      — the world's newest scrolls (title, summary, date), the latest
-                        commits, notices, shelves and seal state.
-  data/<world>.json   — a mirror of that world's own archive: every scroll's title,
-                        summary, tables, lists and open threads, grouped by the
-                        world's own shelves. Generated, never hand-written.
+  data/news.json          — the world's newest scrolls (title, summary, date), the
+                            latest commits, notices and shelves.
+  data/<world>.json       — a mirror of that world's own archive: every scroll's title,
+                            summary, tables, lists and open threads, grouped by the
+                            world's own shelves. Generated, never hand-written.
+  data/index/<world>.json — the Stage II index: every scroll with a title, the
+                            category discovered from the world's own shelf, its path,
+                            a short summary and the date it was last heard from.
 
-Nothing here writes into a world. Uses GITHUB_TOKEN when available (higher rate
-limit), otherwise anonymous API calls.
+Nothing here writes into a world, and nothing here is hand-written: the Curated
+record (data/worlds.json), the Herald's copy (data/herald.json), the coordinate
+sheet (data/world_coordinates.md) and the map the keeper builds from it are the
+keeper's own work, not the harvest's.
+
+Uses GITHUB_TOKEN when available (higher rate limit), otherwise anonymous API calls.
 """
 
-import hashlib
 import json
 import os
 import re
@@ -27,17 +33,12 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 WORLDS = ROOT / "data" / "worlds.json"
 NEWS = ROOT / "data" / "news.json"
-# The sealed law, kept here as worldagents.md and dispatched to both worlds
-# as their AGENTS.md. The seal check is always a kingdom's AGENTS.md against
-# this file — never against this repo's own AGENTS.md, which is neither
-# sealed nor dispatched.
-CORE_LAW = ROOT / "worldagents.md"
-SEAL_FILE = ROOT / "AGENTS.sha256"
+INDEX_DIR = ROOT / "data" / "index"
 API = "https://api.github.com"
 TOKEN = os.environ.get("GITHUB_TOKEN")
 
 # A world's own governance files are not lore; site/ and assets/ are not scrolls.
-EXCLUDED_FILES = {"AGENTS.md", "worldagents.md", "AGENTS.sha256", "CONTRIBUTING.md", "LICENSE"}
+EXCLUDED_FILES = {"AGENTS.md", "CONTRIBUTING.md", "LICENSE"}
 EXCLUDED_SHELVES = {".github", ".git", "site", "assets", "node_modules", "tools"}
 
 MAX_DOCUMENTS = 120
@@ -126,38 +127,6 @@ DECOR_LEAD = re.compile(
 # --------------------------------------------------------------------------- #
 # GitHub reads
 # --------------------------------------------------------------------------- #
-
-def git_blob_sha(path):
-    """Git's blob object id: sha1('blob <size>\\0' + bytes)."""
-    body = path.read_bytes()
-    return hashlib.sha1(f"blob {len(body)}\0".encode() + body).hexdigest()
-
-
-def verify_seal_file():
-    """Check AGENTS.sha256 seals worldagents.md — and nothing else.
-
-    Returns worldagents.md's sha256 hex digest. Raises ValueError if the
-    seal names any other file (this repo's own AGENTS.md included) or does
-    not match worldagents.md, so the seal can never drift back onto the
-    Core repo's AGENTS.md unnoticed.
-    """
-    lines = [ln.strip() for ln in SEAL_FILE.read_text(encoding="utf-8").splitlines() if ln.strip()]
-    if len(lines) != 1:
-        raise ValueError(f"{SEAL_FILE.name} must contain exactly one seal line, found {len(lines)}")
-    recorded_sha, _, recorded_name = lines[0].partition(" ")
-    recorded_name = recorded_name.strip().lstrip("*")
-    if recorded_name != CORE_LAW.name:
-        raise ValueError(
-            f"{SEAL_FILE.name} seals {recorded_name or '(nothing)'}; it must seal {CORE_LAW.name} only"
-        )
-    actual_sha = hashlib.sha256(CORE_LAW.read_bytes()).hexdigest()
-    if recorded_sha != actual_sha:
-        raise ValueError(
-            f"{SEAL_FILE.name} does not match {CORE_LAW.name}: "
-            f"seal says {recorded_sha}, file hashes to {actual_sha}"
-        )
-    return actual_sha
-
 
 def _request(path, accept):
     url = API + path
@@ -672,7 +641,7 @@ def build_mirror(world, repo, branch, commits, tree_paths, sizes):
 # The news harvest
 # --------------------------------------------------------------------------- #
 
-def harvest_world(world, core_sha, previous_files):
+def harvest_world(world, previous_files):
     slug = world["link"].rstrip("/").split("github.com/")[-1]
     print(f"Reading {slug} ...")
     repo = get(f"/repos/{slug}")
@@ -682,11 +651,6 @@ def harvest_world(world, core_sha, previous_files):
     commits = get(f"/repos/{slug}/commits?sha={branch}&per_page=10") or []
     pulls = get(f"/repos/{slug}/pulls?state=all&per_page=6&sort=updated&direction=desc") or []
     issues = get(f"/repos/{slug}/issues?state=open&per_page=6&sort=updated&direction=desc") or []
-    # The kingdom's sealed law is its AGENTS.md; intact means byte-identical
-    # (same git blob) to the Core's worldagents.md — core_sha. This repo's own
-    # AGENTS.md plays no part in the check.
-    law = get(f"/repos/{slug}/contents/AGENTS.md?ref={branch}")
-    law_sha = law.get("sha") if isinstance(law, dict) else None
     tree = get(f"/repos/{slug}/git/trees/{branch}?recursive=1")
     blobs = [e for e in (tree or {}).get("tree", []) if e.get("type") == "blob"]
     file_paths = sorted(e["path"] for e in blobs)
@@ -711,8 +675,6 @@ def harvest_world(world, core_sha, previous_files):
     news = {
         "pushedAt": repo.get("pushed_at"),
         "defaultBranch": branch,
-        "sealIntact": law_sha == core_sha,
-        "sealBlob": law_sha,
         "openNotices": repo.get("open_issues_count", 0),
         "scrollCount": len(file_paths),
         "shelves": shelves,
@@ -755,6 +717,7 @@ def harvest_world(world, core_sha, previous_files):
             scrolls_by_path[doc["path"]] = doc
 
     candidates = []
+    heard_from = {}
     for c in commits:
         sha = c.get("sha")
         if not sha:
@@ -767,7 +730,11 @@ def harvest_world(world, core_sha, previous_files):
         date = ((detail.get("commit") or {}).get("committer") or {}).get("date") or ""
         for f in detail.get("files", []):
             path = f.get("filename", "")
-            if not path or not is_news_scroll(path) or path not in scrolls_by_path:
+            if not path:
+                continue
+            # The index dates every scroll by the last commit that touched it.
+            heard_from.setdefault(path, date)
+            if not is_news_scroll(path) or path not in scrolls_by_path:
                 continue
             status = f.get("status", "")
             candidates.append({
@@ -807,7 +774,78 @@ def harvest_world(world, core_sha, previous_files):
         if len(latest_scrolls) >= MAX_LATEST_SCROLLS:
             break
     news["latestScrolls"] = latest_scrolls
-    return news, mirror
+    index = build_index(world, mirror, heard_from)
+    return news, mirror, index
+
+
+# --------------------------------------------------------------------------- #
+# Stage II — the index
+# --------------------------------------------------------------------------- #
+
+MAX_INDEX_SUMMARY = 220
+
+
+def build_index(world, mirror, heard_from):
+    """Every scroll of a world as one index entry, in the world's own categories.
+
+    Categories are discovered from the world's shelves — never hard-coded — so a
+    new `currencies/` or `happenings/` drawer simply appears in the index. The
+    date is the last commit that touched the scroll, so a keeper can see what a
+    world last said and when.
+    """
+    if not mirror:
+        return None
+    fallback_date = (mirror.get("commit") or {}).get("date") or ""
+    categories = []
+    total_words = 0
+    total_threads = 0
+    for shelf in mirror.get("shelves", []):
+        entries = []
+        for doc in shelf.get("documents", []):
+            path = doc["path"]
+            threads = len(doc.get("threads") or [])
+            words = doc.get("words", 0) or 0
+            entry = {
+                "title": doc.get("title") or prettify_stem(path),
+                "category": shelf["key"],
+                "categoryTitle": shelf["title"],
+                "path": path,
+                "summary": tidy_sentence(doc.get("summary") or "", MAX_INDEX_SUMMARY),
+                "date": heard_from.get(path) or fallback_date,
+                "url": doc.get("url") or "",
+                "siteUrl": doc.get("siteUrl") or kingdom_site_url(world, path),
+                "words": words,
+                "threads": threads,
+            }
+            entries.append(entry)
+            total_words += words
+            total_threads += threads
+        if not entries:
+            continue
+        entries.sort(key=lambda e: (e["title"].lower(), e["path"]))
+        categories.append({
+            "key": shelf["key"],
+            "title": shelf["title"],
+            "count": len(entries),
+            "entries": entries,
+        })
+
+    if not categories:
+        return None
+    return {
+        "id": world["id"],
+        "name": world["name"],
+        "epithet": world.get("epithet", ""),
+        "source": world["link"],
+        "generatedAt": mirror.get("generatedAt"),
+        "stats": {
+            "entries": sum(c["count"] for c in categories),
+            "categories": len(categories),
+            "threads": total_threads,
+            "words": total_words,
+        },
+        "categories": categories,
+    }
 
 
 def previous_document_count(path):
@@ -834,23 +872,13 @@ def main():
         except json.JSONDecodeError:
             pass
 
-    # The seal must name worldagents.md (only) and match it; refuse to
-    # harvest against an unsealed or mis-pointed law.
-    try:
-        core_seal_sha256 = verify_seal_file()
-    except (OSError, ValueError) as exc:
-        print(f"Refusing to harvest: {exc}", file=sys.stderr)
-        return 1
-
-    core_sha = git_blob_sha(CORE_LAW)
     worlds = {}
     for world in config["worlds"]:
         old = previous.get(world["id"], {})
-        result, mirror = harvest_world(world, core_sha, set(old.get("filePaths", [])))
+        result, mirror, index = harvest_world(world, set(old.get("filePaths", [])))
         if result:
             worlds[world["id"]] = result
-            status = "seal intact" if result["sealIntact"] else "SEAL DRIFTED"
-            print(f"  {world['name']}: {status}, {result['scrollCount']} scrolls, {len(result['newScrolls'])} new")
+            print(f"  {world['name']}: {result['scrollCount']} scrolls, {len(result['newScrolls'])} new")
         elif world["id"] in previous:
             worlds[world["id"]] = previous[world["id"]]
             print(f"  Keeping last known news for {world['id']}")
@@ -863,6 +891,12 @@ def main():
         elif mirror:
             folio.write_text(json.dumps(mirror, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
             print(f"  Wrote {folio.relative_to(ROOT)}")
+            if index:
+                INDEX_DIR.mkdir(parents=True, exist_ok=True)
+                index_path = INDEX_DIR / f"{world['id']}.json"
+                index_path.write_text(json.dumps(index, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
+                print(f"  Wrote {index_path.relative_to(ROOT)} "
+                      f"({index['stats']['entries']} entries on {index['stats']['categories']} shelves)")
         elif folio.exists():
             print(f"  Keeping the last mirror in {folio.relative_to(ROOT)}")
         else:
@@ -874,13 +908,6 @@ def main():
 
     output = {
         "harvestedAt": datetime.now(timezone.utc).replace(microsecond=0).isoformat().replace("+00:00", "Z"),
-        "coreSeal": {
-            "blobSha": core_sha,
-            "sha256": core_seal_sha256,
-            "sealedFile": CORE_LAW.name,
-            "worldFile": "AGENTS.md",
-            "intactEverywhere": all(w.get("sealIntact") for w in worlds.values()),
-        },
         "worlds": worlds,
     }
     NEWS.write_text(json.dumps(output, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
